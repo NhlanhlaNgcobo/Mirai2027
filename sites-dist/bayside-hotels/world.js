@@ -2,53 +2,49 @@
   'use strict';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var form = document.getElementById('enquire');
-  var hotel = form && form.querySelector('select[name="hotel"]');
-  var lines = document.querySelector('.lines');
-  var ring = lines && lines.querySelector('.ring');
-  var stops = document.querySelectorAll('.stop');
+  var select = form && form.querySelector('select[name="hotel"]');
 
-  // Place the orange ring on a stop's dot. The ring's spring lives in world.css (linear() easing).
-  function place(stop, instant) {
-    if (!ring || !stop) return;
-    var d = stop.querySelector('.dot').getBoundingClientRect(), box = lines.getBoundingClientRect();
-    if (!d.width) return;
-    if (instant) ring.classList.add('still');
-    ring.style.transform = 'translate(' + (d.left - box.left + d.width / 2) + 'px,' + (d.top - box.top + d.height / 2) + 'px)';
-    if (instant) { void ring.offsetWidth; ring.classList.remove('still'); }
-  }
-  function pick(stop, instant) {
-    stops.forEach(function (s) {
-      var on = s === stop;
-      s.classList.toggle('on', on);
-      s.querySelector('.pick').setAttribute('aria-pressed', on ? 'true' : 'false');
-      var c = document.getElementById(s.dataset.card); if (c) c.hidden = !on;
+  // The street index: picking a street number shows that hotel (tabs, with arrow keys between numbers).
+  var tabs = [].slice.call(document.querySelectorAll('.streets [role="tab"]'));
+  function pick(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab, p = document.getElementById(t.getAttribute('aria-controls'));
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      if (!p) return;
+      p.classList.toggle('on', on);
+      p.classList.remove('swap');
+      if (on) { void p.offsetWidth; p.classList.add('swap'); }
     });
-    place(stop, instant || reduce);
+    if (focus) tab.focus();
   }
-  if (lines && ring) {
-    lines.classList.add('has-ring');
-    var current = document.querySelector('.stop.on');
-    place(current, true);
-    window.addEventListener('resize', function () { place(document.querySelector('.stop.on'), true); });
-    if (document.fonts) document.fonts.ready.then(function () { place(document.querySelector('.stop.on'), true); });
-  }
-  stops.forEach(function (s) {
-    s.querySelector('.pick').addEventListener('click', function () { pick(s); });
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { if (t.getAttribute('aria-selected') !== 'true') pick(t); });
+    t.addEventListener('keydown', function (e) {
+      var j = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? i + 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
+      if (j === null) return;
+      e.preventDefault();
+      pick(tabs[(j + tabs.length) % tabs.length], true);
+    });
   });
 
-  // "Request a room here" picks that hotel in the form and takes the visitor there.
+  // Curtain photos: start loading before the curtain opens, so it never opens on an empty frame.
+  var cur = document.querySelectorAll('.k-curtain img[loading="lazy"]');
+  if ('IntersectionObserver' in window) {
+    var near = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.querySelector('img').loading = 'eager'; near.unobserve(e.target); } });
+    }, { rootMargin: '900px 0px' });
+    cur.forEach(function (img) { near.observe(img.closest('.k-curtain')); });
+  }
+
+  // "Request a room here" picks that hotel in the room request and takes the visitor to it.
   document.querySelectorAll('[data-hotel]').forEach(function (b) {
-    if (b.tagName !== 'BUTTON') return;
     b.addEventListener('click', function () {
-      if (!hotel) return;
-      hotel.value = b.dataset.hotel;
+      if (!select) return;
+      select.value = b.dataset.hotel;
       form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
       form.classList.remove('flash'); void form.offsetWidth; form.classList.add('flash');
-      setTimeout(function () { form.querySelector('input[name="name"]').focus({ preventScroll: true }); }, reduce ? 0 : 500);
+      setTimeout(function () { (form.querySelector('input[name="name"]') || select).focus({ preventScroll: true }); }, reduce ? 0 : 560);
     });
-  });
-  // Picking a hotel in the form moves the route to that stop too.
-  if (hotel) hotel.addEventListener('change', function () {
-    stops.forEach(function (s) { if (s.dataset.hotel === hotel.value) pick(s); });
   });
 })();

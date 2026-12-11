@@ -19,6 +19,7 @@
 }
 
 .k-pic { display: contents; }
+.k-pic > source { display: none; }
 .k-wrap { width: min(100% - 2 * var(--k-gutter), var(--k-wrap)); margin-inline: auto; }
 
 /* ---------- Poster hero: full-bleed photo, type on its calm side, one-sided scrim -------- */

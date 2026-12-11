@@ -1,114 +1,147 @@
 <header class="top" data-fix="logo brand">
-  <div class="wrap top-in">
+  <div class="k-wrap top-in">
     <a class="brand" href="#main">{{logo}}</a>
     <nav aria-label="Main">
-      <a href="#courses">Courses</a><a href="#about">About</a><a href="#enquire">Apply</a><a href="#visit">Find us</a>
+      <a href="#services">Courses</a><a href="#about">About</a><a href="#enquire">Apply</a><a href="#visit">Find us</a>
     </nav>
-    <a class="top-call" href="{{tel}}" data-fix="call phone">Call 031 301 1731</a>
+    <a class="top-call k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
   </div>
 </header>
 
 <main id="main">
-<section class="lobby" data-hero data-fix="headline value-prop title mobile">
-  <div class="wrap lobby-in">
-    <div class="frame">
-      <p class="plate">Commercial City Building, 40 Dr AB Xuma Street</p>
-      <div class="board">
-        <p class="floor"><b aria-label="6th floor">6</b>Thekwini City (FET) College</p>
-        <h1>Engineering, business and QCTO courses in central Durban</h1>
-        <p class="board-lede">A registered private college, established in 2010. Study Engineering N1 to N6, Business N4 to N6 or a QCTO occupational qualification.</p>
-        <ul class="tenants" aria-label="Courses">
-          <li><a href="#courses">Engineering Studies</a><span>N1 to N6</span></li>
-          <li><a href="#courses">Business Studies</a><span>N4 to N6</span></li>
-          <li><a href="#courses">QCTO occupational qualifications</a><span>NQF 2 to 5</span></li>
-        </ul>
-        <p class="notice">Applications for 2027 are open</p>
-      </div>
-    </div>
-
-    <div class="desk">
-      <div class="desk-acts">
-        <a class="b b-blue" href="{{tel}}" data-fix="call phone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 031 301 1731</a>
-        <a class="b b-line" href="{{wa}}" data-fix="whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2m0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2m4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3"/></svg>WhatsApp 078 028 0952</a>
-      </div>
-      <form class="enq" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="enq-h">
-        <h2 id="enq-h">Enquire about a course</h2>
-        <p class="enq-lead">Tell us which course you are interested in. The admissions office will call you back with the requirements and how to apply.</p>
-        <label>Your name<input type="text" name="name" autocomplete="name" required></label>
-        <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
-        <label>Course you are interested in
-          <select name="course">
-            <option>Engineering Studies N1 to N6</option>
-            <option>Business Studies N4 to N6</option>
-            <option>QCTO occupational qualification</option>
-            <option>Not sure yet</option>
-          </select>
-        </label>
-        <button class="b b-red" type="submit">Send my enquiry</button>
-        <p class="enq-note">The admissions office works Monday to Friday, 8am to 4pm.</p>
-        {{formmsg}}
-      </form>
+<section class="hero k-poster" data-scrim="left" data-hero data-fix="headline value-prop title mobile">
+  <div class="k-bg k-settle">{{pic:dawn}}</div>
+  <div class="k-scrim"></div>
+  <div class="k-wrap hero-in">
+    <h1 data-enter style="--d:0">Engineering, business and QCTO courses in central Durban</h1>
+    <p class="hero-fact" data-enter style="--d:90">A registered private college since 2010, on the 6th floor of Commercial City Building. Applications for 2027 are open.</p>
+    <div class="hero-acts" data-enter style="--d:160">
+      <a class="b b-blue k-press" href="#enquire">Enquire about a course</a>
+      <a class="b b-ghost k-press" href="{{tel}}" data-fix="call phone">Call<span class="num"> {{phone}}</span></a>
+      <a class="b b-ghost k-press" href="{{wa}}" data-fix="whatsapp">WhatsApp<span class="num"> {{whatsapp}}</span></a>
     </div>
   </div>
 </section>
 
-<section class="ways" id="services" data-fix="services pages seo">
-  <div class="wrap">
-    <h2>Courses at the Durban campus</h2>
-    <p class="ways-lead">National Certificates are issued by the Department of Higher Education and Training at each N level.</p>
-    <dl class="ways-list">
-      <div><dt>Engineering Studies N1 to N6</dt><dd>Civil, Chemical, Electrical and Mechanical Engineering. N1 to N3 take three months per level.</dd></div>
-      <div><dt>Business Studies N4 to N6</dt><dd>Ten National N Diplomas, from Financial Management to Travel and Tourism: 18 months of theory, then 18 months of in-service training.</dd></div>
-      <div><dt>QCTO occupational qualifications</dt><dd>Eleven qualifications from NQF Level 2 to 5, among them Bookkeeper, Computer Technician and Supply Chain Practitioner.</dd></div>
-      <div><dt>Apply and study online</dt><dd>Apply online, track your application and use the e-learning student portal once you are enrolled.</dd></div>
-    </dl>
+<section class="paths" id="services" data-fix="services pages seo">
+  <div class="k-wrap">
+    <div class="paths-grid">
+      <div class="paths-head">
+        <h2>Courses at the Durban campus</h2>
+        <p>Pick a path to enquire about it, and the admissions office will call you back with the requirements and how to apply.</p>
+      </div>
+      <article class="path path-eng">
+        <figure class="k-curtain">{{pic:drawing}}</figure>
+        <div class="path-text">
+          <h3>Engineering Studies <span>N1 to N6</span></h3>
+          <p>Civil, Chemical, Electrical and Mechanical Engineering. N1 to N3 take three months per level.</p>
+          <button type="button" class="pick k-press" data-course="Engineering Studies N1 to N6">Enquire about engineering</button>
+        </div>
+      </article>
+      <article class="path path-bus">
+        <figure>{{pic:calc}}</figure>
+        <div class="path-text">
+          <h3>Business Studies <span>N4 to N6</span></h3>
+          <p>Ten National N Diplomas, from Financial Management to Travel and Tourism: 18 months of theory, then 18 months of in-service training.</p>
+          <button type="button" class="pick k-press" data-course="Business Studies N4 to N6">Enquire about business</button>
+        </div>
+      </article>
+      <article class="path path-qcto">
+        <figure class="k-curtain">{{pic:port}}</figure>
+        <div class="path-text">
+          <h3>QCTO occupational qualifications <span>NQF Level 2 to 5</span></h3>
+          <p>Eleven qualifications from NQF Level 2 to 5, among them Bookkeeper, Computer Technician and Supply Chain Practitioner.</p>
+          <button type="button" class="pick k-press" data-course="QCTO occupational qualification">Enquire about a QCTO course</button>
+        </div>
+      </article>
+    </div>
+    <p class="online"><strong>Apply and study online.</strong> Apply online, track your application and use the e-learning student portal once you are enrolled.</p>
   </div>
 </section>
 
-<section class="directory" id="courses" data-fix="courses" aria-labelledby="dir-h">
-  <div class="wrap">
-    <div class="frame frame-wide">
-      <p class="plate">Thekwini City College, 6th Floor</p>
-      <div class="board board-wide">
-        <h2 id="dir-h">Every course on offer in Durban</h2>
-        <div class="groups">
-          <div class="group">
-            <h3>Engineering Studies <span>N1 to N6</span></h3>
-            <ul><li>Civil Engineering</li><li>Chemical Engineering</li><li>Electrical Engineering</li><li>Mechanical Engineering</li></ul>
-            <button type="button" class="pick" data-course="Engineering Studies N1 to N6">Enquire about engineering</button>
-            <p class="modes">Business courses can be studied full-time, part-time or by correspondence. Occupational qualifications run full-time or part-time.</p>
-          </div>
-          <div class="group">
-            <h3>Business Studies <span>N4 to N6</span></h3>
-            <ul><li>Business Management</li><li>Educare</li><li>Financial Management</li><li>Hospitality and Catering</li><li>Human Resources Management</li><li>Management Assistant</li><li>Marketing Management</li><li>Public Management</li><li>Public Relations</li><li>Travel and Tourism</li></ul>
-            <button type="button" class="pick" data-course="Business Studies N4 to N6">Enquire about business</button>
-          </div>
-          <div class="group">
-            <h3>QCTO occupational <span>NQF level</span></h3>
-            <ul class="lv">
-              <li>Procurement<b>5</b></li>
-              <li>Computer Technician<b>5</b></li>
-              <li>Health and Safety Practitioner<b>5</b></li>
-              <li>Bookkeeper<b>5</b></li>
-              <li>Supply Chain Practitioner<b>5</b></li>
-              <li>Clearing and Forwarding Agent<b>5</b></li>
-              <li>Social Auxiliary Worker<b>5</b></li>
-              <li>Home Based Care Worker<b>3</b></li>
-              <li>Freight Handler<b>3</b></li>
-              <li>End User Computing<b>3</b></li>
-              <li>Sewing Machine Operator<b>2</b></li>
-            </ul>
-            <button type="button" class="pick" data-course="QCTO occupational qualification">Enquire about a QCTO course</button>
-          </div>
+<section class="ladder-sec" aria-labelledby="ladder-h">
+  <div class="k-wrap">
+    <div class="ladder-head">
+      <h2 id="ladder-h">A National Certificate at every N level</h2>
+      <p>National Certificates are issued by the Department of Higher Education and Training at each N level.</p>
+    </div>
+    <div class="ladder" data-reveal>
+      <ol class="steps" aria-label="N levels">
+        <li style="--i:1;--d:0"><span>N1</span></li>
+        <li style="--i:2;--d:70"><span>N2</span></li>
+        <li style="--i:3;--d:130"><span>N3</span></li>
+        <li style="--i:4;--d:180"><span>N4</span></li>
+        <li style="--i:5;--d:220"><span>N5</span></li>
+        <li style="--i:6;--d:250"><span>N6</span></li>
+      </ol>
+      <div class="runs">
+        <div class="run run-eng">
+          <p class="run-bar"><b>Engineering Studies</b> N1 to N6</p>
+          <p class="run-note">N1, N2 and N3 take three months each.</p>
+        </div>
+        <div class="run run-bus">
+          <p class="run-bar"><b>Business Studies</b> N4 to N6</p>
+          <p class="run-note">18 months of theory, then 18 months of in-service training.</p>
         </div>
       </div>
     </div>
+    <p class="ladder-foot">QCTO occupational qualifications sit on a separate scale, NQF Level 2 to 5. Not sure where you fit? <a href="#enquire">Ask the admissions office</a> and they will call you back with the requirements.</p>
   </div>
 </section>
 
-<section class="reg" id="about" data-fix="about team trust">
-  <div class="wrap reg-in">
-    <div class="reg-text">
+<section class="index" id="courses" data-fix="courses" aria-labelledby="index-h">
+  <div class="k-wrap">
+    <div class="index-head">
+      <h2 id="index-h">Every course on offer in Durban</h2>
+      <p>Business courses can be studied full-time, part-time or by correspondence. Occupational qualifications run full-time or part-time.</p>
+    </div>
+    <div class="group">
+      <div class="group-name">
+        <h3>Engineering Studies</h3>
+        <p>N1 to N6</p>
+        <button type="button" class="pick k-press" data-course="Engineering Studies N1 to N6">Enquire<span class="vh"> about engineering</span></button>
+      </div>
+      <ul class="courses">
+        <li>Civil Engineering</li><li>Chemical Engineering</li><li>Electrical Engineering</li><li>Mechanical Engineering</li>
+      </ul>
+    </div>
+    <div class="group">
+      <div class="group-name">
+        <h3>Business Studies</h3>
+        <p>N4 to N6</p>
+        <button type="button" class="pick k-press" data-course="Business Studies N4 to N6">Enquire<span class="vh"> about business</span></button>
+      </div>
+      <ul class="courses">
+        <li>Business Management</li><li>Educare</li><li>Financial Management</li><li>Hospitality and Catering</li><li>Human Resources Management</li><li>Management Assistant</li><li>Marketing Management</li><li>Public Management</li><li>Public Relations</li><li>Travel and Tourism</li>
+      </ul>
+    </div>
+    <div class="group">
+      <div class="group-name">
+        <h3>QCTO occupational</h3>
+        <p>NQF Level 2 to 5</p>
+        <button type="button" class="pick k-press" data-course="QCTO occupational qualification">Enquire<span class="vh"> about a QCTO course</span></button>
+      </div>
+      <ul class="courses lv">
+        <li>Procurement<b>Level 5</b></li>
+        <li>Computer Technician<b>Level 5</b></li>
+        <li>Health and Safety Practitioner<b>Level 5</b></li>
+        <li>Bookkeeper<b>Level 5</b></li>
+        <li>Supply Chain Practitioner<b>Level 5</b></li>
+        <li>Clearing and Forwarding Agent<b>Level 5</b></li>
+        <li>Social Auxiliary Worker<b>Level 5</b></li>
+        <li>Home Based Care Worker<b>Level 3</b></li>
+        <li>Freight Handler<b>Level 3</b></li>
+        <li>End User Computing<b>Level 3</b></li>
+        <li>Sewing Machine Operator<b>Level 2</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about" data-fix="about team trust">
+  <figure class="about-window k-window">{{pic:city}}</figure>
+  <div class="k-wrap about-in">
+    <div class="about-text">
       <h2>A registered private college since 2010</h2>
       <p>Thekwini City (FET) College was established in 2010 as an empowerment institution, offering affordable and accessible business studies, engineering studies and occupational qualifications.</p>
       <p>Durban is one of six campuses. The others are in Pietermaritzburg, Mthatha, Thohoyandou, Jozini and Mokopane.</p>
@@ -121,43 +154,62 @@
   </div>
 </section>
 
-<section class="apply" data-fix="cta closing">
-  <div class="wrap apply-in">
-    <h2>Applications for 2027 are open</h2>
-    <p>Apply now for any of our courses and pay the 2026 tuition fee.</p>
-    <div class="acts">
-      <a class="b b-white" href="#enquire">Enquire about a course</a>
-      <a class="b b-line" href="{{tel}}" data-fix="call phone">Call 031 301 1731</a>
+<section class="apply" aria-labelledby="enq-h" data-fix="cta closing">
+  <div class="k-wrap apply-in">
+    <div class="apply-copy">
+      <p class="apply-big">Applications for 2027 are open</p>
+      <p>Apply now for any of our courses and pay the 2026 tuition fee.</p>
+      <p class="apply-or">Rather talk to someone? Call <a href="{{tel}}" data-fix="call phone">{{phone}}</a> or WhatsApp <a href="{{wa}}">{{whatsapp}}</a>, Monday to Friday, 8am to 4pm.</p>
     </div>
+    <form class="enq" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="enq-h">
+      <h2 id="enq-h">Enquire about a course</h2>
+      <p class="enq-lead">Tell us which course you are interested in and the admissions office will call you back with the requirements and how to apply.</p>
+      <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+      <label>Course you are interested in
+        <select name="course">
+          <option>Engineering Studies N1 to N6</option>
+          <option>Business Studies N4 to N6</option>
+          <option>QCTO occupational qualification</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+      <button class="b b-blue k-press" type="submit">Send my enquiry</button>
+      <p class="enq-note">The admissions office works Monday to Friday, 8am to 4pm.</p>
+      {{formmsg}}
+    </form>
   </div>
 </section>
 
 <section class="visit" id="visit" data-fix="contact address map hours">
-  <div class="wrap visit-in">
-    <div class="lift" aria-hidden="true"><span class="lift-n" data-floor="6">6</span><span class="lift-w">Floor</span></div>
-    <div class="visit-text">
-      <h2>Visit the Durban campus</h2>
-      <p>We are on the 6th floor of Commercial City Building on Dr AB Xuma (Commercial) Street. You can also call <a href="tel:+27313013677" data-fix="call phone">031 301 3677</a>.</p>
+  <div class="k-wrap">
+    <h2 class="visit-h">Visit the Durban campus</h2>
+    <p class="visit-addr"><span>6th Floor,</span> <span>Commercial City Building,</span> <span>40 Dr AB Xuma Street</span></p>
+    <div class="visit-in">
+      <div class="visit-text">
+        <p>We are on the 6th floor of Commercial City Building on Dr AB Xuma (Commercial) Street. You can also call <a href="tel:+27313013677" data-fix="call phone">031 301 3677</a>.</p>
+        <div class="acts">
+          <a class="b b-blue k-press" href="https://www.google.com/maps/dir/?api=1&amp;destination=Commercial%20City%20Building%2C%2040%20Dr%20AB%20Xuma%20Street%2C%20Durban" rel="noopener">Get directions</a>
+          <button class="b b-line k-press" type="button" data-map="Commercial City Building, 40 Dr AB Xuma Street, Durban">Show the map</button>
+        </div>
+      </div>
       <dl class="facts">
         <div><dt>Address</dt><dd>{{address}}</dd></div>
         <div><dt>Office hours</dt><dd>Monday to Friday, 08:00 to 16:00</dd></div>
         <div><dt>Phone</dt><dd><a href="{{tel}}">{{phone}}</a> or <a href="tel:+27313013677">031 301 3677</a></dd></div>
-        <div><dt>WhatsApp</dt><dd><a href="{{wa}}">{{whatsapp}}</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="{{wa}}" data-fix="whatsapp">{{whatsapp}}</a></dd></div>
         <div><dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd></div>
       </dl>
-      <div class="acts map">
-        <a class="b b-blue" href="https://www.google.com/maps/dir/?api=1&amp;destination=Commercial%20City%20Building%2C%2040%20Dr%20AB%20Xuma%20Street%2C%20Durban" rel="noopener">Get directions</a>
-        <button class="b b-ink-line" type="button" data-map="Commercial City Building, 40 Dr AB Xuma Street, Durban">Show the map</button>
-      </div>
     </div>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
-    <p><strong>Thekwini City (FET) College</strong><br>{{address}}</p>
-    <p><a href="{{tel}}">{{phone}}</a><br><a href="mailto:{{email}}">{{email}}</a></p>
+  <div class="k-wrap foot-in">
+    <p class="foot-name">Thekwini City (FET) College</p>
+    <p>{{address}}<br><a href="{{tel}}">{{phone}}</a> or 031 301 3677. <a href="mailto:{{email}}">{{email}}</a></p>
+    {{credits}}
   </div>
 </footer>
 

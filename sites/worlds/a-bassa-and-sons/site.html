@@ -1,96 +1,87 @@
-<header class="hdr" data-fix="logo brand">
-  <div class="wrap hdr-in">
+<header class="top" data-fix="logo brand">
+  <div class="k-wrap top-in">
     <a class="brand" href="#main">{{logo}}</a>
     <nav aria-label="Main">
       <a href="#services">What we stock</a><a href="#more">Delivery</a><a href="#about">Our story</a><a href="#visit">Find us</a>
     </nav>
-    <a class="hdr-call" href="{{tel}}" data-fix="call phone">031 306 2667</a>
+    <a class="top-call k-press" href="{{tel}}" data-fix="call phone">{{phone}}</a>
   </div>
 </header>
 
 <main id="main">
-<section class="face" data-hero data-fix="headline value-prop title mobile">
-  <div class="wrap face-top">
-    <h1>Hardware, household goods and haberdashery, wholesale from Durban since 1943</h1>
-    <p class="lede">A family-run wholesale merchant, now in its fifth generation. We import, distribute and manufacture domestic and industrial hardware, building supplies and household products, and deliver door to door across South Africa.</p>
-  </div>
-
-  <div class="tape">
-    <div class="wrap tape-in">
-      <a class="tape-b" href="{{tel}}" data-fix="call phone">Call 031 306 2667</a>
-      <a class="tape-b tape-b-paper" href="#enquire">Send an enquiry</a>
-      <p class="tape-note">Orders placed before 15:00 leave the same day</p>
+<section class="hero k-poster" data-scrim="left" data-hero data-fix="headline value-prop title mobile">
+  <div class="k-bg k-settle">{{pic:bolts}}</div>
+  <div class="k-scrim"></div>
+  <div class="k-wrap hero-in">
+    <h1 data-enter style="--d:0">Hardware, household goods and haberdashery, wholesale in Durban since 1943</h1>
+    <p class="hero-fact" data-enter style="--d:90">A family business in its fifth generation, on Denis Hurley Street. Orders placed before 15:00 leave the same day, by courier to anywhere in South Africa.</p>
+    <div class="acts" data-enter style="--d:160">
+      <a class="b b-white k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
+      <a class="b b-ghost k-press" href="#enquire">Send an enquiry</a>
     </div>
   </div>
+  <ul class="k-wrap hero-facts" data-enter style="--d:300" aria-label="Store details">
+    <li><span>Address</span>46 Denis Hurley Street, Durban</li>
+    <li><span>Open</span>Mon to Fri, 09:00 to 17:00</li>
+    <li><span>Holidays</span>Closed from 18 December, open again 11 January</li>
+  </ul>
+</section>
 
-  <div class="wrap face-low">
-    <div class="waybill">
-      <form class="wb-form" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="enq-h">
-        <div class="wb-head">
-          <h2 id="enq-h">Send us an enquiry</h2>
-          <p>Looking for a product, or a quantity you can't find in the online shop? Tell us what you need and how to reach you.</p>
-        </div>
-        <div class="cells">
-          <label class="cell">Your name<input type="text" name="name" autocomplete="name" required></label>
-          <label class="cell">Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
-          <label class="cell cell-wide">Email address<input type="email" name="email" autocomplete="email"></label>
-          <label class="cell cell-wide">What are you looking for?<textarea name="need" rows="3" required></textarea></label>
-          <button class="cell cell-wide send" type="submit">Send my enquiry</button>
-        </div>
-        <p class="wb-note">We reply during store hours, Monday to Friday.</p>
-        {{formmsg}}
-      </form>
-
-      <div class="wb-from" aria-labelledby="from-h">
-        <h2 id="from-h">From</h2>
-        <p class="sender"><strong>A.Bassa &amp; Sons</strong><br>46 Denis Hurley Street<br>Durban, 4001</p>
-        <dl class="wb-dl">
-          <div><dt>Open</dt><dd>Mon to Fri, 09:00 to 17:00</dd></div>
-          <div><dt>Phone</dt><dd><a href="{{tel}}" data-fix="call phone">031 306 2667</a></dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd></div>
-        </dl>
-      </div>
+<section class="ranges" id="services" data-fix="services pages seo" aria-labelledby="ranges-h">
+  <div class="k-wrap ranges-in">
+    <div class="ranges-head">
+      <h2 id="ranges-h">What we stock</h2>
+      <p>Our biggest ranges, with the number of products in each in the online shop today. Order online and pay securely with PayFast, or ask us about a range and we will tell you what is on the shelf.</p>
     </div>
-
-    <figure class="print">
-      <img src="{{asset:belt}}" {{size:belt}} alt="Hand tools on a workbench: a tool belt, measuring tape, hammer, pliers and bolt cutters" fetchpriority="high">
-    </figure>
+    <ol class="aisles" style="--max:1089">
+      <li style="--n:1089"><h3>Hardware</h3><p class="count"><b>1,089</b> products</p><span class="bar" aria-hidden="true"></span><p class="what">From adhesives and abrasives to locks, keys and taps</p><button type="button" class="ask k-press" data-ask="Hardware">Ask about this<span class="vh"> range: hardware</span></button></li>
+      <li style="--n:687"><h3>Household goods</h3><p class="count"><b>687</b> products</p><span class="bar" aria-hidden="true"></span><p class="what">Products for the home</p><button type="button" class="ask k-press" data-ask="Household goods">Ask about this<span class="vh"> range: household goods</span></button></li>
+      <li class="no-n"><h3>Haberdashery</h3><p class="what">Elastic, needles, pins and tailors' accessories</p><button type="button" class="ask k-press" data-ask="Haberdashery">Ask about this<span class="vh"> range: haberdashery</span></button></li>
+      <li style="--n:249"><h3>Sports, games and toys</h3><p class="count"><b>249</b> products</p><span class="bar" aria-hidden="true"></span><button type="button" class="ask k-press" data-ask="Sports, games and toys">Ask about this<span class="vh"> range: sports, games and toys</span></button></li>
+      <li style="--n:210"><h3>Animal</h3><p class="count"><b>210</b> products</p><span class="bar" aria-hidden="true"></span><p class="what">Traps, ear tags, cow bells, chains, collars and veterinary items</p><button type="button" class="ask k-press" data-ask="Animal">Ask about this<span class="vh"> range: animal</span></button></li>
+      <li style="--n:157"><h3>Garden tools</h3><p class="count"><b>157</b> products</p><span class="bar" aria-hidden="true"></span><p class="what">Spades, forks, rakes, saws, hose pipes, sprayers and watering cans</p><button type="button" class="ask k-press" data-ask="Garden tools">Ask about this<span class="vh"> range: garden tools</span></button></li>
+      <li style="--n:153"><h3>School project kits</h3><p class="count"><b>153</b> products</p><span class="bar" aria-hidden="true"></span><p class="what">Including door bell and LED kits</p><button type="button" class="ask k-press" data-ask="School project kits">Ask about this<span class="vh"> range: school project kits</span></button></li>
+      <li style="--n:37"><h3>Key rings</h3><p class="count"><b>37</b> products</p><span class="bar" aria-hidden="true"></span><button type="button" class="ask k-press" data-ask="Key rings">Ask about this<span class="vh"> range: key rings</span></button></li>
+      <li style="--n:32"><h3>Clothing</h3><p class="count"><b>32</b> products</p><span class="bar" aria-hidden="true"></span><button type="button" class="ask k-press" data-ask="Clothing">Ask about this<span class="vh"> range: clothing</span></button></li>
+    </ol>
   </div>
 </section>
 
-<section class="stock" id="services" data-fix="services pages seo" aria-labelledby="stock-h">
-  <div class="wrap">
-    <div class="slip">
-      <div class="slip-head">
-        <h2 id="stock-h">What we stock</h2>
-        <p>Our biggest ranges, with the number of products in each in the online shop today. Order online and pay securely with PayFast.</p>
-      </div>
-      <table class="lines">
-        <thead><tr><th scope="col">Range</th><th scope="col" class="n">Products online</th><th scope="col" class="d">What's in it</th><th scope="col"><span class="vh">Ask about it</span></th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Hardware</th><td class="n">1,089</td><td class="d">From adhesives and abrasives to locks, keys and taps</td><td><button type="button" data-ask="Hardware">Ask about this</button></td></tr>
-          <tr><th scope="row">Household goods</th><td class="n">687</td><td class="d">Products for the home</td><td><button type="button" data-ask="Household goods">Ask about this</button></td></tr>
-          <tr><th scope="row">Haberdashery</th><td class="n"></td><td class="d">Elastic, needles, pins and tailors' accessories</td><td><button type="button" data-ask="Haberdashery">Ask about this</button></td></tr>
-          <tr><th scope="row">Sports, games and toys</th><td class="n">249</td><td class="d"></td><td><button type="button" data-ask="Sports, games and toys">Ask about this</button></td></tr>
-          <tr><th scope="row">Animal</th><td class="n">210</td><td class="d">Traps, ear tags, cow bells, chains, collars and veterinary items</td><td><button type="button" data-ask="Animal">Ask about this</button></td></tr>
-          <tr><th scope="row">Garden tools</th><td class="n">157</td><td class="d">Spades, forks, rakes, saws, hose pipes, sprayers and watering cans</td><td><button type="button" data-ask="Garden tools">Ask about this</button></td></tr>
-          <tr><th scope="row">School project kits</th><td class="n">153</td><td class="d">Including door bell and LED kits</td><td><button type="button" data-ask="School project kits">Ask about this</button></td></tr>
-          <tr><th scope="row">Key rings</th><td class="n">37</td><td class="d"></td><td><button type="button" data-ask="Key rings">Ask about this</button></td></tr>
-          <tr><th scope="row">Clothing</th><td class="n">32</td><td class="d"></td><td><button type="button" data-ask="Clothing">Ask about this</button></td></tr>
-        </tbody>
-      </table>
-      <ul class="cuts" aria-label="From the online shop">
-        <li><img src="{{asset:tape}}" {{size:tape}} alt="" loading="lazy"><span>Viking measuring tape, 10 m x 25 mm</span></li>
-        <li><img src="{{asset:scissors}}" {{size:scissors}} alt="" loading="lazy"><span>Paff tailor scissors, 12 inch</span></li>
-        <li><img src="{{asset:pliers}}" {{size:pliers}} alt="" loading="lazy"><span>Combination pliers, 6 inch</span></li>
-        <li><img src="{{asset:gloves}}" {{size:gloves}} alt="" loading="lazy"><span>Yellow leather gloves</span></li>
-      </ul>
+<section class="shelf" aria-labelledby="shelf-h">
+  <div class="k-wrap">
+    <div class="shelf-head">
+      <h2 id="shelf-h">From our online shop</h2>
+      <p>A few lines from the catalogue, as they appear in the shop.</p>
+    </div>
+    <ul class="shelf-grid">
+      <li class="s-cutter"><figure>{{pic:cutter}}<figcaption>Bolt cutter, 900 mm, drop forged</figcaption></figure></li>
+      <li class="s-scissors"><figure>{{pic:scissors}}<figcaption>Paff tailor scissors, 12 inch</figcaption></figure></li>
+      <li class="s-tags"><figure>{{pic:tags}}<figcaption>Animal ear tags</figcaption></figure></li>
+      <li class="s-kit"><figure>{{pic:kit}}<figcaption>School project kit: hydraulic jaws of life</figcaption></figure></li>
+      <li class="s-hammer"><figure>{{pic:hammer}}<figcaption>Hammer with fibreglass handle, 16 oz</figcaption></figure></li>
+      <li class="s-gloves"><figure>{{pic:gloves}}<figcaption>Leather gloves, yellow</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="story" id="about" data-fix="about team trust" aria-labelledby="story-h">
+  <figure class="story-pic k-window">{{pic:thread}}</figure>
+  <div class="k-wrap story-wrap">
+    <div class="plate">
+      <h2 id="story-h">A family business since 1943</h2>
+      <p>A. Bassa &amp; Sons CC has been a wholesale merchant since 1943. We are a family-run business, now in our fifth generation, based in Durban. We mainly supply KwaZulu-Natal, and we have clients throughout the rest of the country.</p>
+      <p>We are proud of our history and of being a family business. It lets us give every customer a personal touch, and we hold ourselves to the same standards of honesty, fairness and quality that have kept us going since 1943.</p>
+      <p class="plate-do">We import, distribute and manufacture domestic and industrial hardware, building supplies and household products.</p>
+    </div>
+    <div class="story-logo">
+      <img src="{{logoSrc}}" alt="A.Bassa &amp; Sons, wholesale merchants since 1943" width="577" height="160" loading="lazy">
+      <p>46 Denis Hurley Street, Durban</p>
     </div>
   </div>
 </section>
 
 <section class="dispatch" id="more" data-fix="delivery" aria-labelledby="disp-h">
-  <div class="wrap">
+  <div class="k-wrap">
     <div class="disp-head">
       <h2 id="disp-h">Delivery and ordering</h2>
       <p>Door-to-door courier anywhere in South Africa. The courier cost is shown before you pay.</p>
@@ -98,10 +89,10 @@
 
     <ul class="route" aria-label="Courier delivery times from Durban, in working days">
       <li class="r-row r-scale" aria-hidden="true">
-        <span class="r-name">Working days</span>
-        <span class="ticks"><span style="--d:0">0</span><span style="--d:1">1</span><span style="--d:2">2</span><span style="--d:3">3</span><span style="--d:4">4</span><span style="--d:5">5</span><span style="--d:6">6</span><span style="--d:7">7</span></span>
+        <span class="r-name"></span>
+        <span class="ticks"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></span>
       </li>
-      <li class="r-row cutoff">
+      <li class="r-row r-cut">
         <span class="r-name"><strong>Order before 15:00</strong><span>and it leaves Durban the same day</span></span>
         <span class="track" aria-hidden="true"><span class="run"></span></span>
       </li>
@@ -122,63 +113,71 @@
         <span class="track" aria-hidden="true"><span class="run"></span></span>
       </li>
     </ul>
-    <p class="route-key" aria-hidden="true"><i></i>Delivery window<i class="thin"></i>On the road from Durban</p>
+    <p class="route-key">Working days after dispatch. The solid bar is the delivery window.</p>
 
     <ul class="terms">
-      <li>Secure payment by PayFast</li>
-      <li>Item missing or wrong? Tell us within 7 days</li>
+      <li><strong>Secure payment by PayFast</strong></li>
+      <li><strong>Item missing or wrong?</strong> Tell us within 7 days</li>
     </ul>
   </div>
 </section>
 
-<section class="story" id="about" data-fix="about team trust" aria-labelledby="story-h">
-  <div class="wrap story-in">
-    <img class="story-logo" src="{{logoSrc}}" alt="" width="577" height="160" loading="lazy">
-    <div>
-      <h2 id="story-h">A family business since 1943</h2>
-      <p>A. Bassa &amp; Sons CC has been a wholesale merchant since 1943. We are a family-run business, now in our fifth generation, based in Durban. We mainly supply KwaZulu-Natal, and we have clients throughout the rest of the country.</p>
-      <p>We are proud of our history and of being a family business. It lets us give every customer a personal touch, and we hold ourselves to the same standards of honesty, fairness and quality that have kept us going since 1943.</p>
-    </div>
-  </div>
-</section>
-
-<section class="ask" data-fix="cta closing" aria-labelledby="ask-h">
-  <div class="wrap ask-in">
-    <h2 id="ask-h">Can't find what you need?</h2>
-    <div>
+<section class="ask-sec" id="ask" data-fix="cta closing" aria-labelledby="ask-h">
+  <figure class="ask-pic k-curtain">{{pic:screws}}</figure>
+  <div class="k-wrap ask-in">
+    <div class="ask-copy">
+      <h2 id="ask-h">Can't find what you need?</h2>
       <p>We carry thousands of lines across hardware, household and haberdashery. Call or email us and we will tell you what is in stock.</p>
       <div class="acts">
-        <a class="b b-tape" href="{{tel}}" data-fix="call phone">Call 031 306 2667</a>
-        <a class="b b-line" href="mailto:{{email}}">Email {{email}}</a>
+        <a class="b b-white k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
+        <a class="b b-ghost k-press" href="mailto:{{email}}">Email {{email}}</a>
       </div>
     </div>
+    <form class="enq" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="enq-h">
+      <h3 id="enq-h">Send us an enquiry</h3>
+      <p class="enq-lead">Looking for a product, or a quantity you can't find in the online shop? Tell us what you need and how to reach you.</p>
+      <div class="enq-row">
+        <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+      </div>
+      <label>Email address<input type="email" name="email" autocomplete="email"></label>
+      <label>What are you looking for?<textarea name="need" rows="4" required></textarea></label>
+      <button class="b b-blue k-press" type="submit">Send my enquiry</button>
+      <p class="enq-note">We reply during store hours, Monday to Friday.</p>
+      {{formmsg}}
+    </form>
   </div>
 </section>
 
 <section class="visit" id="visit" data-fix="contact address map hours" aria-labelledby="visit-h">
-  <div class="wrap visit-in">
-    <div>
+  <div class="k-wrap visit-in">
+    <div class="visit-main">
       <h2 id="visit-h">Find us</h2>
+      <p class="visit-addr">46 Denis Hurley Street<br>Durban, 4001</p>
       <p class="visit-note">We close for the holidays on 18 December 2026 and reopen on 11 January 2027. Orders placed in between are dispatched after we reopen.</p>
-      <div class="acts map">
-        <a class="b b-tape" href="https://www.google.com/maps/dir/?api=1&amp;destination=A.Bassa%20%26%20Sons%2C%2046%20Denis%20Hurley%20Street%2C%20Durban" rel="noopener">Get directions</a>
-        <button class="b b-line" type="button" data-map="A.Bassa &amp; Sons, 46 Denis Hurley Street, Durban">Show the map</button>
+      <div class="acts">
+        <a class="b b-blue k-press" href="https://www.google.com/maps/dir/?api=1&amp;destination=A.Bassa%20%26%20Sons%2C%2046%20Denis%20Hurley%20Street%2C%20Durban" rel="noopener">Get directions</a>
+        <button class="b b-line k-press" type="button" data-map="A.Bassa &amp; Sons, 46 Denis Hurley Street, Durban">Show the map</button>
       </div>
     </div>
-    <dl class="label">
-      <div><dt>Address</dt><dd>{{address}}</dd></div>
+    <dl class="facts">
       <div><dt>Hours</dt><dd>Mon to Fri, 09:00 to 17:00</dd></div>
       <div><dt>Phone</dt><dd><a href="{{tel}}" data-fix="call phone">{{phone}}</a></dd></div>
       <div><dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd></div>
+      <div><dt>Address</dt><dd>{{address}}</dd></div>
     </dl>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
+  <div class="k-wrap foot-in">
+    <a class="foot-brand" href="#main">{{logo}}</a>
     <p><strong>A.Bassa &amp; Sons CC</strong><br>Wholesale merchants since 1943<br>{{address}}</p>
     <p><a href="{{tel}}">{{phone}}</a><br><a href="mailto:{{email}}">{{email}}</a></p>
+  </div>
+  <div class="k-wrap foot-base">
+    {{credits}}
   </div>
 </footer>
 

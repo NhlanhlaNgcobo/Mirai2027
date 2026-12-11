@@ -1,7 +1,20 @@
 {
+  "kit": true,
+  "grade": { "saturation": 1.03, "contrast": 1.04 },
   "images": [
-    { "name": "circle", "src": "https://www.projectempower.org.za/images/feature-2.jpg", "width": 1200 },
-    { "name": "floor", "src": "https://www.projectempower.org.za/images/programmes.jpg", "width": 958 },
-    { "name": "women", "src": "https://www.projectempower.org.za/images/feature-3.jpg", "width": 1200 }
+    { "name": "dawn", "src": "sites/assets/stock/project-empower-dawn.jpg", "max": 2400, "priority": true, "sizes": "(max-width: 700px) 300vw, 100vw", "crop": { "top": 0.36 }, "mood": true,
+      "alt": "First light behind thornveld trees in northern KwaZulu-Natal, the land still dark below an orange sky",
+      "credit": { "what": "Dawn near Ghost Mountain, Mkhuze", "by": "Ad Meskens", "licence": "CC BY-SA 4.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "page": "https://commons.wikimedia.org/wiki/File:Mkuze_Ghost_Mountain_(vicinity)_03.jpg", "via": "Wikimedia Commons" } },
+    { "name": "mark", "src": "https://www.projectempower.org.za/images/logo-2.png", "grade": false, "max": 480, "sizes": "150px",
+      "crop": { "left": 0.2963, "right": 0.2893, "top": 0.0545, "bottom": 0.0636 },
+      "alt": "Project Empower", "source": "client site, logo-2.png cropped inside its white card" },
+    { "name": "circle", "src": "https://www.projectempower.org.za/images/feature-2.jpg", "sizes": "(min-width: 1440px) 1360px, (min-width: 700px) 94vw, 230vw", "focus": "42% 50%",
+      "alt": "Young people sitting in a circle on the grass during a group session", "source": "client site projectempower.org.za" },
+    { "name": "outdoor", "src": "https://www.projectempower.org.za/images/feature-4.jpg", "sizes": "(min-width: 1440px) 1360px, (min-width: 700px) 94vw, 230vw", "focus": "48% 50%",
+      "alt": "A facilitator with a sheet of paper talking with a group of young men seated outdoors between parked cars", "source": "client site projectempower.org.za" },
+    { "name": "lane", "src": "https://www.projectempower.org.za/images/feature-1.jpg", "sizes": "(min-width: 700px) 100vw, 260vw", "focus": "38% 50%",
+      "alt": "Shacks of corrugated iron and timber with washing hanging out to dry", "source": "client site projectempower.org.za" },
+    { "name": "tables", "src": "https://www.projectempower.org.za/images/feature-3.jpg", "sizes": "(min-width: 1440px) 1360px, (min-width: 700px) 94vw, 230vw", "focus": "50% 50%",
+      "alt": "Young women writing at round tables during a workshop", "source": "client site projectempower.org.za" }
   ]
 }

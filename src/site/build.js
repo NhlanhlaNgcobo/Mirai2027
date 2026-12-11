@@ -180,7 +180,8 @@ function credits(c, w) {
   const mood = (w.images || []).filter(i => i.mood && i.credit);
   if (!mood.length) return '';
   const item = i => `${esc(i.credit.what)} by ${esc(i.credit.by)}, <a href="${esc(i.credit.page)}" rel="noopener">${esc(i.credit.licence)}</a>${i.credit.via ? `, via ${esc(i.credit.via)}` : ''}`;
-  return `<p class="k-credits">Mood photography, not of ${esc(c.name)}: ${mood.map(item).join('; ')}. All other photos are ${esc(poss(c.name))} own.</p>`;
+  const own = (w.images || []).some(i => !i.mood);
+  return `<p class="k-credits">Mood photography, not of ${esc(c.name)}: ${mood.map(item).join('; ')}.${own ? ` All other photos are from ${esc(c.domain)}.` : ''}</p>`;
 }
 
 // ---------- page ------------------------------------------------------------
@@ -488,7 +489,7 @@ async function build(packFile) {
     if (w.kit) {
       for (const f of ['kit.css', 'kit.js']) fs.copyFileSync(path.join(__dirname, 'kit', f), path.join(out, f));
       const mood = w.images.filter(i => i.mood);
-      fs.writeFileSync(path.join(out, 'assets', 'CREDITS.txt'), mood.length ? mood.map(i => `${i.name}: ${i.credit?.what} by ${i.credit?.by}, ${i.credit?.licence} (${i.credit?.licenceUrl || ''}), source ${i.credit?.page}. Used for mood only; not ${c.name}'s premises, staff or work.`).join('\n') + '\n' : 'All photos are the client\'s own.\n');
+      fs.writeFileSync(path.join(out, 'assets', 'CREDITS.txt'), mood.length ? mood.map(i => `${i.name}: ${i.credit?.what} by ${i.credit?.by}, ${i.credit?.licence} (${i.credit?.licenceUrl || ''}), source ${i.credit?.page}. Used for mood only; not ${c.name}'s premises, staff or work.`).join('\n') + '\n' : `All photos are from ${c.domain}.\n`);
     }
     fs.copyFileSync(path.join(__dirname, 'shell.css'), path.join(out, 'shell.css'));
     fs.writeFileSync(path.join(out, 'world.css'), w.css);

@@ -1,7 +1,21 @@
 {
+  "kit": true,
+  "grade": { "saturation": 1.03, "contrast": 1.03 },
   "images": [
-    { "name": "truck", "src": "https://namisilecleaning.co.za/wp-content/uploads/2023/03/20180406_101516.jpg", "width": 960 },
-    { "name": "ward", "src": "https://namisilecleaning.co.za/wp-content/uploads/2023/03/ezgif-3-94c59e6e34.webp", "width": 960 },
-    { "name": "team", "src": "https://namisilecleaning.co.za/wp-content/uploads/2023/03/ezgif-5-6f50f458a2.webp", "width": 1280 }
+    { "name": "drops", "src": "sites/assets/stock/namisile-cleaning-drops.jpg", "max": 2400, "priority": true, "sizes": "100vw", "focus": "50% 50%", "mood": true,
+      "alt": "Water beading on freshly washed blue paintwork",
+      "credit": { "what": "Water drops on blue metal", "by": "Shadowmeld Photography", "licence": "CC BY-SA 4.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "page": "https://commons.wikimedia.org/wiki/File:Blue_Metal_Water_Drops_DTXR-WT-1.jpg", "via": "Wikimedia Commons" } },
+    { "name": "truck", "src": "https://namisilecleaning.co.za/wp-content/uploads/2023/03/20180406_101516.jpg", "sizes": "(min-width: 960px) 30vw, 86vw",
+      "alt": "A Namisile cleaner in a hi-vis vest washing the side of a blue truck trailer in a wash bay", "source": "client site namisilecleaning.co.za" },
+    { "name": "ward", "src": "https://namisilecleaning.co.za/wp-content/uploads/2023/03/ezgif-3-94c59e6e34.webp", "sizes": "(min-width: 960px) 40vw, 100vw",
+      "alt": "Namisile cleaners in red shirts and aprons at a hospital ward entrance", "source": "client site namisilecleaning.co.za" },
+    { "name": "team", "src": "https://namisilecleaning.co.za/wp-content/uploads/2023/03/ezgif-5-6f50f458a2.webp", "sizes": "(min-width: 960px) 62vw, 100vw",
+      "alt": "The Namisile Cleaning team in red shirts, standing outdoors by an assembly point sign", "source": "client site namisilecleaning.co.za" },
+    { "name": "suds", "src": "sites/assets/stock/namisile-cleaning-suds.jpg", "max": 2400, "sizes": "100vw", "focus": "50% 48%", "mood": true,
+      "alt": "Soap suds running down a wet car window",
+      "credit": { "what": "Soap bubbles on a car window", "by": "Jules Verne Times Two", "licence": "CC BY-SA 4.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "page": "https://commons.wikimedia.org/wiki/File:Soap_bubbles_on_car_window,_Ponte_de_Sor,_Portugal_(approx._GPS_location)_julesvernex2.jpg", "via": "Wikimedia Commons" } },
+    { "name": "foam", "src": "sites/assets/stock/namisile-cleaning-foam.jpg", "max": 2400, "sizes": "100vw", "focus": "50% 60%", "mood": true,
+      "alt": "Soap foam on a wet dark surface",
+      "credit": { "what": "Soap foam", "by": "Ellywa", "licence": "CC BY-SA 4.0", "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "page": "https://commons.wikimedia.org/wiki/File:Soap_foam_02.jpg", "via": "Wikimedia Commons" } }
   ]
 }

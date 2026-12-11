@@ -24,25 +24,29 @@
       var match = form.querySelector('input[name="time"][data-day="' + d + '"]');
       if (match) {
         match.checked = true; show();
-        note.textContent = noteText; note.classList.remove('warn');
-      } else {
+        if (note) { note.textContent = noteText; note.classList.remove('warn'); }
+      } else if (note) {
         note.textContent = 'The doctor consults from Monday to Friday. Please choose a weekday.';
         note.classList.add('warn');
       }
     });
     show();
+
+    // Any "Request an appointment" link lands on the timetable and marks it once.
+    document.querySelectorAll('a[href="#enquire"]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        form.classList.remove('flash'); void form.offsetWidth; form.classList.add('flash');
+      });
+    });
   }
 
-  // The one motion moment: the lift indicator rides up to the 4th floor when "Find the practice" arrives.
-  var ride = document.querySelector('.ride');
-  if (ride && !reduce && 'IntersectionObserver' in window) {
-    ride.classList.add('armed');
-    var io = new IntersectionObserver(function (e) {
-      if (!e[0].isIntersecting) return;
-      io.disconnect();
-      ride.classList.add('go');
-      setTimeout(function () { ride.classList.remove('armed'); }, 2200);
-    }, { threshold: 0.8 });
-    io.observe(ride);
+  // Signature: the board's floor lamps climb G, 1, 2, 3 and stop on 4, once, after the hero has settled.
+  var board = document.querySelector('.board');
+  if (board && !reduce) {
+    board.classList.add('armed');
+    setTimeout(function () {
+      board.classList.add('go');
+      setTimeout(function () { board.classList.remove('armed', 'go'); }, 1600);
+    }, 1100);
   }
 })();

@@ -124,7 +124,7 @@
         "pain": "Parents are judging whether a private college is legitimate. Dead social links and files borrowed from a software demo make it look neglected.",
         "now": "The LinkedIn, Instagram, Google+ and Pinterest icons link to placeholder addresses like linkedin.com/a. The homepage icons and achievement images load from demo.smart-school.in, the template maker's demo site.",
         "evidence": "href=\"https://www.linkedin.com/a\"  |  src=\"https://demo.smart-school.in/uploads/gallery/media/cap.svg\"",
-        "fix": "No placeholder links or borrowed files. Every button calls, opens WhatsApp, the enquiry form or the map, and every image is the college's own.",
+        "fix": "No placeholder links or unlicensed files. Every button calls, opens WhatsApp, the enquiry form or the map, and every stock photo is credited and labelled as mood only, never passed off as the campus. We swap in your own campus photos at build.",
         "target": "trust"
       },
       {

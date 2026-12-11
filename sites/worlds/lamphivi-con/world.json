@@ -1,9 +1,22 @@
 {
+  "kit": true,
+  "grade": { "saturation": 0.96, "contrast": 1.04 },
   "images": [
-    { "name": "crew", "src": "https://tello.co.za/lamphivi/1454/img/user_uploads/1617884247-IMG_20210116_092744-web.jpg", "width": 1200 },
-    { "name": "pair", "src": "https://tello.co.za/lamphivi/1454/img/user_uploads/1617884246-IMG_20210116_092614-web.jpg", "width": 1200 },
-    { "name": "brief", "src": "https://tello.co.za/lamphivi/1454/img/user_uploads/1617884249-IMG_20210121_215715-web.jpg", "width": 1200 },
-    { "name": "backs", "src": "https://tello.co.za/lamphivi/1454/img/user_uploads/1617884248-IMG_20210121_215556-web.jpg", "width": 1200 },
-    { "name": "achina", "src": "https://tello.co.za/lamphivi/1454/img/user_uploads/1610037112-achina.jpg", "width": 458 }
+    { "name": "storm", "src": "sites/assets/stock/lamphivi-con-durban-rain.jpg", "max": 2400, "priority": true, "sizes": "100vw", "mood": true,
+      "alt": "Rain clouds gathering over Durban's city centre, with rooftops in the foreground",
+      "credit": { "what": "Durban from the balcony", "by": "Dennis Sylvester Hurd", "licence": "CC BY 2.0", "licenceUrl": "https://creativecommons.org/licenses/by/2.0/", "page": "https://commons.wikimedia.org/wiki/File:Durban_from_the_Balcony_(Dennis_Sylvester_Hurd)_1.jpg", "via": "Wikimedia Commons" } },
+    { "name": "rain", "src": "sites/assets/stock/lamphivi-con-rain-glass.jpg", "max": 2400, "sizes": "100vw", "mood": true,
+      "alt": "Raindrops on a window pane in blue light",
+      "credit": { "what": "Blue glass", "by": "VV Nincic", "licence": "CC BY 2.0", "licenceUrl": "https://creativecommons.org/licenses/by/2.0/", "page": "https://commons.wikimedia.org/wiki/File:Blue_glass_(37334435294).jpg", "via": "Wikimedia Commons" } },
+    { "name": "crew", "src": "https://tello.co.za/lamphivi/1454/img/user_uploads/1617884247-IMG_20210116_092744-web.jpg", "sizes": "(min-width: 960px) 56vw, 100vw", "crop": { "top": 0.3, "bottom": 0.06 },
+      "alt": "The Lamphivi Con team in branded overalls loading a ladder onto the company bakkie", "source": "client site lamphivico.co.za" },
+    { "name": "backs", "src": "https://tello.co.za/lamphivi/1454/img/user_uploads/1617884248-IMG_20210121_215556-web.jpg", "sizes": "(min-width: 960px) 58vw, 100vw", "crop": { "top": 0.2 },
+      "alt": "Six Lamphivi Con workers seen from behind, the company logo and phone number printed on every overall", "source": "client site lamphivico.co.za" },
+    { "name": "brief", "src": "https://tello.co.za/lamphivi/1454/img/user_uploads/1617884249-IMG_20210121_215715-web.jpg", "sizes": "(min-width: 960px) 38vw, 100vw",
+      "alt": "The Lamphivi Con team gathered round for a briefing", "source": "client site lamphivico.co.za" },
+    { "name": "pair", "src": "https://tello.co.za/lamphivi/1454/img/user_uploads/1617884246-IMG_20210116_092614-web.jpg", "sizes": "(min-width: 960px) 38vw, 100vw", "focus": "40% 80%",
+      "alt": "Two Lamphivi Con team members in white company shirts in front of the company bakkie", "source": "client site lamphivico.co.za" },
+    { "name": "achina", "src": "https://tello.co.za/lamphivi/1454/img/user_uploads/1610037112-achina.jpg", "sizes": "240px",
+      "alt": "Achina Busisiwe Vicente, director of Lamphivi Con", "source": "client site lamphivico.co.za" }
   ]
 }

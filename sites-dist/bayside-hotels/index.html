@@ -10,10 +10,10 @@
 <meta property="og:description" content="Seven Bayside hotels and self-catering stays on West, Pine and Russell Streets in Durban's CBD. Double, triple and family rooms. Best Room. Best Rate.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800&display=swap">
-<link rel="preload" as="image" href="assets/w116.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400..600&family=Spectral:ital,wght@0,500;0,600;1,400&display=swap">
 
 <link rel="stylesheet" href="shell.css">
+<link rel="stylesheet" href="kit.css">
 <link rel="stylesheet" href="world.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Hotel","name":"Bayside Hotel Group","telephone":"031 332 0460","email":"116weststreet@baysidehotels.co.za","address":"116 Dr Pixley KaSeme (West) Street, Durban, 4001","url":"https://baysidegroup.co.za"}</script>
 </head>
@@ -28,125 +28,42 @@
 </div></div>
 <div id="site" tabindex="-1">
 <header class="top" data-fix="logo brand">
-  <div class="wrap top-in">
+  <div class="k-wrap top-in">
     <a class="brand" href="#main"><img src="assets/logo.png" width="489" height="160" alt="Bayside Hotel Group"></a>
     <nav aria-label="Main">
       <a href="#more">Our city hotels</a><a href="#services">Rooms</a><a href="#groups">Groups</a><a href="#visit">Find us</a>
     </nav>
-    <a class="top-call" href="tel:+27313320460" data-fix="call phone">031 332 0460</a>
+    <a class="top-call k-press" href="tel:+27313320460" data-fix="call phone"><span class="tc-long">Call </span>031 332 0460</a>
   </div>
 </header>
 
 <main id="main">
-<section class="route-hero" data-hero aria-labelledby="h1">
-  <div class="wrap">
-    <div class="head" data-fix="headline value-prop title mobile">
-      <h1 id="h1">Affordable hotel rooms in the heart of Durban</h1>
-      <div class="head-side">
-        <p class="promise">Best Room. Best Rate.</p>
-        <p>Seven Bayside hotels in the city centre, with double, triple and family rooms, self-catering options and a Wimpy in-house.</p>
-        <div class="acts">
-          <a class="b b-navy" href="tel:+27313320460" data-fix="call phone">Call 031 332 0460</a>
-          <a class="b b-line" href="https://wa.me/27712981039" data-fix="whatsapp">WhatsApp 071 298 1039</a>
-        </div>
+<section class="hero" data-hero aria-labelledby="h1">
+  <div class="hero-photo k-poster" data-scrim="left" data-fix="headline value-prop title mobile">
+    <div class="k-bg k-settle"><picture class="k-pic"><source type="image/avif" srcset="assets/street-480.avif 480w, assets/street-768.avif 768w, assets/street-1080.avif 1080w, assets/street-1440.avif 1440w, assets/street-1920.avif 1920w, assets/street-2069.avif 2069w" sizes="100vw"><img src="assets/street-1080.webp" srcset="assets/street-480.webp 480w, assets/street-768.webp 768w, assets/street-1080.webp 1080w, assets/street-1440.webp 1440w, assets/street-1920.webp 1920w, assets/street-2069.webp 2069w" sizes="100vw" width="2069" height="1125" alt="A Bayside Hotel on the corner of West Street, Durban, seen from above, with the street running into the city" decoding="async" fetchpriority="high" loading="eager"></picture></div>
+    <div class="k-scrim"></div>
+    <div class="k-wrap hero-in">
+      <p class="promise" data-enter style="--d:0">Best Room. Best Rate.</p>
+      <h1 id="h1" data-enter style="--d:60">Affordable hotel rooms in the heart of Durban</h1>
+      <p class="hero-fact" data-enter style="--d:150">Seven Bayside hotels on West, Pine and Russell Streets in the city centre, with double, triple and family rooms and self&#8209;catering options.</p>
+      <div class="acts" data-enter style="--d:220">
+        <a class="b b-white k-press" href="#enquire">Request a room</a>
+        <a class="b b-clear k-press" href="tel:+27313320460" data-fix="call phone">Call 031 332 0460</a>
+        <a class="b b-clear k-press" href="https://wa.me/27712981039" data-fix="whatsapp">WhatsApp us</a>
       </div>
     </div>
+  </div>
 
-    <div class="route" id="more" data-fix="branches hotels" aria-labelledby="route-h">
-      <div class="route-top"><h2 class="route-h" id="route-h">Seven Bayside hotels in the city centre</h2><p>Each takes its own bookings: tap a number to call the hotel you want, or pick a stop.</p></div>
-      <div class="lines">
-        <div class="line west">
-          <p class="street">Dr Pixley KaSeme (West) Street</p>
-          <ol class="stops">
-            <li class="stop" data-hotel="Bayside Hotel 100/108 West Street (Wimpy)" data-card="card-100"><button type="button" class="pick" aria-pressed="false" aria-controls="card-100"><span class="dot" aria-hidden="true"></span><span class="num">100/108</span><span class="nm">Hotel and Wimpy</span></button><a class="tel" href="tel:+27313320531" data-fix="call phone" aria-label="Call Bayside Hotel 100/108 West Street (Wimpy) on 031 332 0531">031 332 0531</a></li>
-            <li class="stop" data-hotel="Bayside Self-Catering 110 West Street" data-card="card-110"><button type="button" class="pick" aria-pressed="false" aria-controls="card-110"><span class="dot" aria-hidden="true"></span><span class="num">110</span><span class="nm"><span class="nw">Self-catering</span></span></button><a class="tel" href="tel:+27313320727" data-fix="call phone" aria-label="Call Bayside Self-Catering 110 West Street on 031 332 0727">031 332 0727</a></li>
-            <li class="stop on" data-hotel="Bayside Hotel 116 West Street" data-card="card-116"><button type="button" class="pick" aria-pressed="true" aria-controls="card-116"><span class="dot" aria-hidden="true"></span><span class="num">116</span><span class="nm">Bayside Hotel</span></button><a class="tel" href="tel:+27313320460" data-fix="call phone" aria-label="Call Bayside Hotel 116 West Street on 031 332 0460">031 332 0460</a></li>
-            <li class="stop" data-hotel="Bayside Suites 121 West Street" data-card="card-121"><button type="button" class="pick" aria-pressed="false" aria-controls="card-121"><span class="dot" aria-hidden="true"></span><span class="num">121</span><span class="nm">Bayside Suites</span></button><a class="tel" href="tel:+27315210098" data-fix="call phone" aria-label="Call Bayside Suites 121 West Street on 031 521 0098">031 521 0098</a></li>
-            <li class="stop" data-hotel="Bayside Self-Catering Apartments 127 West Street" data-card="card-127"><button type="button" class="pick" aria-pressed="false" aria-controls="card-127"><span class="dot" aria-hidden="true"></span><span class="num">127</span><span class="nm"><span class="nw">Self-catering</span> apartments</span></button><a class="tel" href="tel:+27318268901" data-fix="call phone" aria-label="Call Bayside Self-Catering Apartments 127 West Street on 031 826 8901">031 826 8901</a></li>
-          </ol>
-        </div>
-        <div class="line pine">
-          <p class="street">Monty Naicker (Pine) Street</p>
-          <ol class="stops">
-            <li class="stop" data-hotel="Bayside Hotel 14 Pine Street" data-card="card-14"><button type="button" class="pick" aria-pressed="false" aria-controls="card-14"><span class="dot" aria-hidden="true"></span><span class="num">14</span><span class="nm">Bayside Hotel</span></button><a class="tel" href="tel:+27313324715" data-fix="call phone" aria-label="Call Bayside Hotel 14 Pine Street on 031 332 4715">031 332 4715</a></li>
-          </ol>
-        </div>
-        <div class="line russell">
-          <p class="street">Joseph Nduli (Russell) Street</p>
-          <ol class="stops">
-            <li class="stop" data-hotel="Bayside Lodge 97 Russell Street" data-card="card-97"><button type="button" class="pick" aria-pressed="false" aria-controls="card-97"><span class="dot" aria-hidden="true"></span><span class="num">97</span><span class="nm">Bayside Lodge</span></button><a class="tel" href="tel:+27313074651" data-fix="call phone" aria-label="Call Bayside Lodge 97 Russell Street on 031 307 4651">031 307 4651</a></li>
-          </ol>
-        </div>
-        <span class="ring" aria-hidden="true"></span>
-      </div>
-    </div>
-
-    <div class="deck">
-      <div class="cards" aria-live="polite">
-        <article class="card" id="card-100" hidden>
-          <img src="assets/w100.webp" width="900" height="809" alt="Bayside Hotel on the corner of West Street, seen from above, with the city behind" loading="lazy">
-          <div class="c-text">
-            <h3>Bayside Hotel 100/108 West Street (Wimpy)</h3>
-            <p>Dr Pixley KaSeme (West) Street, Durban, 4001</p><p class="c-note">Wimpy Bayside is in-house here, open 24 hours.</p>
-            <div class="acts"><a class="b b-navy" href="tel:+27313320531" data-fix="call phone">Call 031 332 0531</a><button class="b b-sun" type="button" data-hotel="Bayside Hotel 100/108 West Street (Wimpy)">Request a room here</button></div>
-          </div>
-        </article>
-        <article class="card" id="card-110" hidden>
-          <img src="assets/w110.webp" width="552" height="388" alt="The blue Bayside and Self Catering signs on the facade of 110 West Street" loading="lazy">
-          <div class="c-text">
-            <h3>Bayside Self-Catering 110 West Street</h3>
-            <p>110 Dr Pixley KaSeme (West) Street, Durban, 4001</p>
-            <div class="acts"><a class="b b-navy" href="tel:+27313320727" data-fix="call phone">Call 031 332 0727</a><button class="b b-sun" type="button" data-hotel="Bayside Self-Catering 110 West Street">Request a room here</button></div>
-          </div>
-        </article>
-        <article class="card" id="card-116">
-          <img src="assets/w116.webp" width="552" height="388" alt="The white and blue facade of Bayside Hotel 116 West Street, with balconies and palms" fetchpriority="high">
-          <div class="c-text">
-            <h3>Bayside Hotel 116 West Street</h3>
-            <p>116 Dr Pixley KaSeme (West) Street, Durban, 4001</p>
-            <div class="acts"><a class="b b-navy" href="tel:+27313320460" data-fix="call phone">Call 031 332 0460</a><button class="b b-sun" type="button" data-hotel="Bayside Hotel 116 West Street">Request a room here</button></div>
-          </div>
-        </article>
-        <article class="card" id="card-121" hidden>
-          <img src="assets/w121.webp" width="552" height="388" alt="Bayside Suites, a corner building on West Street with blue Bayside signs" loading="lazy">
-          <div class="c-text">
-            <h3>Bayside Suites 121 West Street</h3>
-            <p>121 Dr Pixley KaSeme (West) Street, Durban, 4001</p>
-            <div class="acts"><a class="b b-navy" href="tel:+27315210098" data-fix="call phone">Call 031 521 0098</a><button class="b b-sun" type="button" data-hotel="Bayside Suites 121 West Street">Request a room here</button></div>
-          </div>
-        </article>
-        <article class="card" id="card-127" hidden>
-          <img src="assets/w127.webp" width="900" height="635" alt="A bedroom at Bayside Self-Catering Apartments 127 West Street" loading="lazy">
-          <div class="c-text">
-            <h3>Bayside Self-Catering Apartments 127 West Street</h3>
-            <p>127 Dr Pixley KaSeme (West) Street, Durban</p>
-            <div class="acts"><a class="b b-navy" href="tel:+27318268901" data-fix="call phone">Call 031 826 8901</a><button class="b b-sun" type="button" data-hotel="Bayside Self-Catering Apartments 127 West Street">Request a room here</button></div>
-          </div>
-        </article>
-        <article class="card" id="card-14" hidden>
-          <img src="assets/p14.webp" width="900" height="675" alt="A room at Bayside Hotel 14 Pine Street with a double bed and a single bed" loading="lazy">
-          <div class="c-text">
-            <h3>Bayside Hotel 14 Pine Street</h3>
-            <p>14 Monty Naicker (Pine) Street, Durban, 4001</p>
-            <div class="acts"><a class="b b-navy" href="tel:+27313324715" data-fix="call phone">Call 031 332 4715</a><button class="b b-sun" type="button" data-hotel="Bayside Hotel 14 Pine Street">Request a room here</button></div>
-          </div>
-        </article>
-        <article class="card" id="card-97" hidden>
-          <img src="assets/r97.webp" width="552" height="388" alt="Bayside Lodge on Russell Street, a brick building with a blue Bayside sign" loading="lazy">
-          <div class="c-text">
-            <h3>Bayside Lodge 97 Russell Street</h3>
-            <p>97 Joseph Nduli (Russell) Street, Durban, 4001</p>
-            <div class="acts"><a class="b b-navy" href="tel:+27313074651" data-fix="call phone">Call 031 307 4651</a><button class="b b-sun" type="button" data-hotel="Bayside Lodge 97 Russell Street">Request a room here</button></div>
-          </div>
-        </article>
-      </div>
-
-      <form class="ticket" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="form-h">
+  <div class="k-wrap desk-wrap">
+    <form class="desk" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="form-h">
+      <div class="desk-head">
         <h2 id="form-h">Request a room</h2>
-        <p class="lead">Choose the Bayside hotel you want and your check-in date. The hotel replies with availability and the rate.</p>
+        <p>Choose the Bayside hotel you want and your check-in date. The hotel replies with availability and the rate.</p>
+      </div>
+      <div class="desk-fields">
         <label>Your name<input type="text" name="name" autocomplete="name" required></label>
         <label>Mobile number<input type="tel" name="phone" autocomplete="tel" required></label>
-        <label>Which hotel?
+        <label class="f-hotel">Which hotel?
           <select name="hotel">
             <option>Bayside Hotel 116 West Street</option>
             <option>Bayside Self-Catering 110 West Street</option>
@@ -158,89 +75,206 @@
           </select>
         </label>
         <label>Check-in date<input type="date" name="checkin" required></label>
-        <button class="b b-sun" type="submit">Send my room request</button>
-        <p class="note">Four quick fields. The hotel you choose replies to confirm.</p>
-        <p class="form-msg" role="status" tabindex="-1" hidden>Preview only: nothing was sent. On the live site this goes straight to Bayside Hotel Group's inbox.</p>
-      </form>
+        <button class="b b-navy k-press" type="submit">Send my room request</button>
+      </div>
+      <p class="desk-note">Four quick fields. The hotel you choose replies to confirm. Rather talk? Call <a href="tel:+27313320460" data-fix="call">031 332 0460</a> or WhatsApp <a href="https://wa.me/27712981039">071 298 1039</a>.</p>
+      <p class="form-msg" role="status" tabindex="-1" hidden>Preview only: nothing was sent. On the live site this goes straight to Bayside Hotel Group's inbox.</p>
+    </form>
+  </div>
+</section>
+
+<section class="hotels" id="more" data-fix="branches hotels" aria-labelledby="hotels-h">
+  <div class="k-wrap">
+    <div class="sec-head">
+      <h2 id="hotels-h">Seven Bayside hotels in the city centre</h2>
+      <p>Each hotel takes its own bookings. Pick a street number to see the hotel, then call it or request a room there.</p>
+    </div>
+
+    <div class="streets" role="tablist" aria-label="Bayside city hotels by street">
+      <div class="street st-west">
+        <p class="st-name" aria-hidden="true">Dr Pixley KaSeme (West) Street</p>
+        <div class="st-stops">
+          <button type="button" role="tab" id="t-108" aria-controls="p-108" aria-selected="false" tabindex="-1"><span class="no">100/108</span><span class="nm">Hotel and Wimpy</span></button>
+          <button type="button" role="tab" id="t-110" aria-controls="p-110" aria-selected="false" tabindex="-1"><span class="no">110</span><span class="nm">Self-catering</span></button>
+          <button type="button" role="tab" id="t-116" aria-controls="p-116" aria-selected="true"><span class="no">116</span><span class="nm">Bayside Hotel</span></button>
+          <button type="button" role="tab" id="t-121" aria-controls="p-121" aria-selected="false" tabindex="-1"><span class="no">121</span><span class="nm">Bayside Suites</span></button>
+          <button type="button" role="tab" id="t-127" aria-controls="p-127" aria-selected="false" tabindex="-1"><span class="no">127</span><span class="nm">Self-catering apartments</span></button>
+        </div>
+      </div>
+      <div class="street st-pine">
+        <p class="st-name" aria-hidden="true">Monty Naicker (Pine) Street</p>
+        <div class="st-stops">
+          <button type="button" role="tab" id="t-14" aria-controls="p-14" aria-selected="false" tabindex="-1"><span class="no">14</span><span class="nm">Bayside Hotel</span></button>
+        </div>
+      </div>
+      <div class="street st-russell">
+        <p class="st-name" aria-hidden="true">Joseph Nduli (Russell) Street</p>
+        <div class="st-stops">
+          <button type="button" role="tab" id="t-97" aria-controls="p-97" aria-selected="false" tabindex="-1"><span class="no">97</span><span class="nm">Bayside Lodge</span></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="panels">
+      <article class="hotel" id="p-108" role="tabpanel" aria-labelledby="t-108">
+        <figure class="h-pic"><picture class="k-pic"><source type="image/avif" srcset="assets/h108-480.avif 480w, assets/h108-768.avif 768w, assets/h108-1080.avif 1080w, assets/h108-1440.avif 1440w, assets/h108-1920.avif 1920w" sizes="(min-width: 1100px) 60vw, 100vw"><img src="assets/h108-1080.webp" srcset="assets/h108-480.webp 480w, assets/h108-768.webp 768w, assets/h108-1080.webp 1080w, assets/h108-1440.webp 1440w, assets/h108-1920.webp 1920w" sizes="(min-width: 1100px) 60vw, 100vw" width="1920" height="1280" alt="A double room with a pink cushion at Bayside Hotel 100/108 West Street" decoding="async" loading="lazy"></picture></figure>
+        <div class="h-plate">
+          <h3>Bayside Hotel 100/108 West Street</h3>
+          <p class="h-addr">Dr Pixley KaSeme (West) Street, Durban, 4001</p>
+          <p class="h-note">Wimpy Bayside is in-house here, open 24 hours.</p>
+          <div class="acts"><a class="b b-white k-press" href="tel:+27313320531" data-fix="call phone">Call 031 332 0531</a><button class="b b-clear k-press" type="button" data-hotel="Bayside Hotel 100/108 West Street (Wimpy)">Request a room here</button></div>
+        </div>
+      </article>
+      <article class="hotel" id="p-110" role="tabpanel" aria-labelledby="t-110">
+        <figure class="h-pic"><picture class="k-pic"><source type="image/avif" srcset="assets/h110-480.avif 480w, assets/h110-768.avif 768w, assets/h110-1080.avif 1080w, assets/h110-1440.avif 1440w, assets/h110-1920.avif 1920w" sizes="(min-width: 1100px) 60vw, 100vw"><img src="assets/h110-1080.webp" srcset="assets/h110-480.webp 480w, assets/h110-768.webp 768w, assets/h110-1080.webp 1080w, assets/h110-1440.webp 1440w, assets/h110-1920.webp 1920w" sizes="(min-width: 1100px) 60vw, 100vw" width="1920" height="1146" alt="Two double beds against a stone feature wall at Bayside Self-Catering 110 West Street" decoding="async" loading="lazy"></picture></figure>
+        <div class="h-plate">
+          <h3>Bayside Self-Catering 110 West Street</h3>
+          <p class="h-addr">110 Dr Pixley KaSeme (West) Street, Durban, 4001</p>
+          <div class="acts"><a class="b b-white k-press" href="tel:+27313320727" data-fix="call phone">Call 031 332 0727</a><button class="b b-clear k-press" type="button" data-hotel="Bayside Self-Catering 110 West Street">Request a room here</button></div>
+        </div>
+      </article>
+      <article class="hotel on" id="p-116" role="tabpanel" aria-labelledby="t-116">
+        <figure class="h-pic"><picture class="k-pic"><source type="image/avif" srcset="assets/h116-480.avif 480w, assets/h116-768.avif 768w, assets/h116-1080.avif 1080w, assets/h116-1440.avif 1440w, assets/h116-1920.avif 1920w" sizes="(min-width: 1100px) 60vw, 100vw"><img src="assets/h116-1080.webp" srcset="assets/h116-480.webp 480w, assets/h116-768.webp 768w, assets/h116-1080.webp 1080w, assets/h116-1440.webp 1440w, assets/h116-1920.webp 1920w" sizes="(min-width: 1100px) 60vw, 100vw" width="1920" height="1350" alt="A double room at Bayside Hotel 116 West Street with grey curtains and a tea tray" decoding="async" loading="lazy"></picture></figure>
+        <div class="h-plate">
+          <h3>Bayside Hotel 116 West Street</h3>
+          <p class="h-addr">116 Dr Pixley KaSeme (West) Street, Durban, 4001</p>
+          <div class="acts"><a class="b b-white k-press" href="tel:+27313320460" data-fix="call phone">Call 031 332 0460</a><button class="b b-clear k-press" type="button" data-hotel="Bayside Hotel 116 West Street">Request a room here</button></div>
+        </div>
+      </article>
+      <article class="hotel" id="p-121" role="tabpanel" aria-labelledby="t-121">
+        <figure class="h-pic"><picture class="k-pic"><source type="image/avif" srcset="assets/h121-480.avif 480w, assets/h121-768.avif 768w, assets/h121-1080.avif 1080w, assets/h121-1440.avif 1440w, assets/h121-1920.avif 1920w" sizes="(min-width: 1100px) 60vw, 100vw"><img src="assets/h121-1080.webp" srcset="assets/h121-480.webp 480w, assets/h121-768.webp 768w, assets/h121-1080.webp 1080w, assets/h121-1440.webp 1440w, assets/h121-1920.webp 1920w" sizes="(min-width: 1100px) 60vw, 100vw" width="1920" height="1350" alt="A room at Bayside Suites 121 West Street with a grey headboard and a wall-mounted TV" decoding="async" loading="lazy"></picture></figure>
+        <div class="h-plate">
+          <h3>Bayside Suites 121 West Street</h3>
+          <p class="h-addr">121 Dr Pixley KaSeme (West) Street, Durban, 4001</p>
+          <div class="acts"><a class="b b-white k-press" href="tel:+27315210098" data-fix="call phone">Call 031 521 0098</a><button class="b b-clear k-press" type="button" data-hotel="Bayside Suites 121 West Street">Request a room here</button></div>
+        </div>
+      </article>
+      <article class="hotel" id="p-127" role="tabpanel" aria-labelledby="t-127">
+        <figure class="h-pic"><picture class="k-pic"><source type="image/avif" srcset="assets/h127-480.avif 480w, assets/h127-768.avif 768w, assets/h127-1080.avif 1080w, assets/h127-1440.avif 1440w, assets/h127-1786.avif 1786w" sizes="(min-width: 1100px) 60vw, 100vw"><img src="assets/h127-1080.webp" srcset="assets/h127-480.webp 480w, assets/h127-768.webp 768w, assets/h127-1080.webp 1080w, assets/h127-1440.webp 1440w, assets/h127-1786.webp 1786w" sizes="(min-width: 1100px) 60vw, 100vw" width="1786" height="1260" alt="A bedroom with a desk at Bayside Self-Catering Apartments 127 West Street" decoding="async" loading="lazy"></picture></figure>
+        <div class="h-plate">
+          <h3>Bayside Self-Catering Apartments 127 West Street</h3>
+          <p class="h-addr">127 Dr Pixley KaSeme (West) Street, Durban</p>
+          <div class="acts"><a class="b b-white k-press" href="tel:+27318268901" data-fix="call phone">Call 031 826 8901</a><button class="b b-clear k-press" type="button" data-hotel="Bayside Self-Catering Apartments 127 West Street">Request a room here</button></div>
+        </div>
+      </article>
+      <article class="hotel" id="p-14" role="tabpanel" aria-labelledby="t-14">
+        <figure class="h-pic"><picture class="k-pic"><source type="image/avif" srcset="assets/h14-480.avif 480w, assets/h14-768.avif 768w, assets/h14-1000.avif 1000w" sizes="(min-width: 1100px) 60vw, 100vw"><img src="assets/h14-1000.webp" srcset="assets/h14-480.webp 480w, assets/h14-768.webp 768w, assets/h14-1000.webp 1000w" sizes="(min-width: 1100px) 60vw, 100vw" width="1000" height="667" alt="A room at Bayside Hotel 14 Pine Street with teal cushions and a desk" decoding="async" loading="lazy"></picture></figure>
+        <div class="h-plate">
+          <h3>Bayside Hotel 14 Pine Street</h3>
+          <p class="h-addr">14 Monty Naicker (Pine) Street, Durban, 4001</p>
+          <div class="acts"><a class="b b-white k-press" href="tel:+27313324715" data-fix="call phone">Call 031 332 4715</a><button class="b b-clear k-press" type="button" data-hotel="Bayside Hotel 14 Pine Street">Request a room here</button></div>
+        </div>
+      </article>
+      <article class="hotel" id="p-97" role="tabpanel" aria-labelledby="t-97">
+        <figure class="h-pic"><picture class="k-pic"><source type="image/avif" srcset="assets/h97-480.avif 480w, assets/h97-768.avif 768w, assets/h97-1024.avif 1024w" sizes="(min-width: 1100px) 60vw, 100vw"><img src="assets/h97-1024.webp" srcset="assets/h97-480.webp 480w, assets/h97-768.webp 768w, assets/h97-1024.webp 1024w" sizes="(min-width: 1100px) 60vw, 100vw" width="1024" height="768" alt="Two double beds with green cushions at Bayside Lodge 97 Russell Street" decoding="async" loading="lazy"></picture></figure>
+        <div class="h-plate">
+          <h3>Bayside Lodge 97 Russell Street</h3>
+          <p class="h-addr">97 Joseph Nduli (Russell) Street, Durban, 4001</p>
+          <div class="acts"><a class="b b-white k-press" href="tel:+27313074651" data-fix="call phone">Call 031 307 4651</a><button class="b b-clear k-press" type="button" data-hotel="Bayside Lodge 97 Russell Street">Request a room here</button></div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
 <section class="rooms" id="services" data-fix="services pages seo" aria-labelledby="rooms-h">
-  <div class="wrap">
+  <div class="k-wrap">
     <div class="sec-head">
       <h2 id="rooms-h">Rooms for one night or a longer stay</h2>
       <p>Every city Bayside offers standard rooms, and several add self-catering rooms with a kitchenette.</p>
     </div>
-    <div class="rooms-in">
-      <table class="room-table">
-        <caption class="vh">Room types at the city Bayside hotels</caption>
-        <thead>
-          <tr><td></td><th scope="col">Double <span>sleeps 2</span></th><th scope="col">Triple <span>sleeps 3</span></th><th scope="col">Family <span>up to 4</span></th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">Standard</th><td data-k="Double, sleeps 2">A 2-sleeper for couples or solo travellers.</td><td data-k="Triple, sleeps 3">Sleeps three. Ideal for small families or groups.</td><td data-k="Family, up to 4">Space for families or groups of up to four.</td></tr>
-          <tr><th scope="row">Self-catering</th><td data-k="Double, sleeps 2">A 2-sleeper with a kitchenette, made for longer stays.</td><td data-k="Triple, sleeps 3">Sleeps three, with a kitchenette.</td><td data-k="Family, up to 4">Sleeps four, with a kitchenette.</td></tr>
-        </tbody>
-      </table>
-      <div class="room-photos">
-        <figure><img src="assets/room116.webp" width="1000" height="703" alt="A double room at Bayside Hotel 116 West Street, Durban" loading="lazy"><figcaption>A double room at 116 West Street</figcaption></figure>
-        <figure><img src="assets/room127.webp" width="1000" height="705" alt="The kitchenette corner of a self-catering room at 127 West Street" loading="lazy"><figcaption>Self-catering at 127 West Street</figcaption></figure>
+    <div class="room-row">
+      <figure class="r-pic k-curtain"><picture class="k-pic"><source type="image/avif" srcset="assets/standard-480.avif 480w, assets/standard-768.avif 768w, assets/standard-1080.avif 1080w, assets/standard-1440.avif 1440w, assets/standard-1920.avif 1920w" sizes="(min-width: 960px) 58vw, 100vw"><img src="assets/standard-1080.webp" srcset="assets/standard-480.webp 480w, assets/standard-768.webp 768w, assets/standard-1080.webp 1080w, assets/standard-1440.webp 1440w, assets/standard-1920.webp 1920w" sizes="(min-width: 960px) 58vw, 100vw" width="1920" height="1280" alt="A made double bed with a folded towel and a sunset print on the wall, at Bayside Hotel 100/108 West Street" decoding="async" loading="lazy" style="object-position:40% 60%"></picture></figure>
+      <div class="r-list">
+        <h3>Standard rooms</h3>
+        <ul>
+          <li><span class="sl">Double</span><span class="sz">Sleeps 2</span><p>A 2-sleeper for couples or solo travellers.</p></li>
+          <li><span class="sl">Triple</span><span class="sz">Sleeps 3</span><p>Ideal for small families or groups.</p></li>
+          <li><span class="sl">Family</span><span class="sz">Up to 4</span><p>Space for families or groups of up to four.</p></li>
+        </ul>
+      </div>
+    </div>
+    <div class="room-row flip">
+      <figure class="r-pic k-curtain"><picture class="k-pic"><source type="image/avif" srcset="assets/kitchen-480.avif 480w, assets/kitchen-768.avif 768w, assets/kitchen-1080.avif 1080w, assets/kitchen-1440.avif 1440w, assets/kitchen-1786.avif 1786w" sizes="(min-width: 960px) 40vw, 100vw"><img src="assets/kitchen-1080.webp" srcset="assets/kitchen-480.webp 480w, assets/kitchen-768.webp 768w, assets/kitchen-1080.webp 1080w, assets/kitchen-1440.webp 1440w, assets/kitchen-1786.webp 1786w" sizes="(min-width: 960px) 40vw, 100vw" width="1786" height="1260" alt="The kitchenette in a self-catering room at 127 West Street: hob, sink, microwave, fridge and a small table" decoding="async" loading="lazy"></picture></figure>
+      <div class="r-list">
+        <h3>Self-catering rooms</h3>
+        <ul>
+          <li><span class="sl">Double</span><span class="sz">Sleeps 2</span><p>A 2-sleeper with a kitchenette, made for longer stays.</p></li>
+          <li><span class="sl">Triple</span><span class="sz">Sleeps 3</span><p>Sleeps three, with a kitchenette.</p></li>
+          <li><span class="sl">Family</span><span class="sz">Sleeps 4</span><p>Sleeps four, with a kitchenette.</p></li>
+        </ul>
+        <a class="b b-navy k-press" href="#enquire">Request a room</a>
       </div>
     </div>
   </div>
 </section>
 
 <section class="wimpy" aria-labelledby="wimpy-h">
-  <div class="wrap wimpy-in">
-    <img src="assets/wimpy.webp" width="1281" height="690" alt="The dining room of Wimpy Bayside on West Street, with red chairs and round lamps" loading="lazy">
-    <div>
-      <h2 id="wimpy-h">Wimpy Bayside</h2>
-      <p>Breakfasts, burgers and Tiger Deals in-house on West Street, open 24 hours.</p>
+  <div class="k-wrap wimpy-in">
+    <figure class="w-pic"><picture class="k-pic"><source type="image/avif" srcset="assets/wimpy-480.avif 480w, assets/wimpy-768.avif 768w, assets/wimpy-1080.avif 1080w, assets/wimpy-1229.avif 1229w" sizes="(min-width: 960px) 52vw, 100vw"><img src="assets/wimpy-1080.webp" srcset="assets/wimpy-480.webp 480w, assets/wimpy-768.webp 768w, assets/wimpy-1080.webp 1080w, assets/wimpy-1229.webp 1229w" sizes="(min-width: 960px) 52vw, 100vw" width="1229" height="922" alt="The dining room of Wimpy Bayside on West Street, with red chairs and round hanging lamps" decoding="async" loading="lazy"></picture></figure>
+    <div class="w-copy">
+      <h2 id="wimpy-h">Wimpy Bayside, open 24 hours</h2>
+      <p>Breakfasts, burgers and Tiger Deals in-house on West Street, at Bayside Hotel 100/108.</p>
+      <a class="w-call" href="tel:+27313320531" data-fix="call">Stay upstairs: call 031 332 0531</a>
     </div>
   </div>
 </section>
 
+<section class="city k-poster" data-scrim="top" aria-labelledby="city-h">
+  <div class="k-bg"><picture class="k-pic"><source type="image/avif" srcset="assets/night-480.avif 480w, assets/night-768.avif 768w, assets/night-1080.avif 1080w, assets/night-1440.avif 1440w, assets/night-1920.avif 1920w, assets/night-2400.avif 2400w" sizes="100vw"><img src="assets/night-1080.webp" srcset="assets/night-480.webp 480w, assets/night-768.webp 768w, assets/night-1080.webp 1080w, assets/night-1440.webp 1440w, assets/night-1920.webp 1920w, assets/night-2400.webp 2400w" sizes="100vw" width="2400" height="1137" alt="Durban's skyline lit up at dusk, reflected in the water" decoding="async" loading="lazy" style="object-position:50% 60%"></picture></div>
+  <div class="k-scrim"></div>
+  <div class="k-wrap city-in">
+    <h2 id="city-h">Close to the sea and the city</h2>
+    <p class="city-lead">In Durban the Bayside hotels are close to</p>
+    <ul class="places">
+      <li>the beachfront</li>
+      <li>the Golden Mile</li>
+      <li>the ICC</li>
+      <li>uShaka Marine World</li>
+      <li>Moses Mabhida Stadium</li>
+    </ul>
+  </div>
+</section>
+
 <section class="about" id="about" data-fix="about team trust" aria-labelledby="about-h">
-  <div class="wrap about-in">
-    <div>
+  <div class="k-wrap about-in">
+    <figure class="a-pic k-curtain"><picture class="k-pic"><source type="image/avif" srcset="assets/desk-480.avif 480w, assets/desk-768.avif 768w, assets/desk-1080.avif 1080w, assets/desk-1440.avif 1440w, assets/desk-1920.avif 1920w" sizes="(min-width: 960px) 46vw, 100vw"><img src="assets/desk-1080.webp" srcset="assets/desk-480.webp 480w, assets/desk-768.webp 768w, assets/desk-1080.webp 1080w, assets/desk-1440.webp 1440w, assets/desk-1920.webp 1920w" sizes="(min-width: 960px) 46vw, 100vw" width="1920" height="1244" alt="The reception desk at a Bayside hotel, with the Bayside sign on the door and a leather couch in the lobby" decoding="async" loading="lazy" style="object-position:30% 50%"></picture></figure>
+    <div class="a-copy">
       <h2 id="about-h">A KwaZulu&#8209;Natal hotel group</h2>
-      <p>Bayside has 10 branches across KZN, including Durban, Pinetown, Pietermaritzburg, Empangeni and Port Shepstone.</p>
+      <p class="a-line">Bayside has 10 branches across KZN, including Durban, Pinetown, Pietermaritzburg, Empangeni and Port Shepstone.</p>
       <p>Every stay comes with the Bayside promise: Best Room, Best Rate.</p>
-    </div>
-    <div class="near">
-      <h3>Close to the city hotels</h3>
-      <ul>
-        <li>The beachfront</li>
-        <li>The Golden Mile</li>
-        <li>The ICC</li>
-        <li>uShaka Marine World</li>
-        <li>Moses Mabhida Stadium</li>
-      </ul>
     </div>
   </div>
 </section>
 
 <section class="groups" id="groups" data-fix="cta closing" aria-labelledby="groups-h">
-  <div class="wrap groups-in">
-    <h2 id="groups-h">Bringing a group?</h2>
-    <div>
+  <div class="k-wrap groups-in">
+    <div class="g-copy">
+      <h2 id="groups-h">Bringing a group?</h2>
       <p>Bayside takes group bookings for companies, schools and universities, sports teams, tours, churches and government, including extended stays.</p>
       <div class="acts">
-        <a class="b b-sun" href="tel:+27313320460" data-fix="call phone">Call 031 332 0460</a>
-        <a class="b b-white" href="https://wa.me/27712981039">WhatsApp us</a>
+        <a class="b b-white k-press" href="tel:+27313320460" data-fix="call phone">Call 031 332 0460</a>
+        <a class="b b-clear k-press" href="https://wa.me/27712981039">WhatsApp us</a>
       </div>
     </div>
+    <ul class="g-list" aria-label="Groups Bayside takes">
+      <li>Companies</li>
+      <li>Schools and universities</li>
+      <li>Sports teams</li>
+      <li>Tours</li>
+      <li>Churches</li>
+      <li>Government</li>
+      <li>Extended stays</li>
+    </ul>
   </div>
 </section>
 
 <section class="visit" id="visit" data-fix="contact address map hours" aria-labelledby="visit-h">
-  <div class="wrap visit-in">
-    <div>
+  <div class="k-wrap visit-in">
+    <figure class="v-pic"><picture class="k-pic"><source type="image/avif" srcset="assets/f116-480.avif 480w, assets/f116-552.avif 552w" sizes="(min-width: 960px) 30vw, 100vw"><img src="assets/f116-552.webp" srcset="assets/f116-480.webp 480w, assets/f116-552.webp 552w" sizes="(min-width: 960px) 30vw, 100vw" width="552" height="388" alt="The white and blue facade of Bayside Hotel 116 West Street, with balconies and palms" decoding="async" loading="lazy"></picture><figcaption>Bayside Hotel 116 West Street</figcaption></figure>
+    <div class="v-copy">
       <h2 id="visit-h">Find us on West Street</h2>
-      <p>Bayside Hotel 116 West Street is on Dr Pixley KaSeme Street in the city centre. The other city hotels are listed above with their own numbers.</p>
-    </div>
-    <div>
+      <p class="v-lead">Bayside Hotel 116 West Street is on Dr Pixley KaSeme Street in the city centre. The other city hotels are listed below with their own numbers.</p>
       <dl class="facts">
         <dt>Address</dt><dd>116 Dr Pixley KaSeme (West) Street, Durban, 4001</dd>
         <dt>Phone</dt><dd><a href="tel:+27313320460" data-fix="call phone">031 332 0460</a></dd>
@@ -248,9 +282,9 @@
         <dt>Email</dt><dd><a href="mailto:116weststreet@baysidehotels.co.za">116weststreet@baysidehotels.co.za</a></dd>
         <dt>Wimpy</dt><dd>Open 24 hours</dd>
       </dl>
-      <div class="acts map">
-        <a class="b b-navy" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bayside%20Hotel%2C%20116%20Dr%20Pixley%20KaSeme%20Street%2C%20Durban" rel="noopener">Get directions</a>
-        <button class="b b-line" type="button" data-map="Bayside Hotel, 116 Dr Pixley KaSeme Street, Durban">Show the map</button>
+      <div class="acts">
+        <a class="b b-navy k-press" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bayside%20Hotel%2C%20116%20Dr%20Pixley%20KaSeme%20Street%2C%20Durban" rel="noopener">Get directions</a>
+        <button class="b b-line k-press" type="button" data-map="Bayside Hotel, 116 Dr Pixley KaSeme Street, Durban">Show the map</button>
       </div>
     </div>
   </div>
@@ -258,9 +292,22 @@
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
-    <p><strong>Bayside Hotels</strong><br>116 Dr Pixley KaSeme (West) Street, Durban, 4001</p>
-    <p><a href="tel:+27313320460">031 332 0460</a><br><a href="mailto:116weststreet@baysidehotels.co.za">116weststreet@baysidehotels.co.za</a></p>
+  <div class="k-wrap">
+    <h2 class="f-h">The city hotels</h2>
+    <ul class="dir">
+      <li><span>Bayside Hotel 116 West Street</span><span>116 Dr Pixley KaSeme (West) Street</span><a href="tel:+27313320460" data-fix="call">031 332 0460</a></li>
+      <li><span>Bayside Self-Catering 110 West Street</span><span>110 Dr Pixley KaSeme (West) Street</span><a href="tel:+27313320727">031 332 0727</a></li>
+      <li><span>Bayside Hotel 100/108 West Street (Wimpy)</span><span>Dr Pixley KaSeme (West) Street</span><a href="tel:+27313320531">031 332 0531</a></li>
+      <li><span>Bayside Suites 121 West Street</span><span>121 Dr Pixley KaSeme (West) Street</span><a href="tel:+27315210098">031 521 0098</a></li>
+      <li><span>Bayside Self-Catering Apartments 127</span><span>127 Dr Pixley KaSeme (West) Street</span><a href="tel:+27318268901">031 826 8901</a></li>
+      <li><span>Bayside Hotel 14 Pine Street</span><span>14 Monty Naicker (Pine) Street</span><a href="tel:+27313324715">031 332 4715</a></li>
+      <li><span>Bayside Lodge 97 Russell Street</span><span>97 Joseph Nduli (Russell) Street</span><a href="tel:+27313074651">031 307 4651</a></li>
+    </ul>
+    <div class="foot-in">
+      <p><strong>Bayside Hotel Group</strong><br>116 Dr Pixley KaSeme (West) Street, Durban, 4001</p>
+      <p>WhatsApp <a href="https://wa.me/27712981039">071 298 1039</a><br><a href="mailto:116weststreet@baysidehotels.co.za">116weststreet@baysidehotels.co.za</a></p>
+    </div>
+    <p class="k-credits">Mood photography, not of Bayside Hotel Group: Durban Beachfront At Night by Marc Forrest, <a href="https://commons.wikimedia.org/wiki/File:Durban_Beachfront_At_Night.jpg" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons. All other photos are from baysidegroup.co.za.</p>
   </div>
 </footer>
 
@@ -334,6 +381,7 @@
     <div class="ms-foot"><img src="assets/miraistack.png" alt="MiraiStack" width="160" height="44"><span>Prepared by MiraiStack, www.miraistack.co.za. Prices in ZAR. This preview is a concept, not Bayside Hotel Group's official website.</span></div>
   </div></main>
 <script src="site.js" defer></script>
+<script src="kit.js" defer></script>
 <script src="world.js" defer></script>
 </body>
 </html>

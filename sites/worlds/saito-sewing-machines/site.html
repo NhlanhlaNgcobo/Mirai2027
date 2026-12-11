@@ -1,116 +1,148 @@
 <header class="hdr" data-fix="logo brand">
-  <div class="wrap hdr-in">
+  <div class="k-wrap hdr-in">
     <a class="brand" href="#main">{{logo}}</a>
-    <nav aria-label="Main">
-      <a href="#services">Machines and parts</a><a href="#about">About Saito</a><a href="#enquire">Send an enquiry</a><a href="#visit">Find us</a>
+    <nav class="hdr-nav" aria-label="Main">
+      <a href="#machines">Machines</a><a href="#parts">Spare parts</a><a href="#repairs">Repairs</a><a href="#about">About Saito</a><a href="#visit">Find us</a>
     </nav>
-    <a class="hdr-call" href="{{tel}}" data-fix="call phone">Call 0861 746 437</a>
+    <a class="hdr-call k-press" href="{{tel}}" data-fix="call phone"><span class="hdr-call-l">Call </span>{{phone}}</a>
   </div>
 </header>
 
 <main id="main">
-<section class="top" data-hero data-fix="headline value-prop title mobile">
-  <div class="wrap">
-    <h1>Sewing, overlocking and embroidery machines, spare parts and repairs, from Durban</h1>
-    <div class="top-row">
-      <p class="lede">Saito sells, services and repairs domestic and industrial sewing machines. We stock over 10,000 spare parts for all sewing machines and supply a network of more than 700 dealers across Southern Africa.</p>
-      <div class="top-act">
-        <div class="acts">
-          <a class="b b-red" href="{{tel}}" data-fix="call phone">Call 0861 746 437</a>
-          <a class="b b-ink" href="#enquire">Send an enquiry</a>
+<section class="hero k-poster" data-scrim="none" data-hero data-fix="headline value-prop title mobile">
+  <div class="k-bg k-settle">{{pic:plate}}</div>
+  <div class="k-scrim"></div>
+  <div class="carton">
+    <h1 data-enter style="--d:0">Sewing machines, parts and repairs <br>in Durban</h1>
+    <p class="carton-fact" data-enter style="--d:90">Over 10,000 spare parts for all sewing machines. We sell, service and repair domestic and industrial machines from our Durban head office.</p>
+    <div class="carton-acts" data-enter style="--d:160">
+      <a class="b b-white k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
+      <a class="b b-edge k-press" href="#enquire">Send an enquiry</a>
+    </div>
+  </div>
+</section>
+
+<section class="machines" id="machines" data-fix="services pages seo" aria-labelledby="mach-h">
+  <div class="k-wrap">
+    <div class="mach-head">
+      <h2 id="mach-h">Machines for the home, the factory floor and embroidery</h2>
+      <p>Everything for home sewers, small manufacturers and factories, from one Durban head office.</p>
+    </div>
+    <div class="mach-grid">
+      <article class="mach mach-emb">
+        <figure class="mach-pic k-curtain">{{pic:embroidery}}</figure>
+        <div class="mach-copy">
+          <h3>Embroidery machines</h3>
+          <p>Industrial embroidery for caps, towels, bedspreads and curtains, from a US partner whose range we distribute exclusively in Southern Africa.</p>
+          <p class="mach-note">Our head technician trained on these machines in the USA.</p>
+          <button class="ask k-press" type="button" data-ask="An embroidery machine">Ask about an embroidery machine</button>
         </div>
-        <p class="where">31 Florence Nzama (Prince Alfred) Street, Durban</p>
+      </article>
+      <article class="mach mach-dom">
+        <figure class="mach-pic">{{pic:domestic}}</figure>
+        <div class="mach-copy">
+          <h3>Domestic sewing machines</h3>
+          <p>Eight Saito machines, from manual home-use models to overlockers and multi-function machines.</p>
+          <p class="term"><span>Warranty</span> One year</p>
+          <button class="ask k-press" type="button" data-ask="A domestic sewing machine">Ask about a home machine</button>
+        </div>
+      </article>
+      <article class="mach mach-ind">
+        <figure class="mach-pic">{{pic:industrial}}</figure>
+        <div class="mach-copy">
+          <h3>Industrial sewing machines</h3>
+          <p>From the straight stitch machine to advanced industrial models.</p>
+          <p class="term"><span>Warranty</span> Six months</p>
+          <button class="ask k-press" type="button" data-ask="An industrial sewing machine">Ask about an industrial machine</button>
+        </div>
+      </article>
+    </div>
+    <div class="shelves">
+      <div class="shelf">
+        <div class="shelf-pics"><figure>{{pic:needles}}</figure><figure class="shelf-oil">{{pic:oil}}</figure></div>
+        <div>
+          <h3>Needles, threads and oil</h3>
+          <p>AMF industrial needles, Schmetz domestic needles, threads, and our own brand of household oil.</p>
+          <button class="ask ask-text" type="button" data-ask="Something else" data-need="Needles, threads or oil: ">Ask about needles, thread or oil</button>
+        </div>
+      </div>
+      <div class="shelf">
+        <div class="shelf-pics"><figure class="shelf-form">{{pic:form}}</figure></div>
+        <div>
+          <h3>Haberdashery</h3>
+          <p>Dress forms, ironing, sewing kits, bobbins and bobbin cases.</p>
+          <button class="ask ask-text" type="button" data-ask="Something else" data-need="Haberdashery: ">Ask about haberdashery</button>
+        </div>
       </div>
     </div>
   </div>
-  <div class="tape" aria-hidden="true">
-    <svg class="tape-run" width="2726" height="48" viewBox="0 0 2726 48"><defs><symbol id="tape-art" viewBox="0 0 2726 48"><rect class="t-body" width="2726" height="48"/><path class="t-tick" d="M27 0v6M27 48v-6M36 0v10M36 48v-10M45 0v6M45 48v-6M54 0v10M54 48v-10M63 0v6M63 48v-6M72 0v10M72 48v-10M81 0v6M81 48v-6M90 0v10M90 48v-10M99 0v6M99 48v-6M108 0v15M108 48v-15M117 0v6M117 48v-6M126 0v10M126 48v-10M135 0v6M135 48v-6M144 0v10M144 48v-10M153 0v6M153 48v-6M162 0v10M162 48v-10M171 0v6M171 48v-6M180 0v10M180 48v-10M189 0v6M189 48v-6M198 0v15M198 48v-15M207 0v6M207 48v-6M216 0v10M216 48v-10M225 0v6M225 48v-6M234 0v10M234 48v-10M243 0v6M243 48v-6M252 0v10M252 48v-10M261 0v6M261 48v-6M270 0v10M270 48v-10M279 0v6M279 48v-6M288 0v15M288 48v-15M297 0v6M297 48v-6M306 0v10M306 48v-10M315 0v6M315 48v-6M324 0v10M324 48v-10M333 0v6M333 48v-6M342 0v10M342 48v-10M351 0v6M351 48v-6M360 0v10M360 48v-10M369 0v6M369 48v-6M378 0v15M378 48v-15M387 0v6M387 48v-6M396 0v10M396 48v-10M405 0v6M405 48v-6M414 0v10M414 48v-10M423 0v6M423 48v-6M432 0v10M432 48v-10M441 0v6M441 48v-6M450 0v10M450 48v-10M459 0v6M459 48v-6M468 0v15M468 48v-15M477 0v6M477 48v-6M486 0v10M486 48v-10M495 0v6M495 48v-6M504 0v10M504 48v-10M513 0v6M513 48v-6M522 0v10M522 48v-10M531 0v6M531 48v-6M540 0v10M540 48v-10M549 0v6M549 48v-6M558 0v15M558 48v-15M567 0v6M567 48v-6M576 0v10M576 48v-10M585 0v6M585 48v-6M594 0v10M594 48v-10M603 0v6M603 48v-6M612 0v10M612 48v-10M621 0v6M621 48v-6M630 0v10M630 48v-10M639 0v6M639 48v-6M648 0v15M648 48v-15M657 0v6M657 48v-6M666 0v10M666 48v-10M675 0v6M675 48v-6M684 0v10M684 48v-10M693 0v6M693 48v-6M702 0v10M702 48v-10M711 0v6M711 48v-6M720 0v10M720 48v-10M729 0v6M729 48v-6M738 0v15M738 48v-15M747 0v6M747 48v-6M756 0v10M756 48v-10M765 0v6M765 48v-6M774 0v10M774 48v-10M783 0v6M783 48v-6M792 0v10M792 48v-10M801 0v6M801 48v-6M810 0v10M810 48v-10M819 0v6M819 48v-6M828 0v15M828 48v-15M837 0v6M837 48v-6M846 0v10M846 48v-10M855 0v6M855 48v-6M864 0v10M864 48v-10M873 0v6M873 48v-6M882 0v10M882 48v-10M891 0v6M891 48v-6M900 0v10M900 48v-10M909 0v6M909 48v-6M918 0v15M918 48v-15M927 0v6M927 48v-6M936 0v10M936 48v-10M945 0v6M945 48v-6M954 0v10M954 48v-10M963 0v6M963 48v-6M972 0v10M972 48v-10M981 0v6M981 48v-6M990 0v10M990 48v-10M999 0v6M999 48v-6M1008 0v15M1008 48v-15M1017 0v6M1017 48v-6M1026 0v10M1026 48v-10M1035 0v6M1035 48v-6M1044 0v10M1044 48v-10M1053 0v6M1053 48v-6M1062 0v10M1062 48v-10M1071 0v6M1071 48v-6M1080 0v10M1080 48v-10M1089 0v6M1089 48v-6M1098 0v15M1098 48v-15M1107 0v6M1107 48v-6M1116 0v10M1116 48v-10M1125 0v6M1125 48v-6M1134 0v10M1134 48v-10M1143 0v6M1143 48v-6M1152 0v10M1152 48v-10M1161 0v6M1161 48v-6M1170 0v10M1170 48v-10M1179 0v6M1179 48v-6M1188 0v15M1188 48v-15M1197 0v6M1197 48v-6M1206 0v10M1206 48v-10M1215 0v6M1215 48v-6M1224 0v10M1224 48v-10M1233 0v6M1233 48v-6M1242 0v10M1242 48v-10M1251 0v6M1251 48v-6M1260 0v10M1260 48v-10M1269 0v6M1269 48v-6M1278 0v15M1278 48v-15M1287 0v6M1287 48v-6M1296 0v10M1296 48v-10M1305 0v6M1305 48v-6M1314 0v10M1314 48v-10M1323 0v6M1323 48v-6M1332 0v10M1332 48v-10M1341 0v6M1341 48v-6M1350 0v10M1350 48v-10M1359 0v6M1359 48v-6M1368 0v15M1368 48v-15M1377 0v6M1377 48v-6M1386 0v10M1386 48v-10M1395 0v6M1395 48v-6M1404 0v10M1404 48v-10M1413 0v6M1413 48v-6M1422 0v10M1422 48v-10M1431 0v6M1431 48v-6M1440 0v10M1440 48v-10M1449 0v6M1449 48v-6M1458 0v15M1458 48v-15M1467 0v6M1467 48v-6M1476 0v10M1476 48v-10M1485 0v6M1485 48v-6M1494 0v10M1494 48v-10M1503 0v6M1503 48v-6M1512 0v10M1512 48v-10M1521 0v6M1521 48v-6M1530 0v10M1530 48v-10M1539 0v6M1539 48v-6M1548 0v15M1548 48v-15M1557 0v6M1557 48v-6M1566 0v10M1566 48v-10M1575 0v6M1575 48v-6M1584 0v10M1584 48v-10M1593 0v6M1593 48v-6M1602 0v10M1602 48v-10M1611 0v6M1611 48v-6M1620 0v10M1620 48v-10M1629 0v6M1629 48v-6M1638 0v15M1638 48v-15M1647 0v6M1647 48v-6M1656 0v10M1656 48v-10M1665 0v6M1665 48v-6M1674 0v10M1674 48v-10M1683 0v6M1683 48v-6M1692 0v10M1692 48v-10M1701 0v6M1701 48v-6M1710 0v10M1710 48v-10M1719 0v6M1719 48v-6M1728 0v15M1728 48v-15M1737 0v6M1737 48v-6M1746 0v10M1746 48v-10M1755 0v6M1755 48v-6M1764 0v10M1764 48v-10M1773 0v6M1773 48v-6M1782 0v10M1782 48v-10M1791 0v6M1791 48v-6M1800 0v10M1800 48v-10M1809 0v6M1809 48v-6M1818 0v15M1818 48v-15M1827 0v6M1827 48v-6M1836 0v10M1836 48v-10M1845 0v6M1845 48v-6M1854 0v10M1854 48v-10M1863 0v6M1863 48v-6M1872 0v10M1872 48v-10M1881 0v6M1881 48v-6M1890 0v10M1890 48v-10M1899 0v6M1899 48v-6M1908 0v15M1908 48v-15M1917 0v6M1917 48v-6M1926 0v10M1926 48v-10M1935 0v6M1935 48v-6M1944 0v10M1944 48v-10M1953 0v6M1953 48v-6M1962 0v10M1962 48v-10M1971 0v6M1971 48v-6M1980 0v10M1980 48v-10M1989 0v6M1989 48v-6M1998 0v15M1998 48v-15M2007 0v6M2007 48v-6M2016 0v10M2016 48v-10M2025 0v6M2025 48v-6M2034 0v10M2034 48v-10M2043 0v6M2043 48v-6M2052 0v10M2052 48v-10M2061 0v6M2061 48v-6M2070 0v10M2070 48v-10M2079 0v6M2079 48v-6M2088 0v15M2088 48v-15M2097 0v6M2097 48v-6M2106 0v10M2106 48v-10M2115 0v6M2115 48v-6M2124 0v10M2124 48v-10M2133 0v6M2133 48v-6M2142 0v10M2142 48v-10M2151 0v6M2151 48v-6M2160 0v10M2160 48v-10M2169 0v6M2169 48v-6M2178 0v15M2178 48v-15M2187 0v6M2187 48v-6M2196 0v10M2196 48v-10M2205 0v6M2205 48v-6M2214 0v10M2214 48v-10M2223 0v6M2223 48v-6M2232 0v10M2232 48v-10M2241 0v6M2241 48v-6M2250 0v10M2250 48v-10M2259 0v6M2259 48v-6M2268 0v15M2268 48v-15M2277 0v6M2277 48v-6M2286 0v10M2286 48v-10M2295 0v6M2295 48v-6M2304 0v10M2304 48v-10M2313 0v6M2313 48v-6M2322 0v10M2322 48v-10M2331 0v6M2331 48v-6M2340 0v10M2340 48v-10M2349 0v6M2349 48v-6M2358 0v15M2358 48v-15M2367 0v6M2367 48v-6M2376 0v10M2376 48v-10M2385 0v6M2385 48v-6M2394 0v10M2394 48v-10M2403 0v6M2403 48v-6M2412 0v10M2412 48v-10M2421 0v6M2421 48v-6M2430 0v10M2430 48v-10M2439 0v6M2439 48v-6M2448 0v15M2448 48v-15M2457 0v6M2457 48v-6M2466 0v10M2466 48v-10M2475 0v6M2475 48v-6M2484 0v10M2484 48v-10M2493 0v6M2493 48v-6M2502 0v10M2502 48v-10M2511 0v6M2511 48v-6M2520 0v10M2520 48v-10M2529 0v6M2529 48v-6M2538 0v15M2538 48v-15M2547 0v6M2547 48v-6M2556 0v10M2556 48v-10M2565 0v6M2565 48v-6M2574 0v10M2574 48v-10M2583 0v6M2583 48v-6M2592 0v10M2592 48v-10M2601 0v6M2601 48v-6M2610 0v10M2610 48v-10M2619 0v6M2619 48v-6M2628 0v15M2628 48v-15M2637 0v6M2637 48v-6M2646 0v10M2646 48v-10M2655 0v6M2655 48v-6M2664 0v10M2664 48v-10M2673 0v6M2673 48v-6M2682 0v10M2682 48v-10M2691 0v6M2691 48v-6M2700 0v10M2700 48v-10M2709 0v6M2709 48v-6M2718 0v15M2718 48v-15"/><g class="t-fig"><text x="36" y="29.5">1</text><text x="54" y="29.5">2</text><text x="72" y="29.5">3</text><text x="90" y="29.5">4</text><text x="108" y="29.5">5</text><text x="126" y="29.5">6</text><text x="144" y="29.5">7</text><text x="162" y="29.5">8</text><text x="180" y="29.5">9</text><text x="216" y="29.5">11</text><text x="234" y="29.5">12</text><text x="252" y="29.5">13</text><text x="270" y="29.5">14</text><text x="288" y="29.5">15</text><text x="306" y="29.5">16</text><text x="324" y="29.5">17</text><text x="342" y="29.5">18</text><text x="360" y="29.5">19</text><text x="396" y="29.5">21</text><text x="414" y="29.5">22</text><text x="432" y="29.5">23</text><text x="450" y="29.5">24</text><text x="468" y="29.5">25</text><text x="486" y="29.5">26</text><text x="504" y="29.5">27</text><text x="522" y="29.5">28</text><text x="540" y="29.5">29</text><text x="576" y="29.5">31</text><text x="594" y="29.5">32</text><text x="612" y="29.5">33</text><text x="630" y="29.5">34</text><text x="648" y="29.5">35</text><text x="666" y="29.5">36</text><text x="684" y="29.5">37</text><text x="702" y="29.5">38</text><text x="720" y="29.5">39</text><text x="756" y="29.5">41</text><text x="774" y="29.5">42</text><text x="792" y="29.5">43</text><text x="810" y="29.5">44</text><text x="828" y="29.5">45</text><text x="846" y="29.5">46</text><text x="864" y="29.5">47</text><text x="882" y="29.5">48</text><text x="900" y="29.5">49</text><text x="936" y="29.5">51</text><text x="954" y="29.5">52</text><text x="972" y="29.5">53</text><text x="990" y="29.5">54</text><text x="1008" y="29.5">55</text><text x="1026" y="29.5">56</text><text x="1044" y="29.5">57</text><text x="1062" y="29.5">58</text><text x="1080" y="29.5">59</text><text x="1116" y="29.5">61</text><text x="1134" y="29.5">62</text><text x="1152" y="29.5">63</text><text x="1170" y="29.5">64</text><text x="1188" y="29.5">65</text><text x="1206" y="29.5">66</text><text x="1224" y="29.5">67</text><text x="1242" y="29.5">68</text><text x="1260" y="29.5">69</text><text x="1296" y="29.5">71</text><text x="1314" y="29.5">72</text><text x="1332" y="29.5">73</text><text x="1350" y="29.5">74</text><text x="1368" y="29.5">75</text><text x="1386" y="29.5">76</text><text x="1404" y="29.5">77</text><text x="1422" y="29.5">78</text><text x="1440" y="29.5">79</text><text x="1476" y="29.5">81</text><text x="1494" y="29.5">82</text><text x="1512" y="29.5">83</text><text x="1530" y="29.5">84</text><text x="1548" y="29.5">85</text><text x="1566" y="29.5">86</text><text x="1584" y="29.5">87</text><text x="1602" y="29.5">88</text><text x="1620" y="29.5">89</text><text x="1656" y="29.5">91</text><text x="1674" y="29.5">92</text><text x="1692" y="29.5">93</text><text x="1710" y="29.5">94</text><text x="1728" y="29.5">95</text><text x="1746" y="29.5">96</text><text x="1764" y="29.5">97</text><text x="1782" y="29.5">98</text><text x="1800" y="29.5">99</text></g><g class="t-fig t-fig3"><text x="1836" y="29">101</text><text x="1854" y="29">102</text><text x="1872" y="29">103</text><text x="1890" y="29">104</text><text x="1908" y="29">105</text><text x="1926" y="29">106</text><text x="1944" y="29">107</text><text x="1962" y="29">108</text><text x="1980" y="29">109</text><text x="2016" y="29">111</text><text x="2034" y="29">112</text><text x="2052" y="29">113</text><text x="2070" y="29">114</text><text x="2088" y="29">115</text><text x="2106" y="29">116</text><text x="2124" y="29">117</text><text x="2142" y="29">118</text><text x="2160" y="29">119</text><text x="2196" y="29">121</text><text x="2214" y="29">122</text><text x="2232" y="29">123</text><text x="2250" y="29">124</text><text x="2268" y="29">125</text><text x="2286" y="29">126</text><text x="2304" y="29">127</text><text x="2322" y="29">128</text><text x="2340" y="29">129</text><text x="2376" y="29">131</text><text x="2394" y="29">132</text><text x="2412" y="29">133</text><text x="2430" y="29">134</text><text x="2448" y="29">135</text><text x="2466" y="29">136</text><text x="2484" y="29">137</text><text x="2502" y="29">138</text><text x="2520" y="29">139</text><text x="2556" y="29">141</text><text x="2574" y="29">142</text><text x="2592" y="29">143</text><text x="2610" y="29">144</text><text x="2628" y="29">145</text><text x="2646" y="29">146</text><text x="2664" y="29">147</text><text x="2682" y="29">148</text><text x="2700" y="29">149</text></g><g class="t-ten"><text x="198" y="30">10</text><text x="378" y="30">20</text><text x="558" y="30">30</text><text x="738" y="30">40</text><text x="918" y="30">50</text><text x="1098" y="30">60</text><text x="1278" y="30">70</text><text x="1458" y="30">80</text><text x="1638" y="30">90</text><text x="1818" y="30">100</text><text x="1998" y="30">110</text><text x="2178" y="30">120</text><text x="2358" y="30">130</text><text x="2538" y="30">140</text><text x="2718" y="30">150</text></g><rect class="t-tip" width="18" height="48" rx="2"/><circle class="t-rivet" cx="9" cy="24" r="3"/></symbol></defs><use href="#tape-art"/></svg>
-  </div>
-  <figure class="showroom">
-    <img src="{{asset:showroom}}" {{size:showroom}} alt="A Saito technician at an embroidery machine in a showroom of industrial sewing machines" fetchpriority="high">
-  </figure>
 </section>
 
-<section class="range" id="services" data-fix="services pages seo" aria-labelledby="range-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="range-h">Machines, parts and service</h2>
-      <p>Everything for home sewers, small manufacturers and factories, from one Durban head office.</p>
+<section class="parts" id="parts" aria-labelledby="parts-h">
+  <figure class="parts-pic k-curtain">{{pic:bobbin}}</figure>
+  <div class="k-wrap parts-in">
+    <div class="parts-head">
+      <h2 id="parts-h">Over 10,000 parts for all sewing machines</h2>
+      <p>Tell us the make and model and we will find the part. Pick a part below to start an enquiry, or call <a href="{{tel}}" data-fix="call phone">{{phone}}</a>.</p>
     </div>
-    <div class="range-body">
-      <div class="vtape" aria-hidden="true"><svg width="2726" height="48" viewBox="0 0 2726 48"><use href="#tape-art"/></svg></div>
-      <ul class="rows">
-        <li class="row">
-          <div class="row-text">
-            <h3>Domestic sewing machines</h3>
-            <p>Eight Saito machines, from manual home-use models to overlockers and multi-function machines.</p>
-            <p class="term">One-year warranty</p>
-            <button class="ask" type="button" data-ask="A domestic sewing machine">Ask about a domestic machine</button>
-          </div>
-          <img class="shot" src="{{asset:domestic}}" {{size:domestic}} alt="A white Saito SA1832 32-pattern domestic sewing machine" loading="lazy">
-        </li>
-        <li class="row">
-          <div class="row-text">
-            <h3>Industrial sewing machines</h3>
-            <p>From the straight stitch machine to advanced industrial models.</p>
-            <p class="term">Six-month warranty</p>
-            <button class="ask" type="button" data-ask="An industrial sewing machine">Ask about an industrial machine</button>
-          </div>
-          <img class="shot" src="{{asset:industrial}}" {{size:industrial}} alt="A Saito straight stitch industrial sewing machine on its table" loading="lazy">
-        </li>
-        <li class="row">
-          <div class="row-text">
-            <h3>Embroidery machines</h3>
-            <p>Industrial embroidery for caps, towels, bedspreads and curtains, from a US partner whose range we distribute exclusively in Southern Africa.</p>
-            <button class="ask" type="button" data-ask="An embroidery machine">Ask about an embroidery machine</button>
-          </div>
-          <img class="shot shot-tall" src="{{asset:embroidery}}" {{size:embroidery}} alt="A Saito single-head 15-needle embroidery machine" loading="lazy">
-        </li>
-        <li class="row">
-          <div class="row-text">
-            <h3>Spare parts</h3>
-            <p>Over 10,000 parts for all sewing machines. Call or send us the make and model.</p>
-            <button class="ask" type="button" data-ask="A spare part">Ask about a part</button>
-          </div>
-          <ul class="parts" aria-label="Parts we stock include">
-            <li>Motors</li><li>Needle plates</li><li>Feed dogs</li><li>Presser feet</li><li>Bobbins</li><li>Belts</li>
-          </ul>
-        </li>
-        <li class="row">
-          <div class="row-text">
-            <h3>Needles, threads and oil</h3>
-            <p>AMF industrial needles, Schmetz domestic needles, threads, and our own brand of household oil.</p>
-            <button class="ask" type="button" data-ask="Something else" data-need="Needles, threads or oil: ">Ask about needles or thread</button>
-          </div>
-          <img class="shot" src="{{asset:needles}}" {{size:needles}} alt="Packs of Schmetz domestic sewing machine needles" loading="lazy">
-        </li>
-        <li class="row">
-          <div class="row-text">
-            <h3>Haberdashery</h3>
-            <p>Dress forms, ironing, sewing kits, bobbins and bobbin cases.</p>
-            <button class="ask" type="button" data-ask="Something else" data-need="Haberdashery: ">Ask about haberdashery</button>
-          </div>
-          <img class="shot shot-tall" src="{{asset:form}}" {{size:form}} alt="A red adjustable dress form on a stand" loading="lazy">
-        </li>
-        <li class="row">
-          <div class="row-text">
-            <h3>Service and repairs</h3>
-            <p>Sales, service, repairs and maintenance. Our head technician trained on the embroidery machines in the USA.</p>
-            <button class="ask" type="button" data-ask="A service or repair">Book a service or repair</button>
-          </div>
-          <img class="shot shot-photo" src="{{asset:tech}}" {{size:tech}} alt="A Saito technician in a red shirt working at an embroidery machine" loading="lazy">
-        </li>
-      </ul>
+    <ul class="part-list" aria-label="Spare parts we stock">
+      <li><button type="button" data-part="Motor">Motors, domestic and industrial</button></li>
+      <li><button type="button" data-part="Needle plate">Needle plates</button></li>
+      <li><button type="button" data-part="Feed dog">Feed dogs</button></li>
+      <li><button type="button" data-part="Presser foot">Presser feet</button></li>
+      <li><button type="button" data-part="Bobbin or bobbin case">Bobbins and bobbin cases</button></li>
+      <li><button type="button" data-part="Belt">Belts</button></li>
+      <li><button type="button" data-part="Gear">Gears</button></li>
+      <li><button type="button" data-part="Looper">Loopers</button></li>
+      <li><button type="button" data-part="Hook or hook base">Hooks and hook bases</button></li>
+      <li><button type="button" data-part="Tension">Tensions</button></li>
+      <li><button type="button" data-part="Spring">Springs</button></li>
+      <li><button type="button" data-part="Screw">Screws</button></li>
+      <li><button type="button" data-part="Knife">Knives</button></li>
+      <li><button type="button" data-part="Needle clamp">Needle clamps</button></li>
+      <li><button type="button" data-part="Needle bar or crank">Needle bars and cranks</button></li>
+      <li><button type="button" data-part="Presser bar lifter">Presser bar lifters</button></li>
+      <li><button type="button" data-part="Slide plate">Slide plates</button></li>
+      <li><button type="button" data-part="Spool pin">Spool pins</button></li>
+      <li><button type="button" data-part="Bobbin winder">Bobbin winders</button></li>
+      <li><button type="button" data-part="Stitch or pattern dial">Stitch and pattern dials</button></li>
+      <li><button type="button" data-part="Foot control or lead">Foot controls and leads</button></li>
+      <li><button type="button" data-part="Bulb">Bulbs</button></li>
+      <li><button type="button" data-part="Capacitor">Capacitors</button></li>
+      <li><button type="button" data-part="Rubber ring">Rubber rings</button></li>
+      <li><button type="button" data-part="Industrial binder">Industrial binders</button></li>
+      <li><button type="button" data-part="Industrial folder">Industrial folders</button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="repairs" id="repairs" aria-labelledby="rep-h">
+  <div class="k-wrap rep-in">
+    <figure class="rep-pic k-curtain">
+      {{pic:showroom}}
+      <figcaption>In the Saito showroom.</figcaption>
+    </figure>
+    <div class="rep-copy">
+      <h2 id="rep-h">Service and repairs</h2>
+      <p>Sales, service, repairs and maintenance. Our head technician trained on the embroidery machines in the USA.</p>
+      <p>Tell us the make and model and what it is doing, and we will come back to you.</p>
+      <div class="acts">
+        <button class="b b-ink k-press" type="button" data-ask="A service or repair">Book a service or repair</button>
+        <a class="b b-line k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="ask-sec" aria-labelledby="enq-h">
-  <div class="wrap ask-in">
+  <div class="k-wrap ask-in">
     <div class="ask-copy">
       <h2 id="enq-h">Ask about a machine or a part</h2>
       <p>Tell us the machine or part you need, with the make and model if you have it, and we will get back to you.</p>
-      <p class="or">Rather talk it through? <a href="{{tel}}" data-fix="call phone">Call 0861 746 437</a> or email <a href="mailto:{{email}}">{{email}}</a>.</p>
+      <dl class="ask-direct">
+        <div><dt>Phone</dt><dd><a href="{{tel}}" data-fix="call phone">{{phone}}</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd></div>
+      </dl>
     </div>
     <form class="enq" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="enq-h">
       <label class="f"><span>Your name</span><input type="text" name="name" autocomplete="name" required></label>
@@ -127,7 +159,7 @@
       </label>
       <label class="f f-wide"><span>Machine make and model, or what you need</span><textarea name="need" rows="4" required></textarea></label>
       <div class="f-wide send-row">
-        <button class="b b-red" type="submit">Send my enquiry</button>
+        <button class="b b-ink k-press" type="submit">Send my enquiry</button>
         <p>We reply by phone or email.</p>
       </div>
       {{formmsg}}
@@ -135,49 +167,47 @@
   </div>
 </section>
 
-<section class="reach" id="more" data-fix="dealers" aria-labelledby="reach-h">
-  <div class="wrap reach-in">
-    <div>
-      <h2 id="reach-h">From Durban to seven countries</h2>
-      <p>Our products go from our Durban offices to more than 700 dealers in South Africa and across the region.</p>
-    </div>
-    <ol class="countries">
-      <li>South Africa</li><li>Lesotho</li><li>Eswatini</li><li>Namibia</li><li>Zimbabwe</li><li>Botswana</li><li>Zambia</li>
-    </ol>
-  </div>
-</section>
-
 <section class="about" id="about" data-fix="about team trust" aria-labelledby="about-h">
-  <div class="wrap about-in">
-    <h2 id="about-h">Getting South Africa sewing</h2>
+  <div class="k-wrap about-in">
     <div class="about-copy">
-      <p>Saito Sewing Machines has built its name on quality products and excellent after-sales service. Much of its growth has come from word-of-mouth referrals. Close attention to quality is a priority: our Parts and Technical Director regularly visits the manufacturing facility to check that every product leaving the factory meets our standards.</p>
+      <h2 id="about-h">Getting South Africa sewing</h2>
+      <p class="about-lead">Saito Sewing Machines has built its name on quality products and excellent after-sales service. Much of its growth has come from word-of-mouth referrals.</p>
+      <p>Close attention to quality is a priority: our Parts and Technical Director regularly visits the manufacturing facility to check that every product leaving the factory meets our standards.</p>
       <p>Saito is part of the Ramsi Group. Our clients include provincial government departments, local municipalities and corporates, as well as national clients such as the Department of Trade and Industry, SEFA and SEDA. We work with corporate and government organisations to supply sewing machines for rural community development, so people can learn a skill and earn a living.</p>
     </div>
+    <div class="reach" id="more" data-fix="dealers">
+      <h3>From Durban to seven countries</h3>
+      <p>Our products go from our Durban offices to more than 700 dealers in South Africa and across the region.</p>
+      <ul class="countries">
+        <li>South Africa</li><li>Lesotho</li><li>Eswatini</li><li>Namibia</li><li>Zimbabwe</li><li>Botswana</li><li>Zambia</li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section class="close" data-fix="cta closing" aria-labelledby="close-h">
-  <div class="wrap close-in">
-    <h2 id="close-h">Need a part for an older machine?</h2>
-    <div>
+<section class="closing k-poster" data-scrim="right" data-fix="cta closing" aria-labelledby="close-h">
+  <div class="k-bg">{{pic:spool}}</div>
+  <div class="k-scrim"></div>
+  <div class="k-wrap close-in">
+    <div class="close-copy">
+      <h2 id="close-h">Need a part for an older machine?</h2>
       <p>We stock over 10,000 spare parts for all sewing machines. Call us with the make and model.</p>
       <div class="acts">
-        <a class="b b-white" href="{{tel}}" data-fix="call phone">Call 0861 746 437</a>
-        <a class="b b-onred" href="#enquire">Send an enquiry</a>
+        <a class="b b-ink k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
+        <button class="b b-line k-press" type="button" data-ask="A spare part">Ask about a part</button>
       </div>
     </div>
   </div>
 </section>
 
 <section class="visit" id="visit" data-fix="contact address map hours" aria-labelledby="visit-h">
-  <div class="wrap visit-in">
-    <div>
+  <div class="k-wrap visit-in">
+    <div class="visit-copy">
       <h2 id="visit-h">Find us</h2>
-      <p class="visit-lead">Our head office is in central Durban. We deliver to any residential or business address in South Africa.</p>
+      <p>Our head office is in central Durban. We deliver to any residential or business address in South Africa.</p>
       <div class="acts">
-        <a class="b b-ink" href="https://www.google.com/maps/dir/?api=1&amp;destination=31%20Florence%20Nzama%20Street%2C%20Durban%204001" rel="noopener">Get directions</a>
-        <button class="b b-line" type="button" data-map="31 Florence Nzama Street, Durban 4001">Show the map</button>
+        <a class="b b-white k-press" href="https://www.google.com/maps/dir/?api=1&amp;destination=31%20Florence%20Nzama%20Street%2C%20Durban%204001" rel="noopener">Get directions</a>
+        <button class="b b-edge k-press" type="button" data-map="31 Florence Nzama Street, Durban 4001">Show the map</button>
       </div>
     </div>
     <dl class="facts">
@@ -190,9 +220,9 @@
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
-    <p><strong>Saito Sewing Machines</strong>, part of the Ramsi Group<br>{{address}}</p>
-    <p><a href="{{tel}}">{{phone}}</a><br><a href="mailto:{{email}}">{{email}}</a></p>
+  <div class="k-wrap foot-in">
+    <p><strong>Saito Sewing Machines</strong>, part of the Ramsi Group. {{address}}.</p>
+    {{credits}}
   </div>
 </footer>
 

@@ -61,8 +61,9 @@ for (const slug of process.argv.slice(2)) {
   const mood = (meta.images || []).filter(i => i.mood);
   for (const i of mood) {
     if (!i.credit || !i.credit.licence || !i.credit.page) fail('mood image without source/licence', i.name);
-    const nm = c.name.split(/\s+/)[0];
-    if (i.alt && new RegExp(nm, 'i').test(i.alt)) fail('mood image alt claims the client', `${i.name}: ${i.alt}`);
+    // first distinctive word of the name (skips "Dr", "The", "A."), matched as a whole word
+    const nm = (c.name.split(/[\s.&]+/).find(t => t.length > 3 && !/^(the|and)$/i.test(t)) || c.name).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (i.alt && new RegExp(`\\b${nm}\\b`, 'i').test(i.alt)) fail('mood image alt claims the client', `${i.name}: ${i.alt}`);
   }
   if (mood.length && !/class="k-credits"/.test(site)) fail('mood images but no credits line', '');
   const hero = (meta.images || []).find(i => i.priority);

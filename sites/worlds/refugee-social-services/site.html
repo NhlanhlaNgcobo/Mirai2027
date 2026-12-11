@@ -1,86 +1,70 @@
 <header class="top" data-fix="logo brand">
-  <div class="wrap top-in">
-    <a class="brand" href="#main" aria-label="Refugee Social Services: home">{{logo}}</a>
+  <div class="k-wrap top-in">
+    <a class="brand" href="#main">{{logo}}</a>
     <nav aria-label="Main">
       <a href="#services">How we help</a><a href="#about">About us</a><a href="#enquire">Get in touch</a><a href="#visit">Find us</a>
     </nav>
-    <a class="top-call" href="{{tel}}" data-fix="call phone"><span class="top-call-l">Call</span> 031 001 7293</a>
+    <a class="top-call k-press" href="{{tel}}" data-fix="call phone"><span class="top-call-l">Call </span>{{phone}}</a>
   </div>
 </header>
 
 <main id="main">
-<section class="opening" data-hero data-fix="headline value-prop title mobile">
-  <div class="wrap">
-    <h1>Social services for refugees and asylum seekers in KwaZulu-Natal</h1>
-    <p class="lede">We help refugees and asylum seekers in Durban and Pietermaritzburg find safety, integration and independence: orientation on rights, counselling, referrals, language classes and child protection.</p>
-
-    <div class="spread">
-      <div class="next ruled">
-        <h2>Start with an orientation session</h2>
-        <p class="next-for">For new and returning refugees and asylum seekers.</p>
-        <ul class="when">
-          <li>
-            <span class="mg circled">Monday<br>08:30
-              <svg class="pen" viewBox="0 0 200 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M30 22 C 70 4, 168 6, 186 40 C 202 72, 172 108, 104 112 C 40 116, 6 94, 10 60 C 13 34, 42 16, 84 12"/></svg>
-            </span>
-            <p><b>Durban office</b>N242 Diakonia Centre, 20 Diakonia Avenue</p>
-          </li>
-          <li>
-            <span class="mg">Wednesday<br>10:00</span>
-            <p><b>Pietermaritzburg</b>MCC Office, Project Gateway, 4 Burger Street</p>
-          </li>
-        </ul>
-        <div class="acts">
-          <a class="b b-orange" href="{{tel}}" data-fix="call phone">Call 031 001 7293</a>
-          <a class="b b-line" href="#enquire">Send a message</a>
-        </div>
+<section class="hero" data-hero data-fix="headline value-prop title mobile">
+  <div class="hero-photo k-settle">{{pic:class}}</div>
+  <div class="k-wrap hero-grid">
+    <div class="plate">
+      <h1 data-enter style="--d:0">Help for refugees and asylum seekers in <span class="nw">KwaZulu-Natal</span></h1>
+      <div class="plate-text" data-enter style="--d:90">
+        <p class="plate-lede">Orientation, counselling, referrals, language classes and child protection, in Durban and Pietermaritzburg.</p>
+        <p class="plate-when">New here? Come to orientation on
+          <span class="ring">Mondays at 08:30<svg class="pen" viewBox="0 0 220 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M34 14 C 86 2, 190 4, 210 30 C 226 54, 180 76, 110 76 C 46 76, 6 64, 8 40 C 10 22, 40 10, 92 8"/></svg></span>
+          at our Durban office.</p>
       </div>
-
-      <form class="note" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="msg-h">
-        <h2 id="msg-h">Send us a message</h2>
-        <p class="note-lead">Tell us who you are and how we can help. Our office reads every message.</p>
-        <label>Your name<input type="text" name="name" autocomplete="name" required></label>
-        <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
-        <label>I am writing because
-          <select name="who" required>
-            <option>I am a refugee or asylum seeker and need help</option>
-            <option>I want to volunteer</option>
-            <option>I want to donate or partner with RSS</option>
-            <option>Something else</option>
-          </select>
-        </label>
-        <label>Your message<textarea name="message" rows="4"></textarea></label>
-        <button class="b b-orange" type="submit">Send my message</button>
-        <p class="note-small">Your message goes to our Durban office. We reply by phone or email.</p>
-        {{formmsg}}
-      </form>
+      <div class="acts" data-enter style="--d:230">
+        <a class="b b-ink k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
+        <a class="b b-line k-press" href="#enquire">Send a message</a>
+      </div>
     </div>
+    <p class="hero-cap">An English class at our Durban office.</p>
   </div>
 </section>
 
-<figure class="team-photo">
-  <img src="{{asset:team}}" {{size:team}} alt="The Refugee Social Services team waving, in their red and brown waistcoats" loading="lazy">
-  <figcaption class="wrap">The Refugee Social Services team.</figcaption>
-</figure>
+<section class="start" aria-labelledby="start-h">
+  <div class="k-wrap start-in">
+    <h2 id="start-h">Start with an orientation session</h2>
+    <p class="start-lead">For new and returning refugees and asylum seekers. You learn your rights and responsibilities in South Africa, and how to reach the services you need.</p>
+    <ul class="times">
+      <li>
+        <p class="t-day">Monday</p>
+        <p class="t-hour">08:30</p>
+        <div class="t-where"><h3>Durban</h3><p>Our office, N242 Diakonia Centre, 20 Diakonia Avenue</p></div>
+      </li>
+      <li>
+        <p class="t-day">Wednesday</p>
+        <p class="t-hour">10:00</p>
+        <div class="t-where"><h3>Pietermaritzburg</h3><p>MCC Office, Project Gateway, 4 Burger Street</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
 
 <section class="help" id="services" data-fix="services pages seo">
-  <div class="wrap">
-    <div class="sec-head">
+  <div class="k-wrap help-in">
+    <div class="help-head">
       <h2>How we help</h2>
       <p>Our services are for asylum seekers and refugees, with a focus on the most vulnerable: children, youth, older people, people with disabilities or chronic illness, single parents and newcomers.</p>
     </div>
-    <ul class="page-list ruled">
-      <li><span class="mg">Mon 08:30<br>Wed 10:00</span><div><h3>Orientation and information</h3><p>For new and returning refugees and asylum seekers. Mondays at 08:30 at our Durban office, and Wednesdays at 10:00 at the MCC Office, Project Gateway, 4 Burger Street, Pietermaritzburg.</p></div></li>
-      <li><span class="mg"></span><div><h3>Counselling and support</h3><p>For people who have lived through grief and trauma, family crisis, or any form of violence.</p></div></li>
-      <li><span class="mg"></span><div><h3>Intake and screening</h3><p>A full assessment, so we can plan the right services for you.</p></div></li>
-      <li><span class="mg"></span><div><h3>Referrals</h3><p>To hospitals, schools, legal service providers, government departments and other NGOs.</p></div></li>
-      <li><span class="mg"></span><div><h3>Language classes</h3><p>English for adults and for children out of school. French for secondary school learners.</p></div></li>
-      <li><span class="mg"></span><div><h3>Skills training</h3><p>Vocational courses such as cosmetology, hospitality and care-giving, plus craft development.</p></div></li>
-      <li><span class="mg"></span><div><h3>School and health access</h3><p>Help getting children into primary and secondary school, and getting health care.</p></div></li>
-      <li><span class="mg"></span><div><h3>Child protection</h3><p>Services for orphans and for unaccompanied and separated children, including help with documents.</p></div></li>
-      <li><span class="mg"></span><div><h3>Life skills for young people</h3><p>For youth at risk and for newly arrived asylum seekers and refugees.</p></div></li>
+    <ul class="svc">
+      <li><h3>Orientation and information</h3><p>For new and returning refugees and asylum seekers. Mondays at 08:30 at our Durban office, and Wednesdays at 10:00 at the MCC Office, Project Gateway, 4 Burger Street, Pietermaritzburg.</p></li>
+      <li><h3>Counselling and support</h3><p>For people who have lived through grief and trauma, family crisis, or any form of violence.</p></li>
+      <li><h3>Intake and screening</h3><p>A full assessment, so we can plan the right services for you.</p></li>
+      <li><h3>Referrals</h3><p>To hospitals, schools, legal service providers, government departments and other NGOs.</p></li>
+      <li><h3>Language classes</h3><p>English for adults and for children out of school. French for secondary school learners.</p></li>
+      <li><h3>Skills training</h3><p>Vocational courses such as cosmetology, hospitality and care-giving, plus craft development.</p></li>
+      <li><h3>School and health access</h3><p>Help getting children into primary and secondary school, and getting health care.</p></li>
+      <li><h3>Child protection</h3><p>Services for orphans and for unaccompanied and separated children, including help with documents.</p></li>
+      <li><h3>Life skills for young people</h3><p>For youth at risk and for newly arrived asylum seekers and refugees.</p></li>
     </ul>
-
     <div class="words">
       <h3>Two words we use</h3>
       <dl>
@@ -91,80 +75,107 @@
   </div>
 </section>
 
-<section class="together" id="more" data-fix="photos projects">
-  <div class="wrap">
-    <div class="sec-head">
+<section class="learn" id="more" data-fix="photos projects">
+  <div class="k-wrap learn-in">
+    <figure class="l-certs k-curtain">{{pic:certs}}<figcaption>Women with their course certificates.</figcaption></figure>
+    <div class="l-copy">
       <h2>Learning, training and community</h2>
       <p>English classes, skills courses and support groups run from our office at the Diakonia Centre.</p>
     </div>
-    <div class="photos">
-      <figure class="p-class"><img src="{{asset:class}}" {{size:class}} alt="Adults in an English class at Refugee Social Services" loading="lazy"><figcaption>An English class.</figcaption></figure>
-      <figure class="p-certs"><img src="{{asset:certs}}" {{size:certs}} alt="Women holding their course certificates" loading="lazy"><figcaption>Course certificates.</figcaption></figure>
-      <figure class="p-party"><img src="{{asset:party}}" {{size:party}} alt="Staff and guests celebrating together outdoors, with balloons" loading="lazy"><figcaption>Celebrating together.</figcaption></figure>
-    </div>
+    <figure class="l-open">{{pic:opening}}<figcaption>Staff and guests celebrating together.</figcaption></figure>
+    <blockquote class="l-quote">
+      <p>Talk English has worked with Refugee Social Services for more than 12 years teaching English to mostly women and children, their most marginalised clients.</p>
+      <footer>Talk English, one of our service providers</footer>
+    </blockquote>
   </div>
 </section>
 
 <section class="about" id="about" data-fix="about team trust">
-  <div class="wrap about-in">
-    <div>
+  <div class="k-wrap about-in">
+    <figure class="a-team k-curtain">{{pic:team}}<figcaption>The Refugee Social Services team.</figcaption></figure>
+    <div class="a-copy">
       <h2>A registered non-profit since 2008</h2>
-    </div>
-    <div class="about-text">
       <p>Refugee Social Services began as a project of the Mennonite Central Committee, known as the MCC: Refugee Project, before registering as an independent non-profit organisation in July 2008.</p>
       <p>We work mainly in Durban and Pietermaritzburg, where most refugee communities in KwaZulu-Natal live. We also work with partners to raise awareness of the challenges refugees face, and to advocate for refugee rights.</p>
       <ul class="people">
         <li><b>Yasmin Rajah</b><span>Director</span></li>
         <li><b>Evashnee Naidu</b><span>Chairperson, Board of Management</span></li>
       </ul>
+      <p class="funders">Our funders have included the UN Refugee Agency (UNHCR), The ELMA Foundation, the Claude Leon Foundation and the U.S. Department of State's Bureau of Population, Refugees, and Migration.</p>
     </div>
   </div>
 </section>
 
-<section class="give" data-fix="cta closing">
-  <div class="wrap give-in">
-    <div>
-      <h2>Want to help?</h2>
-      <p>RSS welcomes volunteers, donors and partners. Call us or send a message to find out how you can help.</p>
-    </div>
+<section class="give k-poster" data-scrim="left" data-fix="cta closing" aria-labelledby="give-h">
+  <div class="k-bg">{{pic:wave}}</div>
+  <div class="k-scrim"></div>
+  <div class="k-wrap give-in">
+    <h2 id="give-h">Want to help?</h2>
+    <p>RSS welcomes volunteers, donors and partners. Call us or send a message to find out how you can help.</p>
     <div class="acts">
-      <button class="b b-white" type="button" data-who="I want to volunteer">I want to volunteer</button>
-      <button class="b b-white" type="button" data-who="I want to donate or partner with RSS">I want to donate or partner</button>
-      <a class="b b-line" href="{{tel}}">Call 031 001 7293</a>
+      <button class="b b-orange k-press" type="button" data-who="I want to volunteer">I want to volunteer</button>
+      <button class="b b-white k-press" type="button" data-who="I want to donate or partner with RSS">I want to donate or partner</button>
     </div>
+  </div>
+</section>
+
+<section class="write" aria-labelledby="msg-h">
+  <div class="k-wrap write-in">
+    <div class="w-copy">
+      <h2 id="msg-h">Send us a message</h2>
+      <p>Tell us who you are and how we can help. Our office reads every message.</p>
+      <p class="w-alt">Rather talk now? Call <a href="{{tel}}" data-fix="call phone">{{phone}}</a> or email <a href="mailto:{{email}}">{{email}}</a>.</p>
+    </div>
+    <form class="form" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="msg-h">
+      <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+      <label class="full">I am writing because
+        <select name="who" required>
+          <option>I am a refugee or asylum seeker and need help</option>
+          <option>I want to volunteer</option>
+          <option>I want to donate or partner with RSS</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label class="full">Your message<textarea name="message" rows="5"></textarea></label>
+      <div class="full form-end">
+        <button class="b b-ink k-press" type="submit">Send my message</button>
+        <p class="form-note">Your message goes to our Durban office. We reply by phone or email.</p>
+      </div>
+      {{formmsg}}
+    </form>
   </div>
 </section>
 
 <section class="visit" id="visit" data-fix="contact address map hours">
-  <div class="wrap visit-in">
-    <div>
+  <div class="k-wrap visit-in">
+    <div class="v-copy">
       <h2>Find us at the Diakonia Centre</h2>
-      <p class="visit-lead">Our Durban office is room N242 in the Diakonia Centre. Orientation sessions start there on Mondays at 08:30.</p>
-    </div>
-    <div>
-      <dl class="facts">
-        <dt>Address</dt><dd>{{address}}</dd>
-        <dt>Orientation</dt><dd>Mondays at 08:30, Durban office<br>Wednesdays at 10:00, MCC Office, Project Gateway, 4 Burger Street, Pietermaritzburg</dd>
-        <dt>Phone</dt><dd><a href="{{tel}}">{{phone}}</a></dd>
-        <dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd>
-      </dl>
-      <div class="map">
-      <a class="b b-orange" href="https://www.google.com/maps/dir/?api=1&amp;destination=Diakonia%20Centre%2C%2020%20Diakonia%20Avenue%2C%20Durban" rel="noopener">Get directions</a>
-      <button class="b b-line" type="button" data-map="Diakonia Centre, 20 Diakonia Avenue, Durban">Show the map</button>
+      <p>Our Durban office is room N242 in the Diakonia Centre. Orientation sessions start there on Mondays at 08:30.</p>
+      <div class="acts">
+        <a class="b b-orange k-press" href="https://www.google.com/maps/dir/?api=1&amp;destination=Diakonia%20Centre%2C%2020%20Diakonia%20Avenue%2C%20Durban" rel="noopener">Get directions</a>
+        <button class="b b-ghost k-press" type="button" data-map="Diakonia Centre, 20 Diakonia Avenue, Durban">Show the map</button>
       </div>
     </div>
+    <dl class="facts">
+      <div><dt>Address</dt><dd>{{address}}</dd></div>
+      <div><dt>Orientation</dt><dd>Mondays at 08:30, Durban office<br>Wednesdays at 10:00, MCC Office, Project Gateway, 4 Burger Street, Pietermaritzburg</dd></div>
+      <div><dt>Phone</dt><dd><a href="{{tel}}">{{phone}}</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd></div>
+    </dl>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
+  <div class="k-wrap foot-in">
     <p><strong>Refugee Social Services</strong><br>Registered non-profit organisation<br>{{address}}</p>
     <p><a href="{{tel}}">{{phone}}</a><br><a href="mailto:{{email}}">{{email}}</a></p>
   </div>
+  <div class="k-wrap foot-base">{{credits}}<p class="k-credits">All photos are from refugeesocialservices.co.za.</p></div>
 </footer>
 
 <nav class="dock" aria-label="Quick actions">
-  <a href="{{tel}}">Call 031 001 7293</a>
+  <a href="{{tel}}">Call {{phone}}</a>
   <a href="#enquire" class="dock-msg">Message</a>
 </nav>
