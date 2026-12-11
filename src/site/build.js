@@ -130,6 +130,59 @@ async function stageImage(src, dir, name, width = 1400, crop) {
   return { file: `assets/${name}.webp`, w: out.info.width, h: out.info.height };
 }
 
+// Premium kit image set: AVIF + WebP at several widths for srcset, with one shared grade per site.
+//   img: { name, src, max?, crop?, grade?: false, alt, sizes?, priority?, focus?, mood?, credit? }
+//   grade (site-wide, world.json): { saturation, brightness, hue, lightness, gamma, contrast }
+const SET_WIDTHS = [480, 768, 1080, 1440, 1920, 2400];
+async function stageSet(img, dir, grade) {
+  const { buf } = await localOrFetch(img.src);
+  let base = sharp(buf).rotate();
+  if (img.crop) {
+    const m = await sharp(buf).rotate().metadata();
+    const W = m.autoOrient?.width || m.width, H = m.autoOrient?.height || m.height, c = img.crop;
+    const t = Math.round((c.top || 0) * H), b = Math.round((c.bottom || 0) * H), l = Math.round((c.left || 0) * W), r = Math.round((c.right || 0) * W);
+    base = sharp(await base.extract({ left: l, top: t, width: W - l - r, height: H - t - b }).toBuffer());
+  }
+  const g = img.grade === false ? null : { ...(grade || {}), ...(img.grade || {}) };
+  if (g && Object.keys(g).length) {
+    const mod = {}; for (const k of ['saturation', 'brightness', 'hue', 'lightness']) if (g[k] != null) mod[k] = g[k];
+    if (Object.keys(mod).length) base = base.modulate(mod);
+    if (g.gamma) base = base.gamma(g.gamma);
+    if (g.contrast) base = base.linear(g.contrast, Math.round(128 * (1 - g.contrast)));
+  }
+  const master = await base.toBuffer();
+  const meta = await sharp(master).metadata();
+  const top = Math.min(meta.width, img.max || 1920);
+  const widths = [...new Set([...SET_WIDTHS.filter(w => w < top), top])];
+  const set = [];
+  for (const w of widths) {
+    const r = sharp(master).resize({ width: w, withoutEnlargement: true });
+    const webp = await r.clone().webp({ quality: img.quality || 74 }).toBuffer({ resolveWithObject: true });
+    const avif = await r.clone().avif({ quality: img.avifQuality || 52, effort: 4 }).toBuffer();
+    fs.writeFileSync(path.join(dir, `${img.name}-${w}.webp`), webp.data);
+    fs.writeFileSync(path.join(dir, `${img.name}-${w}.avif`), avif);
+    set.push({ w, h: webp.info.height, webpKB: Math.round(webp.data.length / 1024), avifKB: Math.round(avif.length / 1024) });
+  }
+  const big = set[set.length - 1];
+  fs.copyFileSync(path.join(dir, `${img.name}-${big.w}.webp`), path.join(dir, `${img.name}.webp`));   // {{asset:x}} keeps working
+  return { file: `assets/${img.name}.webp`, w: big.w, h: big.h, set, meta: img };
+}
+function picture(a, name, attrs = '') {
+  const x = a[name]; if (!x || !x.set) return `<!-- missing image ${name} -->`;
+  const m = x.meta, sizes = m.sizes || '100vw';
+  const ss = ext => x.set.map(s => `assets/${name}-${s.w}.${ext} ${s.w}w`).join(', ');
+  const mid = x.set.find(s => s.w >= 1080) || x.set[x.set.length - 1];
+  const load = m.priority ? ' fetchpriority="high" loading="eager"' : ' loading="lazy"';
+  const style = m.focus && !/style=/.test(attrs) ? ` style="object-position:${esc(m.focus)}"` : '';
+  return `<picture class="k-pic"><source type="image/avif" srcset="${ss('avif')}" sizes="${esc(sizes)}"><img src="assets/${name}-${mid.w}.webp" srcset="${ss('webp')}" sizes="${esc(sizes)}" width="${x.w}" height="${x.h}" alt="${esc(m.alt || '')}" decoding="async"${load}${style}${attrs ? ' ' + attrs.trim() : ''}></picture>`;
+}
+function credits(c, w) {
+  const mood = (w.images || []).filter(i => i.mood && i.credit);
+  if (!mood.length) return '';
+  const item = i => `${esc(i.credit.what)} by ${esc(i.credit.by)}, <a href="${esc(i.credit.page)}" rel="noopener">${esc(i.credit.licence)}</a>${i.credit.via ? `, via ${esc(i.credit.via)}` : ''}`;
+  return `<p class="k-credits">Mood photography, not of ${esc(c.name)}: ${mood.map(item).join('; ')}. All other photos are ${esc(poss(c.name))} own.</p>`;
+}
+
 // ---------- page ------------------------------------------------------------
 function render(c, a, w) {
   const f = FONTS[c.family] || FONTS.services;
@@ -355,7 +408,7 @@ function loadWorld(slug) {
   if (!fs.existsSync(path.join(d, 'site.html'))) return null;
   const rd = f => fs.existsSync(path.join(d, f)) ? fs.readFileSync(path.join(d, f), 'utf8') : '';
   const meta = rd('world.json') ? JSON.parse(rd('world.json')) : {};
-  return { html: rd('site.html'), css: rd('world.css'), js: rd('world.js'), head: rd('head.html'), images: meta.images || [] };
+  return { html: rd('site.html'), css: rd('world.css'), js: rd('world.js'), head: rd('head.html'), images: meta.images || [], kit: !!meta.kit, grade: meta.grade };
 }
 
 function renderWorld(c, a, w, x) {
@@ -372,6 +425,8 @@ function renderWorld(c, a, w, x) {
     .replace(/\{\{logoSrc\}\}/g, a.logo ? a.logo.file : '')
     .replace(/\{\{asset:([\w-]+)\}\}/g, (m, n) => a[n] ? a[n].file : `assets/${n}.webp`)
     .replace(/\{\{size:([\w-]+)\}\}/g, (m, n) => a[n] ? `width="${a[n].w}" height="${a[n].h}"` : '')
+    .replace(/\{\{pic:([\w-]+)((?:\s[^}]*)?)\}\}/g, (m, n, attrs) => picture(a, n, attrs || ''))
+    .replace(/\{\{credits\}\}/g, () => credits(c, w))
     .replace(/\{\{formmsg\}\}/g, `<p class="form-msg" role="status" tabindex="-1" hidden>Preview only: nothing was sent. On the live site this goes straight to ${esc(poss(c.name))} inbox.</p>`);
   return `<!doctype html>
 <html lang="en-ZA" style="${x.vars}">
@@ -385,7 +440,7 @@ function renderWorld(c, a, w, x) {
 <meta property="og:description" content="${esc(c.seo?.description || c.hero.lede)}">
 ${fill(w.head)}
 <link rel="stylesheet" href="shell.css">
-<link rel="stylesheet" href="world.css">
+${w.kit ? '<link rel="stylesheet" href="kit.css">\n' : ''}<link rel="stylesheet" href="world.css">
 <script type="application/ld+json">${JSON.stringify(x.ld)}</script>
 </head>
 <body>
@@ -402,7 +457,7 @@ ${fill(w.html)}
 </div>
 ${x.review}
 <script src="site.js" defer></script>
-${w.js ? '<script src="world.js" defer></script>' : ''}
+${w.kit ? '<script src="kit.js" defer></script>\n' : ''}${w.js ? '<script src="world.js" defer></script>' : ''}
 </body>
 </html>`;
 }
@@ -410,6 +465,7 @@ ${w.js ? '<script src="world.js" defer></script>' : ''}
 async function build(packFile) {
   const c = JSON.parse(fs.readFileSync(packFile, 'utf8'));
   const out = path.join(DIST, c.slug); const adir = path.join(out, 'assets');
+  if (loadWorld(c.slug)?.kit && fs.existsSync(adir)) fs.rmSync(adir, { recursive: true, force: true });   // kit sites: no stale files
   fs.mkdirSync(adir, { recursive: true });
   const a = { gallery: [] };
   if (c.brand.logo) { try { a.logo = await stageLogo(c.brand.logo, adir, c.brand.logoCrop); } catch (e) { console.warn(`  ! ${c.slug}: logo failed (${e.message}), using wordmark`); } }
@@ -425,7 +481,15 @@ async function build(packFile) {
   fs.copyFileSync(path.join(__dirname, 'site.js'), path.join(out, 'site.js'));
     const w = loadWorld(c.slug);
   if (w) {
-    for (const img of (w.images || [])) { try { a[img.name] = await stageImage(img.src, adir, img.name, img.width || 1600, img.crop); } catch (e) { console.warn(`  ! ${c.slug}: world image ${img.name} failed (${e.message})`); } }
+    for (const img of (w.images || [])) {
+      try { a[img.name] = w.kit ? await stageSet(img, adir, w.grade) : await stageImage(img.src, adir, img.name, img.width || 1600, img.crop); }
+      catch (e) { console.warn(`  ! ${c.slug}: world image ${img.name} failed (${e.message})`); }
+    }
+    if (w.kit) {
+      for (const f of ['kit.css', 'kit.js']) fs.copyFileSync(path.join(__dirname, 'kit', f), path.join(out, f));
+      const mood = w.images.filter(i => i.mood);
+      fs.writeFileSync(path.join(out, 'assets', 'CREDITS.txt'), mood.length ? mood.map(i => `${i.name}: ${i.credit?.what} by ${i.credit?.by}, ${i.credit?.licence} (${i.credit?.licenceUrl || ''}), source ${i.credit?.page}. Used for mood only; not ${c.name}'s premises, staff or work.`).join('\n') + '\n' : 'All photos are the client\'s own.\n');
+    }
     fs.copyFileSync(path.join(__dirname, 'shell.css'), path.join(out, 'shell.css'));
     fs.writeFileSync(path.join(out, 'world.css'), w.css);
     if (w.js) fs.writeFileSync(path.join(out, 'world.js'), w.js);

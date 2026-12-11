@@ -18,7 +18,13 @@ const { chromium } = require('playwright');
   const browser = await chromium.launch();
   const settle = async p => { await p.waitForLoadState('networkidle').catch(() => {}); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(1400); };
   // full-page shots: load lazy images first, as a visitor scrolling would
-  const eager = async p => { await p.evaluate(() => document.querySelectorAll('img[loading=lazy]').forEach(i => { i.loading = 'eager'; })); await p.waitForLoadState('networkidle').catch(() => {}); await p.waitForTimeout(600); };
+  const eager = async p => {
+    await p.evaluate(() => document.querySelectorAll('img[loading=lazy]').forEach(i => { i.loading = 'eager'; }));
+    const h = await p.evaluate(() => document.documentElement.scrollHeight);
+    for (let y = 0; y < h; y += 600) { await p.evaluate(y => window.scrollTo(0, y), y); await p.waitForTimeout(90); }   // reveal-once effects fire, as for a visitor
+    await p.evaluate(() => window.scrollTo(0, 0));
+    await p.waitForLoadState('networkidle').catch(() => {}); await p.waitForTimeout(700);
+  };
 
   const m = await browser.newPage({ viewport: { width: 390, height: 760 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
   await m.emulateMedia({ reducedMotion: 'reduce' });
