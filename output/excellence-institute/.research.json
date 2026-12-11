@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T15:55:46.810Z",
+  "url": "excellenceinstitute.co.za",
+  "slug": "excellence-institute",
+  "business": {
+    "name": "Excellence Institute",
+    "location": "Durban CBD",
+    "sector": "Private college",
+    "website": "https://excellenceinstitute.co.za/",
+    "linkedin": "",
+    "phone": "031 023 2903",
+    "phoneRejected": "",
+    "email": "info@excellenceinstitute.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\excellence-institute\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\excellence-institute\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 5478,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\excellence-institute\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\excellence-institute\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 8507,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "excellenceinstitute.co.za",
+    "fetchedAt": "2026-12-10T15:55:22.404Z",
+    "http": {
+      "finalUrl": "https://excellenceinstitute.co.za/",
+      "origin": "https://excellenceinstitute.co.za",
+      "status": 200,
+      "ttfbMs": 3360,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "20845",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 15:54:58 GMT",
+        "expires": "Thu, 10 Dec 2026 15:54:58 GMT",
+        "keep-alive": "timeout=2, max=100",
+        "link": "<https://excellenceinstitute.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://excellenceinstitute.co.za/wp-json/wp/v2/pages/32>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://excellenceinstitute.co.za/>; rel=shortlink",
+        "server": "Apache/2",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding,User-Agent"
+      },
+      "server": "Apache/2",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "excellenceinstitute.co.za",
+      "validFrom": "Dec  2 02:34:40 2026 GMT",
+      "validTo": "Mar  2 02:34:39 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 81,
+      "altNames": [
+        "excellenceinstitute.co.za",
+        "ftp.excellenceinstitute.co.za",
+        "mail.excellenceinstitute.co.za",
+        "www.excellenceinstitute.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Home -",
+      "description": "",
+      "canonical": "https://excellenceinstitute.co.za/",
+      "robotsMeta": "index, max-snippet:-1, max-image-preview:large, max-video-preview:-1, follow",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "",
+      "ogTitle": "Home - "
+    },
+    "headings": {
+      "h1": [
+        "The Excellence College of",
+        "Engineering, Cosmetology & Technology"
+      ],
+      "h2": [
+        "popular courses",
+        "center achievements",
+        "Why The Excellence College of Engineering, Cosmetology & Technology?",
+        "What students say",
+        "Our Teachers"
+      ],
+      "h3": [
+        "Subscribe to our newsletter"
+      ],
+      "h4": [
+        "Your email address"
+      ],
+      "h5": [
+        "links",
+        "support",
+        "contact"
+      ]
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 15,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 19,
+      "uniquePaths": 4,
+      "paths": [
+        "/",
+        "/contact",
+        "/about",
+        "/services"
+      ],
+      "estimatedPageCount": 4,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Find The Best Course · The Excellence College Of · Engineering, Cosmetology & Technology · We pride ourselves on excellence, and our track record speaks for itself. We are the college of choice in Durban. Your future is our heartbeat, and we go all the way to ensure that it is guaranteed and placed in your hands. ddd · READ MORE",
+      "foldParts": [
+        "Find The Best Course",
+        "The Excellence College Of",
+        "Engineering, Cosmetology & Technology",
+        "We pride ourselves on excellence, and our track record speaks for itself. We are the college of choice in Durban. Your future is our heartbeat, and we go all the way to ensure that it is guaranteed and placed in your hands. ddd",
+        "READ MORE"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 61,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "engineering"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact",
+          "href": "https://excellenceinstitute.co.za/contact/"
+        },
+        {
+          "text": "read more",
+          "href": "#"
+        },
+        {
+          "text": "subscribe",
+          "href": ""
+        },
+        {
+          "text": "View profile",
+          "href": "#"
+        },
+        {
+          "text": "View profile",
+          "href": "#"
+        },
+        {
+          "text": "View profile",
+          "href": "#"
+        },
+        {
+          "text": "View profile",
+          "href": "#"
+        },
+        {
+          "text": "Contact",
+          "href": "https://excellenceinstitute.co.za/contact/"
+        }
+      ],
+      "primaryCtaText": "Contact",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 6,
+      "placeholderTestimonials": [
+        ".p-Aa7hzk9l .pagelayer-owl-prev{color: #222222 !important;width: 20px; height: 20px;border-radius: 20% !important} .p-Aa7hzk9l .pagelayer-owl-next{color: #222222 !important;width: 20px; height: 20px;border-radius: 20% !important} .p-Aa7hzk9l .pagelayer-owl-prev span{font-size: 45px !important} .p-Aa7hzk9l .pagelayer-owl-next span{font-size: 45px !important} .p-Aa7hzk9l{padding-top: 1%; padding-right: 10%; padding-bottom: 0%; padding-left: 10%} @media (max-width: 780px) and (min-width: 481px){.p-Aa7hzk9l{padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px} } @media (max-width: 480px){.p-Aa7hzk9l{padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px} } .p-xeO1C6dl{text-align:center} .p-xeO1C6dl .pagelayer-testimonial-author-details{margin-top:35px} .p-xeO1C6dl .pagelayer-testimonial-image{width:100px !important; height:100px !important} .p-xeO1C6dl .pagelayer-testimonial-author {color:#222222} .p-xeO1C6dl .pagelayer-testimonial-author{font-family: Roboto Slab; font-size: 18px !important; font-style: !important; font-weight: 700 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} .p-xeO1C6dl .pagelayer-testimonial-cite{margin-top: 15px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px} .p-xeO1C6dl .pagelayer-testimonial-author-title{color:#9cafc0;font-family: ; font-size: 16px !important; font-style: !important; font-weight: 100 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} @media (max-width: 780px) and (min-width: 481px){.p-xeO1C6dl .pagelayer-testimonial-author{font-family: ; font-size: 17px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } @media (max-width: 480px){.p-xeO1C6dl .pagelayer-testimonial-author{font-family: ; font-size: 16px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } The Excellence College of Engineering, Cosmetology & Technology has helped me define my future. I came through, not sure what I needed to do. However, the Career counselling offered to me at this institution helped me a great deal in choosing my career path. Fast forward, I'm doing well in life as a Mechanical Engineer. Tendani Mudau .p-QD3XozK5{text-align:center} .p-QD3XozK5 .pagelayer-testimonial-author-details{margin-top:35px} .p-QD3XozK5 .pagelayer-testimonial-image{width:100px !important; height:100px !important} .p-QD3XozK5 .pagelayer-testimonial-author {color:#222222} .p-QD3XozK5 .pagelayer-testimonial-author{font-family: Roboto Slab; font-size: 18px !important; font-style: !important; font-weight: 700 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} .p-QD3XozK5 .pagelayer-testimonial-cite{margin-top: 15px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px} .p-QD3XozK5 .pagelayer-testimonial-author-title{color:#9cafc0;font-family: ; font-size: 16px !important; font-style: !important; font-weight: 100 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} @media (max-width: 780px) and (min-width: 481px){.p-QD3XozK5 .pagelayer-testimonial-author{font-family: ; font-size: 17px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } @media (max-width: 480px){.p-QD3XozK5 .pagelayer-testimonial-author{font-family: ; font-size: 16px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } To be updated John Doe .p-ZZoEJe8M{text-align:center} .p-ZZoEJe8M .pagelayer-testimonial-author-details{margin-top:35px} .p-ZZoEJe8M .pagelayer-testimonial-image{width:100px !important; height:100px !important} .p-ZZoEJe8M .pagelayer-testimonial-author {color:#222222} .p-ZZoEJe8M .pagelayer-testimonial-author{font-family: Roboto Slab; font-size: 18px !important; font-style: !important; font-weight: 700 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} .p-ZZoEJe8M .pagelayer-testimonial-cite{margin-top: 15px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px} .p-ZZoEJe8M .pagelayer-testimonial-author-title{color:#9cafc0;font-family: ; font-size: 16px !important; font-style: !important; font-weight: 100 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} @media (max-width: 780px) and (min-width: 481px){.p-ZZoEJe8M .pagelayer-testimonial-author{font-family: ; font-size: 17px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } @media (max-width: 480px){.p-ZZoEJe8M .pagelayer-testimonial-author{font-family: ; font-size: 16px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } To be updated Peter Packer",
+        ".p-xeO1C6dl{text-align:center} .p-xeO1C6dl .pagelayer-testimonial-author-details{margin-top:35px} .p-xeO1C6dl .pagelayer-testimonial-image{width:100px !important; height:100px !important} .p-xeO1C6dl .pagelayer-testimonial-author {color:#222222} .p-xeO1C6dl .pagelayer-testimonial-author{font-family: Roboto Slab; font-size: 18px !important; font-style: !important; font-weight: 700 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} .p-xeO1C6dl .pagelayer-testimonial-cite{margin-top: 15px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px} .p-xeO1C6dl .pagelayer-testimonial-author-title{color:#9cafc0;font-family: ; font-size: 16px !important; font-style: !important; font-weight: 100 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} @media (max-width: 780px) and (min-width: 481px){.p-xeO1C6dl .pagelayer-testimonial-author{font-family: ; font-size: 17px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } @media (max-width: 480px){.p-xeO1C6dl .pagelayer-testimonial-author{font-family: ; font-size: 16px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } The Excellence College of Engineering, Cosmetology & Technology has helped me define my future. I came through, not sure what I needed to do. However, the Career counselling offered to me at this institution helped me a great deal in choosing my career path. Fast forward, I'm doing well in life as a Mechanical Engineer. Tendani Mudau .p-QD3XozK5{text-align:center} .p-QD3XozK5 .pagelayer-testimonial-author-details{margin-top:35px} .p-QD3XozK5 .pagelayer-testimonial-image{width:100px !important; height:100px !important} .p-QD3XozK5 .pagelayer-testimonial-author {color:#222222} .p-QD3XozK5 .pagelayer-testimonial-author{font-family: Roboto Slab; font-size: 18px !important; font-style: !important; font-weight: 700 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} .p-QD3XozK5 .pagelayer-testimonial-cite{margin-top: 15px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px} .p-QD3XozK5 .pagelayer-testimonial-author-title{color:#9cafc0;font-family: ; font-size: 16px !important; font-style: !important; font-weight: 100 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} @media (max-width: 780px) and (min-width: 481px){.p-QD3XozK5 .pagelayer-testimonial-author{font-family: ; font-size: 17px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } @media (max-width: 480px){.p-QD3XozK5 .pagelayer-testimonial-author{font-family: ; font-size: 16px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } To be updated John Doe .p-ZZoEJe8M{text-align:center} .p-ZZoEJe8M .pagelayer-testimonial-author-details{margin-top:35px} .p-ZZoEJe8M .pagelayer-testimonial-image{width:100px !important; height:100px !important} .p-ZZoEJe8M .pagelayer-testimonial-author {color:#222222} .p-ZZoEJe8M .pagelayer-testimonial-author{font-family: Roboto Slab; font-size: 18px !important; font-style: !important; font-weight: 700 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} .p-ZZoEJe8M .pagelayer-testimonial-cite{margin-top: 15px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px} .p-ZZoEJe8M .pagelayer-testimonial-author-title{color:#9cafc0;font-family: ; font-size: 16px !important; font-style: !important; font-weight: 100 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} @media (max-width: 780px) and (min-width: 481px){.p-ZZoEJe8M .pagelayer-testimonial-author{font-family: ; font-size: 17px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } @media (max-width: 480px){.p-ZZoEJe8M .pagelayer-testimonial-author{font-family: ; font-size: 16px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } To be updated Peter Packer",
+        ".p-QD3XozK5{text-align:center} .p-QD3XozK5 .pagelayer-testimonial-author-details{margin-top:35px} .p-QD3XozK5 .pagelayer-testimonial-image{width:100px !important; height:100px !important} .p-QD3XozK5 .pagelayer-testimonial-author {color:#222222} .p-QD3XozK5 .pagelayer-testimonial-author{font-family: Roboto Slab; font-size: 18px !important; font-style: !important; font-weight: 700 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} .p-QD3XozK5 .pagelayer-testimonial-cite{margin-top: 15px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px} .p-QD3XozK5 .pagelayer-testimonial-author-title{color:#9cafc0;font-family: ; font-size: 16px !important; font-style: !important; font-weight: 100 !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} @media (max-width: 780px) and (min-width: 481px){.p-QD3XozK5 .pagelayer-testimonial-author{font-family: ; font-size: 17px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } @media (max-width: 480px){.p-QD3XozK5 .pagelayer-testimonial-author{font-family: ; font-size: 16px !important; font-style: !important; font-weight: !important; font-variant: !important; text-decoration-line: !important; text-decoration-style: Solid !important; line-height: em !important; text-transform: !important; letter-spacing: px !important; word-spacing: px !important} } To be updated John Doe",
+        "John Doe",
+        "John Doe",
+        "John Doe"
+      ],
+      "clientLogos": 15,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "",
+          "method": "post",
+          "fields": [
+            {
+              "name": "Fieldname",
+              "type": "text",
+              "placeholder": "enter your e-mail",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " Home Contact About Services find the best course The Excellence College of Engineering, Cosmetology & Technology We pride ourselves on excellence, and our track record speaks for itself. We are the college of choice in Durban. Your future is our heartbeat, and we go all the way to ensure that it is guaranteed and placed in your hands. ddd read more popular courses basic time management course Online Education make your concept right and beautiful Software Development Real things art painting by jason ni Arts your complete guide to photography Online Education basic team management skills Online Education design instruments for communication Software Development tips to succeed in an online course Arts your complete guide to photography Online Education center achievements We have produced thousands of graduates who are making strides in most of the leading organisations in South Africa and beyond the boarders. 79514 followers 9433 class complete 237601 followers 39 certified teachers Why The Excellence College of Engineering, Cosmetology & Technology? entrepreneurship We are partners with companies that have produced high-profile Entrepreneurs. accelerated learning Our learning is aimed at accommodating you. We have in-classroom classes, online, and distance learning programs to suit your needs and preferences. productivity More information to be provided life coaching Update coming soon Subscribe to our newsletter See our latest newsletter to stay up-to-date with news that will shape your future. Your email address Subscribe to our news channel. subscribe What students say The Excellence College of Engineering, Cosmetology & Technology has helped me define my future. I came through, not sure what I needed to do. However, the Career counselling offered to me at this institution helped me a great deal in choosing my career path. Fast forward, I'm doing well in life as a Mechanical Engineer. Tendani Mudau To be updated John Doe To be updated Peter Packer ‹› Our Teachers Tendani Mudau Lorem ipsum dolor sit amet View profile Karabo Motsamai Lorem ipsum dolor sit amet. View profile Justin Mutsamba Lorem ipsum dolor sit amet View profile Mbuso Buthelezi Lorem ipsum dolor sit amet. View profile Your institution of choice links Home Contact About Services support Documentation forums language packs release status contact 21 Joe Slovo Street, Zumaysha Building, 6th & 7th Floor, Durban, 4001 +27 31 023 2903 info@excellenceinstitute.co.za ",
+      "wordCount": 379,
+      "visible": "Home Contact About Services Find The Best Course The Excellence College Of Engineering, Cosmetology & Technology We pride ourselves on excellence, and our track record speaks for itself. We are the college of choice in Durban. Your future is our heartbeat, and we go all the way to ensure that it is guaranteed and placed in your hands. ddd READ MORE Popular Courses Basic Time Management Course Online Education Make Your Concept Right And Beautiful Software Development Real Things Art Painting By Jason Ni Arts Your Complete Guide To Photography Online Education Basic Team Management Skills Online Education Design Instruments For Communication Software Development Tips To Succeed In An Online Course Arts Your Complete Guide To Photography Online Education Center Achievements We have produced thousands of graduates who are making strides in most of the leading organisations in South Africa and beyond the boarders. 79514 FOLLOWERS 9433 CLASS COMPLETE 237601 FOLLOWERS 39 CERTIFIED TEACHERS Why The Excellence College Of Engineering, Cosmetology & Technology? Entrepreneurship We are partners with companies that have produced high-profile Entrepreneurs. Accelerated Learning Our learning is aimed at accommodating you. We have in-classroom classes, online, and distance learning programs to suit your needs and preferences. Productivity More information to be provided Life Coaching Update coming soon Subscribe To Our Newsletter See our latest newsletter to stay up-to-date with news that will shape your future. Your Email Address Subscribe to our news channel. SUBSCRIBE What Students Say The Excellence College of Engineering, Cosmetology & Technology has helped me define my future. I came through, not sure what I needed to do. However, the Career counselling offered to me at this institution helped me a great deal in choosing my career path. Fast forward, I'm doing well in life as a Mechanical Engineer. Tendani Mudau To be updated John Doe To be updated Peter Packer ‹ › Our Teachers Tendani Mudau Lorem ipsum dolor sit amet VIEW PROFILE Karabo Motsamai Lorem ipsum dolor sit amet. VIEW PROFILE Justin Mutsamba Lorem ipsum dolor sit amet VIEW PROFILE Mbuso Buthelezi Lorem ipsum dolor sit amet. VIEW PROFILE Your institution of choice Links Home Contact About Services Support Documentation Forums Language Packs Release Status Contact 21 Joe Slovo Street, Zumaysha Building, 6th & 7th Floor, Durban, 4001 +27 31 023 2903 Info@Excellenceinstitute.Co.Za",
+      "visibleWordCount": 380
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 1954401,
+      "jsBytes": 392516,
+      "cssBytes": 336382,
+      "imgBytes": 979975,
+      "fontBytes": 56120,
+      "htmlBytes": 20845,
+      "mediaBytes": 0,
+      "requestCount": 36,
+      "largestJs": "js/givejs.php (341 KB)",
+      "heaviest": [
+        {
+          "url": "https://excellenceinstitute.co.za/wp-content/plugins/pagelayer/js/givejs.php?give=pagelayer-frontend.js,nivo-lightbox.min.js,wow.min.js,jquery-numerator.js,simpleParallax.min.js,owl.carousel.min.js&premium=chart.min.js,premium-frontend.js,shuffle.min.js&ver=2.2.4",
+          "kind": "js",
+          "bytes": 348764
+        },
+        {
+          "url": "https://excellenceinstitute.co.za/wp-content/plugins/pagelayer/css/givecss.php?give=pagelayer-frontend.css,nivo-lightbox.css,animate.min.css,owl.carousel.min.css,owl.theme.default.min.css,font-awesome5.min.css&premium=premium-frontend.css&ver=2.2.4",
+          "kind": "css",
+          "bytes": 293855
+        },
+        {
+          "url": "https://excellenceinstitute.co.za/wp-content/uploads/2025/05/image1.jpg",
+          "kind": "img",
+          "bytes": 209600
+        },
+        {
+          "url": "https://excellenceinstitute.co.za/wp-content/uploads/2025/05/banner.jpg",
+          "kind": "img",
+          "bytes": 180801
+        },
+        {
+          "url": "https://excellenceinstitute.co.za/wp-content/uploads/2025/05/team4.jpg",
+          "kind": "img",
+          "bytes": 82070
+        },
+        {
+          "url": "https://excellenceinstitute.co.za/wp-content/plugins/pagelayer/fonts/fa-solid-900.woff2",
+          "kind": "other",
+          "bytes": 78268
+        },
+        {
+          "url": "https://excellenceinstitute.co.za/wp-content/plugins/pagelayer/fonts/fa-brands-400.woff2",
+          "kind": "other",
+          "bytes": 77048
+        },
+        {
+          "url": "https://excellenceinstitute.co.za/wp-content/uploads/2025/05/course2.jpg",
+          "kind": "img",
+          "bytes": 64172
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "@id": "https://excellenceinstitute.co.za/#Organization",
+          "name": "",
+          "url": "https://excellenceinstitute.co.za",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://excellenceinstitute.co.za/#logo",
+            "inLanguage": "en-US"
+          },
+          "description": ""
+        }
+      ],
+      "types": [
+        "Organization",
+        "ImageObject"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 6,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#222222",
+          "weight": 534
+        },
+        {
+          "hex": "#f2b91e",
+          "weight": 161
+        },
+        {
+          "hex": "#0000ee",
+          "weight": 38
+        },
+        {
+          "hex": "#111111",
+          "weight": 24
+        },
+        {
+          "hex": "#999999",
+          "weight": 21
+        },
+        {
+          "hex": "#aaaaaa",
+          "weight": 16
+        },
+        {
+          "hex": "#eeeeee",
+          "weight": 8
+        },
+        {
+          "hex": "#333333",
+          "weight": 6
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#f2b91e",
+          "why": "button bg"
+        },
+        {
+          "hex": "#f2b91e",
+          "why": "button border"
+        },
+        {
+          "hex": "#2d4649",
+          "why": "button bg"
+        },
+        {
+          "hex": "#f2b91e",
+          "why": "button border"
+        },
+        {
+          "hex": "#f2b91e",
+          "why": "button border"
+        },
+        {
+          "hex": "#f2b91e",
+          "why": "button border"
+        },
+        {
+          "hex": "#f2b91e",
+          "why": "button border"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Roboto",
+        "\"Roboto Slab\"",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 183127,
+    "_rendered": true
+  }
+}

@@ -1,0 +1,538 @@
+{
+  "generatedAt": "2026-09-17T15:26:47.480Z",
+  "business": {
+    "name": "Little Havana",
+    "location": "Umhlanga Rocks",
+    "sector": "Restaurant — steakhouse & seafood",
+    "website": "https://littlehavana.co.za/",
+    "linkedin": "",
+    "phone": "081 393 8205",
+    "email": "",
+    "whatsapp": "27813938205",
+    "contactName": "Jose Goncalves",
+    "contactRole": "Owner-patron, Havana Grill group",
+    "contactRoute": "Little Havana launched March 2012 out of Havana Grill (Suncoast, 2003). 081 393 8205 — confirm he still owns Little Havana specifically."
+  },
+  "conversionScore": 0,
+  "healthScore": 49,
+  "grade": {
+    "letter": "F",
+    "label": "No website published"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 0,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 0,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 0,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 0,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 0,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "no-website",
+      "severity": "critical",
+      "effort": "project",
+      "title": "Empty web server directory — no website has been published",
+      "evidence": "<title>Index of /</title>",
+      "effect": "There is nothing for a customer to find, and nothing for Google to rank",
+      "points": 0
+    },
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "No tel: link in page code",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "email-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No email address published",
+      "evidence": "No mailto: link in page code",
+      "effect": "No alternative way to enquire if the form fails",
+      "points": 3
+    },
+    {
+      "id": "form-present",
+      "severity": "critical",
+      "effort": "standard",
+      "title": "No enquiry form on the site",
+      "evidence": "No <form> element in page source",
+      "effect": "Visitors have no structured way to enquire",
+      "points": 3
+    },
+    {
+      "id": "cta-present",
+      "severity": "critical",
+      "effort": "standard",
+      "title": "No call to action anywhere on the page",
+      "evidence": "No button or CTA link found in page source",
+      "effect": "Visitors don't know what to do next",
+      "points": 3
+    },
+    {
+      "id": "viewport",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No mobile viewport meta tag",
+      "evidence": "No <meta name=\"viewport\">",
+      "effect": "Desktop layout shrunk on phones - unusable",
+      "points": 2
+    },
+    {
+      "id": "value-prop",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No value proposition visible before scrolling",
+      "evidence": "First screen reads: \"Index of /\"",
+      "effect": "Visitors bounce before understanding the offer",
+      "points": 4
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "multi-page",
+      "severity": "high",
+      "effort": "project",
+      "title": "Single page - no service or location pages",
+      "evidence": "2 page(s) detected",
+      "effect": "Cannot rank for individual service or location searches",
+      "points": 3
+    },
+    {
+      "id": "title-good",
+      "severity": "high",
+      "effort": "quick",
+      "title": "Page title is missing, too short or not keyword-bearing",
+      "evidence": "<title>Index of /</title> (10 chars)",
+      "effect": "Poor Google listing; no reason to click",
+      "points": 2
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "No <meta name=\"description\">",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "og-tags",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No social preview (Open Graph) tags",
+      "evidence": "No og: meta tags",
+      "effect": "Blank preview when shared on WhatsApp / LinkedIn",
+      "points": 2
+    },
+    {
+      "id": "sitemap",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No sitemap.xml",
+      "evidence": "/sitemap.xml -> HTTP 404",
+      "effect": "Google has no map of the site",
+      "points": 2
+    },
+    {
+      "id": "audience-named",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page never names who the service is for",
+      "evidence": "No industry, sector or customer type named on the page",
+      "effect": "Copy reads as generic; no self-identification by the buyer",
+      "points": 3
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "case-studies",
+      "severity": "medium",
+      "effort": "project",
+      "title": "No portfolio, case studies or examples of work",
+      "evidence": "No work, portfolio or case-study section",
+      "effect": "The work is the sales pitch - and it is absent",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "ttfb",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Slow server response",
+      "evidence": "TTFB 1188 ms",
+      "effect": "Every page load starts late",
+      "points": 2
+    },
+    {
+      "id": "robots",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No robots.txt",
+      "evidence": "/robots.txt -> HTTP 404",
+      "effect": "No crawl guidance for search engines",
+      "points": 1
+    },
+    {
+      "id": "canonical",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No canonical tag",
+      "evidence": "No <link rel=\"canonical\">",
+      "effect": "Duplicate-content risk across www/non-www and query strings",
+      "points": 1
+    },
+    {
+      "id": "awards",
+      "severity": "low",
+      "effort": "quick",
+      "title": "Awards and credentials not shown",
+      "evidence": "No award, certification or accreditation on the page",
+      "effect": "Earned credibility left on the table",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    },
+    {
+      "id": "client-logos",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No client logos displayed",
+      "evidence": "No client/partner logo strip found",
+      "effect": "Missing instant trust signal",
+      "points": 2
+    },
+    {
+      "id": "about-team",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No About or team information",
+      "evidence": "No about or team section",
+      "effect": "Buyers cannot see who they would be working with",
+      "points": 1
+    }
+  ],
+  "wins": [],
+  "quickWins": [
+    "analytics",
+    "phone-visible",
+    "email-visible",
+    "viewport",
+    "title-good",
+    "meta-description",
+    "og-tags",
+    "sitemap"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.77,
+    "packageTotal": 3849,
+    "customTotal": 10644,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Menu",
+      "Book a table",
+      "Gallery",
+      "About / Our story",
+      "Find us",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "littlehavana.co.za",
+    "fetchedAt": "2026-09-14T13:51:41.631Z",
+    "http": {
+      "finalUrl": "https://littlehavana.co.za/",
+      "origin": "https://littlehavana.co.za",
+      "status": 200,
+      "ttfbMs": 1188,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-length": "255",
+        "content-type": "text/html;charset=ISO-8859-1",
+        "date": "Mon, 14 Sep 2026 13:51:30 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "littlehavana.co.za",
+      "validFrom": "Aug  8 02:37:31 2026 GMT",
+      "validTo": "Nov  6 02:37:30 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 53,
+      "altNames": [
+        "*.littlehavana.co.za",
+        "littlehavana.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Index of /",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "",
+      "lang": "",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Index of /"
+      ],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 0,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 5,
+      "uniquePaths": 2,
+      "paths": [
+        "/",
+        "/cgi-bin"
+      ],
+      "estimatedPageCount": 2,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Index of /",
+      "foldParts": [
+        "Index of /"
+      ],
+      "valuePropAboveFold": false,
+      "foldWords": 3,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [],
+      "primaryCtaText": "",
+      "ctaAboveFold": false
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Index of / NameLast modifiedSizeDescription cgi-bin/ 2024-12-02 12:54 - ",
+      "wordCount": 9,
+      "visible": "Index of / Name Last modified Size Description cgi-bin/ 2024-12-02 12:54 - ",
+      "visibleWordCount": 12
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 255,
+      "jsBytes": 0,
+      "cssBytes": 0,
+      "imgBytes": 0,
+      "fontBytes": 0,
+      "htmlBytes": 255,
+      "mediaBytes": 0,
+      "requestCount": 1,
+      "largestJs": "",
+      "heaviest": [
+        {
+          "url": "https://littlehavana.co.za/",
+          "kind": "html",
+          "bytes": 255
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": true,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#8C2F24",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#D38C24",
+          "weight": 99,
+          "source": "supplied"
+        },
+        {
+          "hex": "#e19327",
+          "weight": 29,
+          "source": "logo",
+          "support": 5
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "Inter"
+      ],
+      "logoUrl": "images/logo.webp",
+      "wordmark": "Little Havana",
+      "tokens": {
+        "primary": "#8C2F24",
+        "accent": "#D38C24",
+        "background": "#FAF6EF",
+        "surface": "#FFFFFF",
+        "text": "#1C1A18",
+        "muted": "#59564F",
+        "border": "#817C72"
+      },
+      "logoOrigin": "",
+      "logoMono": false,
+      "darkest": "#1c1a18",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 658,
+    "_rendered": true
+  }
+}

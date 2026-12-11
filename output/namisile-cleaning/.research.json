@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:03:52.913Z",
+  "url": "namisilecleaning.co.za",
+  "slug": "namisile-cleaning",
+  "business": {
+    "name": "Namisile Cleaning",
+    "location": "Durban CBD",
+    "sector": "Cleaning services",
+    "website": "https://namisilecleaning.co.za/",
+    "linkedin": "",
+    "phone": "076 127 9358",
+    "phoneRejected": "",
+    "email": "info@namisilecleaning.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\namisile-cleaning\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\namisile-cleaning\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 6115,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\namisile-cleaning\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\namisile-cleaning\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 8736,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "namisilecleaning.co.za",
+    "fetchedAt": "2026-12-10T16:03:29.388Z",
+    "http": {
+      "finalUrl": "https://namisilecleaning.co.za/",
+      "origin": "https://namisilecleaning.co.za",
+      "status": 200,
+      "ttfbMs": 69,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000",
+        "cache-control": "public, max-age=86400",
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 16:03:19 GMT",
+        "etag": "\"174-1796841644;br\"",
+        "expires": "Thu, 10 Dec 2026 18:40:44 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://namisilecleaning.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://namisilecleaning.co.za/wp-json/wp/v2/pages/8>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://namisilecleaning.co.za/>; rel=shortlink",
+        "server": "LiteSpeed",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding,User-Agent,User-Agent",
+        "x-dns-prefetch-control": "on",
+        "x-litespeed-cache": "hit",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "LiteSpeed",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "namisilecleaning.co.za",
+      "validFrom": "Oct 31 09:17:34 2026 GMT",
+      "validTo": "Jan 29 09:17:33 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 50,
+      "altNames": [
+        "*.namisilecleaning.co.za",
+        "namisilecleaning.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Namisile – Cleaning and Truck Washing",
+      "description": "",
+      "canonical": "https://namisilecleaning.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "Namisile Cleaning and Truck Washing",
+        "The Service Company in KwaZulu Natal you can rely on.",
+        "Established in 2006, Namisile Cleaning and Truck Washing prides itself as one of the most successful, trusted and professional service company in KwaZulu Natal.",
+        "Why choose Namisile Cleaning and Truck Washing?",
+        "Our Difference",
+        "Our purpose",
+        "To serve companies customised cleaning, catering or construction services that are delivered by professionals who:",
+        "We are rated as a Level 1 BBB-EE Contributor with a 135% BBB-EE supplier recognition. We are a 100% Black Female-owned business.",
+        "COVID-19 update",
+        "Protocols in place to keep you safe",
+        "Ready to book our service?",
+        "Where to find us",
+        "Namisile Cleaning (Pty) Ltd."
+      ],
+      "h3": [
+        "Integrity",
+        "Professionalism",
+        "Team work",
+        "Honesty",
+        "Commitment & dedication",
+        "Open Communication",
+        "Customer centric",
+        "Long term relationships"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [
+      "HOME",
+      "ABOUT",
+      "SERVICES",
+      "CLIENTS",
+      "CONTACT US"
+    ],
+    "images": {
+      "total": 18,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 21,
+      "uniquePaths": 5,
+      "paths": [
+        "/",
+        "/about",
+        "/services",
+        "/clients",
+        "/contact-us"
+      ],
+      "estimatedPageCount": 5,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Namisile Cleaning and Truck Washing · Get Started",
+      "foldParts": [
+        "Namisile Cleaning and Truck Washing",
+        "Get Started"
+      ],
+      "valuePropAboveFold": false,
+      "foldWords": 8,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "cleaning",
+        "construction",
+        "legal"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 4
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CONTACT US",
+          "href": "https://namisilecleaning.co.za/contact-us/"
+        },
+        {
+          "text": "CONTACT US",
+          "href": "https://namisilecleaning.co.za/contact-us/"
+        },
+        {
+          "text": "Get Started",
+          "href": "/contact-us/"
+        }
+      ],
+      "primaryCtaText": "CONTACT US",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:+27%20(0)76%20127%209358%20",
+        "tel:0761279358"
+      ],
+      "mailtoLinks": [
+        "mailto:info@namisilecleaning.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Skip to content HOMEABOUTSERVICESCLIENTSCONTACT US HOMEABOUTSERVICESCLIENTSCONTACT US Namisile Cleaning and Truck Washing Get Started The Service Company in KwaZulu Natal you can rely on.Established in 2006, Namisile Cleaning and Truck Washing prides itself as one of the most successful, trusted and professional service company in KwaZulu Natal.We go above and beyond to ensure we are doing our very best to meet and exceed our clients’ expectations. We also strive to provide a competitive, reliable and safe standard of service. We offer a range of waterless auto care, quality commercial and domestic cleaning services covering KwaZulu Natal and expanding to other regions.Why choose Namisile Cleaning and Truck Washing? We work across the country Guarantee offered on all services Experienced and fully trained specialist cleaners SABS approved cleaning equipment and chemicals Professional servicesfrom a company with over 17 years’ experience Friendly, helpful staff Happy clients Our DifferenceOur purposeTo serve companies customised cleaning, catering or construction services that are delivered by professionals who: Use world-class products certified by the SABS, which are safe for humans and the environment. Adhere to all legal requirements, including the 1993 Occupational Health and Safety (OHS) Act No.85.IntegrityProfessionalismTeam workHonestyCommitment & dedicationOpen CommunicationCustomer centricLong term relationshipsWe are rated as a Level 1 BBB-EE Contributor with a 135% BBB-EE supplier recognition. We are a 100% Black Female-owned business.COVID-19 update We are closely monitoring the coronavirus (COVID-19) spread and we want to assure you we are following all guidelines for sanitisation, cleanliness, and precaution, provided by the government.We are accepting quote requests and bookings for all our services. If you have a specific question about how we are working during this time, then please contact us. Protocols in place to keep you safeDuring this time we are doing everything we can to ensure that we always protect our clients, cleaning staff and technicians.We have put the following stringent protocols in place: PPE Equipment – we’re ensuring all our cleaning professionals are wearing the necessary PPE when carrying out cleaning services.Regular checks on cleaners – We’re checking on all cleaning technicians daily to make sure they don’t have flu-like symptoms and haven’t been to high-risk areas. If we notice any symptoms, we will send a substitute professional to perform your service.Daily body temperature checks – We carry out body temperature checks at the beginning of each day.Ready to book our service? Call Email Request a quoteWhere to find us Address186 Victoria Embankment,Durban, 4001 Namisile Cleaning (Pty) Ltd. 1415 Arnleigh Court | 186 Victoria Embankment | DurbanKZN | South Africa | 4000 +27 (0)76 127 9358 info@namisilecleaning.co.za © Copyright 2022 – Namisile Cleaning | Website Creation: Blink Digital Marketing Africa ",
+      "wordCount": 437,
+      "visible": "Skip to content HOME ABOUT SERVICES CLIENTS CONTACT US Namisile Cleaning and Truck Washing Get Started The Service Company in KwaZulu Natal you can rely on. Established in 2006, Namisile Cleaning and Truck Washing prides itself as one of the most successful, trusted and professional service company in KwaZulu Natal. We go above and beyond to ensure we are doing our very best to meet and exceed our clients’ expectations. We also strive to provide a competitive, reliable and safe standard of service. We offer a range of waterless auto care, quality commercial and domestic cleaning services covering KwaZulu Natal and expanding to other regions. Why choose Namisile Cleaning and Truck Washing? We work across the country Guarantee offered on all services Experienced and fully trained specialist cleaners SABS approved cleaning equipment and chemicals Professional servicesfrom a company with over 17 years’ experience Friendly, helpful staff Happy clients Our Difference Our purpose To serve companies customised cleaning, catering or construction services that are delivered by professionals who: Use world-class products certified by the SABS, which are safe for humans and the environment. Adhere to all legal requirements, including the 1993 Occupational Health and Safety (OHS) Act No.85. Integrity Professionalism Team work Honesty Commitment & dedication Open Communication Customer centric Long term relationships We are rated as a Level 1 BBB-EE Contributor with a 135% BBB-EE supplier recognition. We are a 100% Black Female-owned business. COVID-19 update We are closely monitoring the coronavirus (COVID-19) spread and we want to assure you we are following all guidelines for sanitisation, cleanliness, and precaution, provided by the government.We are accepting quote requests and bookings for all our services. If you have a specific question about how we are working during this time, then please contact us. Protocols in place to keep you safe During this time we are doing everything we can to ensure that we always protect our clients, cleaning staff and technicians. We have put the following stringent protocols in place: PPE Equipment – we’re ensuring all our cleaning professionals are wearing the necessary PPE when carrying out cleaning services. Regular checks on cleaners – We’re checking on all cleaning technicians daily to make sure they don’t have flu-like symptoms and haven’t been to high-risk areas. If we notice any symptoms, we will send a substitute professional to perform your service. Daily body temperature checks – We carry out body temperature checks at the beginning of each day. Ready to book our service? Call Email Request a quote Where to find us Address 186 Victoria Embankment,Durban, 4001 Namisile Cleaning (Pty) Ltd. 1415 Arnleigh Court | 186 Victoria Embankment | DurbanKZN | South Africa | 4000 +27 (0)76 127 9358 info@namisilecleaning.co.za © Copyright 2022 – Namisile Cleaning | Website Creation: Blink Digital Marketing Africa",
+      "visibleWordCount": 461
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 1668592,
+      "jsBytes": 587759,
+      "cssBytes": 265624,
+      "imgBytes": 507794,
+      "fontBytes": 289192,
+      "htmlBytes": 18200,
+      "mediaBytes": 0,
+      "requestCount": 93,
+      "largestJs": "4d/places.js (99 KB)",
+      "heaviest": [
+        {
+          "url": "https://namisilecleaning.co.za/wp-content/uploads/2023/03/ezgif-5-6f50f458a2-1024x768.webp",
+          "kind": "img",
+          "bytes": 134958
+        },
+        {
+          "url": "https://namisilecleaning.co.za/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.57.0",
+          "kind": "font",
+          "bytes": 109048
+        },
+        {
+          "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/4d/places.js",
+          "kind": "js",
+          "bytes": 101820
+        },
+        {
+          "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/4d/main.js",
+          "kind": "js",
+          "bytes": 87355
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=en",
+          "kind": "css",
+          "bytes": 86825
+        },
+        {
+          "url": "https://namisilecleaning.co.za/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+          "kind": "font",
+          "bytes": 78196
+        },
+        {
+          "url": "https://namisilecleaning.co.za/wp-content/uploads/2023/03/ezgif-3-94c59e6e34.webp",
+          "kind": "img",
+          "bytes": 78072
+        },
+        {
+          "url": "https://maps.gstatic.com/maps-api-v3/embed/js/67/4d/init_embed.js",
+          "kind": "js",
+          "bytes": 75840
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain; charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 4,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#333333",
+          "weight": 320
+        },
+        {
+          "hex": "#2078bb",
+          "weight": 62
+        },
+        {
+          "hex": "#5b5d5e",
+          "weight": 51
+        },
+        {
+          "hex": "#cc3366",
+          "weight": 34
+        },
+        {
+          "hex": "#022e40",
+          "weight": 29
+        },
+        {
+          "hex": "#f1eff4",
+          "weight": 10
+        },
+        {
+          "hex": "#d8d8d8",
+          "weight": 8
+        },
+        {
+          "hex": "#3a3a3a",
+          "weight": 7
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ffffff",
+          "why": "button border"
+        }
+      ],
+      "fonts": [
+        "Cabin, sans-serif",
+        "\"Times New Roman\"",
+        "Ubuntu, sans-serif"
+      ],
+      "logoUrl": "https://namisilecleaning.co.za/wp-content/uploads/2023/03/ezgif-3-09e03e65a0.webp",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 90956,
+    "_rendered": true
+  }
+}

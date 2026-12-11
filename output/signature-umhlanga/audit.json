@@ -1,0 +1,705 @@
+{
+  "generatedAt": "2026-09-17T15:27:46.502Z",
+  "business": {
+    "name": "Signature Umhlanga",
+    "location": "Umhlanga",
+    "sector": "Restaurant — fine dining",
+    "website": "https://www.signatureumhlanga.co.za/",
+    "linkedin": "",
+    "phone": "031 010 7888",
+    "email": "umhlanga@signaturerestaurant.co.za",
+    "whatsapp": "",
+    "contactName": "Desmond Mabuza",
+    "contactRole": "Founder & Proprietor, Signature Restaurant Group",
+    "contactRoute": "Group founder — verify the Umhlanga branch decision-maker before sending"
+  },
+  "conversionScore": 54,
+  "healthScore": 53,
+  "grade": {
+    "letter": "D",
+    "label": "Losing most enquiries"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 17,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 15,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 1,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 13,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 8,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "form-delivers",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "Contact form posts to a missing or unverifiable endpoint",
+      "evidence": "Form has no action attribute and no JS submit handler detected",
+      "effect": "Every submission is lost - zero leads from the website",
+      "points": 6
+    },
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "h1-present",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No H1 heading on the page",
+      "evidence": "No <h1> in page source",
+      "effect": "Google and screen readers cannot identify the page subject",
+      "points": 4
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "meta description (206 chars)",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "page-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page weight is too heavy for mobile data",
+      "evidence": "2463 KB total transfer",
+      "effect": "Slow on mobile data; hurts Core Web Vitals and rankings",
+      "points": 3
+    },
+    {
+      "id": "js-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Excessive JavaScript for visual effects",
+      "evidence": "1390 KB JavaScript (56% of page weight) - dist/clientWorker.662e0928.bundle.min.js (161 KB)",
+      "effect": "Blocks rendering; main thread busy before content appears",
+      "points": 3
+    },
+    {
+      "id": "case-studies",
+      "severity": "medium",
+      "effort": "project",
+      "title": "No portfolio, case studies or examples of work",
+      "evidence": "No work, portfolio or case-study section",
+      "effect": "The work is the sales pitch - and it is absent",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "ttfb",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Slow server response",
+      "evidence": "TTFB 1029 ms",
+      "effect": "Every page load starts late",
+      "points": 2
+    },
+    {
+      "id": "awards",
+      "severity": "low",
+      "effort": "quick",
+      "title": "Awards and credentials not shown",
+      "evidence": "No award, certification or accreditation on the page",
+      "effect": "Earned credibility left on the table",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    },
+    {
+      "id": "client-logos",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No client logos displayed",
+      "evidence": "No client/partner logo strip found",
+      "effect": "Missing instant trust signal",
+      "points": 2
+    }
+  ],
+  "wins": [
+    {
+      "id": "phone-visible",
+      "title": "Clickable phone number published",
+      "evidence": "tel:031 010 7888"
+    },
+    {
+      "id": "form-present",
+      "title": "Enquiry form present on the page",
+      "evidence": "1 <form> element(s) found"
+    },
+    {
+      "id": "email-visible",
+      "title": "Email address published",
+      "evidence": "mailto:umhlanga@signaturerestaurant.co.za"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"CONTACT\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Oct 15 19:42:47 2026 GMT (31 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "301 -> https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: width=device-width, initial-scale=1"
+    },
+    {
+      "id": "value-prop",
+      "title": "Value proposition visible in the first screen",
+      "evidence": "First screen reads: \"We use cookies on our website to see how you interact with it. By accepting, you agree to…\""
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "7 page(s) detected"
+    },
+    {
+      "id": "form-friction",
+      "title": "Enquiry form is short and asks nothing invasive",
+      "evidence": "1 fields, none invasive"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"CONTACT\" above the fold"
+    },
+    {
+      "id": "title-good",
+      "title": "Page title is well-formed and keyword-bearing",
+      "evidence": "<title>HOME | Signature Umhlanga | Fine Dining</title> (39 chars)"
+    },
+    {
+      "id": "og-tags",
+      "title": "Social preview (Open Graph) tags present",
+      "evidence": "og:title, og:image present"
+    },
+    {
+      "id": "sitemap",
+      "title": "sitemap.xml published for search engines",
+      "evidence": "/sitemap.xml -> HTTP 200"
+    },
+    {
+      "id": "audience-named",
+      "title": "Page names the industries and customers served",
+      "evidence": "Audience/sector terms present: restaurant, transport, enterprise"
+    },
+    {
+      "id": "services-visible",
+      "title": "Services readable without clicking to open panels",
+      "evidence": "Service copy is visible without interaction"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "7 distinct pages linked"
+    },
+    {
+      "id": "schema",
+      "title": "Structured data (schema.org) implemented",
+      "evidence": "JSON-LD: WebSite, SearchAction, EntryPoint, LocalBusiness, PostalAddress"
+    },
+    {
+      "id": "image-health",
+      "title": "Images load correctly and carry descriptive alt text",
+      "evidence": "14 images, all with descriptive alt text"
+    },
+    {
+      "id": "robots",
+      "title": "robots.txt published",
+      "evidence": "/robots.txt -> HTTP 200"
+    },
+    {
+      "id": "canonical",
+      "title": "Canonical tag set",
+      "evidence": "canonical -> https://www.signatureumhlanga.co.za"
+    },
+    {
+      "id": "zoom-enabled",
+      "title": "Pinch-zoom permitted on mobile",
+      "evidence": "Zoom permitted"
+    },
+    {
+      "id": "about-team",
+      "title": "About / team information present",
+      "evidence": "About/team content present"
+    }
+  ],
+  "quickWins": [
+    "form-delivers",
+    "analytics",
+    "h1-present",
+    "meta-description"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.9,
+    "packageTotal": 4149,
+    "customTotal": 12044,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Menu",
+      "Book a table",
+      "Gallery",
+      "About / Our story",
+      "Find us",
+      "THE JOURNEY",
+      "CULINARY EXCELLENCE",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "signatureumhlanga.co.za",
+    "fetchedAt": "2026-09-14T13:55:03.014Z",
+    "http": {
+      "finalUrl": "https://www.signatureumhlanga.co.za/",
+      "origin": "https://www.signatureumhlanga.co.za",
+      "status": 200,
+      "ttfbMs": 1029,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "234407",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "content-encoding": "br",
+        "content-language": "en",
+        "content-length": "141446",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 13:54:10 GMT",
+        "etag": "W/\"f3cacd7b43fa26f7fbc8c436cfe17b40\"",
+        "glb-x-seen-by": "bS8wRlGzu0Hc+WrYuHB8QIg44yfcdCMJRkBoQ1h6Vjc=",
+        "link": "<https://static.parastorage.com/>; rel=preconnect; crossorigin, <https://static.parastorage.com/>; rel=preconnect, <https://static.wixstatic.com/>; rel=preconnect; crossorigin, <https://static.wixstatic.com/>; rel=preconnect, <https://siteassets.parastorage.com>; rel=preconnect; crossorigin",
+        "server": "Pepyaka",
+        "server-timing": "cache;desc=hit, varnish;desc=hit_hit, dc;desc=fastly_g",
+        "set-cookie": "ssr-caching=cache#desc=hit#varnish=hit_hit#dc#desc=fastly_g; max-age=20",
+        "strict-transport-security": "max-age=31556952",
+        "vary": "Accept-Encoding",
+        "via": "1.1 google",
+        "x-cache": "HIT",
+        "x-cache-status": "HIT",
+        "x-content-type-options": "nosniff",
+        "x-seen-by": "yvSunuo/8ld62ehjr5B7kA==,yI4PPEXc3bvXNWfpzSkUarxkNjrXdwdgtu6E0yACibU=,GilIRCy+Ky2nI9KZaDKzWLxkNjrXdwdgtu6E0yACibU=,Ua1iSBCTq7qSXjmRCGE1N9BPjxERHUqVupr/1+KrZvCNlh9Q3SMpdHknbWY2QMiqHg7BELI99pG9//pIrgbIJO6Sj/OhVrs3hrJ3tzca3j2MPTjUaQHjA9hHfujAbspq,2d58ifebGbosy5xc+FRalrFxS470133sX26fRgjruCejpycnl5T3oXty09fM59nQml/7FTYq76RIHi43D+9zhVSvZ/H4eGfvlwNPvrSqzRA=,2UNV7KOq4oGjA5+PKsX47GstmqHxrKnmh81/3y0oMXkqUshVO4awhZVCZMTGn/DQ,2UNV7KOq4oGjA5+PKsX47KZC/nVd9zjxixack2SRwpkqUshVO4awhZVCZMTGn/DQ",
+        "x-served-by": "cache-jnb-faor730023-JNB",
+        "x-wix-request-id": "1789394050.160526704370501136"
+      },
+      "server": "Pepyaka",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "signatureumhlanga.co.za",
+      "validFrom": "Jul 17 19:42:48 2026 GMT",
+      "validTo": "Oct 15 19:42:47 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 31,
+      "altNames": [
+        "signatureumhlanga.co.za",
+        "www.signatureumhlanga.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "HOME | Signature Umhlanga | Fine Dining",
+      "description": "Welcome to Signature Restaurant, Umhlanga, situated in this vibrant and cosmopolitan seaside city in KZN. Our establishment offers exclusivity, flexibility, sophistication, and glimpses of the nearby ocean.",
+      "canonical": "https://www.signatureumhlanga.co.za",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en",
+      "generator": "Wix.com Website Builder"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "",
+      "ogTitle": "HOME | Signature Umhlanga | Fine Dining"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "THE JOURNEY",
+        "CULINARY EXCELLENCE",
+        "EXPERIENCE",
+        "ACCOLADES",
+        "NEWSLETTER"
+      ],
+      "h3": [],
+      "h4": [],
+      "h5": [
+        "Signature Umhlanga Shop 201, Oceans Mall, Lagoon Drive, Umhlanga umhlanga@signaturerestaurant.co.za 031 010 7888 Trading Hours Monday - Saturday: 12h00 - 24h00 Sunday: 12h00 - 22h00",
+        "Privacy Policy"
+      ]
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 14,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 22,
+      "uniquePaths": 7,
+      "paths": [
+        "/",
+        "/about-9",
+        "/projects-7",
+        "/blog",
+        "/reservations",
+        "/contact-4",
+        "/copy-of-our-story-1"
+      ],
+      "estimatedPageCount": 7,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "We use cookies on our website to see how you interact with it. By accepting, you agree to our use of such cookies.Privacy Policy Settings Accept",
+      "foldParts": [
+        "We use cookies on our website to see how you interact with it. By accepting, you agree to our use of such cookies.Privacy Policy Settings Accept"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 26,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "restaurant",
+        "transport",
+        "enterprise",
+        "property"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CONTACT",
+          "href": "https://www.signatureumhlanga.co.za/contact-4"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.signatureumhlanga.co.za/about-9"
+        },
+        {
+          "text": "VIEW OUR MENU",
+          "href": "https://www.signatureumhlanga.co.za/_files/ugd/c45903_0d288814c53b428681919f8c907cbaf1.pdf"
+        },
+        {
+          "text": "MAKE A RESERVATION",
+          "href": "https://www.signatureumhlanga.co.za/reservations"
+        },
+        {
+          "text": "Sign Up",
+          "href": ""
+        }
+      ],
+      "primaryCtaText": "CONTACT",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [
+        "derbolt-components-registry\",2609:\"imagePlaceholder\",2616:\"linkUtilsService\",2624:\"group_2\",2689:\"TPABaseComponent\",2735"
+      ],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:031 010 7888",
+        "tel:031 010 7888"
+      ],
+      "mailtoLinks": [
+        "mailto:umhlanga@signaturerestaurant.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "",
+          "method": "get",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "",
+              "required": true,
+              "label": "Enter your email here"
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " top of pageSkip to Main ContentHOMEOUR STORYMENUSFOOD MENUWINE LISTCOCKTAIL LISTGALLERYNEWSRESERVATIONSCONTACTMoreUse tab to navigate through the menu items.0THE JOURNEY​ \"Welcome to the epitome of refined luxury, where every moment becomes a celebration of life at Signature Restaurant Umhlanga. Born from a dream to create a space where people can genuinely connect and revel in the absolute joy of being alive, Signature Restaurant is more than just a dining experience – it is an enchanting odyssey into the heart of culinary excellence. In our pursuit of perfection, we curate the expertly blended elements of cuisine, mood, art, design and service to harmonise in perfect unity, crafting the distinctive Signature Experience\" ​ Desmond Mabuza, Founder of Signature Restaurant.READ MORE CULINARY EXCELLENCE Indulge your senses with a symphony of flavours meticulously crafted by our Executive Chefs. From sumptuous appetisers to decadent desserts, each dish is a masterpiece, promising an unforgettable dining experience. Our menu boasts a diverse selection to suit every palate.VIEW OUR MENU EXPERIENCE​ Welcome to Signature Restaurant, situated in the vibrant and cosmopolitan seaside city of Umhlanga. Savour unrivaled coastal charm, culinary excellence, and impeccable service. Expect live entertainment and curated art in a beautifully designed restaurant with a bar area and private dining room. Discover a dining destination where each moment is infused with style and every meal is a celebration of life.MAKE A RESERVATION ContactACCOLADESNEWSLETTERSubscribe to our newsletter to receive news and updates.Enter your email hereSign UpThanks for submitting!Signature Umhlanga Shop 201, Oceans Mall, Lagoon Drive, Umhlanga umhlanga@signaturerestaurant.co.za 031 010 7888 Trading Hours Monday - Saturday: 12h00 - 24h00 Sunday: 12h00 - 22h00Privacy Policy bottom of page Powered by Dineplan Book NowWe use cookies on our website to see how you interact with it. By accepting, you agree to our use of such cookies.Privacy PolicySettingsAccept",
+      "wordCount": 295,
+      "visible": "Skip to Main Content HOME OUR STORY MENUS GALLERY NEWS RESERVATIONS CONTACT 0 THE JOURNEY ​ \"Welcome to the epitome of refined luxury, where every moment becomes a celebration of life at Signature Restaurant Umhlanga. Born from a dream to create a space where people can genuinely connect and revel in the absolute joy of being alive, Signature Restaurant is more than just a dining experience – it is an enchanting odyssey into the heart of culinary excellence. In our pursuit of perfection, we curate the expertly blended elements of cuisine, mood, art, design and service to harmonise in perfect unity, crafting the distinctive Signature Experience\" ​ Desmond Mabuza, Founder of Signature Restaurant. READ MORE CULINARY EXCELLENCE Indulge your senses with a symphony of flavours meticulously crafted by our Executive Chefs. From sumptuous appetisers to decadent desserts, each dish is a masterpiece, promising an unforgettable dining experience. Our menu boasts a diverse selection to suit every palate. VIEW OUR MENU EXPERIENCE ​ Welcome to Signature Restaurant, situated in the vibrant and cosmopolitan seaside city of Umhlanga. Savour unrivaled coastal charm, culinary excellence, and impeccable service. Expect live entertainment and curated art in a beautifully designed restaurant with a bar area and private dining room. Discover a dining destination where each moment is infused with style and every meal is a celebration of life. MAKE A RESERVATION ACCOLADES NEWSLETTER Subscribe to our newsletter to receive news and updates. Enter your email here Sign Up Signature Umhlanga Shop 201, Oceans Mall, Lagoon Drive, Umhlanga umhlanga@signaturerestaurant.co.za 031 010 7888 Trading Hours Monday - Saturday: 12h00 - 24h00 Sunday: 12h00 - 22h00 Privacy Policy Powered by Dineplan Book Now We use cookies on our website to see how you interact with it. By accepting, you agree to our use of such cookies.Privacy Policy Settings Accept",
+      "visibleWordCount": 301
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 2521777,
+      "jsBytes": 1423780,
+      "cssBytes": 12385,
+      "imgBytes": 646233,
+      "fontBytes": 135532,
+      "htmlBytes": 141551,
+      "mediaBytes": 0,
+      "requestCount": 172,
+      "largestJs": "dist/clientWorker.662e0928.bundle.min.js (161 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.signatureumhlanga.co.za/_partials/wix-thunderbolt/dist/clientWorker.662e0928.bundle.min.js",
+          "kind": "js",
+          "bytes": 165024
+        },
+        {
+          "url": "https://static.wixstatic.com/media/c45903_e521b8ebfcba4b1a84979f6c52e24aa0~mv2.jpg/v1/fill/w_1440,h_800,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c45903_e521b8ebfcba4b1a84979f6c52e24aa0~mv2.jpg",
+          "kind": "img",
+          "bytes": 141706
+        },
+        {
+          "url": "https://www.signatureumhlanga.co.za/",
+          "kind": "html",
+          "bytes": 141446
+        },
+        {
+          "url": "https://static.wixstatic.com/media/c45903_e34992056a444537b3c8330895cbb675~mv2.jpg/v1/fill/w_961,h_458,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c45903_e34992056a444537b3c8330895cbb675~mv2.jpg",
+          "kind": "img",
+          "bytes": 106818
+        },
+        {
+          "url": "https://static.wixstatic.com/media/c45903_41287af95dc94dea8389d17e8b42db78~mv2.jpg/v1/fill/w_1440,h_620,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c45903_41287af95dc94dea8389d17e8b42db78~mv2.jpg",
+          "kind": "img",
+          "bytes": 92839
+        },
+        {
+          "url": "https://static.parastorage.com/services/ecom-platform-viewer-script/1.151.0/webworker/ecom-platform-viewer-script.umd.min.js",
+          "kind": "js",
+          "bytes": 90083
+        },
+        {
+          "url": "https://www.signatureumhlanga.co.za/_api/v1/access-tokens",
+          "kind": "other",
+          "bytes": 88450
+        },
+        {
+          "url": "https://static.wixstatic.com/media/c45903_20f3b89486484c81bcfcb39a1464d6ab~mv2.jpg/v1/fill/w_1440,h_620,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c45903_20f3b89486484c81bcfcb39a1464d6ab~mv2.jpg",
+          "kind": "img",
+          "bytes": 79046
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain; charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml; charset=utf-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org/",
+          "@type": "WebSite",
+          "url": "https://www.signatureumhlanga.co.za/",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://www.signatureumhlanga.co.za/search?q={search_term}"
+            },
+            "query-input": "required name=search_term"
+          }
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "LocalBusiness",
+          "name": "Signature Umhlanga",
+          "url": "https://www.signatureumhlanga.co.za",
+          "image": "https://static.wixstatic.com/media/c45903_2c20657cb0014d76a981709b090a3b26~mv2.png",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "ZA",
+            "addressLocality": "uMhlanga",
+            "postalCode": "4320",
+            "streetAddress": "Lagoon Drive"
+          },
+          "telephone": " 031 010 7888"
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "WebSite",
+          "name": "Signature Umhlanga",
+          "url": "https://www.signatureumhlanga.co.za"
+        }
+      ],
+      "types": [
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "LocalBusiness",
+        "PostalAddress"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#28231A",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#DABF67",
+          "weight": 99,
+          "source": "supplied"
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#dabf67",
+          "why": "button bg"
+        },
+        {
+          "hex": "#dabf67",
+          "why": "button bg"
+        },
+        {
+          "hex": "#0000ee",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Arial, Helvetica, sans-serif",
+        "\"Times New Roman\"",
+        "helvetica-w01-roman, sans-serif"
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "Signature Umhlanga",
+      "tokens": {
+        "primary": "#28231A",
+        "accent": "#DABF67",
+        "background": "#FAF8F2",
+        "surface": "#FFFFFF",
+        "text": "#28231A",
+        "muted": "#59564F",
+        "border": "#817C72"
+      },
+      "logoOrigin": "https://static.wixstatic.com/media/c45903_2c20657cb0014d76a981709b090a3b26~mv2.png/v1/fill/w_184,h_58,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/signature%20LOGO.png",
+      "logoMono": true,
+      "darkest": "#333333",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 697743,
+    "_rendered": true
+  }
+}

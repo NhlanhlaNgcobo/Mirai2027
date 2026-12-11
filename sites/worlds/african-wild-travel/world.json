@@ -1,0 +1,9 @@
+{
+  "images": [
+    { "name": "msc", "src": "https://africanwildtravel.co.za/sitepad-data/uploads/2025/10/MSC13013724.jpg", "width": 1200 },
+    { "name": "zimbali", "src": "https://africanwildtravel.co.za/sitepad-data/uploads/2021/10/Zimbali-Lodge-Pool.jpg", "width": 800 },
+    { "name": "bluetrain", "src": "https://africanwildtravel.co.za/sitepad-data/uploads/2025/10/blue-train01.jpg", "width": 747 },
+    { "name": "nondumiso", "src": "https://africanwildtravel.co.za/sitepad-data/uploads/2021/09/Nondumiso.png", "width": 480, "crop": { "left": 0.2, "right": 0.05 } },
+    { "name": "zinhle", "src": "https://africanwildtravel.co.za/sitepad-data/uploads/2021/09/Zinhle-1.png", "width": 480, "crop": { "left": 0.3, "right": 0.22 } }
+  ]
+}

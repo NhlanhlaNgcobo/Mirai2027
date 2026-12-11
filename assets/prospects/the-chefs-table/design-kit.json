@@ -1,0 +1,1215 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "restaurant_ui_ux_design_reference",
+  "created_at": "2026-09-14",
+  "locale": "en-ZA",
+  "currency": "ZAR",
+  "timezone": "Africa/Johannesburg",
+  "next_agent_instructions": {
+    "purpose": "Use this JSON to design a website mockup. It is not a website implementation or approval to publish.",
+    "read_order": [
+      "business",
+      "evidence_and_unknowns",
+      "brand",
+      "assets",
+      "market_research",
+      "conversion_strategy",
+      "information_architecture",
+      "components",
+      "code_reference",
+      "acceptance_criteria"
+    ],
+    "path_base": "All asset paths are relative to this JSON; research file paths are explicitly relative.",
+    "source_priority": [
+      "Owner-supplied current brand/operating data",
+      "Dated official branch-specific sources",
+      "Existing source logo bytes",
+      "Local audit observations",
+      "Proposed design tokens and draft copy"
+    ],
+    "must_preserve": [
+      "Logo file bytes and aspect ratio",
+      "Correct branch identity",
+      "Separation of concept imagery from authentic venue photography"
+    ],
+    "do_not_infer": [
+      "Availability from a time input",
+      "Confirmation from a successful form animation",
+      "A working booking system from a source-code scan",
+      "Current certification, awards or prices from historic content",
+      "A website conversion rate from booking volume or vendor revenue figures"
+    ],
+    "mockup_mode": "Do not submit real reservations, enquiries, payments or marketing signups. Use inert or clearly labelled demo components.",
+    "identity_gate": "Confirm owner brand assets and operational details before a public-facing implementation."
+  },
+  "business": {
+    "prospect_name": "The Chefs' Table",
+    "folder": "the-chefs-table",
+    "industry": "Seasonal fine dining, occasions and private dining",
+    "website_reference": "https://www.thechefstable.co.za/",
+    "location": "Umhlanga, KwaZulu-Natal, South Africa",
+    "positioning_proposal": "Seasonal cooking and a visible kitchen craft story, with a direct route to the right occasion.",
+    "audience_hypotheses": [
+      "Diners planning a special occasion",
+      "Food and wine enthusiasts",
+      "Corporate/private dining hosts"
+    ],
+    "facts": [
+      {
+        "statement": "Official site exposes Dineplan booking, a sample menu, private dining, vouchers and seasonal events.",
+        "source_id": "business-source",
+        "status": "published_observation"
+      }
+    ],
+    "contact_reference": {
+      "phone": "0310010200",
+      "email": "info@thechefstable.co.za",
+      "booking": "https://account.dineplan.com/widgetframe/625",
+      "bookingStatus": "Exact link observed on official homepage; provider request returned 403 to research tool, not evidence of a broken customer booking flow.",
+      "values_are_not_tested_endpoints": true,
+      "source_id": "business-source",
+      "use_only_after_owner_confirmation": true
+    },
+    "rebrand_status": null
+  },
+  "evidence_and_unknowns": {
+    "audit": {
+      "path": "../../../output/the-chefs-table/audit.json",
+      "timestamp": "2026-09-14T12:38:49.951Z",
+      "heuristic_conversion_score": 58,
+      "score_is_not_conversion_rate": true,
+      "observed_issues": [
+        {
+          "id": "form-delivers",
+          "severity": "critical",
+          "title": "Contact form posts to a missing or unverifiable endpoint",
+          "evidence": "/search -> HTTP 403",
+          "status": "crawl_observation_requires_validation"
+        },
+        {
+          "id": "h1-present",
+          "severity": "high",
+          "title": "No H1 heading on the page",
+          "evidence": "No <h1> in page source",
+          "status": "crawl_observation_requires_validation"
+        },
+        {
+          "id": "value-prop",
+          "severity": "high",
+          "title": "No value proposition visible before scrolling",
+          "evidence": "First screen contains no descriptive copy",
+          "status": "crawl_observation_requires_validation"
+        },
+        {
+          "id": "title-good",
+          "severity": "high",
+          "title": "Page title is missing, too short or not keyword-bearing",
+          "evidence": "<title>The Chefs' Table</title> (16 chars)",
+          "status": "crawl_observation_requires_validation"
+        },
+        {
+          "id": "meta-description",
+          "severity": "high",
+          "title": "No meta description",
+          "evidence": "No <meta name=\"description\">",
+          "status": "crawl_observation_requires_validation"
+        },
+        {
+          "id": "services-visible",
+          "severity": "medium",
+          "title": "Services hidden behind click-to-open panels",
+          "evidence": "4 accordion/tab panels hide the service copy",
+          "status": "crawl_observation_requires_validation"
+        },
+        {
+          "id": "testimonials-present",
+          "severity": "medium",
+          "title": "No testimonials or reviews on the site",
+          "evidence": "No testimonial section found",
+          "status": "crawl_observation_requires_validation"
+        },
+        {
+          "id": "page-weight",
+          "severity": "medium",
+          "title": "Page weight is too heavy for mobile data",
+          "evidence": "5980 KB total transfer",
+          "status": "crawl_observation_requires_validation"
+        }
+      ],
+      "interpretation": "A missing action attribute or HTTP 403 alone does not establish a broken reservation/contact form. Browser widgets and bot blocks may explain it."
+    },
+    "business_specific_findings": [
+      "Live homepage already has Book Now and Sample Menu links; preserve these useful conversion paths.",
+      "Audit's /search HTTP 403 does not establish that the reservation form is broken.",
+      "Do not hard-code the September event or spring promotion as evergreen content."
+    ],
+    "owner_inputs_required": [
+      "Owner's Dineplan widget URL and account ID",
+      "Current menu version and price model",
+      "Upcoming event dates and booking conditions",
+      "Private dining capacity and voucher fulfilment terms"
+    ],
+    "do_not_publish_without_verification": [
+      "Prices and current menus",
+      "Seven-day hours and holiday exceptions",
+      "Exact address, parking and accessibility",
+      "Awards, reviews and customer quotes",
+      "Deposit, cancellation and service-charge policies",
+      "Dietary, allergen and certification claims"
+    ],
+    "generated_copy_status": "Draft positioning only; not verified operational copy."
+  },
+  "brand": {
+    "strategy": "Charcoal and blush tones are observed in the audit. White logo must sit on charcoal; do not recolour or flatten it.",
+    "observed_audit_colours": [
+      {
+        "hex": "#424242",
+        "weight": 508
+      },
+      {
+        "hex": "#808080",
+        "weight": 32
+      },
+      {
+        "hex": "#e1c1a8",
+        "weight": 17
+      },
+      {
+        "hex": "#828282",
+        "weight": 12
+      },
+      {
+        "hex": "#1d1d1d",
+        "weight": 9
+      },
+      {
+        "hex": "#3b221d",
+        "weight": 9
+      },
+      {
+        "hex": "#1b120d",
+        "weight": 7
+      },
+      {
+        "hex": "#9f9593",
+        "weight": 7
+      }
+    ],
+    "audit_colour_caution": "Frequency extraction can include platform defaults. These are observations, not an authoritative corporate palette.",
+    "observed_audit_fonts": [
+      "\"Fira Sans\"",
+      "sans-serif",
+      "fira-sans"
+    ],
+    "proposed_ui_colours": [
+      {
+        "token": "primary",
+        "hex": "#424242",
+        "role": "Buttons, links and selected controls",
+        "provenance": "proposed_accessible_ui"
+      },
+      {
+        "token": "accent",
+        "hex": "#E1C1A8",
+        "role": "Decorative details; no untested text use",
+        "provenance": "see_brand_note"
+      },
+      {
+        "token": "background",
+        "hex": "#F8F5F0",
+        "role": "Main canvas",
+        "provenance": "proposed_ui"
+      },
+      {
+        "token": "surface",
+        "hex": "#FFFFFF",
+        "role": "Forms and menu panels",
+        "provenance": "proposed_ui"
+      },
+      {
+        "token": "text",
+        "hex": "#252321",
+        "role": "Body and headings",
+        "provenance": "proposed_ui"
+      },
+      {
+        "token": "muted",
+        "hex": "#59564F",
+        "role": "Supporting text",
+        "provenance": "proposed_ui"
+      },
+      {
+        "token": "border",
+        "hex": "#817C72",
+        "role": "Input boundaries",
+        "provenance": "proposed_ui"
+      }
+    ],
+    "typography": {
+      "heading": {
+        "family": "Cormorant Garamond",
+        "fallback": "Georgia, serif",
+        "weights": [
+          400,
+          600
+        ],
+        "status": "proposed"
+      },
+      "body": {
+        "family": "Fira Sans",
+        "fallback": "Arial, sans-serif",
+        "weights": [
+          400,
+          600
+        ],
+        "status": "proposed"
+      },
+      "font_delivery": "No fonts are bundled. Obtain licensed WOFF2 files, use font-display:swap, and limit to two families and needed weights.",
+      "type_scale": {
+        "body": "1rem",
+        "small": ".9375rem",
+        "h1": "clamp(2.25rem, 1.1rem + 3.4vw, 4.75rem)",
+        "h2": "clamp(1.75rem, 1.2rem + 1.6vw, 3rem)"
+      },
+      "max_line_length": "65ch",
+      "body_line_height": 1.6,
+      "heading_line_height": 1.1
+    },
+    "spacing_px": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64,
+      96
+    ],
+    "shape": {
+      "radius_px": 2,
+      "shadow": "Subtle or none; use spacing and contrast to establish hierarchy."
+    },
+    "voice": [
+      "informed",
+      "warm",
+      "restrained"
+    ],
+    "iconography": "Use consistent 20–24px outline icons with visible text labels; no emoji navigation.",
+    "motion": {
+      "duration_ms": 160,
+      "allowed": [
+        "Short hover transitions",
+        "Optional content fade after first paint"
+      ],
+      "avoid": [
+        "Autoplay hero video",
+        "Scroll-jacking",
+        "Mandatory entrance animation",
+        "Auto-rotating image carousel"
+      ],
+      "reduced_motion": "Disable nonessential animation and transitions."
+    },
+    "contrast_checks": [
+      {
+        "role": "body",
+        "foreground": "#252321",
+        "background": "#F8F5F0",
+        "ratio": 14.4,
+        "minimum": 4.5,
+        "passes": true
+      },
+      {
+        "role": "muted",
+        "foreground": "#59564F",
+        "background": "#F8F5F0",
+        "ratio": 6.73,
+        "minimum": 4.5,
+        "passes": true
+      },
+      {
+        "role": "primary_button",
+        "foreground": "#FFFFFF",
+        "background": "#424242",
+        "ratio": 10.05,
+        "minimum": 4.5,
+        "passes": true
+      },
+      {
+        "role": "secondary_button",
+        "foreground": "#424242",
+        "background": "#FFFFFF",
+        "ratio": 10.05,
+        "minimum": 4.5,
+        "passes": true
+      },
+      {
+        "role": "link",
+        "foreground": "#424242",
+        "background": "#F8F5F0",
+        "ratio": 9.24,
+        "minimum": 4.5,
+        "passes": true
+      },
+      {
+        "role": "error",
+        "foreground": "#A12020",
+        "background": "#FFFFFF",
+        "ratio": 7.66,
+        "minimum": 4.5,
+        "passes": true
+      },
+      {
+        "role": "success",
+        "foreground": "#23613C",
+        "background": "#FFFFFF",
+        "ratio": 7.38,
+        "minimum": 4.5,
+        "passes": true
+      },
+      {
+        "role": "field_border",
+        "foreground": "#817C72",
+        "background": "#FFFFFF",
+        "ratio": 4.15,
+        "minimum": 3,
+        "passes": true
+      }
+    ],
+    "contrast_scope": "Computed for listed flat-colour text/control pairs only; not a WCAG certification. Test image overlays, focus, zoom, keyboard and third-party widgets separately."
+  },
+  "assets": {
+    "logo": {
+      "path": "logo.png",
+      "sha256": "3151c6c08a328600942faba6a007824b46c6b512adf76074d8abe7b8e6f435ef",
+      "format": "png",
+      "width": 993,
+      "height": 679,
+      "has_alpha_channel": true,
+      "source": "https://images.squarespace-cdn.com/content/v1/5a7052b729f187e04951ca47/1517311555268-NDUG12YYI54DGYOG7T8J/Logo_white+web-02.png?format=original",
+      "handling": "Copy verbatim. Never re-encode, recolour, trace, stretch, flatten, sharpen or remove background. Use CSS contain and surrounding layout.",
+      "display_background": "#424242",
+      "clear_space": "At least 16px surrounding the displayed intrinsic image.",
+      "limitation": "Review intrinsic whitespace and mobile readability.",
+      "approval_status": "source_asset_needs_owner_brand_confirmation"
+    },
+    "images": [
+      {
+        "path": "fine-dessert.png",
+        "role": "supporting",
+        "width": 1536,
+        "height": 1024,
+        "format": "png",
+        "bytes": 2560063,
+        "alt_draft": "fine dessert",
+        "provenance": "AI-generated cuisine concept",
+        "is_actual_business_photograph": false,
+        "usage": "Mockup concept only; owner must approve before representing an actual dish, room or service.",
+        "crop_guidance": "Keep food or hand action visible. Inspect at desktop and mobile ratios; do not crop automatically around filename assumptions."
+      },
+      {
+        "path": "hero-seasonal-dining.png",
+        "role": "hero",
+        "width": 1536,
+        "height": 1024,
+        "format": "png",
+        "bytes": 2377684,
+        "alt_draft": "hero seasonal dining",
+        "provenance": "AI-generated cuisine concept",
+        "is_actual_business_photograph": false,
+        "usage": "Mockup concept only; owner must approve before representing an actual dish, room or service.",
+        "crop_guidance": "Keep food or hand action visible. Inspect at desktop and mobile ratios; do not crop automatically around filename assumptions."
+      },
+      {
+        "path": "plating-craft.png",
+        "role": "supporting",
+        "width": 1536,
+        "height": 1024,
+        "format": "png",
+        "bytes": 2088807,
+        "alt_draft": "plating craft",
+        "provenance": "AI-generated cuisine concept",
+        "is_actual_business_photograph": false,
+        "usage": "Mockup concept only; owner must approve before representing an actual dish, room or service.",
+        "crop_guidance": "Keep food or hand action visible. Inspect at desktop and mobile ratios; do not crop automatically around filename assumptions."
+      },
+      {
+        "path": "seasonal-vegetables.png",
+        "role": "supporting",
+        "width": 1536,
+        "height": 1024,
+        "format": "png",
+        "bytes": 2578661,
+        "alt_draft": "seasonal vegetables",
+        "provenance": "AI-generated cuisine concept",
+        "is_actual_business_photograph": false,
+        "usage": "Mockup concept only; owner must approve before representing an actual dish, room or service.",
+        "crop_guidance": "Keep food or hand action visible. Inspect at desktop and mobile ratios; do not crop automatically around filename assumptions."
+      }
+    ],
+    "authentic_photography_shot_list": [
+      "Actual venue entrance and recognisable approach",
+      "Owner-approved current signature dishes",
+      "Actual dining area showing spacing and ambience",
+      "Real team or kitchen craft with permission"
+    ],
+    "photo_delivery": {
+      "master_files": "Preserve generated PNG originals.",
+      "future_derivatives": "For non-logo photos only, create AVIF/WebP responsive sizes after design crop approval; keep original masters.",
+      "sizes_px": [
+        480,
+        768,
+        1200,
+        1536
+      ],
+      "hero_target_kb": 250,
+      "supporting_target_kb": 140,
+      "loading": "Only the LCP hero eager/high priority; below-fold images lazy with intrinsic dimensions."
+    }
+  },
+  "market_research": {
+    "research_date": "2026-09-14",
+    "selection_method": "Restaurant-industry vendor research, reported hospitality outcomes, official comparator sites and local venue pages; selected for relevant user tasks.",
+    "best_converting_limit": "No reliable public league table of restaurant website conversion rates was verified. The examples below are evidence-informed references, not a ranked best-converting list.",
+    "market_context": "Local and travelling diners need to assess the meal, cost and venue, then take a clear next step. Audience details here are hypotheses until actual customer data is supplied.",
+    "reported_outcomes": [
+      {
+        "source_id": "ranch-case",
+        "summary": "Long Meadow Ranch reported doubled guest spend with experience cross-selling.",
+        "causal_confidence": "low",
+        "transfer_to_this_business": "Hypothesis only; set a local baseline and test. Do not copy the reported result into sales promises."
+      },
+      {
+        "source_id": "inception-case",
+        "summary": "Inception Group reported 20% more online bookings across nine venues.",
+        "causal_confidence": "low",
+        "transfer_to_this_business": "Hypothesis only; set a local baseline and test. Do not copy the reported result into sales promises."
+      }
+    ],
+    "comparators": [
+      {
+        "source_id": "lacolombe",
+        "observed_pattern": "Venue-specific paths and gift vouchers support destination dining.",
+        "adopt": "Adapt the task hierarchy to this venue and its verified services.",
+        "do_not_copy": "Brand identity, exact copy, images, prices or unsupported claims.",
+        "measured_conversion_rate": null
+      },
+      {
+        "source_id": "hawksmoor",
+        "observed_pattern": "Visible booking, menus and separate group dining paths.",
+        "adopt": "Adapt the task hierarchy to this venue and its verified services.",
+        "do_not_copy": "Brand identity, exact copy, images, prices or unsupported claims.",
+        "measured_conversion_rate": null
+      },
+      {
+        "source_id": "dishoom",
+        "observed_pattern": "Menus and reservations remain prominent alongside a distinctive restaurant story.",
+        "adopt": "Adapt the task hierarchy to this venue and its verified services.",
+        "do_not_copy": "Brand identity, exact copy, images, prices or unsupported claims.",
+        "measured_conversion_rate": null
+      }
+    ],
+    "sources": [
+      {
+        "id": "dineplan-market",
+        "title": "South African dining patterns, summer 2025/26",
+        "url": "https://www.dineplan.com/blog/summer-2025-26-what-south-africas-biggest-dining-season-tells-us/",
+        "kind": "vendor_aggregate_research",
+        "published": "2026-05-15",
+        "finding": "Dineplan reports rising reservations and demand for real-time availability.",
+        "limit": "Platform cohort; not a website conversion benchmark. Full fetch returned 403; indexed excerpt reviewed.",
+        "accessed": "2026-09-14"
+      },
+      {
+        "id": "dineplan-web",
+        "title": "Restaurant website 101",
+        "url": "https://www.dineplan.com/blog/restaurant-website-101-what-you-need-to-stand-out-online/",
+        "kind": "vendor_guidance",
+        "finding": "Dineplan recommends website booking integration.",
+        "limit": "Vendor advice; not a controlled conversion experiment. Indexed excerpt reviewed after 403.",
+        "accessed": "2026-09-14"
+      },
+      {
+        "id": "opentable-web",
+        "title": "Restaurant website creation guide",
+        "url": "https://www.opentable.com/restaurant-solutions/resources/restaurant-website-creation/",
+        "kind": "vendor_guidance",
+        "finding": "Prioritise menus, booking, hours and location.",
+        "limit": "Commercial guidance, not independent causal research.",
+        "accessed": "2026-09-14"
+      },
+      {
+        "id": "inception-case",
+        "title": "Inception Group online bookings",
+        "url": "https://sevenrooms.com/tools-resources/success-stories/inception-group/",
+        "kind": "vendor_case_study",
+        "published": "2018-06-13",
+        "finding": "Inception Group reported 20% more online bookings across nine venues.",
+        "limit": "Historical vendor-reported booking volume, not conversion rate or isolated redesign effect.",
+        "accessed": "2026-09-14"
+      },
+      {
+        "id": "ranch-case",
+        "title": "Long Meadow Ranch experience cross-selling",
+        "url": "https://sevenrooms.com/tools-resources/success-stories/long-meadow-ranch-achieves-2-x-higher-guest-spend-by-cross-selling-unique-experiences/",
+        "kind": "vendor_case_study",
+        "published": "2021-07-22",
+        "finding": "Long Meadow Ranch reported doubled guest spend with experience cross-selling.",
+        "limit": "Historical vendor-reported spend, not website conversion rate; destination-winery context differs.",
+        "accessed": "2026-09-14"
+      },
+      {
+        "id": "hawksmoor",
+        "title": "Hawksmoor",
+        "url": "https://thehawksmoor.com/",
+        "kind": "observed_comparator",
+        "finding": "Visible booking, menus and separate group dining paths.",
+        "limit": "No public website conversion rate verified; borrow hierarchy, not branding.",
+        "accessed": "2026-09-14"
+      },
+      {
+        "id": "dishoom",
+        "title": "Dishoom",
+        "url": "https://www.dishoom.com/",
+        "kind": "observed_comparator",
+        "finding": "Menus and reservations remain prominent alongside a distinctive restaurant story.",
+        "limit": "No public website conversion rate verified; avoid copying cultural narrative or visual identity.",
+        "accessed": "2026-09-14"
+      },
+      {
+        "id": "lacolombe",
+        "title": "La Colombe Restaurant Group",
+        "url": "https://www.lacolombe.restaurant/",
+        "kind": "observed_comparator",
+        "finding": "Venue-specific paths and gift vouchers support destination dining.",
+        "limit": "No public website conversion rate verified; tasting-menu group differs from local casual dining.",
+        "accessed": "2026-09-14"
+      },
+      {
+        "id": "wcag-contrast",
+        "title": "W3C contrast minimum",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "kind": "technical_standard",
+        "finding": "Normal text 4.5:1; large text 3:1.",
+        "limit": "Logo artwork exempt; adjacent UI text still needs contrast. Full-page compliance requires further checks.",
+        "accessed": "2026-09-14"
+      },
+      {
+        "id": "web-vitals",
+        "title": "Web Vitals",
+        "url": "https://web.dev/articles/vitals",
+        "kind": "technical_guidance",
+        "finding": "Good p75 targets: LCP ≤2.5s, INP ≤200ms, CLS ≤0.1.",
+        "limit": "Performance targets, not a guaranteed conversion lift.",
+        "accessed": "2026-09-14"
+      },
+      {
+        "id": "business-source",
+        "url": "https://www.thechefstable.co.za/",
+        "title": "The Chefs' Table business context",
+        "kind": "official_business_or_mall",
+        "finding": "Official site exposes Dineplan booking, a sample menu, private dining, vouchers and seasonal events.",
+        "accessed": "2026-09-14",
+        "limit": "Published information may be stale. No transactional booking was submitted."
+      },
+      {
+        "id": "local-audit",
+        "path": "../../../output/the-chefs-table/audit.json",
+        "kind": "local_automated_audit",
+        "generated_at": "2026-09-14T12:38:49.951Z",
+        "limit": "Heuristic crawl, not customer conversion analytics; re-test relevant flows manually."
+      }
+    ]
+  },
+  "conversion_strategy": {
+    "primary_outcome": "Confirmed table reservation attributed to this venue; for phone-led service use staff-reconciled booking totals.",
+    "secondary_outcomes": [
+      "Qualified group enquiry where the service exists",
+      "Menu task completion",
+      "Verified phone/contact handoff"
+    ],
+    "primary_cta": "Book a table",
+    "secondary_cta": "Explore the seasonal menu",
+    "conversion_priority": "Menu, reservation and venue details remain visible before long storytelling.",
+    "business_specific_feature": {
+      "name": "Seasonal and occasion selector",
+      "specification": "Separate the sample menu from dated pairing events and private dining. Events need dates, verified prices, availability and a specific booking destination."
+    },
+    "recommendations": [
+      {
+        "id": "venue-clarity",
+        "priority": "P0",
+        "proposal": "Keep direct booking above the fold",
+        "reason": "Live homepage already has Book Now and Sample Menu links; preserve these useful conversion paths.",
+        "evidence": [
+          "business-source",
+          "local-audit"
+        ],
+        "success": "Visitors identify the correct venue, cuisine and primary next step without navigating away.",
+        "effort": "medium",
+        "evidence_status": "local_and_public_observations",
+        "expected_lift": null,
+        "dependencies": [
+          "Owner's Dineplan widget URL and account ID",
+          "Current menu version and price model"
+        ]
+      },
+      {
+        "id": "menu-path",
+        "priority": "P1",
+        "proposal": "Make seasonal menu version/date obvious",
+        "reason": "Separate the sample menu from dated pairing events and private dining. Events need dates, verified prices, availability and a specific booking destination.",
+        "evidence": [
+          "opentable-web",
+          "lacolombe"
+        ],
+        "success": "A diner can locate a relevant menu category, price and booking action on mobile.",
+        "effort": "medium",
+        "evidence_status": "design_hypothesis_informed_by_sources",
+        "expected_lift": null,
+        "dependencies": [
+          "Owner's Dineplan widget URL and account ID",
+          "Current menu version and price model"
+        ]
+      },
+      {
+        "id": "specific-differentiator",
+        "priority": "P1",
+        "proposal": "Route occasions to appropriate booking or enquiry flow",
+        "reason": "Match the next action to this prospect's audience and operating model.",
+        "evidence": [
+          "business-source",
+          "hawksmoor"
+        ],
+        "success": "The relevant user task has a visible, correctly labelled route.",
+        "effort": "medium",
+        "evidence_status": "design_hypothesis_informed_by_sources",
+        "expected_lift": null,
+        "dependencies": [
+          "Owner's Dineplan widget URL and account ID",
+          "Current menu version and price model"
+        ]
+      },
+      {
+        "id": "booking-continuity",
+        "priority": "P0",
+        "proposal": "Keep one primary booking route and a verified fallback.",
+        "reason": "Design the next step and error state before styling a booking button.",
+        "evidence": [
+          "dineplan-web",
+          "inception-case"
+        ],
+        "success": "Booking intent reaches the correct account; unavailable states offer another date or verified contact.",
+        "effort": "medium",
+        "evidence_status": "design_hypothesis_informed_by_sources",
+        "expected_lift": null,
+        "dependencies": [
+          "Owner's Dineplan widget URL and account ID",
+          "Current menu version and price model"
+        ]
+      },
+      {
+        "id": "performance",
+        "priority": "P1",
+        "proposal": "Load one hero eagerly; defer below-fold images and booking widgets until needed.",
+        "reason": "The image originals are reference masters, not a mobile transfer budget.",
+        "evidence": [
+          "web-vitals"
+        ],
+        "success": "Meet project performance budgets and evaluate p75 field metrics after launch.",
+        "effort": "medium",
+        "evidence_status": "design_hypothesis_informed_by_sources",
+        "expected_lift": null,
+        "dependencies": [
+          "Owner's Dineplan widget URL and account ID",
+          "Current menu version and price model"
+        ]
+      },
+      {
+        "id": "measurement",
+        "priority": "P0",
+        "proposal": "Measure confirmed reservations separately from clicks and enquiries.",
+        "reason": "A visually appealing page is not evidence of commercial conversion.",
+        "evidence": [
+          "inception-case"
+        ],
+        "success": "A provider-confirmed event or reconciled operational report measures completed bookings.",
+        "effort": "medium",
+        "evidence_status": "design_hypothesis_informed_by_sources",
+        "expected_lift": null,
+        "dependencies": [
+          "Owner's Dineplan widget URL and account ID",
+          "Current menu version and price model"
+        ]
+      }
+    ],
+    "trust_design": [
+      "Use genuine current reviews only, with permission/source/date; no invented ratings.",
+      "Show menu prices and booking policies before commitment.",
+      "Use authentic venue photography before claiming the generated setting depicts the restaurant.",
+      "Explain request versus confirmed reservation plainly."
+    ],
+    "avoid": [
+      "Fake scarcity or fabricated availability",
+      "Preselected marketing consent",
+      "Competing promotional popups on first arrival",
+      "Autoplay audio",
+      "A gallery that blocks menus or booking"
+    ]
+  },
+  "information_architecture": {
+    "primary_navigation": [
+      "Menu",
+      "Book a table",
+      "Visit us",
+      "Our story"
+    ],
+    "conditional_navigation": [
+      "Private dining or Groups only if verified",
+      "Ordering only if an actual ordering route exists",
+      "Events only with dated current entries"
+    ],
+    "home_sections": [
+      {
+        "order": 1,
+        "id": "hero",
+        "purpose": "Identify venue and cuisine; show primary and secondary next step.",
+        "layout": "Natural-material editorial style with a visible booking rail; seasonal menu, chef craft and occasions arranged as distinct sections."
+      },
+      {
+        "order": 2,
+        "id": "visit-summary",
+        "purpose": "Correct branch, address, today's verified hours and directions."
+      },
+      {
+        "order": 3,
+        "id": "menu",
+        "purpose": "Separate the sample menu from dated pairing events and private dining. Events need dates, verified prices, availability and a specific booking destination."
+      },
+      {
+        "order": 4,
+        "id": "experience",
+        "purpose": "A concise owner-approved business differentiator."
+      },
+      {
+        "order": 5,
+        "id": "occasion",
+        "purpose": "Conditional group/occasion route, not another generic booking button."
+      },
+      {
+        "order": 6,
+        "id": "proof",
+        "purpose": "Verified guest or editorial evidence; omit if none is available."
+      },
+      {
+        "order": 7,
+        "id": "visit",
+        "purpose": "Complete contact, parking and accessibility details; repeat booking route."
+      }
+    ],
+    "menu_page": {
+      "pattern": "Readable HTML menu rows grouped under visible category anchors.",
+      "required_fields": [
+        "Category",
+        "Dish name",
+        "Description",
+        "Verified price or market-price label"
+      ],
+      "optional_verified_fields": [
+        "Portion or weight",
+        "Dietary tags",
+        "Heat level",
+        "Allergens",
+        "Preparation choices"
+      ],
+      "pdf_role": "Optional download only; never the only menu.",
+      "do_not_hide": "Prices and main choices should not require account creation."
+    },
+    "booking_journey": [
+      "Select verified venue if needed",
+      "Choose date, guests and available time in owner-approved provider",
+      "Review terms and necessary guest details",
+      "Receive provider confirmation or explicit enquiry acknowledgement"
+    ],
+    "mobile": {
+      "widths_to_test_px": [
+        360,
+        390,
+        430
+      ],
+      "hero": "Copy and CTA before image; no essential text over a busy photo.",
+      "navigation": "Expose Menu and Book a table; use a labelled More control only for secondary items.",
+      "bottom_actions": "Optional Menu + Book bar, 48px targets, safe-area inset and bottom page padding. Do not cover keyboard, form errors or consent UI."
+    },
+    "desktop": {
+      "widths_to_test_px": [
+        1024,
+        1440
+      ],
+      "max_content_width_px": 1216,
+      "grid_columns": 12,
+      "hero": "Usually 5 columns copy / 7 image; adapt to stated business layout.",
+      "header": "Visible text navigation and one booking CTA; avoid oversized logo padding."
+    },
+    "tablet": {
+      "width_px": 768,
+      "grid_columns": 8
+    },
+    "wireframe_requirements": [
+      "Homepage first fold and full page at 390px and 1440px",
+      "Menu list with real category structure but clearly marked demo prices",
+      "Reservation default, validation, unavailable, loading and provider-error states",
+      "Conditional group enquiry and acknowledgement states"
+    ]
+  },
+  "components": {
+    "required": [
+      {
+        "id": "brand-header",
+        "purpose": "Venue identification and task navigation",
+        "states": [
+          "default",
+          "mobile-expanded",
+          "keyboard-focus"
+        ]
+      },
+      {
+        "id": "cta",
+        "purpose": "One obvious primary action",
+        "states": [
+          "default",
+          "hover",
+          "focus",
+          "active",
+          "disabled",
+          "loading"
+        ]
+      },
+      {
+        "id": "menu-item",
+        "purpose": "Dish and price comparison",
+        "states": [
+          "fixed-price",
+          "market-price",
+          "price-unverified",
+          "unavailable"
+        ]
+      },
+      {
+        "id": "booking-panel",
+        "purpose": "Correct venue handoff",
+        "states": [
+          "default",
+          "validation-error",
+          "checking",
+          "available",
+          "no-availability",
+          "provider-error",
+          "confirmed-only-by-provider"
+        ]
+      },
+      {
+        "id": "venue-card",
+        "purpose": "Answer practical visit questions",
+        "states": [
+          "verified-open-hours",
+          "hours-unverified",
+          "temporary-change"
+        ]
+      },
+      {
+        "id": "group-enquiry",
+        "purpose": "Conditional high-intent lead",
+        "states": [
+          "default",
+          "invalid",
+          "submitting",
+          "request-received",
+          "delivery-error"
+        ]
+      }
+    ],
+    "signature_component": {
+      "id": "business-specific-module",
+      "name": "Seasonal and occasion selector",
+      "content": "Separate the sample menu from dated pairing events and private dining. Events need dates, verified prices, availability and a specific booking destination."
+    },
+    "booking_rules": {
+      "provider": "https://account.dineplan.com/widgetframe/625",
+      "provider_status": "Exact link observed on official homepage; provider request returned 403 to research tool, not evidence of a broken customer booking flow.",
+      "no_availability": "Show other dates or a verified phone contact, not fabricated slots.",
+      "provider_failure": "Explain that booking is temporarily unavailable and retain entered preferences locally in memory only.",
+      "enquiry_success": "Request received is not a confirmed reservation.",
+      "confirmation": "Display confirmation only on trusted provider response or staff acknowledgement.",
+      "prototype": "The included code never submits data or creates a booking."
+    }
+  },
+  "content_reference": {
+    "hero_heading_draft": "Seasonal dining, thoughtfully prepared.",
+    "hero_support_draft": "Seasonal cooking and a visible kitchen craft story, with a direct route to the right occasion.",
+    "primary_cta": "Book a table",
+    "secondary_cta": "Explore the seasonal menu",
+    "copy_constraints": [
+      "Keep headings specific and short.",
+      "Avoid best, award-winning, sustainable, fresh daily or certified claims without evidence.",
+      "Use en-ZA spelling and rand formatting.",
+      "Show a concrete next step instead of vague Learn More where possible."
+    ],
+    "demo_menu_item": {
+      "id": "example-only",
+      "name": "Owner-approved dish name",
+      "description": "Insert the current menu description after verification.",
+      "price_zar": null,
+      "price_type": "unverified",
+      "dietary_tags": [],
+      "allergens": [],
+      "is_demo": true
+    },
+    "operational_fields": {
+      "address": null,
+      "opening_hours": null,
+      "menu_last_verified": null,
+      "group_capacity": null,
+      "deposit_policy": null,
+      "cancellation_policy": null
+    },
+    "faq_prompts": [
+      "How do I book?",
+      "Where do I park?",
+      "Which dietary needs can the kitchen accommodate?",
+      "Can I arrange a group meal?"
+    ],
+    "faq_answers": null
+  },
+  "code_reference": {
+    "scope": "Copyable vanilla HTML/CSS/JavaScript fragments only; no complete page, app, deployment, backend or third-party embed.",
+    "usage": "Wrap fragments in an element with class kit. Load tokens_and_components_css once. Assign unique IDs if rendering a fragment more than once. Attach prototype_behaviour_js after insertion.",
+    "tokens_and_components_css": "/* Component reference only; no complete website. Font files must be supplied separately. */\n:root {\n  --brand-primary: #424242; --brand-accent: #E1C1A8;\n  --page: #F8F5F0; --surface: #FFFFFF; --ink: #252321; --muted: #59564F;\n  --border: #817C72; --on-primary: #FFFFFF; --error: #A12020; --success: #23613C;\n  --font-heading: 'Cormorant Garamond', Georgia, serif; --font-body: 'Fira Sans', Arial, sans-serif;\n  --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem;\n  --space-6: 1.5rem; --space-8: 2rem; --space-12: 3rem; --space-16: 4rem;\n  --radius: 2px; --content-max: 76rem; --measure: 65ch;\n  --type-body: 1rem; --type-h1: clamp(2.25rem, 1.1rem + 3.4vw, 4.75rem);\n  --type-h2: clamp(1.75rem, 1.2rem + 1.6vw, 3rem); --motion: 160ms;\n}\n.kit { color: var(--ink); background: var(--page); font-family: var(--font-body); font-size: 1rem; line-height: 1.6; }\n.kit *, .kit *::before, .kit *::after { box-sizing: border-box; }\n.kit h1, .kit h2, .kit h3 { font-family: var(--font-heading); line-height: 1.1; text-wrap: balance; }\n.kit h1 { font-size: var(--type-h1); } .kit h2 { font-size: var(--type-h2); }\n.kit a:not(.button) { color: var(--brand-primary); text-decoration: underline; text-underline-offset: .2em; }\n.kit .container { width: min(100% - 2rem, var(--content-max)); margin-inline: auto; }\n.kit .stack > * + * { margin-block-start: var(--space-4); }\n.kit .button { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; min-height:48px; padding:.75rem 1.25rem; border:2px solid var(--brand-primary); border-radius:var(--radius); color:var(--on-primary); background:var(--brand-primary); font:600 1rem/1.25 var(--font-body); text-decoration:none; cursor:pointer; transition:box-shadow var(--motion); }\n.kit .button:hover { box-shadow: inset 0 0 0 2px var(--on-primary); }\n.kit .button--secondary { color:var(--brand-primary); background:var(--surface); }\n.kit .button--secondary:hover { box-shadow:inset 0 0 0 2px var(--brand-primary); }\n.kit .button:active { transform:translateY(1px); }\n.kit .button:disabled { opacity:.65; cursor:not-allowed; box-shadow:none; }\n.kit :focus-visible { outline:3px solid #111111; outline-offset:3px; box-shadow:0 0 0 6px #FFFFFF; }\n.kit .field { display:grid; gap:.4rem; } .kit .field label { font-weight:600; }\n.kit input, .kit select, .kit textarea { width:100%; min-height:48px; padding:.75rem; font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); }\n.kit [aria-invalid='true'] { border:2px solid var(--error); }\n.kit .help { color:var(--muted); font-size:.9375rem; } .kit .error { color:var(--error); }\n.kit .panel { padding:clamp(1rem,3vw,2rem); background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); }\n.kit .form-grid { display:grid; gap:1rem; grid-template-columns:1fr; }\n.kit .menu-item { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.5rem 1rem; padding-block:1rem; border-block-end:1px solid var(--border); }\n.kit .menu-item h3, .kit .menu-item p { margin:0; } .kit .menu-item .description { grid-column:1/-1; max-width:var(--measure); }\n.kit .menu-item .price { white-space:nowrap; font-variant-numeric:tabular-nums; }\n.kit .category-nav { display:flex; flex-wrap:wrap; gap:.5rem; } .kit .category-nav a { min-height:48px; display:inline-flex; align-items:center; padding:.5rem .75rem; }\n.kit .logo-frame { padding:1rem; background:#424242; display:inline-flex; align-items:center; }\n.kit .logo { display:block; object-fit:contain; width:clamp(9rem,18vw,14rem); height:auto; max-height:7rem; }\n.kit .asset { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:var(--radius); }\n.kit .mobile-actions { display:grid; grid-template-columns:1fr 1fr; gap:.5rem; padding:.75rem max(1rem,env(safe-area-inset-right)) calc(.75rem + env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left)); background:var(--surface); border-block-start:1px solid var(--border); }\n.kit--sticky { padding-bottom:calc(7rem + env(safe-area-inset-bottom)); } .kit--sticky .mobile-actions { position:fixed; inset:auto 0 0; z-index:30; }\n.kit .booking-status { min-height:1.6em; } .kit .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }\n@media(min-width:48rem) { .kit .form-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } .kit .mobile-actions { display:none; } .kit--sticky { padding-bottom:0; } }\n@media(prefers-reduced-motion:reduce) { .kit *, .kit *::before, .kit *::after { transition:none!important; animation:none!important; scroll-behavior:auto!important; } }\n",
+    "fragments": {
+      "cta": "<a class=\"button\" href=\"#reservation\">Book a table</a>\n<a class=\"button button--secondary\" href=\"#menu\">Explore the seasonal menu</a>",
+      "logo": "<span class=\"logo-frame\"><img class=\"logo\" src=\"logo.png\" width=\"993\" height=\"679\" alt=\"The Chefs' Table\"></span>",
+      "menu_item": "<article class=\"menu-item\"><h3>Owner-approved dish name</h3><p class=\"price\">Price to confirm</p><p class=\"description\">Demo description. Replace with the current menu.</p></article>",
+      "booking": "<section class=\"panel stack\" id=\"reservation\" aria-labelledby=\"booking-title\">\n  <h2 id=\"booking-title\">Plan your visit</h2>\n  <p class=\"help\" id=\"booking-note\">Mockup only. No real availability or reservations.</p>\n  <form class=\"stack\" data-booking-prototype aria-describedby=\"booking-note\" onsubmit=\"event.preventDefault()\">\n    <div class=\"form-grid\">\n      <div class=\"field\"><label for=\"booking-date\">Date</label><input id=\"booking-date\" name=\"date\" type=\"date\" required></div>\n      <div class=\"field\"><label for=\"booking-party\">Guests</label><select id=\"booking-party\" name=\"party\" required><option value=\"\">Choose party size</option><option value=\"2\">2 guests — example</option><option value=\"4\">4 guests — example</option></select></div>\n      <div class=\"field\"><label for=\"booking-time\">Preferred time</label><input id=\"booking-time\" name=\"time\" type=\"time\" required aria-describedby=\"time-note\"><span class=\"help\" id=\"time-note\">Preference only; not a live table slot.</span></div>\n    </div>\n    <button class=\"button\" type=\"submit\">Preview availability step</button>\n    <p class=\"booking-status\" role=\"status\" aria-live=\"polite\"></p>\n  </form>\n</section>",
+      "mobile_actions": "<nav class=\"mobile-actions\" aria-label=\"Quick dining actions\"><a class=\"button button--secondary\" href=\"#menu\">Menu</a><a class=\"button\" href=\"#reservation\">Book a table</a></nav>",
+      "category_navigation": "<nav class=\"category-nav\" aria-label=\"Menu categories\"><a href=\"#menu-starters\">Starters</a><a href=\"#menu-mains\">Mains</a><a href=\"#menu-desserts\">Desserts</a></nav>"
+    },
+    "prototype_behaviour_js": "// Browser-only component demo. No network requests, analytics or personal data collection.\nfunction initialiseBookingPrototype(root) {\n  const form = root.querySelector('[data-booking-prototype]');\n  if (!form || form.dataset.initialised) return;\n  form.dataset.initialised = 'true';\n  const status = form.querySelector('[role=\"status\"]');\n  const parts = new Intl.DateTimeFormat('en-CA', {timeZone:'Africa/Johannesburg', year:'numeric', month:'2-digit', day:'2-digit'}).formatToParts(new Date());\n  const part = type => parts.find(item => item.type === type).value;\n  const today = part('year') + '-' + part('month') + '-' + part('day');\n  form.elements.date.min = today;\n  form.addEventListener('submit', event => {\n    event.preventDefault();\n    if (!form.reportValidity()) return;\n    status.textContent = 'Prototype only — availability was not checked and no booking was made.';\n  });\n}\nfunction formatMenuPrice(amount, priceType = 'fixed') {\n  if (priceType === 'market') return 'Market price — ask the team';\n  if (typeof amount !== 'number' || !Number.isFinite(amount) || amount < 0) return 'Price to confirm';\n  return new Intl.NumberFormat('en-ZA', {style:'currency', currency:'ZAR'}).format(amount);\n}\nfunction isCurrentOffer(offer, now = new Date()) {\n  const ends = Date.parse(offer.endsAt);\n  const starts = Date.parse(offer.startsAt);\n  return offer.ownerVerified === true && Number.isFinite(ends) && Number.isFinite(starts) && now.getTime() >= starts && now.getTime() < ends;\n}\n// Call initialiseBookingPrototype(document.querySelector('.kit')) after inserting the reference fragment.\n",
+    "production_integration_contract": {
+      "status": "Not implemented",
+      "provider_url": "https://account.dineplan.com/widgetframe/625",
+      "requirements": [
+        "Use the venue owner's verified account and documented provider integration.",
+        "Prefer an actual reservation provider to a home-made availability form.",
+        "Retain a direct booking link if an embed fails.",
+        "Replace demo handling with real validation, error handling and confirmed status semantics.",
+        "Keep demo forms from making real requests when previewing."
+      ],
+      "data_contract": {
+        "venue_id": null,
+        "provider_account_id": null,
+        "date": "YYYY-MM-DD",
+        "timezone": "Africa/Johannesburg",
+        "party_size": "positive integer within confirmed venue capacity",
+        "slot_id": "provider-issued; never synthesised",
+        "booking_status": [
+          "draft",
+          "submitted",
+          "confirmed",
+          "failed",
+          "cancelled"
+        ]
+      }
+    }
+  },
+  "accessibility": {
+    "target": "WCAG 2.2 AA as a design/implementation objective",
+    "reference_source": "wcag-contrast",
+    "requirements": [
+      "Use semantic heading order and visible form labels.",
+      "Use at least 48px interactive controls as this project's design target.",
+      "Provide keyboard access and conspicuous two-tone focus.",
+      "Describe invalid fields in text and associate errors with aria-describedby.",
+      "Use a real button for actions and a link for navigation.",
+      "Do not communicate dietary status by colour alone.",
+      "Use meaningful alt text for relevant photos; empty alt for purely decorative imagery.",
+      "Check 200% zoom and 320px reflow without horizontal document scrolling.",
+      "Reserve layout dimensions for images and embeds.",
+      "Ensure booking widgets work with keyboard and screen readers or offer an accessible alternative."
+    ],
+    "note": "Automated colour tests cover only token pairs, not the full accessibility objective."
+  },
+  "performance_and_seo": {
+    "performance_reference": "web-vitals",
+    "field_targets": {
+      "percentile": 75,
+      "LCP_ms": 2500,
+      "INP_ms": 200,
+      "CLS": 0.1
+    },
+    "proposed_budgets": {
+      "initial_transfer_kb": 900,
+      "initial_js_gzip_kb": 120,
+      "font_files_max": 4,
+      "hero_image_kb": 250
+    },
+    "budgets_status": "Engineering targets proposed for the later implementation, not measured on these reference files.",
+    "local_search": {
+      "title_draft": "The Chefs' Table | Seasonal fine dining, occasions and private dining | Umhlanga",
+      "priority_intents": [
+        "Seasonal fine dining, occasions and private dining Umhlanga",
+        "The Chefs' Table menu",
+        "The Chefs' Table booking"
+      ],
+      "search_volume_data": null,
+      "search_volume_note": "Intent hypotheses only; no keyword-volume or paid-search account data was available.",
+      "requirements": [
+        "One canonical page for the correct branch.",
+        "Keep contact details consistent across website and owner-managed listings.",
+        "Use crawlable text menus and descriptive page titles.",
+        "Build Restaurant structured data only from verified name, address, telephone, hours and menu URL.",
+        "Do not add fabricated aggregateRating or reviews."
+      ],
+      "legacy_domain_note": null
+    }
+  },
+  "measurement_plan": {
+    "baseline": "Collect actual eligible session counts and bookings before claiming improvement. Segment by mobile/desktop, traffic channel, service date and branch.",
+    "primary_kpi": {
+      "name": "confirmed_booking_rate",
+      "numerator": "Distinct eligible sessions producing at least one provider-confirmed booking",
+      "denominator": "Eligible restaurant-site sessions",
+      "not_equivalent_to": [
+        "Booking CTA clicks",
+        "Widget opens",
+        "Phone clicks",
+        "Enquiry submissions"
+      ]
+    },
+    "secondary_kpis": [
+      {
+        "name": "menu_to_booking_start_rate",
+        "numerator": "Menu-viewing sessions with a booking start",
+        "denominator": "Menu-viewing sessions"
+      },
+      {
+        "name": "qualified_group_enquiry_rate",
+        "numerator": "Eligible sessions producing a staff-qualified group enquiry",
+        "denominator": "Eligible sessions viewing the group offering"
+      },
+      {
+        "name": "menu_task_completion_rate",
+        "numerator": "Usability-test participants locating a required dish and price",
+        "denominator": "Participants assigned that menu task"
+      },
+      {
+        "name": "correct_venue_booking_start_rate",
+        "numerator": "Eligible sessions starting booking for the intended branch/operator",
+        "denominator": "Eligible prospect landing sessions"
+      }
+    ],
+    "events": [
+      {
+        "name": "menu_view",
+        "type": "micro_conversion"
+      },
+      {
+        "name": "booking_cta_click",
+        "type": "intent_only"
+      },
+      {
+        "name": "booking_start",
+        "type": "provider_open_or_step_verified"
+      },
+      {
+        "name": "booking_confirmed",
+        "type": "trusted_provider_or_operational_confirmation"
+      },
+      {
+        "name": "phone_click",
+        "type": "handoff_only"
+      },
+      {
+        "name": "group_enquiry_received",
+        "type": "delivery_confirmed_request_not_booking"
+      }
+    ],
+    "event_properties": [
+      "venue_slug",
+      "page_path_without_query",
+      "cta_location",
+      "campaign_id_if_available",
+      "device_category"
+    ],
+    "exclude": [
+      "Name",
+      "Email",
+      "Phone number",
+      "Free-text dietary/occasion notes",
+      "Unfiltered URLs containing personal data"
+    ],
+    "cross_domain": "Confirm provider event support. If confirmation cannot be observed, report booking starts as a proxy and reconcile actual bookings separately.",
+    "consent": "Use the owner's approved privacy and analytics configuration; no tracking is included in the mockup fragments."
+  },
+  "experiment_backlog": [
+    {
+      "id": "specific-01",
+      "hypothesis": "Test an occasion selector below the main booking action against a long undifferentiated offers list.",
+      "primary_metric": "qualified_group_enquiry_rate",
+      "guardrails": [
+        "Wrong-branch requests",
+        "Booking errors",
+        "Accessibility task failures",
+        "Page performance"
+      ],
+      "priority": "first_after_baseline",
+      "expected_lift": null
+    },
+    {
+      "id": "mobile-02",
+      "hypothesis": "A persistent, unobtrusive Menu + Book bar improves completion of the next dining task.",
+      "primary_metric": "confirmed_booking_rate",
+      "guardrails": [
+        "Content obscured by fixed controls",
+        "Keyboard overlap",
+        "Accidental clicks"
+      ],
+      "expected_lift": null
+    }
+  ],
+  "testing_guidance": {
+    "qualitative": "Start with five representative diners completing menu, location and booking tasks; this is exploratory usability work, not statistical proof.",
+    "quantitative": "Choose one primary metric and minimum worthwhile effect before testing. Estimate sample size from measured baseline. Run through complete weekday/weekend cycles and stop only at a preplanned decision point.",
+    "low_traffic": "Prefer usability evidence and cautious before/after operational tracking; do not claim significance from a few bookings.",
+    "commercial_result": "Report absolute session and booking counts alongside rates and uncertainty; annotate promotions, seasonality and channel changes."
+  },
+  "acceptance_criteria": [
+    "Exactly one JSON reference per prospect, parseable without comments or trailing commas.",
+    "Every listed asset exists and the logo checksum is preserved.",
+    "All listed essential text/control colour pairs pass the specified contrast threshold.",
+    "Mockup shows one clear primary action and an easy menu route at 390px and 1440px.",
+    "No invented prices, reviews, availability, certification or owner identity.",
+    "All code fragments are labelled as reference/demo and make no external requests.",
+    "No live website or mockup was created as part of this task.",
+    "Research distinguishes observations, vendor claims and untested hypotheses."
+  ],
+  "handoff_checklist": {
+    "before_mockup": [
+      "Read business-specific findings and owner-input list.",
+      "Inspect local assets at their actual crop and size.",
+      "Choose verified facts or conspicuous demo placeholders.",
+      "Use proposed tokens with the existing original logo."
+    ],
+    "before_implementation": [
+      "Resolve owner inputs.",
+      "Confirm provider and contact destinations.",
+      "Replace concept images if representing actual dishes or rooms.",
+      "Review component states with mobile keyboard and assistive technology."
+    ],
+    "before_launch": [
+      "Obtain current operational copy and brand approval.",
+      "Test actual enquiry delivery and booking confirmation under the owner's process.",
+      "Validate production performance, accessibility and measurement."
+    ],
+    "current_delivery": "Reference JSON only. No site files, external account changes or deployments."
+  }
+}

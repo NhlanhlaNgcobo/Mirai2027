@@ -1,0 +1,186 @@
+<header class="top" data-fix="logo brand">
+  <div class="wrap top-in">
+    <a class="brand" href="#main" aria-label="Dr NN Buthelezi, gastroenterologist: home">{{logo}}</a>
+    <nav aria-label="Main">
+      <a href="#services">Procedures</a><a href="#more">Conditions</a><a href="#about">About</a><a href="#enquire">Appointments</a>
+    </nav>
+    <a class="top-call" href="{{tel}}" data-fix="call phone"><span class="top-call-l">Call</span> 031 309 4385</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="lobby" data-hero data-fix="headline value-prop title mobile">
+  <div class="wrap">
+    <div class="board">
+      <div class="board-main">
+        <h1>Specialist care for stomach, bowel and liver conditions in Durban</h1>
+        <div class="acts board-acts">
+          <a class="b b-green" href="{{tel}}" data-fix="call phone">Call 031 309 4385</a>
+          <a class="b b-line-w" href="{{wa}}" data-fix="whatsapp">WhatsApp 065 875 4798</a>
+        </div>
+        <p class="board-lede">Dr Nkululeko Buthelezi is a specialist physician and gastroenterologist. He offers consultations, gastroscopy, colonoscopy and capsule endoscopy at Durban Medical Centre in the city centre.</p>
+      </div>
+      <div class="plate" aria-label="Room 402, 4th Floor, Durban Medical Centre, 94 Charlotte Maxeke Street">
+        <p class="room" aria-hidden="true"><span>Room</span>402</p>
+        <ol class="floors" aria-hidden="true"><li>G</li><li>1</li><li>2</li><li>3</li><li class="on">4</li></ol>
+        <p class="plate-line" aria-hidden="true">4th Floor, Durban Medical Centre<br>94 Charlotte Maxeke Street</p>
+        <p class="plate-hours">Open Monday to Friday, 08:30 to 17:00</p>
+      </div>
+    </div>
+
+    <div class="deck">
+      <form class="times" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="book-h">
+        <div class="times-head">
+          <h2 id="book-h">Request an appointment</h2>
+          <p>Choose a date and one of the doctor's consulting times. The practice will confirm your appointment.</p>
+        </div>
+        <fieldset class="slots">
+          <legend>Preferred time</legend>
+          <label class="slot"><input type="radio" name="time" value="Monday 2pm to 5pm" data-day="1" checked><span><b>Monday</b><i>2pm to 5pm</i></span></label>
+          <label class="slot"><input type="radio" name="time" value="Tuesday 11am to 1pm" data-day="2"><span><b>Tuesday</b><i>11am to 1pm</i></span></label>
+          <label class="slot"><input type="radio" name="time" value="Wednesday 2pm to 5pm" data-day="3"><span><b>Wednesday</b><i>2pm to 5pm</i></span></label>
+          <label class="slot"><input type="radio" name="time" value="Thursday 2pm to 5pm" data-day="4"><span><b>Thursday</b><i>2pm to 5pm</i></span></label>
+          <label class="slot"><input type="radio" name="time" value="Friday 10am to 1pm" data-day="5"><span><b>Friday</b><i>10am to 1pm</i></span></label>
+        </fieldset>
+        <div class="fields">
+          <label class="f-date">Preferred date<input type="date" name="date" required></label>
+          <label>Patient's full name<input type="text" name="name" autocomplete="name" required></label>
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+          <button class="b b-green send" type="submit">Request <span class="send-slot">Monday 2pm to 5pm</span></button>
+        </div>
+        <p class="times-note" data-note>The preferred date may vary with the doctor's availability.</p>
+        {{formmsg}}
+      </form>
+      <figure class="review-photo">
+        <img src="{{asset:review}}" {{size:review}} alt="A clinician at the practice reviewing endoscopy images on a laptop" fetchpriority="high">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="procs" id="services" data-fix="services pages seo">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Consultations and procedures</h2>
+      <p>Comprehensive medical and endoscopic management of conditions affecting the gastrointestinal tract and liver.</p>
+    </div>
+    <div class="procs-in">
+      <figure class="tower">
+        <img src="{{asset:tower}}" {{size:tower}} alt="A staff member in a gown and gloves at the Olympus endoscopy tower in the practice" loading="lazy">
+      </figure>
+      <div>
+        <dl class="main-procs">
+          <div><dt>Specialist consultation</dt><dd>The first step towards diagnosing and treating a digestive disorder.</dd></div>
+          <div><dt>Gastroscopy</dt><dd>Examines the food pipe, stomach and upper small bowel. Most useful for finding and treating ulcers and upper GI cancers.</dd></div>
+          <div><dt>Colonoscopy</dt><dd>A view of the entire large intestine, and the most accurate test for colon and rectal cancer.</dd></div>
+          <div><dt>ERCP</dt><dd>Relieves bile obstruction in patients with jaundice from gallstones and bile duct cancers, including biliary stent placement.</dd></div>
+        </dl>
+        <h3 class="more-h">Also at the practice</h3>
+        <ul class="more-procs">
+          <li>Small bowel capsule endoscopy</li>
+          <li>Endoscopic ultrasound</li>
+          <li>Abdominal ultrasound</li>
+          <li>Haemorrhoid banding</li>
+          <li>Manometry and pH studies</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="directory" id="more" data-fix="conditions">
+  <div class="wrap">
+    <div class="dir-head">
+      <h2>Conditions we manage</h2>
+      <p>Including, but not limited to:</p>
+    </div>
+    <ul class="dir-list">
+      <li>Peptic ulcer disease</li>
+      <li>Gastro-oesophageal reflux disease</li>
+      <li>Irritable bowel syndrome</li>
+      <li>Acute and chronic diarrhoea</li>
+      <li>Ulcerative colitis and Crohn's disease</li>
+      <li>Coeliac disease</li>
+      <li>Gallstones</li>
+      <li>Pancreatitis</li>
+      <li>Liver disease and jaundice</li>
+      <li>Hepatitis</li>
+      <li>Iron deficiency anaemia</li>
+      <li>Gastrointestinal cancer screening</li>
+      <li>Haemorrhoids</li>
+    </ul>
+  </div>
+</section>
+
+<section class="about" id="about" data-fix="about team trust">
+  <div class="wrap about-in">
+    <div class="nameplate">
+      <h2>Dr Nkululeko Buthelezi</h2>
+      <p class="np-role">Specialist physician and gastroenterologist</p>
+    </div>
+    <div class="about-text">
+      <p>Dr Buthelezi grew up on the KwaZulu-Natal North Coast and graduated as a medical doctor from the University of Cape Town in 2004. He qualified as a specialist physician and gastroenterologist at the Nelson Mandela medical school at UKZN, and went into private practice in 2016.</p>
+      <p>His subspecialty interests include inflammatory bowel disease, clinical nutrition, irritable bowel syndrome and endoscopic procedures. Each patient gets his undivided attention, from the first consultation to follow-up.</p>
+      <dl class="training">
+        <div><dt>2004</dt><dd>Medical degree, University of Cape Town</dd></div>
+        <div><dt>UKZN</dt><dd>Specialist physician and gastroenterologist, Nelson Mandela medical school</dd></div>
+        <div><dt>2016</dt><dd>Goes into private practice</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="close" data-fix="cta closing">
+  <div class="wrap close-in">
+    <div>
+      <h2>Worried about a stomach or bowel problem?</h2>
+      <p>A consultation with a specialist is the first step towards diagnosing and treating a digestive disorder.</p>
+    </div>
+    <div class="acts">
+      <a class="b b-white" href="#enquire">Request an appointment</a>
+      <a class="b b-line-w" href="{{tel}}">Call 031 309 4385</a>
+      <a class="b b-line-w" href="{{wa}}">WhatsApp us</a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" data-fix="contact address map hours">
+  <div class="wrap visit-in">
+    <div class="visit-main">
+      <h2>Find the practice</h2>
+      <p class="visit-lead">Room 402 on the 4th floor of Durban Medical Centre, Charlotte Maxeke Street, in the city centre.</p>
+      <div class="ride" aria-hidden="true">
+        <ol class="floors"><li>G</li><li>1</li><li>2</li><li>3</li><li class="on">4</li></ol>
+        <p class="ride-room">Room 402</p>
+      </div>
+      <dl class="facts">
+        <dt>Address</dt><dd>{{address}}</dd>
+        <dt>Hours</dt><dd>Monday to Friday, 08:30 to 17:00</dd>
+        <dt>Phone</dt><dd><a href="{{tel}}">{{phone}}</a></dd>
+        <dt>WhatsApp</dt><dd><a href="{{wa}}">{{whatsapp}}</a></dd>
+        <dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd>
+      </dl>
+      <div class="acts">
+        <a class="b b-green" href="https://www.google.com/maps/dir/?api=1&amp;destination=Durban%20Medical%20Centre%2C%2094%20Charlotte%20Maxeke%20Street%2C%20Durban" rel="noopener">Get directions</a>
+        <button class="b b-line" type="button" data-map="Durban Medical Centre, 94 Charlotte Maxeke Street, Durban">Show the map</button>
+      </div>
+    </div>
+    <figure class="reception">
+      <img src="{{asset:reception}}" {{size:reception}} alt="Reception at the practice, filing patient folders" loading="lazy">
+    </figure>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><strong>Dr NN Buthelezi</strong><br>Specialist physician and gastroenterologist<br>{{address}}</p>
+    <p><a href="{{tel}}">{{phone}}</a><br>WhatsApp <a href="{{wa}}">{{whatsapp}}</a><br><a href="mailto:{{email}}">{{email}}</a></p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a href="{{tel}}">Call</a>
+  <a href="{{wa}}">WhatsApp</a>
+  <a href="#enquire" class="dock-book">Book</a>
+</nav>

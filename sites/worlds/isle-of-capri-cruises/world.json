@@ -1,0 +1,9 @@
+{
+  "images": [
+    { "name": "apb", "src": "https://isleofcapri.co.za/assets/images/apb-15-837x628.jpeg", "width": 837 },
+    { "name": "tail", "src": "https://isleofcapri.co.za/assets/images/wdw-3872x2592.jpg", "width": 1800 },
+    { "name": "breach", "src": "https://isleofcapri.co.za/assets/images/img-22541-2005x1325.jpeg", "width": 1000 },
+    { "name": "daboss", "src": "https://isleofcapri.co.za/assets/images/daboss-2-837x558.jpeg", "width": 837 },
+    { "name": "wharf", "src": "https://isleofcapri.co.za/assets/images/aqb-3-696x1237.jpeg", "width": 696 }
+  ]
+}

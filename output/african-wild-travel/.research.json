@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:06:36.933Z",
+  "url": "africanwildtravel.co.za",
+  "slug": "african-wild-travel",
+  "business": {
+    "name": "African Wild Travel",
+    "location": "Durban CBD",
+    "sector": "Tour operator",
+    "website": "https://africanwildtravel.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "phoneRejected": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\african-wild-travel\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\african-wild-travel\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 2039,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\african-wild-travel\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\african-wild-travel\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 3827,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "africanwildtravel.co.za",
+    "fetchedAt": "2026-12-10T16:06:21.533Z",
+    "http": {
+      "finalUrl": "https://africanwildtravel.co.za/",
+      "origin": "https://africanwildtravel.co.za",
+      "status": 200,
+      "ttfbMs": 1383,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000",
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 16:06:14 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://africanwildtravel.co.za/>; rel=shortlink",
+        "server": "LiteSpeed",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "SitePad"
+      },
+      "server": "LiteSpeed",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "cpcontacts.africanwildtravel.co.za",
+      "validFrom": "Nov  4 17:48:16 2026 GMT",
+      "validTo": "Feb  2 17:48:15 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 54,
+      "altNames": [
+        "africanwildtravel.co.za",
+        "cpanel.africanwildtravel.co.za",
+        "cpcalendars.africanwildtravel.co.za",
+        "cpcontacts.africanwildtravel.co.za",
+        "mail.africanwildtravel.co.za",
+        "webdisk.africanwildtravel.co.za",
+        "webmail.africanwildtravel.co.za",
+        "www.africanwildtravel.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "African Wild Travel",
+      "description": "Destination Management Company, Tour operator & Travel Agent",
+      "canonical": "https://africanwildtravel.co.za/",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "SitePad 5.1.6"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [
+        "our tours"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 10,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 23,
+      "uniquePaths": 10,
+      "paths": [
+        "/",
+        "/international-getaways",
+        "/south-africa-getaways",
+        "/dubai-group-tour",
+        "/international-specials",
+        "/bluetrain",
+        "/msc-cruise",
+        "/about",
+        "/contact",
+        "/thailand-4-star-hotel-special"
+      ],
+      "estimatedPageCount": 10,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "This site uses cookies to ensure you get the best experience on our website Got it",
+      "foldParts": [
+        "This site uses cookies to ensure you get the best experience on our website Got it"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 16,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Got it",
+          "href": ""
+        },
+        {
+          "text": "Contact",
+          "href": "https://africanwildtravel.co.za/contact/"
+        },
+        {
+          "text": "VIEW PACKAGES",
+          "href": "https://africanwildtravel.co.za/thailand-4-star-hotel-special/"
+        }
+      ],
+      "primaryCtaText": "Got it",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " This site uses cookies to ensure you get the best experience on our website Got it Home INTERNATIONAL TOURS SOUTH AFRICA TOURS Dubai Group Tour International Specials Blue Train MSC CRUISE About Contact Luxury. Adventure. Authentic Experiences. VIEW PACKAGES our tours INTERNATIONAL TOURS Check out our special international Tours LOCAL TOURS Check out our special local Tours MSC CRUISE TOURS Check out our special MSC Tours INTERNATIONAL SPECIALS Here is our Hot deals for 2026 BLUE TRAIN TOURS Check out our special Train Tours © 2026 AFRICAN WILD TRAVEL ",
+      "wordCount": 89,
+      "visible": "This site uses cookies to ensure you get the best experience on our website Got it HOME INTERNATIONAL TOURS SOUTH AFRICA TOURS DUBAI GROUP TOUR INTERNATIONAL SPECIALS BLUE TRAIN MSC CRUISE ABOUT CONTACT Luxury. Adventure. Authentic Experiences. VIEW PACKAGES OUR TOURS INTERNATIONAL TOURS Check out our special international Tours LOCAL TOURS Check out our special local Tours MSC CRUISE TOURS Check out our special MSC Tours INTERNATIONAL SPECIALS Here is our Hot deals for 2026 BLUE TRAIN TOURS Check out our special Train Tours © 2026 AFRICAN WILD TRAVEL ",
+      "visibleWordCount": 89
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": true,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 8040403,
+      "jsBytes": 600093,
+      "cssBytes": 376975,
+      "imgBytes": 6758325,
+      "fontBytes": 239764,
+      "htmlBytes": 65246,
+      "mediaBytes": 0,
+      "requestCount": 34,
+      "largestJs": "js/givejs.php (339 KB)",
+      "heaviest": [
+        {
+          "url": "https://africanwildtravel.co.za/sitepad-data/uploads/2025/10/MSC13014732.jpg",
+          "kind": "img",
+          "bytes": 3466188
+        },
+        {
+          "url": "https://africanwildtravel.co.za/sitepad-data/uploads/2021/09/AWT-Logo.png",
+          "kind": "img",
+          "bytes": 894313
+        },
+        {
+          "url": "https://africanwildtravel.co.za/sitepad-data/uploads/2021/10/suncity.jpg",
+          "kind": "img",
+          "bytes": 886617
+        },
+        {
+          "url": "https://africanwildtravel.co.za/site-data/plugins/pagelayer/js/givejs.php?give=pagelayer-frontend.js%2Cnivo-lightbox.min.js%2Cwow.min.js%2Cjquery-numerator.js%2CsimpleParallax.min.js%2Cowl.carousel.min.js&premium=chart.min.js%2Cpremium-frontend.js%2Cshuffle.min.js&ver=2.1.0",
+          "kind": "js",
+          "bytes": 346757
+        },
+        {
+          "url": "https://africanwildtravel.co.za/sitepad-data/uploads/2021/09/Maldives-1.jpg",
+          "kind": "img",
+          "bytes": 306690
+        },
+        {
+          "url": "https://africanwildtravel.co.za/site-data/plugins/pagelayer/css/givecss.php?give=pagelayer-frontend.css%2Cnivo-lightbox.css%2Canimate.min.css%2Cowl.carousel.min.css%2Cowl.theme.default.min.css%2Cfont-awesome5.min.css&premium=premium-frontend.css&ver=2.1.0",
+          "kind": "css",
+          "bytes": 293855
+        },
+        {
+          "url": "https://africanwildtravel.co.za/sitepad-data/uploads/2021/10/Bangkok-final.jpg",
+          "kind": "img",
+          "bytes": 272787
+        },
+        {
+          "url": "https://africanwildtravel.co.za/sitepad-data/uploads/2021/09/Dubai.jpg",
+          "kind": "img",
+          "bytes": 154758
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml;charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 11,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#fdc728",
+          "weight": 94
+        },
+        {
+          "hex": "#9ed034",
+          "weight": 39
+        },
+        {
+          "hex": "#de5150",
+          "weight": 39
+        },
+        {
+          "hex": "#888888",
+          "weight": 16
+        },
+        {
+          "hex": "#3fb203",
+          "weight": 7
+        },
+        {
+          "hex": "#eeeeee",
+          "weight": 6
+        },
+        {
+          "hex": "#0063dc",
+          "weight": 4
+        },
+        {
+          "hex": "#1da1f2",
+          "weight": 4
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#008000",
+          "why": "button bg"
+        },
+        {
+          "hex": "#9ed034",
+          "why": "button bg"
+        }
+      ],
+      "fonts": [
+        "Poppins",
+        "\"Times New Roman\"",
+        "\"Open Sans\""
+      ],
+      "logoUrl": "https://africanwildtravel.co.za/sitepad-data/uploads/2021/09/AWT-Logo.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 65246,
+    "_rendered": true
+  }
+}

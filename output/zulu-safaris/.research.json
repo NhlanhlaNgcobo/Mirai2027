@@ -1,0 +1,902 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:07:28.586Z",
+  "url": "zulusafaris.com",
+  "slug": "zulu-safaris",
+  "business": {
+    "name": "Zulu Safaris",
+    "location": "Durban CBD",
+    "sector": "Tour operator",
+    "website": "https://zulusafaris.com/",
+    "linkedin": "",
+    "phone": "082 776 6771",
+    "phoneRejected": "",
+    "email": "bookings@zulusafaris.com",
+    "whatsapp": "",
+    "contactName": "Sotiri Spetsiotis",
+    "contactRole": "Director",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\zulu-safaris\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\zulu-safaris\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 6271,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\zulu-safaris\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\zulu-safaris\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 13454,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "zulusafaris.com",
+    "fetchedAt": "2026-12-10T16:06:56.230Z",
+    "http": {
+      "finalUrl": "https://zulusafaris.com/",
+      "origin": "https://zulusafaris.com",
+      "status": 200,
+      "ttfbMs": 40,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000",
+        "cache-control": "public, max-age=86400",
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-length": "53801",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 16:06:36 GMT",
+        "etag": "\"2193-1796893567;br\"",
+        "expires": "Fri, 11 Dec 2026 09:06:07 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://zulusafaris.com/wp-json/>; rel=\"https://api.w.org/\", <https://zulusafaris.com/wp-json/wp/v2/pages/5>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\"",
+        "server": "LiteSpeed",
+        "vary": "Accept-Encoding,User-Agent,User-Agent",
+        "x-dns-prefetch-control": "on",
+        "x-litespeed-cache": "hit",
+        "x-powered-by": "PHP/8.4.28",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "LiteSpeed",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "cpanel.zulusafaris.com",
+      "validFrom": "Nov  1 03:23:42 2026 GMT",
+      "validTo": "Jan 30 03:23:41 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 50,
+      "altNames": [
+        "autoconfig.zulusafaris.com",
+        "autodiscover.zulusafaris.com",
+        "cpanel.zulusafaris.com",
+        "cpcalendars.zulusafaris.com",
+        "cpcontacts.zulusafaris.com",
+        "ipv6.zulusafaris.com",
+        "mail.zulusafaris.com",
+        "webdisk.zulusafaris.com",
+        "webmail.zulusafaris.com",
+        "www.zulusafaris.com",
+        "zulusafaris.com"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Home - Zulu Safaris",
+      "description": "Our goal as tour operators is to help you make the most out of your time in the buzzing city of Durban with unique tours and safaris in the picturesque",
+      "canonical": "https://zulusafaris.com/",
+      "robotsMeta": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "https://zulusafaris.com/wp-content/uploads/2026/04/T73.webp",
+      "ogTitle": "Home - Zulu Safaris"
+    },
+    "headings": {
+      "h1": [
+        "Day & overnight tours in Durban,Cape Town,Kruger National Park,Lesotho,eSwatini & Mozambique",
+        "Our top featured tours from Durban & Cape Town",
+        "Zulu Safaris now operates out of Durban & Cape Town",
+        "GREAT REASONS TO CHOOSE US!"
+      ],
+      "h2": [
+        "Durban",
+        "Richards Bay",
+        "Pietermaritzburg",
+        "Cape Town",
+        "Durban",
+        "Richards Bay",
+        "Since 1988 in the tour business",
+        "Sotiri Spetsiotis",
+        "THE KINGDOM OF THE ZULU AWAITS YOU!",
+        "Looking For A Multi-Day Or Customized Tour Just For You?"
+      ],
+      "h3": [
+        "PietermaritzburgTours",
+        "Cape TownTours",
+        "Multi DayTours",
+        "Full DayTours",
+        "Half Day Tours",
+        "See Africa's Wild Side With US!",
+        "Bestselling Tours",
+        "Custom Tours",
+        "Adventure Tours",
+        "SKILLED GUIDES",
+        "RIGHT PRICE",
+        "LOCAL IS LEKKER",
+        "EXPERIENCE & TRUST",
+        "Who Are We?",
+        "Find Out More",
+        "Testimonials",
+        "Book Your Tour",
+        "Multi Day and Custom Tours Enquiry"
+      ],
+      "h4": [
+        "Zulu Safaris is also proud members of:"
+      ],
+      "h5": [
+        "Whether you are only visiting for 1 day or for a few days - we have tours that will excite you and also fit your timetable! Choose to take tours day and overnight tours with ZULU SAFARIS. We drive you further to bring you closer",
+        "We have more than 20 different tour packages at affordable rates and prices, to choose from if you want to explore KwaZulu-Natal and surrounding areas such as Sani Pass in Lesotho as well as some great tours in Cape Town."
+      ]
+    },
+    "panelTitles": [
+      "View All",
+      "Safari & PheZulu Cultural Village Day Tour1",
+      "Phezulu Cultural Village & Reptile Park1A",
+      "Half Day Safari from Durban1B",
+      "Authentic Zulu Cultural Experience Day Tour1D",
+      "Wine Tasting Day Tour From Cape TownCT2",
+      "Safari Day Tour from Cape TownCT3",
+      "Safari & Wine Tasting Day Tour from Cape TownCT4",
+      "Multi-Day & Custom Tours",
+      "Adventure",
+      "Birdwatching",
+      "Transfers",
+      "Top 10 Things to do in Durban (Full Day)2B",
+      "Durban City & Helicopter Sightseeing Tour2C"
+    ],
+    "images": {
+      "total": 22,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 74,
+      "uniquePaths": 37,
+      "paths": [
+        "/",
+        "/page_category/durban",
+        "/safari-phezulu-cultural-village-day-tour",
+        "/phezulu-cultural-village-reptile-park",
+        "/half-day-safari-from-durban",
+        "/authentic-zulu-cultural-experience",
+        "/page_category/richards-bay",
+        "/dumazulu-cultural-village-from-richards-bay",
+        "/emdoneni-wild-cat-project-day-tour-from-richards-bay",
+        "/st-lucia-isimangaliso-boat-safari-day-tour-from-richards-bay",
+        "/hluhluwe-imfolozi-safari-day-tour-from-richards-bay",
+        "/page_category/pietermaritzburg",
+        "/drakensberg-giants-castle-mandela-capture-site-pietermaritzburg",
+        "/drakensberg-kamberg-mandela-capture-site-pietermaritzburg",
+        "/sani-pass-lesotho-4x4-pietermaritzburg",
+        "/safari-phezulu-cultural-village-day-tour-pietermaritzburg",
+        "/page_category/cape-town",
+        "/cape-point-peninsula-day-tour",
+        "/wine-tasting-private-day-tour-from-cape-town",
+        "/safaris-from-cape",
+        "/safaris-wine-tasting",
+        "/multi-day-and-custom-tours",
+        "/page_category/adventure-tours",
+        "/page_category/bestselling-tours",
+        "/transfers",
+        "/durban-city-tour-half-day",
+        "/durban-city-tour-phezulu-cultural-village",
+        "/top-10-durban-city-tour-full-day",
+        "/durban-city-helicopter-tour",
+        "/shakaland-zulu-village-dlinza-forrest",
+        "/hluhluwe-imfolozi-safari-day-tour-from-richards-bay-game-drive",
+        "/dlinza-forest-bird-watching-from-richards-bay",
+        "/page_category/multi-day-tours",
+        "/page_category/full-day-tours",
+        "/page_category/half-day-tours",
+        "/contact-us",
+        "/privacy-policy"
+      ],
+      "estimatedPageCount": 37,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "We value your privacy · We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept All\", you consent to our use of cookies. · Customize Reject All Accept All · Day & overnight tours in Durban,Cape Town,Kruger National Park,Lesotho,eSwatini & Mozambique · Whether you are only visiting for 1 day or for a few days - we have tour",
+      "foldParts": [
+        "We value your privacy",
+        "We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept All\", you consent to our use of cookies.",
+        "Customize Reject All Accept All",
+        "Day & overnight tours in Durban,Cape Town,Kruger National Park,Lesotho,eSwatini & Mozambique",
+        "Whether you are only visiting for 1 day or for a few days - we have tours that will excite you and also fit your timetable! Choose to take tours day and overnight tours with ZULU SAFARIS. We drive you further to bring you closer",
+        "View All",
+        "DAY & OVERNIGHT TOURS & ZULU SAFARIS",
+        "Safari & PheZulu Cultural Village Day Tour 1",
+        "Phezulu Cultural Village & Reptile Park 1A",
+        "Half Day Safari from Durban 1B",
+        "Authentic Zulu Cultural Experience Day Tour 1D"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 69,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "hotel"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 3
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Facebook-f",
+          "href": "https://www.facebook.com/ZuluSafarisDurban/"
+        },
+        {
+          "text": "BOOK NOW",
+          "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6Ijk2NiIsInRvZ2dsZSI6ZmFsc2V9"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/durban/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/richards-bay/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/pietermaritzburg/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/cape-town/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/durban/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/richards-bay/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/pietermaritzburg/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/cape-town/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/multi-day-tours/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/full-day-tours/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/half-day-tours/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/bestselling-tours/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/multi-day-and-custom-tours/"
+        },
+        {
+          "text": "View All",
+          "href": "https://zulusafaris.com/page_category/adventure-tours/"
+        },
+        {
+          "text": "Build My Tour",
+          "href": "https://zulusafaris.com/multi-day-and-custom-tours/"
+        },
+        {
+          "text": "CLICK HERE",
+          "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI5NjciLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"
+        },
+        {
+          "text": "Facebook-f",
+          "href": ""
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://zulusafaris.com/contact-us/"
+        },
+        {
+          "text": "submit ⟶",
+          "href": ""
+        },
+        {
+          "text": "Send Info",
+          "href": ""
+        }
+      ],
+      "primaryCtaText": "Facebook-f",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 16,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:27827766771",
+        "tel:27721449184",
+        "tel:27315634790"
+      ],
+      "mailtoLinks": [
+        "mailto:bookings@zulusafaris.com",
+        "mailto:bookings@safarisdurban.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "",
+          "method": "post",
+          "fields": [
+            {
+              "name": "form_fields[field_6b514f4]",
+              "type": "text",
+              "placeholder": "First Name*",
+              "required": true,
+              "label": "First Name"
+            },
+            {
+              "name": "form_fields[field_5aac1b9]",
+              "type": "text",
+              "placeholder": "Last Name*",
+              "required": true,
+              "label": "Last Name"
+            },
+            {
+              "name": "form_fields[email]",
+              "type": "tel",
+              "placeholder": "phone*",
+              "required": true,
+              "label": "phone"
+            },
+            {
+              "name": "form_fields[message]",
+              "type": "email",
+              "placeholder": "email*",
+              "required": true,
+              "label": "email"
+            },
+            {
+              "name": "form_fields[field_2681392]",
+              "type": "number",
+              "placeholder": "Number Of Adults",
+              "required": true,
+              "label": "Number Of Adults"
+            },
+            {
+              "name": "form_fields[field_44a01b7]",
+              "type": "number",
+              "placeholder": "Number Of Children",
+              "required": false,
+              "label": "Number Of Children"
+            },
+            {
+              "name": "form_fields[field_6258d2b]",
+              "type": "number",
+              "placeholder": "Number Of Infants",
+              "required": false,
+              "label": "Number Of Infants"
+            },
+            {
+              "name": "form_fields[field_47dd882]",
+              "type": "date",
+              "placeholder": "Choose date*",
+              "required": true,
+              "label": "date"
+            },
+            {
+              "name": "form_fields[field_19f5101]",
+              "type": "text",
+              "placeholder": "Your Nationality?",
+              "required": true,
+              "label": "Nationality"
+            },
+            {
+              "name": "form_fields[field_2295b5a]",
+              "type": "text",
+              "placeholder": "Pick-up Location?",
+              "required": true,
+              "label": "Pick-up Location"
+            },
+            {
+              "name": "form_fields[field_228cbdc]",
+              "type": "textarea",
+              "placeholder": "Let us know if you have any special requirements",
+              "required": false,
+              "label": "Message"
+            },
+            {
+              "name": "form_fields[field_ac37792]",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        },
+        {
+          "action": "",
+          "method": "post",
+          "fields": [
+            {
+              "name": "form_fields[ct_firstname]",
+              "type": "text",
+              "placeholder": "",
+              "required": true,
+              "label": "First Name"
+            },
+            {
+              "name": "form_fields[ct_lastname]",
+              "type": "text",
+              "placeholder": "",
+              "required": true,
+              "label": "Last Name"
+            },
+            {
+              "name": "form_fields[ct_nationality]",
+              "type": "select",
+              "placeholder": "",
+              "required": false,
+              "label": "Nationality"
+            },
+            {
+              "name": "form_fields[ct_emailaddress]",
+              "type": "email",
+              "placeholder": "",
+              "required": true,
+              "label": "Email Address"
+            },
+            {
+              "name": "form_fields[ct_contactnumber]",
+              "type": "tel",
+              "placeholder": "",
+              "required": true,
+              "label": "Contact Number"
+            },
+            {
+              "name": "form_fields[ct_wheretogo]",
+              "type": "textarea",
+              "placeholder": "",
+              "required": false,
+              "label": "Where you would like to go?"
+            },
+            {
+              "name": "form_fields[ct_whatbudget]",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "$1000-$2000"
+            },
+            {
+              "name": "form_fields[ct_whatbudget]",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "$2000-$3000"
+            },
+            {
+              "name": "form_fields[ct_whatbudget]",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "$3,000+"
+            },
+            {
+              "name": "form_fields[ct_whatbudget]",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "Not Sure"
+            },
+            {
+              "name": "form_fields[ct_bookedflights]",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "Yes"
+            },
+            {
+              "name": "form_fields[ct_bookedflights]",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "No"
+            },
+            {
+              "name": "form_fields[ct_wanttotravel]",
+              "type": "date",
+              "placeholder": "",
+              "required": true,
+              "label": "When do you want to travel?"
+            },
+            {
+              "name": "form_fields[field_eb61cfd]",
+              "type": "select",
+              "placeholder": "",
+              "required": false,
+              "label": "For how long?"
+            },
+            {
+              "name": "form_fields[ct_travellingwith]",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "Solo travel"
+            },
+            {
+              "name": "form_fields[ct_travellingwith]",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "Partner"
+            },
+            {
+              "name": "form_fields[ct_travellingwith]",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "Family"
+            },
+            {
+              "name": "form_fields[ct_travellingwith]",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "Friends"
+            },
+            {
+              "name": "form_fields[ct_adultnumber]",
+              "type": "number",
+              "placeholder": "",
+              "required": false,
+              "label": "Adults (12+)"
+            },
+            {
+              "name": "form_fields[ct_childrennumber]",
+              "type": "number",
+              "placeholder": "",
+              "required": false,
+              "label": "Children (2-11)"
+            },
+            {
+              "name": "form_fields[ct_infantnumber]",
+              "type": "number",
+              "placeholder": "",
+              "required": false,
+              "label": "Infants (under 2)"
+            },
+            {
+              "name": "form_fields[ct_tavelplans]",
+              "type": "textarea",
+              "placeholder": "",
+              "required": false,
+              "label": "Please tell us a bit more about your travel plans"
+            },
+            {
+              "name": "form_fields[field_90ff38f]",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " We value your privacy We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept All\", you consent to our use of cookies. Customize Reject All Accept All Customize Consent Preferences We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below.The cookies that are categorized as \"Necessary\" are stored on your browser as they are essential for enabling the basic functionalities of the site. ... Show more NecessaryAlways ActiveNecessary cookies are required to enable the basic features of this site, such as providing secure log-in or adjusting your consent preferences. These cookies do not store any personally identifiable data.Cookierc::aDurationNever ExpiresDescriptionThis cookie is set by the Google recaptcha service to identify bots to protect the website against malicious spam attacks.Cookierc::cDurationsessionDescriptionThis cookie is set by the Google recaptcha service to identify bots to protect the website against malicious spam attacks.Cookiecookieyes-consentDuration1 yearDescriptionCookieYes sets this cookie to remember users' consent preferences so that their preferences are respected on subsequent visits to this site. It does not collect or store any personal information about the site visitors.FunctionalFunctional cookies help perform certain functionalities like sharing the content of the website on social media platforms, collecting feedback, and other third-party features.No cookies to display.AnalyticsAnalytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics such as the number of visitors, bounce rate, traffic source, etc.Cookie_gcl_auDuration3 monthsDescriptionGoogle Tag Manager sets the cookie to experiment advertisement efficiency of websites using their services.Cookie_ga_*Duration1 year 1 month 4 daysDescriptionGoogle Analytics sets this cookie to store and count page views.Cookie_gaDuration1 year 1 month 4 daysDescriptionGoogle Analytics sets this cookie to calculate visitor, session and campaign data and track site usage for the site's analytics report. The cookie stores information anonymously and assigns a randomly generated number to recognise unique visitors.PerformancePerformance cookies are used to understand and analyze the key performance indexes of the website which helps in delivering a better user experience for the visitors.No cookies to display.AdvertisementAdvertisement cookies are used to provide visitors with customized advertisements based on the pages you visited previously and to analyze the effectiveness of the ad campaigns.Cookietest_cookieDuration16 minutesDescriptiondoubleclick.net sets this cookie to determine if the user's browser supports cookies.CookieIDEDuration1 year 24 days 1 minuteDescriptionGoogle DoubleClick IDE cookies store information about how the user uses the website to present them with relevant ads according to the user profile. Accept All Save My Preferences Reject All Powered by moc.sirafasuluzobfsctd-92ee86@sgnikoob +27 82 776 6771 +27 72 144 9184 Facebook-f Instagram Tiktok BOOK NOW Durban Close Durban Open Durban View All DurbanDAY & OVERNIGHT TOURS & ZULU SAFARIS Safari & PheZulu Cultural Village Day Tour1 Phezulu Cultural Village & Reptile Park1A Half Day Safari from Durban1B Authentic Zulu Cultural Experience Day Tour1D Richards Bay Close Richards Bay Open Richards Bay View All Richards BayDAY & OVERNIGHT TOURS & ZULU SAFARIS DumaZulu Cultural Village Day Tour From Richards BayRB1 Emdoneni Wildcat Project Day Tour from Richards BayRB2 St Lucia Isimangaliso Boat Safari From Richards BayRB3 Hluhluwe Imfolozi Game Reserve from Richards BayRB4 Pietermaritzburg Close Pietermaritzburg Open Pietermaritzburg View All PietermaritzburgDAY & OVERNIGHT TOURS & ZULU SAFARIS Drakensberg Giants Castle and Mandela Capture Site Day Tour From PietermaritzburgPMB1 Drakensberg Kamberg and Mandela Capture Site Day Tour From PietermaritzburgPMB2 Sani Pass Lesotho 4×4 Experience Day Tour From PietermaritzburgPMB3 Safari & PheZulu Cultural Village Day Tour From PietermaritzburgPMB5 Cape Town Close Cape Town Open Cape Town View All Cape TownDAY & OVERNIGHT TOURS & ZULU SAFARIS Cape Point & Peninsula Day Tour From Cape TownCT1 Wine Tasting Day Tour From Cape TownCT2 Safari Day Tour from Cape TownCT3 Safari & Wine Tasting Day Tour from Cape TownCT4 Multi-Day & Custom Tours Adventure Birdwatching Transfers moc.sirafasuluzobfsctd-92ee86@sgnikoob +27 82 776 6771 +27 72 144 9184 Facebook-f Instagram Tiktok BOOK NOW Durban Close Durban Open Durban View All DurbanDAY & OVERNIGHT TOURS & ZULU SAFARIS Safari & PheZulu Cultural Village Day Tour1 Phezulu Cultural Village & Reptile Park1A Half Day Safari from Durban1B Authentic Zulu Cultural Experience Day Tour1D Richards Bay Close Richards Bay Open Richards Bay View All Richards BayDAY & OVERNIGHT TOURS & ZULU SAFARIS DumaZulu Cultural Village Day Tour From Richards BayRB1 Emdoneni Wildcat Project Day Tour from Richards BayRB2 St Lucia Isimangaliso Boat Safari From Richards BayRB3 Hluhluwe Imfolozi Game Reserve from Richards BayRB4 Pietermaritzburg Close Pietermaritzburg Open Pietermaritzburg View All PietermaritzburgDAY & OVERNIGHT TOURS & ZULU SAFARIS Drakensberg Giants Castle and Mandela Capture Site Day Tour From PietermaritzburgPMB1 Drakensberg Kamberg and Mandela Capture Site Day Tour From PietermaritzburgPMB2 Sani Pass Lesotho 4×4 Experience Day Tour From PietermaritzburgPMB3 Safari & PheZulu Cultural Village Day Tour From PietermaritzburgPMB5 Cape Town Close Cape Town Open Cape Town View All Cape TownDAY & OVERNIGHT TOURS & ZULU SAFARIS Cape Point & Peninsula Day Tour From Cape TownCT1 Wine Tasting Day Tour From Cape TownCT2 Safari Day Tour from Cape TownCT3 Safari & Wine Tasting Day Tour from Cape TownCT4 Multi-Day & Custom Tours Adventure Birdwatching Transfers Day & overnight tours in Durban,Cape Town,Kruger National Park,Lesotho,eSwatini & MozambiqueWhether you are only visiting for 1 day or for a few days - we have tours that will excite you and also fit your timetable! Choose to take tours day and overnight tours with ZULU SAFARIS. We drive you further to bring you closer View All DurbanDAY & OVERNIGHT TOURS & ZULU SAFARIS Safari & PheZulu Cultural Village Day Tour1 Phezulu Cultural Village & Reptile Park1A Half Day Safari from Durban1B Authentic Zulu Cultural Experience Day Tour1D Durban City Sightseeing and Walking Tour (Half Day)2 Durban City and PheZulu Cultural Village Day Tour2A Top 10 Things to do in Durban (Full Day)2B Durban City & Helicopter Sightseeing Tour2C Shakaland Cultural Zulu Village & Dlinza Forest Day Tour3 View All Richards BayDAY & OVERNIGHT TOURS & ZULU SAFARIS DumaZulu Cultural Village Day Tour From Richards BayRB1 Emdoneni Wildcat Project Day Tour from Richards BayRB2 St Lucia Isimangaliso Boat Safari From Richards BayRB3 Hluhluwe Imfolozi Game Reserve from Richards BayRB4 Hluhluwe Imfolozi Game Reserve from Richards Bay including Open Vehicle Game DriveRB5 Dlinza Forest Bird Watching Tour From Richards BayRB6 PietermaritzburgTours View All Cape TownTours View All Our top featured tours from Durban & Cape TownMulti DayTours View All Full DayTours View All Half Day Tours View All See Africa's Wild Side With US! Bestselling Tours View All Custom Tours View All Adventure Tours View All Zulu Safaris now operates out of Durban & Cape Town We have more than 20 different tour packages at affordable rates and prices, to choose from if you want to explore KwaZulu-Natal and surrounding areas such as Sani Pass in Lesotho as well as some great tours in Cape Town.Our goal as tour operators is to help you make the most out of your time in the buzzing city of Durban with unique tours and safaris in the picturesque wildlife scenes neighbouring the coast. At Zulu Safaris our excursions comply with international standards. We have been awarded with a certificate of excellence by TripAdvisor every year since 2013. Having the time of your life on the trips we arrange, is unavoidable – this is our promise to you.There is an abundance of things to see in Durban and an activity for everyone. Even winter months are fairly warm, which means outings to the beach are not out of the question. With Zulu Safaris you can visit the best tourist attractions there is to offer in this coastal province. You can book a day tour or safari or an overnight tour, depending on your schedule.Since 1988 in the tour businessWith decades of experience in the Tourism Industry & a top-rated TRIPADVISOR business – you can expect great things from our TOURS & our TRANSFERS.For in-store bookings visit Ushaka Marine Village Walk Shop G01 and tour meeting point is Tropicana Hotel in DURBAN South Africa. Over 700 Reviews Zulu Safaris is also proud members of: GREAT REASONS TO CHOOSE US! Sotiri SpetsiotisWith decades of hands-on experience shaping the tourism and safari industry, I lead as director with a deep, authoritative understanding of wildlife conservation, regional travel dynamics, and bespoke itinerary design. Build My Tour SKILLED GUIDES Explore safely and learn deeply with our experienced and knowledgeable guides Our team includes professionally trained tour guides who are passionate about sharing the history, culture and hidden gems of every destination RIGHT PRICE Affordable Travel Packages Designed for Every Budget. From day trips to full tours, our packages come with competitive, budget-friendly rates tailored for solo travelers, families and groups LOCAL IS LEKKER Explore South Africa on a Budget We believe that you don't have to go far or spend a lot to experience magic. South Africa is full of breathtaking destinations and with our budget-friendly packages, traveling local truly is lekker. EXPERIENCE & TRUST Experience the Journey. Trust our travel expertise. With years of experience in the travel industry, we offer reliable, professional and personalized travel services to meet your travel expectations THE KINGDOM OF THE ZULU AWAITS YOU! Looking For A Multi-Day Or Customized Tour Just For You? CLICK HERE Who Are We? Zulu Safaris is a professional tour operating company based in Durban, South Africa who pride themselves in educating people about the rich culture and heritage South Africa has to offer for our local and international tourists. Facebook-f Instagram Phone-alt Envelope Find Out More HomeTransfersContact UsPrivacy PolicyDurbanRichards BayPietermaritzburgCape TownMulti Day ToursFull Day ToursHalf Day ToursBirdwatchingAdventure ToursTestimonials We're on 2025 Crown Princess World Cruise and due to difficult weather conditions in Cape Town, which was to be our next port of call, the captain made the safety decision to go to Durban, which was not in the itinerary. Fortunately for us we came across Zulu Safaris and even though it was about 9:30pm, we managed to secure a half day tour the next morning. We were very welcomed by the Zulu Safaris team and were assigned Imani as our driver/guide. It was a great experience, far more than we expected. Imani gave us an insight of the way of life in Durban plus close encounters with the African Wildlife. Thank you Imani, thank you Zulu Safaris team for this truly unforgettable experience. ALLAN LIMGOOGLE REVIEWER We had wonderful tour with PheZulu Safari. Thami is our guild and he helped us to have wonderful time in Durban. Thanks a lot. BILLY NGUYENLOCAL GUIDE Our family had an so much fun on our half day safari tour with 1st Zulu Safaris! Fortune and Buleh were incredible guides and had lots of insight to share about the city and the animals we came across. We had the chance to get up close with lions, feed elephants, and see other wildlife including rhinos and giraffes. Kudos to our guides who went out of their way to make sure our trip was memorable. Would highly recommend. CASSIDY FORMENTITOURIST It was an amazing experience! We got to see a variety of animals on this day and even got to shop for a few souvenirs. They even pick you up and drop you off from your hotel in the Durban area, highly recommend! MIGGY SMALLSGOOGLE REVIEWER Thank you Zulu Safaris for 2 wonderful days exploring Durban. Our guide, Buleh, was incredible. We had a great time exploring Tala to see all the animals and second day learning more about the Zulu culture and exploring Durban. Our guide also educated us on Zulu culture, answered many questions about South Africa and helped us find wonderful souvenirs to bring home. I highly recommend this company. We were able to book through WhatsApp very efficiently. CARENA TOWNSENDGOOGLE REVIEWER We're on 2025 Crown Princess World Cruise and due to difficult weather conditions in Cape Town, which was to be our next port of call, the captain made the safety decision to go to Durban, which was not in the itinerary. Fortunately for us we came across Zulu Safaris and even though it was about 9:30pm, we managed to secure a half day tour the next morning. We were very welcomed by the Zulu Safaris team and were assigned Imani as our driver/guide. It was a great experience, far more than we expected. Imani gave us an insight of the way of life in Durban plus close encounters with the African Wildlife. Thank you Imani, thank you Zulu Safaris team for this truly unforgettable experience. ALLAN LIMGOOGLE REVIEWER We had wonderful tour with PheZulu Safari. Thami is our guild and he helped us to have wonderful time in Durban. Thanks a lot. BILLY NGUYENLOCAL GUIDE© 2026 | All Rights Reserved - Zulu Safaris| Web Design, Marketing & Hosting By i-Ball Media ",
+      "wordCount": 2114,
+      "visible": "We value your privacy We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept All\", you consent to our use of cookies. Customize Reject All Accept All MOC.SIRAFASULUZ@SGNIKOOB +27 82 776 6771 +27 72 144 9184 Facebook-f Instagram Tiktok BOOK NOW DURBAN Open Durban RICHARDS BAY Open Richards Bay PIETERMARITZBURG Open Pietermaritzburg CAPE TOWN Open Cape Town MULTI-DAY & CUSTOM TOURS ADVENTURE BIRDWATCHING TRANSFERS Day & overnight tours in Durban,Cape Town,Kruger National Park,Lesotho,eSwatini & Mozambique Whether you are only visiting for 1 day or for a few days - we have tours that will excite you and also fit your timetable! Choose to take tours day and overnight tours with ZULU SAFARIS. We drive you further to bring you closer View All Durban DAY & OVERNIGHT TOURS & ZULU SAFARIS Safari & PheZulu Cultural Village Day Tour 1 Phezulu Cultural Village & Reptile Park 1A Half Day Safari from Durban 1B Authentic Zulu Cultural Experience Day Tour 1D Durban City Sightseeing and Walking Tour (Half Day) 2 Durban City and PheZulu Cultural Village Day Tour 2A Top 10 Things to do in Durban (Full Day) 2B Durban City & Helicopter Sightseeing Tour 2C Shakaland Cultural Zulu Village & Dlinza Forest Day Tour 3 View All Richards Bay DAY & OVERNIGHT TOURS & ZULU SAFARIS DumaZulu Cultural Village Day Tour From Richards Bay RB1 Emdoneni Wildcat Project Day Tour from Richards Bay RB2 St Lucia Isimangaliso Boat Safari From Richards Bay RB3 Hluhluwe Imfolozi Game Reserve from Richards Bay RB4 Hluhluwe Imfolozi Game Reserve from Richards Bay including Open Vehicle Game Drive RB5 Dlinza Forest Bird Watching Tour From Richards Bay RB6 Pietermaritzburg Tours View All Cape Town Tours View All Our top featured tours from Durban & Cape Town Multi Day Tours View All Full Day Tours View All Half Day Tours View All See Africa's Wild Side With US! Bestselling Tours View All Custom Tours View All Adventure Tours View All Zulu Safaris now operates out of Durban & Cape Town We have more than 20 different tour packages at affordable rates and prices, to choose from if you want to explore KwaZulu-Natal and surrounding areas such as Sani Pass in Lesotho as well as some great tours in Cape Town. Since 1988 in the tour business With decades of experience in the Tourism Industry & a top-rated TRIPADVISOR business – you can expect great things from our TOURS & our TRANSFERS. For in-store bookings visit Ushaka Marine Village Walk Shop G01 and tour meeting point is Tropicana Hotel in DURBAN South Africa. Over 700 Reviews Zulu Safaris is also proud members of: GREAT REASONS TO CHOOSE US! Sotiri Spetsiotis With decades of hands-on experience shaping the tourism and safari industry, I lead as director with a deep, authoritative understanding of wildlife conservation, regional travel dynamics, and bespoke itinerary design. Build My Tour SKILLED GUIDES Explore safely and learn deeply with our experienced and knowledgeable guides Our team includes professionally trained tour guides who are passionate about sharing the history, culture and hidden gems of every destination RIGHT PRICE Affordable Travel Packages Designed for Every Budget. From day trips to full tours, our packages come with competitive, budget-friendly rates tailored for solo travelers, families and groups LOCAL IS LEKKER Explore South Africa on a Budget We believe that you don't have to go far or spend a lot to experience magic. South Africa is full of breathtaking destinations and with our budget-friendly packages, traveling local truly is lekker. EXPERIENCE & TRUST Experience the Journey. Trust our travel expertise. With years of experience in the travel industry, we offer reliable, professional and personalized travel services to meet your travel expectations THE KINGDOM OF THE ZULU AWAITS YOU! Looking For A Multi-Day Or Customized Tour Just For You? CLICK HERE © 2026 | All Rights Reserved - Zulu Safaris| Web Design, Marketing & Hosting By i-Ball Media",
+      "visibleWordCount": 656
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": false,
+      "gtm": true,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": true,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 8273902,
+      "jsBytes": 2095790,
+      "cssBytes": 263633,
+      "imgBytes": 5796443,
+      "fontBytes": 0,
+      "htmlBytes": 54066,
+      "mediaBytes": 8598556,
+      "requestCount": 165,
+      "largestJs": "iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js (358 KB)",
+      "heaviest": [
+        {
+          "url": "https://zulusafaris.com/wp-content/uploads/2026/02/silhouette-of-giraffe-at-sunset-web.mp4",
+          "kind": "media",
+          "bytes": 8598556
+        },
+        {
+          "url": "https://zulusafaris.com/wp-content/uploads/2026/02/Giraffe.webp",
+          "kind": "img",
+          "bytes": 633628
+        },
+        {
+          "url": "https://zulusafaris.com/wp-content/uploads/2026/05/Isithumba-13.webp",
+          "kind": "img",
+          "bytes": 413042
+        },
+        {
+          "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+          "kind": "js",
+          "bytes": 366251
+        },
+        {
+          "url": "https://embed.tawk.to/_s/v4/app/6b17bb88360/js/twk-main.js",
+          "kind": "js",
+          "bytes": 345519
+        },
+        {
+          "url": "https://zulusafaris.com/wp-content/uploads/2025/07/Rhino.webp",
+          "kind": "img",
+          "bytes": 334120
+        },
+        {
+          "url": "https://zulusafaris.com/wp-content/uploads/2026/02/DSC0502.webp",
+          "kind": "img",
+          "bytes": 283114
+        },
+        {
+          "url": "https://zulusafaris.com/wp-content/uploads/2025/07/Lioness.webp",
+          "kind": "img",
+          "bytes": 248174
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://zulusafaris.com/#organization",
+              "name": "Zulu Safaris",
+              "url": "https://zulusafaris.com",
+              "logo": {
+                "@type": "ImageObject",
+                "@id": "https://zulusafaris.com/#logo",
+                "url": "https://zulusafaris.com/wp-content/uploads/2026/03/zulu_safaris-logo-flag-web.svg",
+                "contentUrl": "https://zulusafaris.com/wp-content/uploads/2026/03/zulu_safaris-logo-flag-web.svg",
+                "caption": "Zulu Safaris",
+                "inLanguage": "en-US",
+                "width": "300",
+                "height": "300"
+              }
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://zulusafaris.com/#website",
+              "url": "https://zulusafaris.com",
+              "name": "Zulu Safaris",
+              "publisher": {
+                "@id": "https://zulusafaris.com/#organization"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": {
+                "@type": "SearchAction",
+                "target": "https://zulusafaris.com/?s={search_term_string}",
+                "query-input": "required name=search_term_string"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "@id": "https://zulusafaris.com/wp-content/uploads/2026/02/giraffes-at-dawn-2026-01-08-00-21-15-utc-1024x683.webp",
+              "url": "https://zulusafaris.com/wp-content/uploads/2026/02/giraffes-at-dawn-2026-01-08-00-21-15-utc-1024x683.webp",
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://zulusafaris.com/#webpage",
+              "url": "https://zulusafaris.com/",
+              "name": "Home - Zulu Safaris",
+              "datePublished": "2018-06-01T10:01:59+02:00",
+              "dateModified": "2026-10-26T15:22:54+02:00",
+              "about": {
+                "@id": "https://zulusafaris.com/#organization"
+              },
+              "isPartOf": {
+                "@id": "https://zulusafaris.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://zulusafaris.com/wp-content/uploads/2026/02/giraffes-at-dawn-2026-01-08-00-21-15-utc-1024x683.webp"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Person",
+              "@id": "#",
+              "name": "iballmedia",
+              "url": "#",
+              "image": {
+                "@type": "ImageObject",
+                "@id": "https://zulusafaris.com/wp-content/litespeed/avatar/94c9fcb167b39a6cae1ca7476aafe675.jpg?ver=1796304130",
+                "url": "https://zulusafaris.com/wp-content/litespeed/avatar/94c9fcb167b39a6cae1ca7476aafe675.jpg?ver=1796304130",
+                "caption": "iballmedia",
+                "inLanguage": "en-US"
+              },
+              "sameAs": [
+                "https://zulusafaris.com"
+              ],
+              "worksFor": {
+                "@id": "https://zulusafaris.com/#organization"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "Home - Zulu Safaris",
+              "datePublished": "2018-06-01T10:01:59+02:00",
+              "dateModified": "2026-10-26T15:22:54+02:00",
+              "author": {
+                "@id": "#",
+                "name": "iballmedia"
+              },
+              "publisher": {
+                "@id": "https://zulusafaris.com/#organization"
+              },
+              "description": "Our goal as tour operators is to help you make the most out of your time in the buzzing city of Durban with unique tours and safaris in the picturesque",
+              "name": "Home - Zulu Safaris",
+              "@id": "https://zulusafaris.com/#richSnippet",
+              "isPartOf": {
+                "@id": "https://zulusafaris.com/#webpage"
+              },
+              "image": {
+                "@id": "https://zulusafaris.com/wp-content/uploads/2026/02/giraffes-at-dawn-2026-01-08-00-21-15-utc-1024x683.webp"
+              },
+              "inLanguage": "en-US",
+              "mainEntityOfPage": {
+                "@id": "https://zulusafaris.com/#webpage"
+              }
+            }
+          ]
+        }
+      ],
+      "types": [
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "Person",
+        "Article"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 30,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#cc3366",
+          "weight": 1258
+        },
+        {
+          "hex": "#101010",
+          "weight": 1162
+        },
+        {
+          "hex": "#d0d0d0",
+          "weight": 164
+        },
+        {
+          "hex": "#b1ad81",
+          "weight": 152
+        },
+        {
+          "hex": "#a60000",
+          "weight": 81
+        },
+        {
+          "hex": "#151515",
+          "weight": 71
+        },
+        {
+          "hex": "#dd0101",
+          "weight": 55
+        },
+        {
+          "hex": "#69727d",
+          "weight": 42
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#a60000",
+          "why": "theme-color"
+        },
+        {
+          "hex": "#d0d0d0",
+          "why": "button border"
+        },
+        {
+          "hex": "#d0d0d0",
+          "why": "button border"
+        },
+        {
+          "hex": "#a60000",
+          "why": "button bg"
+        },
+        {
+          "hex": "#a60000",
+          "why": "button border"
+        }
+      ],
+      "fonts": [
+        "Roboto, sans-serif",
+        "\"Times New Roman\"",
+        "\"Roboto Condensed\", sans-serif"
+      ],
+      "logoUrl": "https://zulusafaris.com/wp-content/uploads/2026/03/zulu_safaris-logo-flag-02-web.svg",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 468499,
+    "_rendered": true
+  }
+}

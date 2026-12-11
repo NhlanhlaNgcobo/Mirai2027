@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T13:51:53.902Z",
+  "url": "littlehavana.co.za",
+  "slug": "little-havana",
+  "business": {
+    "name": "Little Havana",
+    "location": "Umhlanga Rocks",
+    "sector": "Restaurant — steakhouse & seafood",
+    "website": "https://littlehavana.co.za/",
+    "linkedin": "",
+    "phone": "081 393 8205",
+    "email": "",
+    "whatsapp": "27813938205",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\little-havana\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\little-havana\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 148,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\little-havana\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\little-havana\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 148,
+      "docWidth": 980,
+      "innerWidth": 980
+    }
+  },
+  "signals": {
+    "input": "littlehavana.co.za",
+    "fetchedAt": "2026-09-14T13:51:41.631Z",
+    "http": {
+      "finalUrl": "https://littlehavana.co.za/",
+      "origin": "https://littlehavana.co.za",
+      "status": 200,
+      "ttfbMs": 1188,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-length": "255",
+        "content-type": "text/html;charset=ISO-8859-1",
+        "date": "Mon, 14 Sep 2026 13:51:30 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "littlehavana.co.za",
+      "validFrom": "Aug  8 02:37:31 2026 GMT",
+      "validTo": "Nov  6 02:37:30 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 53,
+      "altNames": [
+        "*.littlehavana.co.za",
+        "littlehavana.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Index of /",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "",
+      "lang": "",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Index of /"
+      ],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 0,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 5,
+      "uniquePaths": 2,
+      "paths": [
+        "/",
+        "/cgi-bin"
+      ],
+      "estimatedPageCount": 2,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Index of /",
+      "foldParts": [
+        "Index of /"
+      ],
+      "valuePropAboveFold": false,
+      "foldWords": 3,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [],
+      "primaryCtaText": "",
+      "ctaAboveFold": false
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Index of / NameLast modifiedSizeDescription cgi-bin/ 2024-12-02 12:54 - ",
+      "wordCount": 9,
+      "visible": "Index of / Name Last modified Size Description cgi-bin/ 2024-12-02 12:54 - ",
+      "visibleWordCount": 12
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 255,
+      "jsBytes": 0,
+      "cssBytes": 0,
+      "imgBytes": 0,
+      "fontBytes": 0,
+      "htmlBytes": 255,
+      "mediaBytes": 0,
+      "requestCount": 1,
+      "largestJs": "",
+      "heaviest": [
+        {
+          "url": "https://littlehavana.co.za/",
+          "kind": "html",
+          "bytes": 255
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": true,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#8c2f24",
+          "weight": 40
+        },
+        {
+          "hex": "#c8873f",
+          "weight": 22
+        },
+        {
+          "hex": "#1c1a18",
+          "weight": 30
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "Inter"
+      ],
+      "logoUrl": "",
+      "wordmark": "Little Havana"
+    },
+    "rawHtmlBytes": 658,
+    "_rendered": true
+  }
+}

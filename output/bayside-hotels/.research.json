@@ -1,0 +1,773 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:04:35.141Z",
+  "url": "baysidegroup.co.za",
+  "slug": "bayside-hotels",
+  "business": {
+    "name": "Bayside Hotels",
+    "location": "Durban CBD",
+    "sector": "Hotel",
+    "website": "https://www.baysidegroup.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "phoneRejected": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\bayside-hotels\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\bayside-hotels\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 3713,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\bayside-hotels\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\bayside-hotels\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 7483,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "baysidegroup.co.za",
+    "fetchedAt": "2026-12-10T16:04:10.631Z",
+    "http": {
+      "finalUrl": "https://www.baysidegroup.co.za/",
+      "origin": "https://www.baysidegroup.co.za",
+      "status": 200,
+      "ttfbMs": 1509,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "37507",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 16:03:53 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://www.baysidegroup.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://www.baysidegroup.co.za/wp-json/wp/v2/pages/1480>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.baysidegroup.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "set-cookie": "_fbp=fb.2.1796918633654.626081870.AQECAQIB; expires=Wed, 10 Mar 2027 16:03:53 GMT; Max-Age=7776000; path=/; domain=baysidegroup.co.za; secure; SameSite=Lax",
+        "upgrade": "h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "baysidegroup.co.za",
+      "validFrom": "Nov 29 13:02:26 2026 GMT",
+      "validTo": "Feb 27 13:02:25 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 79,
+      "altNames": [
+        "baysidegroup.co.za",
+        "imap.baysidegroup.co.za",
+        "mail.baysidegroup.co.za",
+        "smtp.baysidegroup.co.za",
+        "www.baysidegroup.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Home | Bayside Hotels",
+      "description": "",
+      "canonical": "https://www.baysidegroup.co.za/",
+      "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no",
+      "lang": "en-ZA",
+      "generator": "Powered by WPBakery Page Builder - drag and drop page builder for WordPress."
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "https://www.baysidegroup.co.za/wp-content/uploads/2025/03/Logo-7.png",
+      "ogTitle": "Home | Bayside Hotels"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [
+        "Durban",
+        "Bayside Hotel 116",
+        "Bayside Self Catering 110",
+        "Bayside Hotel Wimpy",
+        "Bayside Hotel & Suites",
+        "Bayside Hotel & Self Catering Apartments",
+        "Bayside Hotel & Self Catering Pine",
+        "Bayside Hotel Russell",
+        "Pinetown",
+        "Isipingo",
+        "Pietermaritzburg",
+        "Empangeni",
+        "Port Shepstone",
+        "Affordable Accommodation",
+        "Best Room. Best Rate.",
+        "Wimpy Bayside Hotel Durban CBD",
+        "WIMPY BAYSIDE",
+        "Our Hotels",
+        "Durban",
+        "Bayside Hotel 116",
+        "Bayside Self Catering 110",
+        "Bayside Hotel Wimpy",
+        "Bayside Hotel & Suites",
+        "Bayside Hotel & Self Catering Apartments",
+        "Bayside Hotel & Self Catering Pine",
+        "Bayside Hotel Russell",
+        "Pinetown",
+        "Isipingo",
+        "Pietermaritzburg",
+        "Empangeni",
+        "Port Shepstone",
+        "Customer Reviews",
+        "Get In Touch"
+      ],
+      "h5": []
+    },
+    "panelTitles": [
+      "Home",
+      "Our Hotels",
+      "View Hotels",
+      "Bayside Hotel 116",
+      "READ MORE",
+      "Bayside Self Catering 110",
+      "Bayside Hotel Wimpy",
+      "Bayside Hotel & Suites",
+      "Bayside Hotel & Self Catering Apartments",
+      "Bayside Hotel & Self Catering Pine",
+      "Bayside Hotel Russell",
+      "Group Bookings",
+      "Bayside Wimpy",
+      "News",
+      "Contact Us",
+      "Blog",
+      "Search",
+      "Menu",
+      "Affordable Accommodation",
+      "View More",
+      "Over 1 Million Happy Customers and Counting.",
+      "Best Room. Best Rate.",
+      "Enquire Now",
+      "Open 24 hours",
+      "Wimpy Bayside Hotel Durban CBD",
+      "WIMPY BAYSIDE",
+      "Customer Reviews",
+      "Get In Touch",
+      "MENU",
+      "Contact us",
+      "Useful Links",
+      "Terms and conditions",
+      "Privacy Policy",
+      "Refund Policy",
+      "Bayside Hotel 100 West Street",
+      "Bayside Hotel 110 West Street Self-Catering",
+      "Bayside Hotel 116 West Street",
+      "Bayside Hotel 14 Monty Naicker Street",
+      "Bayside Lodge Empangeni",
+      "Bayside Self-Catering",
+      "Bayside Hotel Isipingo",
+      "Bayside Lodge Pinetown",
+      "Bayside Lodge Russell Street",
+      "Bayside Taj Hotel",
+      "Bayside Suites",
+      "Terms and Conditions",
+      "Carver Media",
+      "Durban Hotels",
+      "Bayside Hotel – 116 West Street, Durban",
+      "Bayside Self Catering – 110 West Street, Durban",
+      "Bayside Hotel – 100/108 West Street, Durban",
+      "Bayside Suites – 121 West Street, Durban",
+      "Bayside Self Catering 127",
+      "Bayside Hotel – 14 Pine Street, Durban",
+      "Bayside Hotel – 97 Russell Street, Durban",
+      "Bayside Taj, Port Shepstone",
+      "Bayside Hotel Pinetown",
+      "Bayside Hotel PMB",
+      "Bayside Hotel Empangeni",
+      "Bayside Group Bookings"
+    ],
+    "images": {
+      "total": 39,
+      "missingAlt": 14,
+      "genericAlt": 12,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 91,
+      "uniquePaths": 25,
+      "paths": [
+        "/",
+        "/116-west-street",
+        "/110-west-street",
+        "/wimpy-108",
+        "/bayside-suites-121-west-street",
+        "/bayside-self-catering-127",
+        "/14-pine-street",
+        "/bayside-lodge-russell-street",
+        "/bayside-hotel-pinetown",
+        "/bayside-hotel-isipingo",
+        "/bayside-lodge-pmb",
+        "/bayside-lodge-empangeni",
+        "/bayside-taj",
+        "/bayside-group-bookings",
+        "/bayside-wimpy",
+        "/news",
+        "/contact-us",
+        "/blog",
+        "/terms-and-conditions",
+        "/privacy-policy",
+        "/100-west-street-3",
+        "/110-west-street-self-catering",
+        "/14-monty-naicker-street",
+        "/bayside-lodge-pinetown",
+        "/bayside-suites"
+      ],
+      "estimatedPageCount": 25,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Our website uses cookies to give you the best and most relevant experience. By clicking on accept, you give your consent to the use of cookies as per our privacy policy. Deny Accept · Affordable Accommodation · VIEW MORE · Over 1 Million Happy Customers and Counting. · Best Room. Best Rate. · Trusted by travelers for comfort and excellence, with 10 branches across KZN, including Durban, Pinetown, ",
+      "foldParts": [
+        "Our website uses cookies to give you the best and most relevant experience. By clicking on accept, you give your consent to the use of cookies as per our privacy policy. Deny Accept",
+        "Affordable Accommodation",
+        "VIEW MORE",
+        "Over 1 Million Happy Customers and Counting.",
+        "Best Room. Best Rate.",
+        "Trusted by travelers for comfort and excellence, with 10 branches across KZN, including Durban, Pinetown, Pietermaritzburg, Empangeni, and Port Shepstone.",
+        "ENQUIRE NOW"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 68,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "hotel",
+        "security"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 1
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "View Hotels",
+          "href": "#durban"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/116-west-street/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/110-west-street/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/wimpy-108/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/bayside-suites-121-west-street/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/bayside-self-catering-127/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/14-pine-street/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/bayside-lodge-russell-street/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "https://www.baysidegroup.co.za/bayside-hotel-pinetown/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "https://www.baysidegroup.co.za/bayside-hotel-isipingo/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "https://www.baysidegroup.co.za/bayside-lodge-pmb/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "https://www.baysidegroup.co.za/bayside-lodge-empangeni/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "https://www.baysidegroup.co.za/bayside-taj/"
+        },
+        {
+          "text": "Group Bookings",
+          "href": "https://www.baysidegroup.co.za/bayside-group-bookings/"
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://www.baysidegroup.co.za/contact-us/"
+        },
+        {
+          "text": "View More",
+          "href": "#"
+        },
+        {
+          "text": "Enquire Now",
+          "href": "#my_popup"
+        },
+        {
+          "text": "View More",
+          "href": "https://www.baysidegroup.co.za/bayside-wimpy/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "#dbn-pop"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/116-west-street/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/110-west-street/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/wimpy-108/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/bayside-suites-121-west-street/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/bayside-self-catering-127/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/14-pine-street/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://www.baysidegroup.co.za/bayside-lodge-russell-street/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "https://www.baysidegroup.co.za/bayside-hotel-pinetown/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "https://www.baysidegroup.co.za/bayside-hotel-isipingo/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "https://www.baysidegroup.co.za/bayside-lodge-pmb/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "https://www.baysidegroup.co.za/bayside-lodge-empangeni/"
+        },
+        {
+          "text": "View Hotels",
+          "href": "https://www.baysidegroup.co.za/bayside-taj/"
+        },
+        {
+          "text": "Contact us",
+          "href": "https://baysidegroup.co.za/contact-us/"
+        },
+        {
+          "text": "Bayside Group Bookings",
+          "href": "https://www.baysidegroup.co.za/bayside-group-bookings/"
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://www.baysidegroup.co.za/contact-us/"
+        }
+      ],
+      "primaryCtaText": "View Hotels",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 16,
+      "placeholderTestimonials": [
+        "s_labels_name\":\"no\",\"product_categories_placeholder\":\"Select a category\",\"product_categories_no_results\":\"No matches fou"
+      ],
+      "clientLogos": 2,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "/",
+          "method": "post",
+          "fields": [
+            {
+              "name": "input_8",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": "Full Name(Required)Full Name(Required)"
+            },
+            {
+              "name": "input_2",
+              "type": "tel",
+              "placeholder": "",
+              "required": false,
+              "label": "Phone Number(Required)Phone Number(Required)"
+            },
+            {
+              "name": "input_7",
+              "type": "email",
+              "placeholder": "",
+              "required": false,
+              "label": "Email Address(Required)Email Address(Required)"
+            },
+            {
+              "name": "input_6",
+              "type": "select",
+              "placeholder": "",
+              "required": false,
+              "label": "Please select a Hotel/Lodge(Required)Please select a Hotel/Lodge(Required)"
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://www.baysidegroup.co.za/"
+        },
+        {
+          "action": "/",
+          "method": "post",
+          "fields": [
+            {
+              "name": "input_8",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": "Full Name(Required)Full Name(Required)"
+            },
+            {
+              "name": "input_2",
+              "type": "tel",
+              "placeholder": "",
+              "required": false,
+              "label": "Phone Number(Required)Phone Number(Required)"
+            },
+            {
+              "name": "input_7",
+              "type": "email",
+              "placeholder": "",
+              "required": false,
+              "label": "Email Address(Required)Email Address(Required)"
+            },
+            {
+              "name": "input_6",
+              "type": "select",
+              "placeholder": "",
+              "required": false,
+              "label": "Please select a Hotel/Lodge(Required)Please select a Hotel/Lodge(Required)"
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://www.baysidegroup.co.za/"
+        },
+        {
+          "action": "https://www.baysidegroup.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search for products",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://www.baysidegroup.co.za/"
+        }
+      ]
+    },
+    "text": {
+      "body": "Our website uses cookies to give you the best and most relevant experience. By clicking on accept, you give your consent to the use of cookies as per our privacy policy. Deny Accept Home Our Hotels Durban View Hotels Bayside Hotel 116 116 Dr Pixley Kaseme (West Street) READ MORE Bayside Self Catering 110 110 Dr Pixley Kaseme (West Street) READ MORE Bayside Hotel Wimpy 108 Dr Pixley Kaseme (West Street) READ MORE Bayside Hotel & Suites 121 Dr Pixley Kaseme (West Street) READ MORE Bayside Hotel & Self Catering Apartments 127 Dr Pixley Kaseme (West Street) READ MORE Bayside Hotel & Self Catering Pine 14 Monty Naicker Street (Pine) READ MORE Bayside Hotel Russell 97 Joesph Nduli Street READ MORE Pinetown View Hotels Isipingo View Hotels Pietermaritzburg View Hotels Empangeni View Hotels Port Shepstone View Hotels Group Bookings Bayside Wimpy News Contact Us Blog Search Menu Affordable Accommodation View More Over 1 Million Happy Customers and Counting. Best Room. Best Rate. Trusted by travelers for comfort and excellence, with 10 branches across KZN, including Durban, Pinetown, Pietermaritzburg, Empangeni, and Port Shepstone. Enquire Now Full Name(Required) Phone Number(Required)Email Address(Required) Please select a Hotel/Lodge(Required)DurbanPinetownIsipingoPMBEmpangeniPort Shepstone Open 24 hours Wimpy Bayside Hotel Durban CBD Looking for a tasty treat without breaking the bank? Our latest Tiger Deals have something for every craving, from quick bites and sweet treats to lunchtime favourites and breakfast options. Pop in, grab your favourite, and enjoy more value with every bite. Address: Bayside Hotel, 100 Dr.Pixely Kaseme Street, South Beach 4001 Phone: 031 002 6048 WIMPY BAYSIDE View More Our Hotels Durban View Hotels Bayside Hotel 116 116 Dr Pixley Kaseme (West Street) READ MORE Bayside Self Catering 110 110 Dr Pixley Kaseme (West Street) READ MORE Bayside Hotel Wimpy 108 Dr Pixley Kaseme (West Street) READ MORE Bayside Hotel & Suites 121 Dr Pixley Kaseme (West Street) READ MORE Bayside Hotel & Self Catering Apartments 127 Dr Pixley Kaseme (West Street) READ MORE Bayside Hotel & Self Catering Pine 14 Monty Naicker Street (Pine) READ MORE Bayside Hotel Russell 97 Joesph Nduli Street READ MORE Pinetown View Hotels Isipingo View Hotels Pietermaritzburg View Hotels Empangeni View Hotels Port Shepstone View Hotels Customer Reviews Hear from our satisfied guests who have already experienced our exceptional service. “Great staff, security and reception. Keep up the good work. It is located to everything you need and a walk to the beach.” Pat Tlaka “The service received from the front desk is internationally remarkable, especially from Mpilo. I will definitely be visiting again.” Linda Andile “Best service, next to almost everything you need when your vacation The rooms are big, beautiful and clean.” Lesley Monageng “The place was easily accessible, close to the ocean and neat. I loved the mirror at sitting level which is great. It’s homely.” Rebecca Talakgale “Spacious rooms, loved the shower , and proximity to everything you need if you visiting Durban Central.” Vumani Mncube Get In Touch Full Name(Required) Phone Number(Required)Email Address(Required) Please select a Hotel/Lodge(Required)DurbanPinetownIsipingoPMBEmpangeniPort Shepstone Experience the best room at the best rate MENU Home News Contact us Useful Links Terms and conditions Privacy Policy Refund Policy Our Hotels Bayside Hotel 100 West Street Bayside Hotel 110 West Street Self-Catering Bayside Hotel 116 West Street Bayside Hotel 14 Monty Naicker Street Bayside Lodge Empangeni Bayside Self-Catering Bayside Hotel Isipingo Bayside Lodge Pinetown Bayside Lodge Russell Street Bayside Taj Hotel Bayside Suites All Rights Reserved| Privacy Policy | Terms and Conditions | Powered by Carver Media Home Our Hotels Durban Hotels Bayside Hotel – 116 West Street, Durban Bayside Self Catering – 110 West Street, Durban Bayside Hotel – 100/108 West Street, Durban Bayside Suites – 121 West Street, Durban Bayside Self Catering 127 Bayside Hotel – 14 Pine Street, Durban Bayside Hotel – 97 Russell Street, Durban Bayside Hotel Isipingo Bayside Taj, Port Shepstone Bayside Hotel Pinetown Bayside Hotel PMB Bayside Hotel Empangeni Bayside Group Bookings Bayside Wimpy News Contact Us Blog Search Start typing to see products you are looking for. Notifications ",
+      "wordCount": 670,
+      "visible": "Our website uses cookies to give you the best and most relevant experience. By clicking on accept, you give your consent to the use of cookies as per our privacy policy. Deny Accept HOME OUR HOTELS GROUP BOOKINGS BAYSIDE WIMPY NEWS CONTACT US BLOG Affordable Accommodation VIEW MORE Over 1 Million Happy Customers and Counting. Best Room. Best Rate. Trusted by travelers for comfort and excellence, with 10 branches across KZN, including Durban, Pinetown, Pietermaritzburg, Empangeni, and Port Shepstone. ENQUIRE NOW Open 24 hours Wimpy Bayside Hotel Durban CBD Looking for a tasty treat without breaking the bank? Our latest Tiger Deals have something for every craving, from quick bites and sweet treats to lunchtime favourites and breakfast options. Pop in, grab your favourite, and enjoy more value with every bite. Address: Bayside Hotel, 100 Dr.Pixely Kaseme Street, South Beach 4001 Phone: 031 002 6048 WIMPY BAYSIDE VIEW MORE Our Hotels Durban VIEW HOTELS Pinetown VIEW HOTELS Isipingo VIEW HOTELS Pietermaritzburg VIEW HOTELS Empangeni VIEW HOTELS Port Shepstone VIEW HOTELS Customer Reviews Hear from our satisfied guests who have already experienced our exceptional service. “Great staff, security and reception. Keep up the good work. It is located to everything you need and a walk to the beach.” Pat Tlaka “The service received from the front desk is internationally remarkable, especially from Mpilo. I will definitely be visiting again.” Linda Andile “Best service, next to almost everything you need when your vacation The rooms are big, beautiful and clean.” Lesley Monageng “The place was easily accessible, close to the ocean and neat. I loved the mirror at sitting level which is great. It’s homely.” Rebecca Talakgale “Spacious rooms, loved the shower , and proximity to everything you need if you visiting Durban Central.” Vumani Mncube Get In Touch Full Name (Required) Phone Number (Required) Email Address (Required) Please select a Hotel/Lodge (Required) Durban Pinetown Isipingo PMB Empangeni Port Shepstone Experience the best room at the best rate MENU Home News Contact us USEFUL LINKS Terms and conditions Privacy Policy Refund Policy OUR HOTELS Bayside Hotel 100 West Street Bayside Hotel 110 West Street Self-Catering Bayside Hotel 116 West Street Bayside Hotel 14 Monty Naicker Street Bayside Lodge Empangeni Bayside Self-Catering Bayside Hotel Isipingo Bayside Lodge Pinetown Bayside Lodge Russell Street Bayside Taj Hotel Bayside Suites All Rights Reserved| Privacy Policy | Terms and Conditions | Powered by Carver Media HOME OUR HOTELS BAYSIDE GROUP BOOKINGS BAYSIDE WIMPY NEWS CONTACT US BLOG",
+      "visibleWordCount": 410
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": false,
+      "gtm": true,
+      "metaPixel": true,
+      "linkedinInsight": false,
+      "googleAds": true,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 5793296,
+      "jsBytes": 3622696,
+      "cssBytes": 125495,
+      "imgBytes": 1963222,
+      "fontBytes": 44256,
+      "htmlBytes": 37502,
+      "mediaBytes": 0,
+      "requestCount": 131,
+      "largestJs": "config/386155828384317 (458 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.baysidegroup.co.za/wp-content/uploads/2026/05/Untitled-design.png",
+          "kind": "img",
+          "bytes": 1184559
+        },
+        {
+          "url": "https://connect.facebook.net/signals/config/386155828384317?v=2.9.445&r=canary&domain=www.baysidegroup.co.za&optin_meta_enabled_capi=true&hme=cbe7cb90d14413a5ea42d5ead2d4fe3200a23595a0c28682455313c8c8b9fe96&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeMAoABBIA",
+          "kind": "js",
+          "bytes": 468566
+        },
+        {
+          "url": "https://www.baysidegroup.co.za/wp-content/uploads/2025/07/116_Header.jpg",
+          "kind": "img",
+          "bytes": 328010
+        },
+        {
+          "url": "https://www.baysidegroup.co.za/wp-content/plugins/revslider/public/js/sr7.js?ver=6.7.15",
+          "kind": "js",
+          "bytes": 308459
+        },
+        {
+          "url": "https://www.baysidegroup.co.za/wp-content/uploads/2025/04/WESTateet.jpg",
+          "kind": "img",
+          "bytes": 270563
+        },
+        {
+          "url": "https://cdn.pagesense.io/js/carvergroup/4b991c0e248049bd856cf740ba9a635f.js",
+          "kind": "js",
+          "bytes": 269653
+        },
+        {
+          "url": "https://www.baysidegroup.co.za/wp-content/plugins/revslider/public/js/libs/tptools.js?ver=6.7.15",
+          "kind": "js",
+          "bytes": 206891
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-KLRNXZ3Y6V&cx=c&gtm=4e6c90h2",
+          "kind": "js",
+          "bytes": 202388
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.baysidegroup.co.za/",
+              "url": "https://www.baysidegroup.co.za/",
+              "name": "Home | Bayside Hotels",
+              "isPartOf": {
+                "@id": "https://www.baysidegroup.co.za/#website"
+              },
+              "about": {
+                "@id": "https://www.baysidegroup.co.za/#organization"
+              },
+              "datePublished": "2025-07-01T09:57:31+00:00",
+              "dateModified": "2026-11-13T11:34:37+00:00",
+              "breadcrumb": {
+                "@id": "https://www.baysidegroup.co.za/#breadcrumb"
+              },
+              "inLanguage": "en-ZA",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.baysidegroup.co.za/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.baysidegroup.co.za/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.baysidegroup.co.za/#website",
+              "url": "https://www.baysidegroup.co.za/",
+              "name": "Bayside Hotel Group",
+              "description": "",
+              "publisher": {
+                "@id": "https://www.baysidegroup.co.za/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.baysidegroup.co.za/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-ZA"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.baysidegroup.co.za/#organization",
+              "name": "Bayside Hotel Group",
+              "url": "https://www.baysidegroup.co.za/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-ZA",
+                "@id": "https://www.baysidegroup.co.za/#/schema/logo/image/",
+                "url": "https://www.baysidegroup.co.za/wp-content/uploads/2025/03/Logo-7.png",
+                "contentUrl": "https://www.baysidegroup.co.za/wp-content/uploads/2025/03/Logo-7.png",
+                "width": 512,
+                "height": 512,
+                "caption": "Bayside Hotel Group"
+              },
+              "image": {
+                "@id": "https://www.baysidegroup.co.za/#/schema/logo/image/"
+              }
+            }
+          ]
+        }
+      ],
+      "types": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 4,
+      "linksWithoutText": 10,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#777777",
+          "weight": 254
+        },
+        {
+          "hex": "#333333",
+          "weight": 69
+        },
+        {
+          "hex": "#c02b0a",
+          "weight": 62
+        },
+        {
+          "hex": "#234273",
+          "weight": 48
+        },
+        {
+          "hex": "#112337",
+          "weight": 45
+        },
+        {
+          "hex": "#eabe12",
+          "weight": 44
+        },
+        {
+          "hex": "#242424",
+          "weight": 37
+        },
+        {
+          "hex": "#848484",
+          "weight": 30
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#757575",
+          "why": "button bg"
+        },
+        {
+          "hex": "#757575",
+          "why": "button border"
+        },
+        {
+          "hex": "#0f9f4f",
+          "why": "button bg"
+        },
+        {
+          "hex": "#0f9f4f",
+          "why": "button border"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Poppins, Arial, Helvetica, sans-serif",
+        "sans-serif",
+        "Roboto, sans-serif"
+      ],
+      "logoUrl": "https://www.baysidegroup.co.za/wp-content/uploads/2024/07/Bayside-Lodge-Affordable-Hotels-Pinetown-KZN-Logo.png.webp",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 187068,
+    "_rendered": true
+  }
+}

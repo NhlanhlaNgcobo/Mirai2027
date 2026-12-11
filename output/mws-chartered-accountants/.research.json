@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T15:32:23.025Z",
+  "url": "mwsca.co.za",
+  "slug": "mws-chartered-accountants",
+  "business": {
+    "name": "MWS Chartered Accountants",
+    "location": "Durban",
+    "sector": "Chartered accountants - accounting & tax",
+    "website": "https://mwsca.co.za/",
+    "linkedin": "",
+    "phone": "065 603 1138",
+    "email": "info@mwsca.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "info@mwsca.co.za / 065 603 1138. No director named and NO street address published - confirm CBD."
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mws-chartered-accountants\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mws-chartered-accountants\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 8802,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mws-chartered-accountants\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mws-chartered-accountants\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 13183,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "mwsca.co.za",
+    "fetchedAt": "2026-09-14T15:32:01.381Z",
+    "http": {
+      "finalUrl": "https://mwsca.co.za/",
+      "origin": "https://mwsca.co.za",
+      "status": 200,
+      "ttfbMs": 51,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-length": "26446",
+        "content-type": "text/html",
+        "date": "Mon, 14 Sep 2026 15:31:52 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Tue, 31 Mar 2026 08:41:22 GMT",
+        "server": "Apache"
+      },
+      "server": "Apache",
+      "lastModified": "Tue, 31 Mar 2026 08:41:22 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "mwsca.co.za",
+      "validFrom": "Sep 11 18:42:22 2026 GMT",
+      "validTo": "Dec 10 18:42:21 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 87,
+      "altNames": [
+        "cpanel.mwsca.co.za",
+        "cpcalendars.mwsca.co.za",
+        "cpcontacts.mwsca.co.za",
+        "mail.mwsca.co.za",
+        "mwsca.co.za",
+        "mwsca.co.za.165-73-83-199.cpanel.site",
+        "webdisk.mwsca.co.za",
+        "webmail.mwsca.co.za",
+        "www.mwsca.co.za",
+        "www.mwsca.co.za.165-73-83-199.cpanel.site"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Chartered Accountants in Durban | Accounting & Tax Services | MWS Chartered Accountants",
+      "description": "MWS Chartered Accountants provides professional accounting, tax, payroll and advisory services to businesses in Durban, KwaZulu-Natal and throughout South Africa. CA(SA) registered.",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Accounting & TaxDone Right."
+      ],
+      "h2": [
+        "Your trusted financial partner in Durban",
+        "Comprehensive accounting & compliance services",
+        "Monthly packages designed for every stage of business",
+        "Why Durban businesses choose MWS Chartered Accountants",
+        "Durban-based. Nationally connected.",
+        "Get a free, no-obligation consultation today",
+        "Frequently Asked Questions about Accounting & Tax in South Africa",
+        "Ready to take control of your finances?"
+      ],
+      "h3": [
+        "Accounting & Bookkeeping",
+        "Tax & SARS Compliance",
+        "Payroll Services",
+        "Company Secretarial",
+        "Cloud Accounting",
+        "Advisory Services",
+        "Thank You!"
+      ],
+      "h4": [
+        "Proactive Tax Planning & SARS Compliance",
+        "Dedicated CA(SA) Accountant",
+        "Cloud-First, Real-Time Systems",
+        "Scalable Solutions for Growing Businesses",
+        "Navigation",
+        "Services",
+        "Contact Us"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 2,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 30,
+      "uniquePaths": 5,
+      "paths": [
+        "/index.html",
+        "/about.html",
+        "/services.html",
+        "/packages.html",
+        "/contact.html"
+      ],
+      "estimatedPageCount": 5,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Free Consultation Available — No obligation, speak to a CA(SA) today · DURBAN · KWAZULU-NATAL · SOUTH AFRICA · Accounting & Tax Done Right. · Professional accounting, tax compliance and advisory services for South African businesses. Trusted. Proactive. CA(SA) registered. · VIEW OUR PACKAGES FREE CONSULTATION · ✦ SAICA Accredited · ✦ SARS Tax Practitioner · ✦ 15+ Years Experience",
+      "foldParts": [
+        "Free Consultation Available — No obligation, speak to a CA(SA) today",
+        "DURBAN · KWAZULU-NATAL · SOUTH AFRICA",
+        "Accounting & Tax Done Right.",
+        "Professional accounting, tax compliance and advisory services for South African businesses. Trusted. Proactive. CA(SA) registered.",
+        "VIEW OUR PACKAGES FREE CONSULTATION",
+        "✦ SAICA Accredited",
+        "✦ SARS Tax Practitioner",
+        "✦ 15+ Years Experience"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 60,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "accounting",
+        "financial",
+        "startup",
+        "sme",
+        "smes",
+        "startups",
+        "enterprises"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Request Callback →",
+          "href": ""
+        },
+        {
+          "text": "Get in Touch",
+          "href": "contact.html"
+        },
+        {
+          "text": "View Our Packages",
+          "href": "packages.html"
+        },
+        {
+          "text": "Free Consultation",
+          "href": "contact.html"
+        },
+        {
+          "text": "About Our Firm",
+          "href": "about.html"
+        },
+        {
+          "text": "View All Services",
+          "href": "services.html"
+        },
+        {
+          "text": "Explore Packages",
+          "href": "packages.html"
+        },
+        {
+          "text": "Send My Request →",
+          "href": ""
+        },
+        {
+          "text": "Get in Touch",
+          "href": "contact.html"
+        },
+        {
+          "text": "📞 065 603 1138",
+          "href": "tel:0656031138"
+        },
+        {
+          "text": "Contact",
+          "href": "contact.html"
+        },
+        {
+          "text": "Free Consultation",
+          "href": "contact.html"
+        }
+      ],
+      "primaryCtaText": "Request Callback →",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 1,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:0656031138"
+      ],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://formspree.io/f/YOUR_FORM_ID",
+          "method": "post",
+          "fields": [
+            {
+              "name": "name",
+              "type": "text",
+              "placeholder": "Your Name",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "Email Address",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 400,
+          "actionUrl": "https://formspree.io/f/YOUR_FORM_ID"
+        },
+        {
+          "action": "https://formspree.io/f/YOUR_FORM_ID",
+          "method": "post",
+          "fields": [
+            {
+              "name": "name",
+              "type": "text",
+              "placeholder": "Your full name",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "phone",
+              "type": "tel",
+              "placeholder": "e.g. 082 000 0000",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "your@email.com",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "business",
+              "type": "text",
+              "placeholder": "Your company name (optional)",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "service",
+              "type": "select",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "message",
+              "type": "textarea",
+              "placeholder": "Tell us about your business needs...",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 400,
+          "actionUrl": "https://formspree.io/f/YOUR_FORM_ID"
+        }
+      ]
+    },
+    "text": {
+      "body": " Free Consultation Available — No obligation, speak to a CA(SA) today Request Callback → MWS Chartered Accountants CA(SA) · SAICA · SARS Home About Services Packages Get in Touch Durban · KwaZulu-Natal · South Africa Accounting & TaxDone Right. Professional accounting, tax compliance and advisory services for South African businesses. Trusted. Proactive. CA(SA) registered. View Our Packages Free Consultation ✦ SAICA Accredited ✦ SARS Tax Practitioner ✦ 15+ Years Experience Scroll 15+Years Experience CA(SA)Registered 100%Cloud-Based NationalService Footprint Who We Are Your trusted financial partner in Durban MWS Chartered Accountants is a professional accounting firm based in Durban, KwaZulu-Natal. We provide accounting, tax and advisory services to businesses across South Africa — combining technical excellence with a personalised, client-first approach. We don't simply process numbers. We help business owners understand their financial position and make informed decisions with confidence. Whether you are a startup finding your feet or an established SME looking to scale, our team of CA(SA)-registered professionals is here to support every stage of your business journey. As a Durban-based accounting firm with a national footprint, we understand the unique challenges facing South African businesses — from navigating SARS compliance and provisional tax deadlines to managing payroll, VAT returns and annual financial statements. Our cloud-based systems mean that geography is never a barrier; we service clients across KwaZulu-Natal and throughout South Africa with the same high standard of care and accuracy. About Our Firm 15+ Years of Excellence What We Do Comprehensive accounting & compliance services Everything your business needs — from daily bookkeeping to strategic tax planning and full SARS compliance. Our suite of services is designed to give Durban business owners complete peace of mind, knowing that every financial and statutory obligation is handled accurately and on time. 01Accounting & BookkeepingMonthly bookkeeping, management accounts, reconciliations and annual financial statements prepared in accordance with IFRS for SMEs.→ 02Tax & SARS ComplianceCorporate tax (ITR14), individual tax (ITR12), VAT201, provisional tax (IRP6), PAYE and all SARS correspondence and audit management.→ 03Payroll ServicesMonthly payroll processing, EMP201, EMP501 reconciliations, UIF, SDL and full compliance with South African labour legislation.→ 04Company SecretarialCIPC registrations, annual returns, beneficial ownership submissions, director changes and full statutory records maintenance.→ 05Cloud AccountingXero and Sage One setup, migration and real-time reporting dashboards giving you instant visibility into your business performance.→ 06Advisory ServicesBudgeting, forecasting, financial performance analysis, CFO services and strategic business advisory for sustainable growth.→ View All Services Structured Solutions Monthly packages designed for every stage of business We understand that every business is different. That is why we have structured our accounting and tax packages to cater for businesses at every stage — from startups and sole proprietors to growing SMEs and larger enterprises requiring outsourced CFO-level support. Each of our packages includes full SARS compliance, annual financial statements, a dedicated accountant and payroll team, and access to our cloud accounting systems. Our transparent, fixed monthly pricing means you always know exactly what you are paying — with no hidden fees or surprise invoices. Essential — R1 250/mo Advanced — R2 750/mo Premium — R6 850/mo Elite — Custom Quote Explore Packages ✓Annual Financial Statements ✓All SARS Returns & Submissions ✓Dedicated Accountant & Payroll Team ✓Monthly Bookkeeping & Reconciliations ✓VAT, PAYE & Provisional Tax ✓Cloud-Based Real-Time Reporting \"We combine strong technical expertise with practical, business-focused advice.\" MWS Chartered Accountants Why Choose Us Why Durban businesses choose MWS Chartered Accountants In today's competitive business environment, accurate financial information and regulatory compliance are not optional — they are essential. As a Durban-based CA(SA) firm, we understand the local business environment, the SARS compliance requirements and the regulatory framework within KwaZulu-Natal and South Africa. Our clients value our professionalism, confidentiality and strategic financial insight. Our firm combines strong technical expertise with practical, business-focused advice. We do not simply process numbers — we help business owners understand their financial position and make informed, confident decisions that drive growth. ◈Proactive Tax Planning & SARS ComplianceWe monitor deadlines, legislative changes and SARS requirements proactively so your business is never exposed to penalties, interest or non-compliance risk. ◈Dedicated CA(SA) AccountantYou receive a dedicated chartered accountant and payroll team — not a call centre or rotating junior staff. We build lasting relationships based on trust and deep knowledge of your business. ◈Cloud-First, Real-Time SystemsWe implement Xero and Sage One cloud platforms giving you instant, real-time visibility into your cash flow, profitability and financial performance from any device, anywhere. ◈Scalable Solutions for Growing BusinessesOur structured packages are designed to grow with your business — from your first year of trading through to full outsourced CFO and advisory support. Areas We Serve Durban-based. Nationally connected. MWS Chartered Accountants is proudly based in Durban, KwaZulu-Natal, and serves businesses across the province and throughout South Africa. Our cloud-based accounting systems allow us to deliver the same high standard of service to clients in Umhlanga, Ballito, Pinetown, Hillcrest, Pietermaritzburg and beyond — without the need for in-person meetings unless preferred. Whether you are a business owner in central Durban or a growing company on the North Coast, we are your trusted accounting and tax partner. Durban CBD Umhlanga Ballito Pinetown Hillcrest Westville Pietermaritzburg La Lucia Mount Edgecombe KwaZulu-Natal South Africa (National) Free Consultation Get a free, no-obligation consultation today Tell us about your business and we will get back to you within one business day. Whether you need help with SARS compliance, monthly bookkeeping, payroll or a full outsourced accounting solution — we are here to help. ✦ Response within 1 business day ✦ Free initial business assessment ✦ No lock-in contracts ✦ Transparent, fixed monthly pricing Full Name * Phone Number * Email Address * Business Name Service Needed Select a service... Accounting & Bookkeeping Tax & SARS Compliance Payroll Services Company Secretarial Monthly Package Other / Not Sure Message Send My Request → Your information is strictly confidential and will only be used to contact you about your enquiry. ✓ Thank You! We have received your enquiry and will be in touch within one business day. Common Questions Frequently Asked Questions about Accounting & Tax in South Africa What accounting and tax services does MWS Chartered Accountants offer? + We provide a comprehensive range of accounting, tax, payroll and advisory services — including company and individual tax submissions, provisional tax (IRP6), VAT (VAT201), PAYE, monthly bookkeeping, management accounts, annual financial statements, CIPC company secretarial services and cloud accounting implementation on Xero and Sage One. All services are delivered by a CA(SA)-registered professional with over 15 years of experience. Do I need to register for VAT in South Africa? + VAT registration is compulsory if your business exceeds R2.3 million in taxable supplies over a 12-month period. Voluntary registration is also possible for businesses with taxable supplies of at least R120 000. We assist with VAT registration, monthly or bi-monthly VAT201 submissions, and ongoing compliance to ensure your business meets all SARS VAT requirements. What is provisional tax and why is it important for my business? + Provisional tax is a method of paying income tax in advance to avoid large year-end tax liabilities. It is typically paid in two six-monthly instalments — for example, a company with a February year-end must submit and pay provisional tax by end of August and end of February each year. Underestimating provisional tax can result in significant penalties and interest from SARS. We calculate accurate IRP6 returns and provide tax estimates to protect your business from unnecessary charges. Can MWS Chartered Accountants assist with CIPC registrations and company secretarial services? + Yes. We assist with company registrations and incorporations, CIPC annual return submissions, beneficial ownership filings, director appointments and resignations, shareholding changes and the ongoing maintenance of your statutory records. Keeping your CIPC records accurate and up to date is essential for regulatory compliance and sound corporate governance in South Africa. Can you service my business if I am not based in Durban? + Absolutely. We work on cloud-based accounting platforms — primarily Xero and Sage One — which means we can seamlessly service clients anywhere in South Africa. We have clients across KwaZulu-Natal as well as in Johannesburg, Cape Town, Pretoria and other provinces. Our digital-first approach ensures the same high quality of service regardless of your location. What is the difference between bookkeeping and accounting? + Bookkeeping refers to the day-to-day recording of financial transactions — processing invoices, bank reconciliations, capturing receipts and maintaining your general ledger. Accounting takes this further, using the bookkeeping data to prepare financial statements, management reports, tax returns and strategic financial analysis. At MWS Chartered Accountants, we provide both — ensuring your records are accurate at the transactional level and that your broader financial reporting is compliant, meaningful and insightful. How does payroll outsourcing work and why should I consider it? + Payroll outsourcing means handing your entire payroll function to our team. We calculate employee salaries, deduct PAYE, UIF and SDL correctly, process payslips, submit EMP201 returns to SARS monthly, and prepare annual EMP501 reconciliations. This eliminates payroll errors, reduces compliance risk and frees up your time to focus on running and growing your business. We use modern, secure payroll platforms to ensure accuracy and confidentiality at all times. Ready to take control of your finances? Speak to us today for a free consultation. Let us handle the numbers, the compliance and the reporting — while you focus on growing your business with confidence. Get in Touch 📞 065 603 1138 MWS Chartered Accountants CA(SA) · SAICA · SARS Registered Professional accounting, tax and advisory services for businesses in Durban and across South Africa. Trusted. Compliant. Results-driven. SAICACA(SA)SARS Practitioner NavigationHomeAbout UsServicesPackagesContact ServicesAccountingTax & SARSPayrollCompany SecretarialAdvisory Contact Us✉ info@mwsca.co.za📞 065 603 1138📍 Durban, KwaZulu-Natal, South AfricaFree Consultation © 2026 MWS Chartered Accountants. All rights reserved.Durban, KwaZulu-Natal · South Africa ",
+      "wordCount": 1623,
+      "visible": "Free Consultation Available — No obligation, speak to a CA(SA) today REQUEST CALLBACK → MWS Chartered Accountants CA(SA) · SAICA · SARS HOME ABOUT SERVICES PACKAGES GET IN TOUCH DURBAN · KWAZULU-NATAL · SOUTH AFRICA Accounting & Tax Done Right. Professional accounting, tax compliance and advisory services for South African businesses. Trusted. Proactive. CA(SA) registered. VIEW OUR PACKAGES FREE CONSULTATION ✦ SAICA Accredited ✦ SARS Tax Practitioner ✦ 15+ Years Experience SCROLL 15+ YEARS EXPERIENCE CA(SA) REGISTERED 100% CLOUD-BASED National SERVICE FOOTPRINT WHO WE ARE Your trusted financial partner in Durban MWS Chartered Accountants is a professional accounting firm based in Durban, KwaZulu-Natal. We provide accounting, tax and advisory services to businesses across South Africa — combining technical excellence with a personalised, client-first approach. We don't simply process numbers. We help business owners understand their financial position and make informed decisions with confidence. Whether you are a startup finding your feet or an established SME looking to scale, our team of CA(SA)-registered professionals is here to support every stage of your business journey. As a Durban-based accounting firm with a national footprint, we understand the unique challenges facing South African businesses — from navigating SARS compliance and provisional tax deadlines to managing payroll, VAT returns and annual financial statements. Our cloud-based systems mean that geography is never a barrier; we service clients across KwaZulu-Natal and throughout South Africa with the same high standard of care and accuracy. ABOUT OUR FIRM 15+ YEARS OF EXCELLENCE WHAT WE DO Comprehensive accounting & compliance services Everything your business needs — from daily bookkeeping to strategic tax planning and full SARS compliance. Our suite of services is designed to give Durban business owners complete peace of mind, knowing that every financial and statutory obligation is handled accurately and on time. 01 Accounting & Bookkeeping Monthly bookkeeping, management accounts, reconciliations and annual financial statements prepared in accordance with IFRS for SMEs. → 02 Tax & SARS Compliance Corporate tax (ITR14), individual tax (ITR12), VAT201, provisional tax (IRP6), PAYE and all SARS correspondence and audit management. → 03 Payroll Services Monthly payroll processing, EMP201, EMP501 reconciliations, UIF, SDL and full compliance with South African labour legislation. → 04 Company Secretarial CIPC registrations, annual returns, beneficial ownership submissions, director changes and full statutory records maintenance. → 05 Cloud Accounting Xero and Sage One setup, migration and real-time reporting dashboards giving you instant visibility into your business performance. → 06 Advisory Services Budgeting, forecasting, financial performance analysis, CFO services and strategic business advisory for sustainable growth. → VIEW ALL SERVICES STRUCTURED SOLUTIONS Monthly packages designed for every stage of business We understand that every business is different. That is why we have structured our accounting and tax packages to cater for businesses at every stage — from startups and sole proprietors to growing SMEs and larger enterprises requiring outsourced CFO-level support. Each of our packages includes full SARS compliance, annual financial statements, a dedicated accountant and payroll team, and access to our cloud accounting systems. Our transparent, fixed monthly pricing means you always know exactly what you are paying — with no hidden fees or surprise invoices. Essential — R1 250/mo Advanced — R2 750/mo Premium — R6 850/mo Elite — Custom Quote EXPLORE PACKAGES ✓ Annual Financial Statements ✓ All SARS Returns & Submissions ✓ Dedicated Accountant & Payroll Team ✓ Monthly Bookkeeping & Reconciliations ✓ VAT, PAYE & Provisional Tax ✓ Cloud-Based Real-Time Reporting \"We combine strong technical expertise with practical, business-focused advice.\" MWS CHARTERED ACCOUNTANTS WHY CHOOSE US Why Durban businesses choose MWS Chartered Accountants In today's competitive business environment, accurate financial information and regulatory compliance are not optional — they are essential. As a Durban-based CA(SA) firm, we understand the local business environment, the SARS compliance requirements and the regulatory framework within KwaZulu-Natal and South Africa. Our clients value our professionalism, confidentiality and strategic financial insight. Our firm combines strong technical expertise with practical, business-focused advice. We do not simply process numbers — we help business owners understand their financial position and make informed, confident decisions that drive growth. ◈ Proactive Tax Planning & SARS Compliance We monitor deadlines, legislative changes and SARS requirements proactively so your business is never exposed to penalties, interest or non-compliance risk. ◈ Dedicated CA(SA) Accountant You receive a dedicated chartered accountant and payroll team — not a call centre or rotating junior staff. We build lasting relationships based on trust and deep knowledge of your business. ◈ Cloud-First, Real-Time Systems We implement Xero and Sage One cloud platforms giving you instant, real-time visibility into your cash flow, profitability and financial performance from any device, anywhere. ◈ Scalable Solutions for Growing Businesses Our structured packages are designed to grow with your business — from your first year of trading through to full outsourced CFO and advisory support. AREAS WE SERVE Durban-based. Nationally connected. MWS Chartered Accountants is proudly based in Durban, KwaZulu-Natal, and serves businesses across the province and throughout South Africa. Our cloud-based accounting systems allow us to deliver the same high standard of service to clients in Umhlanga, Ballito, Pinetown, Hillcrest, Pietermaritzburg and beyond — without the need for in-person meetings unless preferred. Whether you are a business owner in central Durban or a growing company on the North Coast, we are your trusted accounting and tax partner. Durban CBD Umhlanga Ballito Pinetown Hillcrest Westville Pietermaritzburg La Lucia Mount Edgecombe KwaZulu-Natal South Africa (National) FREE CONSULTATION Get a free, no-obligation consultation today Tell us about your business and we will get back to you within one business day. Whether you need help with SARS compliance, monthly bookkeeping, payroll or a full outsourced accounting solution — we are here to help. ✦ Response within 1 business day ✦ Free initial business assessment ✦ No lock-in contracts ✦ Transparent, fixed monthly pricing FULL NAME * PHONE NUMBER * EMAIL ADDRESS * BUSINESS NAME SERVICE NEEDED Select a service... Accounting & Bookkeeping Tax & SARS Compliance Payroll Services Company Secretarial Monthly Package Other / Not Sure MESSAGE SEND MY REQUEST → Your information is strictly confidential and will only be used to contact you about your enquiry. COMMON QUESTIONS Frequently Asked Questions about Accounting & Tax in South Africa What accounting and tax services does MWS Chartered Accountants offer? + We provide a comprehensive range of accounting, tax, payroll and advisory services — including company and individual tax submissions, provisional tax (IRP6), VAT (VAT201), PAYE, monthly bookkeeping, management accounts, annual financial statements, CIPC company secretarial services and cloud accounting implementation on Xero and Sage One. All services are delivered by a CA(SA)-registered professional with over 15 years of experience. Do I need to register for VAT in South Africa? + VAT registration is compulsory if your business exceeds R2.3 million in taxable supplies over a 12-month period. Voluntary registration is also possible for businesses with taxable supplies of at least R120 000. We assist with VAT registration, monthly or bi-monthly VAT201 submissions, and ongoing compliance to ensure your business meets all SARS VAT requirements. What is provisional tax and why is it important for my business? + Provisional tax is a method of paying income tax in advance to avoid large year-end tax liabilities. It is typically paid in two six-monthly instalments — for example, a company with a February year-end must submit and pay provisional tax by end of August and end of February each year. Underestimating provisional tax can result in significant penalties and interest from SARS. We calculate accurate IRP6 returns and provide tax estimates to protect your business from unnecessary charges. Can MWS Chartered Accountants assist with CIPC registrations and company secretarial services? + Yes. We assist with company registrations and incorporations, CIPC annual return submissions, beneficial ownership filings, director appointments and resignations, shareholding changes and the ongoing maintenance of your statutory records. Keeping your CIPC records accurate and up to date is essential for regulatory compliance and sound corporate governance in South Africa. Can you service my business if I am not based in Durban? + Absolutely. We work on cloud-based accounting platforms — primarily Xero and Sage One — which means we can seamlessly service clients anywhere in South Africa. We have clients across KwaZulu-Natal as well as in Johannesburg, Cape Town, Pretoria and other provinces. Our digital-first approach ensures the same high quality of service regardless of your location. What is the difference between bookkeeping and accounting? + Bookkeeping refers to the day-to-day recording of financial transactions — processing invoices, bank reconciliations, capturing receipts and maintaining your general ledger. Accounting takes this further, using the bookkeeping data to prepare financial statements, management reports, tax returns and strategic financial analysis. At MWS Chartered Accountants, we provide both — ensuring your records are accurate at the transactional level and that your broader financial reporting is compliant, meaningful and insightful. How does payroll outsourcing work and why should I consider it? + Payroll outsourcing means handing your entire payroll function to our team. We calculate employee salaries, deduct PAYE, UIF and SDL correctly, process payslips, submit EMP201 returns to SARS monthly, and prepare annual EMP501 reconciliations. This eliminates payroll errors, reduces compliance risk and frees up your time to focus on running and growing your business. We use modern, secure payroll platforms to ensure accuracy and confidentiality at all times. Ready to take control of your finances? Speak to us today for a free consultation. Let us handle the numbers, the compliance and the reporting — while you focus on growing your business with confidence. GET IN TOUCH 📞 065 603 1138 MWS Chartered Accountants CA(SA) · SAICA · SARS REGISTERED Professional accounting, tax and advisory services for businesses in Durban and across South Africa. Trusted. Compliant. Results-driven. SAICA CA(SA) SARS PRACTITIONER NAVIGATION Home About Us Services Packages Contact SERVICES Accounting Tax & SARS Payroll Company Secretarial Advisory CONTACT US ✉ info@mwsca.co.za 📞 065 603 1138 📍 Durban, KwaZulu-Natal, South Africa FREE CONSULTATION © 2026 MWS Chartered Accountants. All rights reserved. Durban, KwaZulu-Natal · South Africa",
+      "visibleWordCount": 1660
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 959429,
+      "jsBytes": 0,
+      "cssBytes": 43046,
+      "imgBytes": 815365,
+      "fontBytes": 74572,
+      "htmlBytes": 26446,
+      "mediaBytes": 0,
+      "requestCount": 10,
+      "largestJs": "",
+      "heaviest": [
+        {
+          "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1800&q=80",
+          "kind": "img",
+          "bytes": 432816
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1600&q=80",
+          "kind": "img",
+          "bytes": 237192
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80",
+          "kind": "img",
+          "bytes": 87112
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1560472355-536de3962603?w=800&q=80",
+          "kind": "img",
+          "bytes": 58245
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2",
+          "kind": "font",
+          "bytes": 37640
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2",
+          "kind": "font",
+          "bytes": 36932
+        },
+        {
+          "url": "https://mwsca.co.za/",
+          "kind": "html",
+          "bytes": 26446
+        },
+        {
+          "url": "https://mwsca.co.za/home.css",
+          "kind": "css",
+          "bytes": 19215
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 8,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#c9a84c",
+          "weight": 273
+        },
+        {
+          "hex": "#0b1f3a",
+          "weight": 185
+        },
+        {
+          "hex": "#1a1a2e",
+          "weight": 127
+        },
+        {
+          "hex": "#0000ee",
+          "weight": 33
+        },
+        {
+          "hex": "#122849",
+          "weight": 15
+        },
+        {
+          "hex": "#5a6a7e",
+          "weight": 13
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#0b1f3a",
+          "why": "button bg"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button bg"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button bg"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button border"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button bg"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button border"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button bg"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button border"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button bg"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button border"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button bg"
+        },
+        {
+          "hex": "#c9a84c",
+          "why": "button border"
+        },
+        {
+          "hex": "#0b1f3a",
+          "why": "header bg"
+        }
+      ],
+      "fonts": [
+        "\"DM Sans\", sans-serif",
+        "\"Cormorant Garamond\", serif",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 26446,
+    "_rendered": true
+  }
+}

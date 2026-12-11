@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T15:54:58.220Z",
+  "url": "thekwinicitycollege.co.za",
+  "slug": "thekwini-city-college",
+  "business": {
+    "name": "Thekwini City College",
+    "location": "Durban CBD",
+    "sector": "Private college",
+    "website": "https://thekwinicitycollege.co.za/",
+    "linkedin": "",
+    "phone": "031 301 1731",
+    "phoneRejected": "",
+    "email": "info@thekwinicitycollege.co.za",
+    "whatsapp": "221",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\thekwini-city-college\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\thekwini-city-college\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 6741,
+      "docWidth": 2085,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\thekwini-city-college\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\thekwini-city-college\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 8548,
+      "docWidth": 2000,
+      "innerWidth": 1560
+    },
+    "mobileOverflow": {
+      "docWidth": 2000,
+      "viewport": 1560
+    }
+  },
+  "signals": {
+    "input": "thekwinicitycollege.co.za",
+    "fetchedAt": "2026-12-10T15:54:24.550Z",
+    "http": {
+      "finalUrl": "https://thekwinicitycollege.co.za/",
+      "origin": "https://thekwinicitycollege.co.za",
+      "status": 200,
+      "ttfbMs": 186,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "cache-control": "no-store, no-cache, must-revalidate",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-length": "7508",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 15:54:15 GMT",
+        "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "pragma": "no-cache",
+        "server": "nginx",
+        "set-cookie": "ci_session=e8b053e8c2f754fc2ee9c009f392a11d77a5c4b9; expires=Thu, 10 Dec 2026 17:54:15 GMT; Max-Age=7200; path=/; HttpOnly",
+        "vary": "Accept-Encoding"
+      },
+      "server": "nginx",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "thekwinicitycollege.co.za",
+      "validFrom": "Oct 18 11:42:16 2026 GMT",
+      "validTo": "Jan 16 11:42:15 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 37,
+      "altNames": [
+        "thekwinicitycollege.co.za",
+        "www.thekwinicitycollege.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Home",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "Why Choose Our Institution?",
+        "OUR MAIN COURSES",
+        "ACHEIVEMENTS",
+        "OUR VISION",
+        "OUR MISSION",
+        "CORE VALUES",
+        "ACCREDITATION",
+        "WHAT PEOPLE SAYS"
+      ],
+      "h3": [
+        "Apply Online",
+        "Book Library",
+        "E-learning",
+        "WELCOME TO Thekwini City College",
+        "OUR VISION",
+        "1000",
+        "500",
+        "100",
+        "6285",
+        "Links",
+        "Follow Us",
+        "Feedback"
+      ],
+      "h4": [
+        "Financial Management",
+        "Business Management",
+        "MARKETING MANAGEMENT",
+        "MANAGEMENT ASSISTANT",
+        "Sidney W. Khumalo",
+        "Kayla H. Seaman",
+        "Terence M. Ncube"
+      ],
+      "h5": [
+        "Manager",
+        "Accountant",
+        "Businessman"
+      ]
+    },
+    "panelTitles": [
+      "Toggle navigation"
+    ],
+    "images": {
+      "total": 21,
+      "missingAlt": 18,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 67,
+      "uniquePaths": 23,
+      "paths": [
+        "/read/2027-applications-are-now-open-for-all-our-courses-apply-today-and-pay-2026-tuition-fee",
+        "/read/new-address-thekwini-city-college-40-dr-ab-xuma-commercial-street-commercial-city-building-6th-floor-durban-4001",
+        "/",
+        "/site/userlogin",
+        "/page/home",
+        "/page/thohoyandou-campus",
+        "/page/jozini-campus",
+        "/page/mokopane-campus",
+        "/page/mthatha-campus",
+        "/page/durban-campus",
+        "/page/pietermaritzburg-campus",
+        "/page/engineering_course",
+        "/page/business_courses",
+        "/page/occupational_courses",
+        "/online_admission",
+        "/page/events",
+        "/page/gallery",
+        "/page/student-affairs",
+        "/page/notices",
+        "/page/vacancies",
+        "/page/news",
+        "/page/contact-us",
+        "/page/complain"
+      ],
+      "estimatedPageCount": 23,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Latest News · 24 November 20262027 APPLICATIONS ARE NOW OPEN FOR ALL OUR COURSES. Apply today and pay 2026 tuition fee · 12 September 2025New Address: Thekwini City College 40 Dr. AB Xuma (Commercial) Street Commercial City Building 6th Floor Durban, 4001 · info@thekwinicitycollege.co.za · Follow Us · Previous Next · Apply Online · Fill in the form accordingly & Submit the form. · Book Library · I",
+      "foldParts": [
+        "Latest News",
+        "24 November 20262027 APPLICATIONS ARE NOW OPEN FOR ALL OUR COURSES. Apply today and pay 2026 tuition fee",
+        "12 September 2025New Address: Thekwini City College 40 Dr. AB Xuma (Commercial) Street Commercial City Building 6th Floor Durban, 4001",
+        "info@thekwinicitycollege.co.za",
+        "Follow Us",
+        "Previous Next",
+        "Apply Online",
+        "Fill in the form accordingly & Submit the form.",
+        "Book Library",
+        "If you don't have login details contact Admin.",
+        "E-learning"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 68,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "engineering",
+        "financial"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 7
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Apply Online",
+          "href": "https://thekwinicitycollege.co.za/online_admission"
+        },
+        {
+          "text": "Apply Online",
+          "href": "https://thekwinicitycollege.co.za/online_admission"
+        },
+        {
+          "text": "Book Library",
+          "href": "https://thekwinicitycollege.co.za/site/userlogin"
+        },
+        {
+          "text": "apply now",
+          "href": "#"
+        },
+        {
+          "text": "apply now",
+          "href": "#"
+        },
+        {
+          "text": "apply now",
+          "href": "#"
+        },
+        {
+          "text": "apply now",
+          "href": "#"
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://thekwinicitycollege.co.za/page/contact-us"
+        },
+        {
+          "text": "Contact",
+          "href": "#"
+        }
+      ],
+      "primaryCtaText": "Apply Online",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 4,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:info@thekwinicitycollege.co.za",
+        "mailto:info@thekwinicitycollege.co.za"
+      ],
+      "whatsappLinks": [
+        "https://wa.me/message/JIELVH2VN2ADK1",
+        "https://wa.me/message/JIELVH2VN2ADK1"
+      ],
+      "forms": []
+    },
+    "text": {
+      "body": " Latest News 24 November 2026 2027 APPLICATIONS ARE NOW OPEN FOR ALL OUR COURSES. Apply today and pay 2026 tuition fee 12 September 2025 New Address: Thekwini City College 40 Dr. AB Xuma (Commercial) Street Commercial City Building 6th Floor Durban, 4001 info@thekwinicitycollege.co.za Follow Us Call Us(+ 27)31 301 1731 / (+27)31 301 3677 Login Toggle navigation About Us Our Campuses Thohoyandou Campus Jozini Campus Mokopane Campus Mthatha Campus Durban Campus Pietermaritzburg Campus Our Courses Engineering Studies N1 - N6 Business Studies N4 - N6 QCTO Occupational Qualifications Online Application Apply Online Track Application Application Form E-Learning Student Portal Staff Portal News Events Gallery Student Affairs Notices Vacancies Previous Next Apply Online Fill in the form accordingly & Submit the form. Book Library If you don't have login details contact Admin. E-learning If you don't have login details contact Admin. Why Choose Our Institution? Our programmes reflect the best international business practices while providing hands-on value-driven approach to the industry to ensure provision of practical solutions to the business world at a global scale. WELCOME TO Thekwini City College Thekwini City (FET) College is a registered private college which was established in 2010 as an empowerment institution offering a wide range of affordable and accessible business studies, engineering studies and occupational qualifications which are internationally recognised. Our programmes reflect the best international business practices while providing hands-on value-driven approach to the industry to ensure provision of practical solutions to the business world at a global scale. As torch bearers of excellence, we ensure that our leaners will possess necessary skills to enable them navigate the intellectual territories in which they operate as our teaching and learning methods are centred on empowering learners to reflect cutting edge development in their decision making. OUR VISION To be the training institution of choice for all South African individuals and corporate clients seeking a tailor-made national recognised technical and vocational skills that empower the individual and build capacity of the corporate in a technologically dynamic world. OUR MAIN COURSES We are offering a wide range of affordable courses Business Management A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. apply now MARKETING MANAGEMENT A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. apply now MANAGEMENT ASSISTANT Optional course offerings may be changed at the discretion of the college6IN-SERVICE TRAINING18 monthsA National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. apply now Financial Management A National Diploma will be issued by the Department of Higher Education & Training on successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. apply now Business Management A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. apply now MARKETING MANAGEMENT A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. apply now MANAGEMENT ASSISTANT Optional course offerings may be changed at the discretion of the college6IN-SERVICE TRAINING18 monthsA National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. apply now Financial Management A National Diploma will be issued by the Department of Higher Education & Training on successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. apply now Business Management A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. apply now MARKETING MANAGEMENT A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. apply now ACHEIVEMENTS The college offers a range of courses that are highly marketable and meet the demand of today’s industries. 1000 Graduates 500 Certified Teachers 100 Student Campuses 6285 Students OUR VISION To be the training institution of choice for all South African individuals and corporate clients seeking a tailor-made national recognised technical and vocational skills that empower the individual and build capacity of the corporate in a technologically dynamic world. OUR MISSION To provide top quality vocational, technical and tailor-made corporate education and training programmes that will empower our clients to contribute meaningfully to the growth of South Africa. This desired outcome will be achieved through our pledge to: ■ Offer quality programmes to our clients ■ Contribute major skills development to our nation of South Africa ■ player in providing the technical skills for South African labour market ■ To provide quality training in entrepreneurship skills and development. ■ Student-centered system through provision of quality teaching and learning methods that facilitates student efficiency ■ Provision of skills development through practical approach to educational theory ■ Enhancement of diversity through provision of equal opportunities for all ■ Engagement in strategic partnerships with communities and industry to ensure maximisation of technical skills delivery to learners ■ Utilisation of digital modern ways of teaching and learning to ensure that our learners become leaders in the implementation of Information Communication Technologies (ICT) ■ Promotion of entrepreneurial mind set and empower individuals to be entrepreneurs of excellence CORE VALUES ■ Fairness ■ Openness ■ Respect ■ Trust ■ Honesty ■ Accountability ■ Reputation ■ Integrity ACCREDITATION All our campuses are accredited by UMALUSI, Quality Council for Trades and Occupations (QCTO) and Department of Higher Education and Training (DHET). Our Head Office (Durban) Accreditation: QCTO Accreditation: Nated/14/0085, UMALUSI FET 00792PA and DHET Exam Centre: 059992515/ 0599995591 WHAT PEOPLE SAYS Below are testimonies we got from different people Kayla H. Seaman Accountant “I wholeheartedly recommend TCC for any driven student who aspires to succeed academically. The teachers are committed to ensuring that their students succeed and students are taught by highly experienced teachers who teach very clearly and who … Terence M. Ncube Businessman I am very grateful to my teachers, who have supported me in my time at Thekwini City College. It is because of their guidance that I have been able to do so well. Sidney W. Khumalo Manager I am absolutely over the moon and would like to take the opportunity right now to thank yourself and all the staff at Thekwini City College for providing me with so much support. I am very grateful for the opportunity … Kayla H. Seaman Accountant “I wholeheartedly recommend TCC for any driven student who aspires to succeed academically. The teachers are committed to ensuring that their students succeed and students are taught by highly experienced teachers who teach very clearly and who … Terence M. Ncube Businessman I am very grateful to my teachers, who have supported me in my time at Thekwini City College. It is because of their guidance that I have been able to do so well. Sidney W. Khumalo Manager I am absolutely over the moon and would like to take the opportunity right now to thank yourself and all the staff at Thekwini City College for providing me with so much support. I am very grateful for the opportunity … Kayla H. Seaman Accountant “I wholeheartedly recommend TCC for any driven student who aspires to succeed academically. The teachers are committed to ensuring that their students succeed and students are taught by highly experienced teachers who teach very clearly and who … Links About us Gallery Events News Contact Us Follow Us Feedback Complain Contact (+ 27)31 301 1731 / (+27)31 301 3677 Email Us info@thekwinicitycollege.co.za Address 40 DR. AB XUMA STREET (COMMERCIAL STREET) 6TH FLOOR, COMMERCIAL CITY BUILDING, DURBAN © Thekwini City College 2026 All rights reserved ",
+      "wordCount": 1390,
+      "visible": "Latest News 24 November 20262027 APPLICATIONS ARE NOW OPEN FOR ALL OUR COURSES. Apply today and pay 2026 tuition fee 12 September 2025New Address: Thekwini City College 40 Dr. AB Xuma (Commercial) Street Commercial City Building 6th Floor Durban, 4001 info@thekwinicitycollege.co.za Follow Us Call Us (+ 27)31 301 1731 / (+27)31 301 3677 Login About Us Our Campuses Our Courses Online Application E-Learning News Student Affairs Notices Vacancies Previous Next Apply Online Fill in the form accordingly & Submit the form. Book Library If you don't have login details contact Admin. E-learning If you don't have login details contact Admin. Why Choose Our Institution? Our programmes reflect the best international business practices while providing hands-on value-driven approach to the industry to ensure provision of practical solutions to the business world at a global scale. WELCOME TO THEKWINI CITY COLLEGE Thekwini City (FET) College is a registered private college which was established in 2010 as an empowerment institution offering a wide range of affordable and accessible business studies, engineering studies and occupational qualifications which are internationally recognised. Our programmes reflect the best international business practices while providing hands-on value-driven approach to the industry to ensure provision of practical solutions to the business world at a global scale. As torch bearers of excellence, we ensure that our leaners will possess necessary skills to enable them navigate the intellectual territories in which they operate as our teaching and learning methods are centred on empowering learners to reflect cutting edge development in their decision making. OUR VISION To be the training institution of choice for all South African individuals and corporate clients seeking a tailor-made national recognised technical and vocational skills that empower the individual and build capacity of the corporate in a technologically dynamic world. OUR MAIN COURSES We are offering a wide range of affordable courses Business Management A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. APPLY NOW MARKETING MANAGEMENT A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. APPLY NOW MANAGEMENT ASSISTANT Optional course offerings may be changed at the discretion of the college6IN-SERVICE TRAINING18 monthsA National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. APPLY NOW Financial Management A National Diploma will be issued by the Department of Higher Education & Training on successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. APPLY NOW Business Management A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. APPLY NOW MARKETING MANAGEMENT A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. APPLY NOW MANAGEMENT ASSISTANT Optional course offerings may be changed at the discretion of the college6IN-SERVICE TRAINING18 monthsA National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. APPLY NOW Financial Management A National Diploma will be issued by the Department of Higher Education & Training on successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. APPLY NOW Business Management A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. APPLY NOW MARKETING MANAGEMENT A National Diploma will be issued by the Department of Higher Education & Trainingon successful completion of in-service training (18 months or 2000 hours) of relevant practical experience in the area of study. APPLY NOW ACHEIVEMENTS The college offers a range of courses that are highly marketable and meet the demand of today’s industries. 1000 Graduates 500 Certified Teachers 100 Student Campuses 6285 Students OUR VISION To be the training institution of choice for all South African individuals and corporate clients seeking a tailor-made national recognised technical and vocational skills that empower the individual and build capacity of the corporate in a technologically dynamic world. OUR MISSION To provide top quality vocational, technical and tailor-made corporate education and training programmes that will empower our clients to contribute meaningfully to the growth of South Africa. This desired outcome will be achieved through our pledge to: ■ Offer quality programmes to our clients ■ Contribute major skills development to our nation of South Africa ■ player in providing the technical skills for South African labour market ■ To provide quality training in entrepreneurship skills and development. ■ Student-centered system through provision of quality teaching and learning methods that facilitates student efficiency ■ Provision of skills development through practical approach to educational theory ■ Enhancement of diversity through provision of equal opportunities for all ■ Engagement in strategic partnerships with communities and industry to ensure maximisation of technical skills delivery to learners ■ Utilisation of digital modern ways of teaching and learning to ensure that our learners become leaders in the implementation of Information Communication Technologies (ICT) ■ Promotion of entrepreneurial mind set and empower individuals to be entrepreneurs of excellence CORE VALUES ■ Fairness ■ Openness ■ Respect ■ Trust ■ Honesty ■ Accountability ■ Reputation ■ Integrity ACCREDITATION All our campuses are accredited by UMALUSI, Quality Council for Trades and Occupations (QCTO) and Department of Higher Education and Training (DHET). Our Head Office (Durban) Accreditation: QCTO Accreditation: Nated/14/0085, UMALUSI FET 00792PA and DHET Exam Centre: 059992515/ 0599995591 WHAT PEOPLE SAYS Below are testimonies we got from different people Kayla H. Seaman Accountant “I wholeheartedly recommend TCC for any driven student who aspires to succeed academically. The teachers are committed to ensuring that their students succeed and students are taught by highly experienced teachers who teach very clearly and who … Terence M. Ncube Businessman I am very grateful to my teachers, who have supported me in my time at Thekwini City College. It is because of their guidance that I have been able to do so well. Sidney W. Khumalo Manager I am absolutely over the moon and would like to take the opportunity right now to thank yourself and all the staff at Thekwini City College for providing me with so much support. I am very grateful for the opportunity … Kayla H. Seaman Accountant “I wholeheartedly recommend TCC for any driven student who aspires to succeed academically. The teachers are committed to ensuring that their students succeed and students are taught by highly experienced teachers who teach very clearly and who … Terence M. Ncube Businessman I am very grateful to my teachers, who have supported me in my time at Thekwini City College. It is because of their guidance that I have been able to do so well. Sidney W. Khumalo Manager I am absolutely over the moon and would like to take the opportunity right now to thank yourself and all the staff at Thekwini City College for providing me with so much support. I am very grateful for the opportunity … Kayla H. Seaman Accountant “I wholeheartedly recommend TCC for any driven student who aspires to succeed academically. The teachers are committed to ensuring that their students succeed and students are taught by highly experienced teachers who teach very clearly and who … Links About us Gallery Events News Contact Us Follow Us Feedback Complain Contact (+ 27)31 301 1731 / (+27)31 301 3677 Email Us info@thekwinicitycollege.co.za Address 40 DR. AB XUMA STREET (COMMERCIAL STREET) 6TH FLOOR, COMMERCIAL CITY BUILDING, DURBAN © Thekwini City College 2026 All rights reserved",
+      "visibleWordCount": 1350
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 1720870,
+      "jsBytes": 367273,
+      "cssBytes": 262953,
+      "imgBytes": 961672,
+      "fontBytes": 121464,
+      "htmlBytes": 7508,
+      "mediaBytes": 0,
+      "requestCount": 42,
+      "largestJs": "gtag/js (87 KB)",
+      "heaviest": [
+        {
+          "url": "https://thekwinicitycollege.co.za/uploads/gallery/media/university-education-all-background-01.jpg",
+          "kind": "img",
+          "bytes": 152700
+        },
+        {
+          "url": "https://thekwinicitycollege.co.za/backend/themes/material_pink/css/bootstrap.min.css",
+          "kind": "css",
+          "bytes": 121259
+        },
+        {
+          "url": "https://thekwinicitycollege.co.za/uploads/gallery/media/1170x460-toheight-90-123.jpg",
+          "kind": "img",
+          "bytes": 104591
+        },
+        {
+          "url": "https://thekwinicitycollege.co.za/uploads/gallery/media/iStock-863512196-e1547674377162.jpg",
+          "kind": "img",
+          "bytes": 97582
+        },
+        {
+          "url": "https://thekwinicitycollege.co.za/uploads/gallery/media/thee1.jpg",
+          "kind": "img",
+          "bytes": 93579
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID",
+          "kind": "js",
+          "bytes": 88965
+        },
+        {
+          "url": "https://thekwinicitycollege.co.za/backend/themes/material_pink/images/2.jpg",
+          "kind": "img",
+          "bytes": 87748
+        },
+        {
+          "url": "https://thekwinicitycollege.co.za/backend/custom/jquery.min.js",
+          "kind": "js",
+          "bytes": 84245
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain; charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 19,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#333333",
+          "weight": 363
+        },
+        {
+          "hex": "#1a63bb",
+          "weight": 160
+        },
+        {
+          "hex": "#bac0c5",
+          "weight": 42
+        },
+        {
+          "hex": "#8c8587",
+          "weight": 22
+        },
+        {
+          "hex": "#337ab7",
+          "weight": 9
+        },
+        {
+          "hex": "#8c0533",
+          "weight": 8
+        },
+        {
+          "hex": "#ffeb3b",
+          "weight": 8
+        },
+        {
+          "hex": "#dddddd",
+          "weight": 6
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#1a63bb",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button border"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button border"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button border"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button border"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button border"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button border"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1a63bb",
+          "why": "button border"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "header bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Roboto, sans-serif",
+        "Roboto-Bold, sans-serif",
+        "FontAwesome"
+      ],
+      "logoUrl": "https://thekwinicitycollege.co.za/uploads/school_content/logo/front_logo-60d6feba4a56b3.62953405.jpg",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 40561,
+    "_rendered": true
+  }
+}

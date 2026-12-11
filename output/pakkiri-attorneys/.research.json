@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:49:14.201Z",
+  "url": "pakkiriattorneys.co.za",
+  "slug": "pakkiri-attorneys",
+  "business": {
+    "name": "Pakkiri Attorneys",
+    "location": "Durban CBD",
+    "sector": "Attorneys",
+    "website": "https://pakkiriattorneys.co.za/",
+    "linkedin": "",
+    "phone": "031 305 0815",
+    "phoneRejected": "",
+    "email": "reception@pakkiriattorneys.co.za",
+    "whatsapp": "",
+    "contactName": "Elizabeth Pakkiri",
+    "contactRole": "Director",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\pakkiri-attorneys\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\pakkiri-attorneys\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 2849,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\pakkiri-attorneys\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\pakkiri-attorneys\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 3875,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "pakkiriattorneys.co.za",
+    "fetchedAt": "2026-12-10T13:48:56.947Z",
+    "http": {
+      "finalUrl": "https://pakkiriattorneys.co.za/",
+      "origin": "https://pakkiriattorneys.co.za",
+      "status": 200,
+      "ttfbMs": 1316,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:48:44 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://pakkiriattorneys.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://pakkiriattorneys.co.za/wp-json/wp/v2/pages/32>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://pakkiriattorneys.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "pakkiriattorneys.co.za.154-0-173-197.cpanel.site",
+      "validFrom": "Nov 23 17:22:05 2026 GMT",
+      "validTo": "Feb 21 17:22:04 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 73,
+      "altNames": [
+        "cpanel.pakkiriattorneys.co.za",
+        "cpcalendars.pakkiriattorneys.co.za",
+        "cpcontacts.pakkiriattorneys.co.za",
+        "mail.pakkiriattorneys.co.za",
+        "pakkiriattorneys.co.za",
+        "pakkiriattorneys.co.za.154-0-173-197.cpanel.site",
+        "webdisk.pakkiriattorneys.co.za",
+        "webmail.pakkiriattorneys.co.za",
+        "www.pakkiriattorneys.co.za",
+        "www.pakkiriattorneys.co.za.154-0-173-197.cpanel.site"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Pakkiri – Pakkiri Attorneys",
+      "description": "",
+      "canonical": "https://pakkiriattorneys.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "Pakkiri & Associates",
+        "Who Are We?",
+        "Meet The Team?",
+        "Get In Touch",
+        "Address List",
+        "Links List"
+      ],
+      "h3": [],
+      "h4": [],
+      "h5": [
+        "Elizabeth Pakkiri",
+        "Silindile Mthembu",
+        "Ntombifuthi Mkhize",
+        "Zuzile Blose",
+        "YOU NEED ASSISTANCE"
+      ]
+    },
+    "panelTitles": [
+      "Home",
+      "About Us",
+      "Services",
+      "Contact Us",
+      "Our Team"
+    ],
+    "images": {
+      "total": 7,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 18,
+      "uniquePaths": 5,
+      "paths": [
+        "/",
+        "/about-us",
+        "/services",
+        "/contact-us",
+        "/our-team"
+      ],
+      "estimatedPageCount": 5,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "locate us · email us · call us now! · Facebook-f Twitter Instagram Whatsapp",
+      "foldParts": [
+        "locate us",
+        "email us",
+        "call us now!",
+        "Facebook-f Twitter Instagram Whatsapp"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 14,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "legal"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 4
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "call us now!",
+          "href": "tel:0313050815"
+        },
+        {
+          "text": "Facebook-f",
+          "href": ""
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://pakkiriattorneys.co.za/contact-us/"
+        },
+        {
+          "text": "call us",
+          "href": "tel:0313050815"
+        },
+        {
+          "text": "See our services",
+          "href": "https://pakkiriattorneys.co.za/services/"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://pakkiriattorneys.co.za/our-team/"
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://pakkiriattorneys.co.za/contact-us/"
+        }
+      ],
+      "primaryCtaText": "call us now!",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 7,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:0313050815",
+        "tel:0313050815"
+      ],
+      "mailtoLinks": [
+        "mailto:reception@pakkiriattorneys.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Skip to content locate us email us call us now! Facebook-f Twitter Instagram Whatsapp Home About Us Services Contact Us Our Team X call us Pakkiri & Associates Striving For Legal Execellence. See our services Who Are We? Pakkiri and Associates is a boutique law firm located in Durban, Kwazulu-Natal. The firm has built a solid reputation in the legal profession and provides a broad range of legal services. Pakkiri and Associates is led by Elizabeth Pakkiri, who established the Law Firm in January 2020. Meet The Team? Pakkiri and Associates is a boutique law firm located in Durban, Kwazulu-Natal. The firm has built a solid reputation in the legal profession and provides a broad range of legal services. Pakkiri and Associates is led by Elizabeth Pakkiri, who established the Law Firm in January 2020. READ MORE Elizabeth PakkiriDirector Silindile MthembuCandidate Attorney Ntombifuthi MkhizeSecretary Zuzile BloseProfessional Assistant YOU NEED ASSISTANCE Get In Touch Address List Suite 1604, Nedbank House 30 Ingcuce street Durban Kwa Zulu Natal 031 305 0815 reception@pakkiriattorneys.co.za Links List Home Services Our Team About Us Contact Us Design & Developed By Wenyasha Graphics Scroll to Top ",
+      "wordCount": 189,
+      "visible": "Skip to content locate us email us call us now! Facebook-f Twitter Instagram Whatsapp Home About Us Services Contact Us Our Team CALL US Pakkiri & Associates Striving For Legal Execellence. SEE OUR SERVICES Who Are We? Pakkiri and Associates is a boutique law firm located in Durban, Kwazulu-Natal. The firm has built a solid reputation in the legal profession and provides a broad range of legal services. Pakkiri and Associates is led by Elizabeth Pakkiri, who established the Law Firm in January 2020. Meet The Team? Pakkiri and Associates is a boutique law firm located in Durban, Kwazulu-Natal. The firm has built a solid reputation in the legal profession and provides a broad range of legal services. Pakkiri and Associates is led by Elizabeth Pakkiri, who established the Law Firm in January 2020. READ MORE Elizabeth Pakkiri Director Silindile Mthembu Candidate Attorney Ntombifuthi Mkhize Secretary Zuzile Blose Professional Assistant YOU NEED ASSISTANCE Get In Touch ADDRESS LIST Suite 1604, Nedbank House 30 Ingcuce street Durban Kwa Zulu Natal 031 305 0815 reception@pakkiriattorneys.co.za LINKS LIST Home Services Our Team About Us Contact Us Design & Developed By Wenyasha Graphics",
+      "visibleWordCount": 189
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 4964359,
+      "jsBytes": 651143,
+      "cssBytes": 1579015,
+      "imgBytes": 2150469,
+      "fontBytes": 436056,
+      "htmlBytes": 147676,
+      "mediaBytes": 0,
+      "requestCount": 69,
+      "largestJs": "v8/swiper.min.js (140 KB)",
+      "heaviest": [
+        {
+          "url": "https://pakkiriattorneys.co.za/wp-content/uploads/2023/04/hector-martinez-110928-unsplash.jpg",
+          "kind": "img",
+          "bytes": 1109088
+        },
+        {
+          "url": "https://pakkiriattorneys.co.za/wp-content/uploads/2023/04/banner-2-scaled.jpg",
+          "kind": "img",
+          "bytes": 818592
+        },
+        {
+          "url": "https://pakkiriattorneys.co.za/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=2.8.7",
+          "kind": "css",
+          "bytes": 448965
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CRoboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CMontserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7COpen+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CRaleway:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CPlayfair+Display:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CKarla:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CPrata:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap&ver=7.2",
+          "kind": "css",
+          "bytes": 294882
+        },
+        {
+          "url": "https://pakkiriattorneys.co.za/wp-content/plugins/jeg-elementor-kit/assets/css/elements/main.css?ver=2.6.1",
+          "kind": "css",
+          "bytes": 196687
+        },
+        {
+          "url": "https://pakkiriattorneys.co.za/",
+          "kind": "html",
+          "bytes": 147676
+        },
+        {
+          "url": "https://pakkiriattorneys.co.za/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+          "kind": "js",
+          "bytes": 143709
+        },
+        {
+          "url": "https://pakkiriattorneys.co.za/wp-content/plugins/elementskit-lite/widgets/init/assets/js/widget-scripts.js?ver=2.8.7",
+          "kind": "js",
+          "bytes": 137535
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 1,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#334155",
+          "weight": 403
+        },
+        {
+          "hex": "#046bd2",
+          "weight": 72
+        },
+        {
+          "hex": "#009528",
+          "weight": 28
+        },
+        {
+          "hex": "#18bf61",
+          "weight": 16
+        },
+        {
+          "hex": "#69727d",
+          "weight": 11
+        },
+        {
+          "hex": "#656363",
+          "weight": 5
+        },
+        {
+          "hex": "#bdbdbd",
+          "weight": 5
+        },
+        {
+          "hex": "#656565",
+          "weight": 3
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#009528",
+          "why": "button bg"
+        },
+        {
+          "hex": "#009528",
+          "why": "button bg"
+        },
+        {
+          "hex": "#000000",
+          "why": "button bg"
+        },
+        {
+          "hex": "#046bd2",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "\"Times New Roman\"",
+        "Roboto, sans-serif"
+      ],
+      "logoUrl": "https://pakkiriattorneys.co.za/wp-content/uploads/2023/04/PAKKIRI-LOGO-.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 147676,
+    "_rendered": true
+  }
+}

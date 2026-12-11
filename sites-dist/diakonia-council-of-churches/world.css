@@ -1,0 +1,203 @@
+/* Diakonia Council of Churches: the order of service.
+   The page is set like the printed programme of a combined ecumenical service: cream programme
+   paper, purple-black ink, rubrics in italic brand purple, the congregation's words in bold,
+   hairline and double rules, square corners. Lenten purple holds the Good Friday service, and
+   the logo's cross green appears only inside that band. Libre Caslon Display for headlines,
+   Libre Caslon Text for reading. */
+
+#site {
+  --paper: #f6f1e7;
+  --paper-2: #ebe3d3;
+  --sheet: #fffdf8;
+  --ink: #21162f;
+  --ink-2: #4a3f57;          /* 8.4:1 on paper */
+  --purple: #5b318d;         /* brand: rubrics and the primary action, 8.6:1 on paper */
+  --purple-deep: #46226f;
+  --lent: #3a1d5c;
+  --lent-ink: #f4eef8;
+  --lent-2: #d9cce6;         /* secondary text on Lent, 9.6:1 */
+  --green: #8cbf5c;          /* the cross in the logo: used only on Lent */
+  --rule: #cdbfd8;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --display: "Libre Caslon Display", "Libre Caslon Text", Georgia, serif;
+  --text: "Libre Caslon Text", Georgia, serif;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 var(--text);
+}
+:where(#site) :is(h1, h2, h3) { font-family: var(--display); font-weight: 400; line-height: 1.08; letter-spacing: -.005em; margin: 0; text-wrap: balance; }
+:where(#site) :is(p, ul, ol, dl, dd, figure) { margin: 0; }
+:where(#site) :is(ul, ol) { padding: 0; list-style: none; }
+:where(#site) p { text-wrap: pretty; }
+:where(#site) a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+#site ::selection { background: var(--purple); color: #fff; }
+#site :focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
+.wrap { width: min(1240px, 100% - 2.5rem); margin-inline: auto; }
+.rubric { font-style: italic; color: var(--purple); }
+
+/* ---- buttons: square, printed ------------------------------------------ */
+.b { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .7rem 1.35rem; border: 1.5px solid transparent; border-radius: 0;
+  font: 700 1rem/1.15 var(--text); text-decoration: none; cursor: pointer; transition: background-color .25s var(--ease), color .25s var(--ease); }
+.b-purple { background: var(--purple); color: #fff; }
+.b-purple:hover { background: var(--purple-deep); }
+.b-line { background: transparent; color: var(--ink); border-color: var(--ink); }
+.b-line:hover { background: var(--ink); color: var(--paper); }
+.b-green { background: var(--green); color: #17250c; }
+.b-green:hover { background: #a3d077; }
+.acts { display: flex; flex-wrap: wrap; gap: .7rem; }
+
+/* ---- header ------------------------------------------------------------- */
+.top { border-bottom: 1px solid var(--rule); }
+.top-in { display: flex; align-items: center; gap: 1.6rem; min-height: 80px; }
+.brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; margin-right: auto; }
+.brand img { width: 54px; height: 54px; }
+.brand span { font: 400 1.12rem/1.15 var(--text); max-width: 13ch; }
+.top nav { display: flex; gap: 1.5rem; }
+.top nav a { text-decoration: none; padding-block: .35rem; border-bottom: 1px solid transparent; transition: border-color .2s var(--ease); }
+.top nav a:hover { border-color: var(--purple); }
+.top-call { font: 700 1.02rem/1 var(--text); text-decoration: none; color: #fff; background: var(--purple); padding: .85rem 1.05rem; }
+.top-call:hover { background: var(--purple-deep); }
+
+/* ---- the open programme: cover and response on one gutter ---------------- */
+.spread { padding: clamp(1.4rem, 3vw, 2.4rem) 0 clamp(3rem, 6vw, 5rem); }
+.leaflet { display: grid; grid-template-columns: minmax(0, 1.12fr) 56px minmax(0, 1fr); background: var(--sheet); border-block: 3px double var(--ink); }
+.leaflet::before { content: ""; grid-column: 2; grid-row: 1; background: linear-gradient(90deg, transparent, rgba(33, 22, 47, .06) 44%, rgba(33, 22, 47, .16) 50%, rgba(33, 22, 47, .06) 56%, transparent); }
+.cover { grid-column: 1; grid-row: 1; padding: clamp(1.6rem, 3vw, 2.6rem) clamp(1.2rem, 3.4vw, 3rem) clamp(1.4rem, 2.6vw, 2.2rem); text-align: center; display: flex; flex-direction: column; align-items: center; }
+.cover h1 { font-size: clamp(2.2rem, 3.9vw, 3.65rem); line-height: 1.04; max-width: 17ch; }
+.cover .rubric { margin-top: .9rem; font-size: 1.08rem; }
+.cover .lede { margin-top: .6rem; color: var(--ink-2); max-width: 48ch; }
+.cover .acts { justify-content: center; margin-top: 1.3rem; }
+.crowd { margin-top: clamp(1.4rem, 2.4vw, 1.9rem); width: 100%; }
+.crowd img { display: block; width: 100%; aspect-ratio: 2.25 / 1; object-fit: cover; object-position: 50% 0%; }
+.crowd figcaption { margin-top: .5rem; font-style: italic; font-size: .92rem; color: var(--ink-2); }
+
+.response { grid-column: 3; grid-row: 1; padding: clamp(1.6rem, 3vw, 2.6rem) clamp(1.2rem, 3.4vw, 3rem); display: grid; gap: .85rem; align-content: start; }
+.response h2 { font-size: clamp(1.8rem, 2.6vw, 2.4rem); text-align: center; }
+.response > .rubric { text-align: center; font-size: 1rem; margin-bottom: .4rem; max-width: 44ch; justify-self: center; }
+.response label { display: grid; gap: .3rem; font-weight: 700; font-size: .95rem; }
+.response :is(input, select, textarea) { font: 400 1rem/1.4 var(--text); color: var(--ink); background: var(--paper); border: 1px solid #a99bb6; border-radius: 0; min-height: 48px; padding: .6rem .75rem; width: 100%; }
+.response textarea { resize: vertical; min-height: 92px; }
+.response :is(input, select, textarea):focus { border-color: var(--purple); outline: 2px solid var(--purple); outline-offset: 0; }
+.response .b { width: 100%; margin-top: .3rem; font-size: 1.05rem; }
+.note { font-size: .9rem; color: var(--ink-2); font-style: italic; text-align: center; }
+.response.flash { animation: respond 1.4s var(--ease) 1; }
+@keyframes respond { 0% { background: var(--sheet); } 25% { background: #efe4f7; } 100% { background: var(--sheet); } }
+
+/* ---- Good Friday: Lent ------------------------------------------------------ */
+.lent { background: var(--lent); color: var(--lent-ink); padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.lent-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem 4rem; align-items: end; }
+.lent h2 { font-size: clamp(2.3rem, 5vw, 4.4rem); max-width: 11ch; }
+.lent-head p { color: var(--lent-2); font-size: 1.15rem; max-width: 42ch; font-style: italic; }
+.lent-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2rem 4rem; margin: clamp(2.2rem, 4vw, 3.2rem) 0 2.4rem; align-items: center; }
+.order { border-top: 1px solid rgba(244, 238, 248, .28); }
+.order li { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: 1.2rem; padding: 1.35rem 0; border-bottom: 1px solid rgba(244, 238, 248, .28); }
+.order .n { font: 400 3.4rem/.9 var(--display); color: var(--green); font-variant-numeric: lining-nums; }
+.order h3 { font-size: 1.65rem; }
+.order p { margin-top: .3rem; color: var(--lent-2); max-width: 44ch; }
+.lent-photo img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+
+/* ---- our work ---------------------------------------------------------------- */
+.work { padding: clamp(4rem, 8vw, 6.5rem) 0 clamp(3rem, 6vw, 4.5rem); }
+.sec-title { text-align: center; display: grid; justify-items: center; gap: .7rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.sec-title h2 { font-size: clamp(2.2rem, 4.4vw, 3.6rem); }
+.sec-title .rubric { font-size: 1.1rem; max-width: 52ch; }
+.service-list { border-top: 3px double var(--ink); max-width: 1040px; margin-inline: auto; }
+.service-list > div { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: .4rem 3rem; padding: 1.5rem 0; border-bottom: 1px solid var(--rule); }
+.service-list dt { font: 400 1.8rem/1.12 var(--display); }
+.service-list dd { max-width: 60ch; color: var(--ink-2); }
+.service-list dd a { color: var(--purple); font-style: italic; white-space: nowrap; }
+
+/* ---- the member churches gather into one roll (the motion moment) ------- */
+.roll { padding: clamp(3rem, 6vw, 4.5rem) 0 clamp(4rem, 8vw, 6.5rem); overflow: hidden; }
+.churches { columns: 2; column-gap: 4rem; max-width: 1040px; margin-inline: auto; border-top: 3px double var(--ink); padding-top: .4rem; }
+.churches li { break-inside: avoid; font-size: 1.15rem; line-height: 1.35; padding: .85rem 0; border-bottom: 1px solid var(--rule); }
+.churches.scattered li { transform: translate(var(--sx), var(--sy)) rotate(var(--sr)); opacity: .2; }
+.churches.gathering li { transition: transform 1.3s var(--ease) calc(var(--i) * 45ms), opacity .9s var(--ease) calc(var(--i) * 45ms); }
+
+/* ---- venues ------------------------------------------------------------------ */
+.venues { background: var(--paper-2); padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+.venues-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 2rem 5rem; align-items: start; }
+.venues h2 { font-size: clamp(2rem, 3.8vw, 3.2rem); max-width: 14ch; }
+.venues-in > div p { margin: 1.1rem 0 1.6rem; color: var(--ink-2); max-width: 48ch; }
+.venue-facts { border-top: 1px solid var(--ink); }
+.venue-facts li { padding: .95rem 0; border-bottom: 1px solid #c9bcab; font-size: 1.08rem; }
+
+/* ---- our story: a dated register ----------------------------------------------- */
+.story { padding: clamp(4rem, 8vw, 6.5rem) 0; }
+.story-in { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2.5rem 5rem; align-items: start; }
+.story h2 { font-size: clamp(2.2rem, 4.2vw, 3.5rem); max-width: 14ch; margin-bottom: 1.5rem; }
+.story-text p + p { margin-top: 1rem; }
+.story-text p { max-width: 62ch; }
+.register { border-top: 3px double var(--ink); }
+.register li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1.2rem; padding: 1.1rem 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.register b { font: 400 1.9rem/1 var(--display); font-variant-numeric: lining-nums; }
+
+/* ---- the closing response -------------------------------------------------------- */
+.response-close { border-top: 1px solid var(--rule); padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+.close-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 4.5rem; align-items: center; }
+.torches img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.response-close h2 { font-size: clamp(2.6rem, 5.4vw, 4.6rem); }
+.said { font-weight: 700; font-size: clamp(1.2rem, 1.8vw, 1.45rem); line-height: 1.45; margin: 1.1rem 0 1.8rem !important; max-width: 34ch; }
+
+/* ---- visit -------------------------------------------------------------------------- */
+.visit { background: var(--sheet); border-top: 3px double var(--ink); padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+.visit-in { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 2rem 5rem; align-items: start; }
+.visit h2 { font-size: clamp(2rem, 3.6vw, 3rem); max-width: 12ch; }
+.visit .rubric { margin-top: .9rem; font-size: 1.1rem; max-width: 36ch; }
+.facts { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .7rem 1.5rem; margin-bottom: 1.8rem; padding-top: 1.2rem; border-top: 1px solid var(--ink); }
+.facts dt { font-weight: 700; }
+.facts dd { overflow-wrap: anywhere; }
+.acts.map iframe { flex-basis: 100%; width: 100%; height: 340px; border: 0; }
+
+/* ---- footer and phone dock ------------------------------------------------------- */
+.foot { background: var(--ink); color: rgba(255, 255, 255, .84); padding: 2.2rem 0 2.4rem; }
+.foot-in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 3rem; }
+.foot strong { color: #fff; font: 400 1.2rem/1.3 var(--display); }
+.dock { grid-template-columns: 1fr 1fr 1.25fr; gap: 6px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); background: var(--ink); }
+.dock a { display: grid; place-items: center; min-height: 48px; font: 700 1rem/1 var(--text); text-decoration: none; color: #fff; border: 1px solid rgba(255, 255, 255, .3); }
+#site .dock a.dock-main { background: var(--purple); border-color: var(--purple); }
+
+/* ---- smaller screens ---------------------------------------------------------------- */
+@media (max-width: 1100px) {
+  .top nav { gap: 1.1rem; font-size: .98rem; }
+  .leaflet { grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr); }
+}
+@media (max-width: 960px) {
+  .top nav { display: none; }
+}
+@media (max-width: 860px) {
+  .top-in { min-height: 66px; gap: 1rem; }
+  .brand img { width: 44px; height: 44px; }
+  .brand span { font-size: 1.1rem; }
+  /* one page at a time: cover, then the response, then the photo */
+  .leaflet { display: flex; flex-direction: column; text-align: center; padding-top: 1.5rem; }
+  .leaflet::before { display: none; }
+  .cover { display: contents; }
+  .cover > * { margin-inline: clamp(1rem, 4vw, 2rem); }
+  .cover .acts { margin-bottom: 1.6rem; }
+  .response { order: 5; border-top: 1px solid var(--rule); text-align: left; }
+  .crowd { order: 6; width: auto; margin: 0 clamp(1rem, 4vw, 2rem) 1.4rem; }
+  .cover h1, .cover .lede { align-self: center; }
+  .lent-head, .lent-body, .venues-in, .story-in, .close-in, .visit-in { grid-template-columns: 1fr; }
+  .service-list > div { grid-template-columns: 1fr; }
+  .churches { columns: 1; }
+  .foot { padding-bottom: 6rem; }
+}
+@media (max-width: 560px) {
+  .spread { padding-top: .9rem; }
+  .brand span { font-size: 1rem; }
+  .top-call { font-size: .95rem; padding: .75rem .8rem; }
+  .leaflet { padding-top: 1.2rem; }
+  .cover h1 { font-size: 2.1rem; }
+  .cover .acts .b { flex: 1 1 auto; }
+  .response { padding: 1.5rem 1rem; }
+  .order li { grid-template-columns: 3rem minmax(0, 1fr); }
+  .order .n { font-size: 2.7rem; }
+  .facts { grid-template-columns: 1fr; gap: .1rem; }
+  .facts dd { margin-bottom: .6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .response.flash { animation: none; }
+  #site * { transition: none !important; }
+}
+.nw { white-space: nowrap; }

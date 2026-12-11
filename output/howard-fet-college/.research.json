@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:50:52.313Z",
+  "url": "howardfetcollege.co.za",
+  "slug": "howard-fet-college",
+  "business": {
+    "name": "Howard FET College",
+    "location": "Durban CBD",
+    "sector": "Private FET college",
+    "website": "https://www.howardfetcollege.co.za/",
+    "linkedin": "",
+    "phone": "031 301 2523",
+    "phoneRejected": "",
+    "email": "admin@howardfetcollege.co.za",
+    "whatsapp": "0797450669",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\howard-fet-college\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\howard-fet-college\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 6202,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\howard-fet-college\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\howard-fet-college\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 12359,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "howardfetcollege.co.za",
+    "fetchedAt": "2026-12-10T13:50:26.153Z",
+    "http": {
+      "finalUrl": "https://www.howardfetcollege.co.za/",
+      "origin": "https://www.howardfetcollege.co.za",
+      "status": 200,
+      "ttfbMs": 1095,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:50:13 GMT",
+        "keep-alive": "timeout=2, max=100",
+        "link": "<https://www.howardfetcollege.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://www.howardfetcollege.co.za/wp-json/wp/v2/pages/4899>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.howardfetcollege.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "set-cookie": "__wpdm_client=66f3f51628406f8cf5c09c72e8303078; path=/; domain=www.howardfetcollege.co.za; secure; HttpOnly",
+        "transfer-encoding": "chunked",
+        "x-tec-api-origin": "https://www.howardfetcollege.co.za",
+        "x-tec-api-root": "https://www.howardfetcollege.co.za/wp-json/tribe/events/v1/",
+        "x-tec-api-version": "v1"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "howardfetcollege.co.za",
+      "validFrom": "Nov 16 18:19:17 2026 GMT",
+      "validTo": "Feb 14 18:19:16 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 66,
+      "altNames": [
+        "cpanel.howardfetcollege.co.za",
+        "cpcalendars.howardfetcollege.co.za",
+        "cpcontacts.howardfetcollege.co.za",
+        "howardfetcollege.co.za",
+        "howardfetcollege.co.za.154-0-175-51.cpanel.site",
+        "mail.howardfetcollege.co.za",
+        "webdisk.howardfetcollege.co.za",
+        "webmail.howardfetcollege.co.za",
+        "www.howardfetcollege.co.za",
+        "www.howardfetcollege.co.za.154-0-175-51.cpanel.site"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Howard FET College – Knowledge is Supremacy",
+      "description": "",
+      "canonical": "https://www.howardfetcollege.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "user-scalable=no, width=device-width, initial-scale=1, maximum-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.1.5"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "Get in touch with us…"
+      ],
+      "h3": [
+        "Unleash your potential",
+        "Howard FET College",
+        "National N Diploma Programmes",
+        "General Information",
+        "Some of theFaculties we have",
+        "Calendar",
+        "Our trusted sponsors"
+      ],
+      "h4": [
+        "Admission Process",
+        "Professional Services",
+        "Placement Services"
+      ],
+      "h5": [
+        "Public Management",
+        "Human Resource Management",
+        "Business Management",
+        "Electrical Engineering",
+        "Civil Engineering",
+        "Mechanical Engineering",
+        "Information",
+        "Legal",
+        "Links",
+        "Head Office",
+        "Ixopo Campus"
+      ]
+    },
+    "panelTitles": [
+      "Privacy Policy",
+      "Terms of Use",
+      "Home",
+      "About",
+      "Accreditations",
+      "Campuses",
+      "Durban Campus",
+      "Ixopo Campus",
+      "Media",
+      "Events",
+      "Gallery",
+      "Contact",
+      "APPLY TODAY!"
+    ],
+    "images": {
+      "total": 18,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 72,
+      "uniquePaths": 16,
+      "paths": [
+        "/privacy-policy-2",
+        "/terms-of-use",
+        "/",
+        "/about-howard-fet-college",
+        "/accreditations",
+        "/campuses",
+        "/durban-campus",
+        "/ixopo-campus",
+        "/events/list",
+        "/gallery",
+        "/contact",
+        "/applytoday1.html",
+        "/download/prospectus-draft-2025",
+        "/events",
+        "/download/student-academic-calendar-s1-2025",
+        "/download/students-academic-calendar-t1-2025"
+      ],
+      "estimatedPageCount": 16,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "APPLY TODAY! · Welcome Courses Team Contact Us HOWARD FET COLLEGE OFFICIAL WEBSITE WELCOME TO · Unleash your potential",
+      "foldParts": [
+        "APPLY TODAY!",
+        "Welcome Courses Team Contact Us HOWARD FET COLLEGE OFFICIAL WEBSITE WELCOME TO",
+        "Unleash your potential"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 19,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "electrical",
+        "engineering",
+        "construction",
+        "legal"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact",
+          "href": "https://www.howardfetcollege.co.za/contact/"
+        },
+        {
+          "text": "Contact",
+          "href": "https://www.howardfetcollege.co.za/contact/"
+        },
+        {
+          "text": "APPLY TODAY!",
+          "href": "https://www.howardfetcollege.co.za/applytoday1.html"
+        },
+        {
+          "text": "More Info",
+          "href": "http://www.howardfetcollege.co.za/about-howard-fet-college/"
+        },
+        {
+          "text": "Register Now",
+          "href": "https://www.howardfetcollege.co.za/applytoday1.html"
+        },
+        {
+          "text": "All Programs",
+          "href": "http://www.howardfetcollege.co.za/campuses/"
+        },
+        {
+          "text": "DOWNLOAD PROSPECTUS",
+          "href": "https://www.howardfetcollege.co.za/download/prospectus-draft-2025/?wpdmdl=5370&refresh=6756a9f0d4ae11733732848"
+        },
+        {
+          "text": "APPLY NOW",
+          "href": "https://www.howardfetcollege.co.za/applytoday1.html"
+        },
+        {
+          "text": "VIEW MORE",
+          "href": "/contact"
+        },
+        {
+          "text": "Download Academic Calendar",
+          "href": "http://www.howardfetcollege.co.za/download/academic-calendar-2022/"
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://www.howardfetcollege.co.za/contact/"
+        },
+        {
+          "text": "BOOK A TOUR",
+          "href": "#"
+        }
+      ],
+      "primaryCtaText": "Contact",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 6,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:+27 31 301 2523",
+        "tel:0313012523",
+        "tel:086 665 1426",
+        "tel:086 665 1426"
+      ],
+      "mailtoLinks": [
+        "mailto:admin@howardfetcollege.co.za",
+        "mailto:ixopocampus@howardfetcollege.co.za"
+      ],
+      "whatsappLinks": [
+        "https://api.whatsapp.com/send?phone=0797450669",
+        "https://api.whatsapp.com/send?phone=+27797450669",
+        "https://api.whatsapp.com/send?phone=+27797450669"
+      ],
+      "forms": []
+    },
+    "text": {
+      "body": " Privacy Policy Terms of Use Privacy Policy Terms of Use Home About Accreditations Campuses Durban Campus Ixopo Campus Media Events Gallery Contact Home About Accreditations Campuses Durban Campus Ixopo Campus Media Events Gallery Contact APPLY TODAY! Welcome Courses Team Contact Us HOWARD FET COLLEGE OFFICIAL WEBSITE WELCOME TO OUR COURSES GET MORE INFO ON SEE MORE OUR TEAM OF DEDICATED PERSONNEL INTRODUCING CONTACT US ...AND GET ON THE PATH TO SUCCESS TODAY!! Unleash your potential The main directive of Howard FET College is to provide reachable and costs effective education and training within the prescribed learning framework. Its mission is to provide innovative educational environments, opportunities and experiences that enables individuals, communities to grow and prosper. Ensuring that innovation, creativity and responsiveness remain the driving force… More Info Howard FET College is a sundry, progressive learning environment with a vision of becoming the premier source of education and personnel training. The main directive of Howard FET College is to provide reachable and costs effective education and training within the prescribed learning framework. Its mission is to provide innovative educational environments, opportunities and experiences that enables individuals… Register Now National N Diploma Programmes The National N4 – N6 programmes (NATED) are aimed at post matric students who akin to enter the job market comparatively. The courses are aimed at encouraging self-employment and mounting students in the practical component of the work environment. Public Management Public Management is concerned with the study of government, its processes, structures, and functions, as well as the way in which society is managed… Human Resource Management Human Resource Management (HRM) is the function within an organization that focuses on the recruitment of management and providing direction… Business Management This programme allows you to develop a broad understanding of business organizations and provides you with subject-specific knowledge… Electrical Engineering An electrical engineer is someone who designs and develops new electrical equipment solves problems and tests equipment. Civil Engineering Civil engineering is a professional engineering discipline that deals with the design, construction, and maintenance of the physical… Mechanical Engineering Mechanical engineering is the discipline that applies the principles of engineering, physics, and materials science for the design, analysis… All Programs General Information Please take note of the following information… Admission Process Confirmation of Entry requirements (Grade 12/NSC or N3 Certificate or equivalent; Signing of Contract; Payment of Registration Fee; Issuing of Student Number; Issuing of Student Card; Issuing of Time Table Professional Services Career Assistance: Our in-house skilled advisors assist the learners to contest their capability to potential courses and future careers. Progress Reports: Progress Reports are received during your course period and any other information in respect of your studies at Howard FET College. Placement Services On completion of your course, Howard FET College assists learners in finding jobs through our in-house recruitment services. These placements are not definite for every student; however, students will be presented with opportunities in respect thereof. DOWNLOAD PROSPECTUS Some of theFaculties we have The National N4 – N6 programmes (NATED) are aimed at post matric students who akin to enter the job market comparatively. The courses are aimed at encouraging self-employment and mounting students in the practical component of the work environment. APPLY NOW Faculty of Humanities This entails such courses as Human Resources, Public Management, Business Management, etc. Faculty of Engineering This entails such courses as: Civil Engineering, Electrical Engineering, Mechanical Engineering etc. CONTACT DETAILS Get in touch with us… VIEW MORE Calendar Here are the latest events happening at our institution. Date and Events are subject to change at a moment’s notice. Orientation Week (New Students) 20, 21 and 22 January 2025 College Opens 06 January 2025 Release of DHET Results 08 January 2025 Registrations Commence 06 January 2025 Classes Commence 23 January 2025 Download Academic Calendar Women's Day Celebration 08 August 2025 Our trusted sponsors +27 31 301 2523 +27 79 748 0669 admin@howardfetcollege.co.za Copyright © 2025 Howard FET College.All Rights Reserved. Information Home About Us Durban Campus Ixopo Campus Events Gallery Contact Us Legal Privacy Policy Terms of Use Links Campuses Academic Calendar 2025 Student’s Academic Calendar – T1 2025 Head Office 21 Joe Slovo Street,10th Floor, Zumaysha Building Durban,KwaZulu-NatalTel: 031 301 2523(WhatsApp) 079 745 0669Fax: 086 665 1426 Ixopo Campus 17 Margaret Street, IxopoTel: 039 834 1451(WhatsApp) 079 745 0669Fax: 086 665 1426Email: ixopocampus@howardfetcollege.co.za Privacy Settings We use cookies to enhance your experience while using our website. If you are using our Services via a browser you can restrict, block or remove cookies through your web browser settings. We also use content and scripts from third parties that may use tracking technologies. You can selectively provide your consent below to allow such third party embeds. For complete information about the cookies we use, data we collect and how we process them, please check our Privacy Policy Youtube Consent to display content from - Youtube Vimeo Consent to display content from - Vimeo Google Maps Consent to display content from - Google Spotify Consent to display content from - Spotify Sound Cloud Consent to display content from - Sound Save BOOK A TOUR ",
+      "wordCount": 846,
+      "visible": "Privacy Policy Terms of Use HOME ABOUT ACCREDITATIONS CAMPUSES MEDIA CONTACT APPLY TODAY! Welcome Courses Team Contact Us HOWARD FET COLLEGE OFFICIAL WEBSITE WELCOME TO Unleash your potential The main directive of Howard FET College is to provide reachable and costs effective education and training within the prescribed learning framework. Its mission is to provide innovative educational environments, opportunities and experiences that enables individuals, communities to grow and prosper. Ensuring that innovation, creativity and responsiveness remain the driving force… MORE INFO Howard FET College is a sundry, progressive learning environment with a vision of becoming the premier source of education and personnel training. The main directive of Howard FET College is to provide reachable and costs effective education and training within the prescribed learning framework. Its mission is to provide innovative educational environments, opportunities and experiences that enables individuals… REGISTER NOW National N Diploma Programmes The National N4 – N6 programmes (NATED) are aimed at post matric students who akin to enter the job market comparatively. The courses are aimed at encouraging self-employment and mounting students in the practical component of the work environment. Public Management Public Management is concerned with the study of government, its processes, structures, and functions, as well as the way in which society is managed… Human Resource Management Human Resource Management (HRM) is the function within an organization that focuses on the recruitment of management and providing direction… Business Management This programme allows you to develop a broad understanding of business organizations and provides you with subject-specific knowledge… Electrical Engineering An electrical engineer is someone who designs and develops new electrical equipment solves problems and tests equipment. Civil Engineering Civil engineering is a professional engineering discipline that deals with the design, construction, and maintenance of the physical… Mechanical Engineering Mechanical engineering is the discipline that applies the principles of engineering, physics, and materials science for the design, analysis… ALL PROGRAMS General Information Please take note of the following information… Admission Process Confirmation of Entry requirements (Grade 12/NSC or N3 Certificate or equivalent; Signing of Contract; Payment of Registration Fee; Issuing of Student Number; Issuing of Student Card; Issuing of Time Table Professional Services Career Assistance: Our in-house skilled advisors assist the learners to contest their capability to potential courses and future careers. Progress Reports: Progress Reports are received during your course period and any other information in respect of your studies at Howard FET College. Placement Services On completion of your course, Howard FET College assists learners in finding jobs through our in-house recruitment services. These placements are not definite for every student; however, students will be presented with opportunities in respect thereof. DOWNLOAD PROSPECTUS Some of the Faculties we have The National N4 – N6 programmes (NATED) are aimed at post matric students who akin to enter the job market comparatively. The courses are aimed at encouraging self-employment and mounting students in the practical component of the work environment. APPLY NOW Faculty of Humanities This entails such courses as Human Resources, Public Management, Business Management, etc. Faculty of Engineering This entails such courses as: Civil Engineering, Electrical Engineering, Mechanical Engineering etc. CONTACT DETAILS Get in touch with us… VIEW MORE Calendar Here are the latest events happening at our institution. Date and Events are subject to change at a moment’s notice. Orientation Week (New Students) 20, 21 and 22 January 2025 College Opens 06 January 2025 Release of DHET Results 08 January 2025 Registrations Commence 06 January 2025 Classes Commence 23 January 2025 DOWNLOAD ACADEMIC CALENDAR Women's Day Celebration 08 August 2025 Our trusted sponsors +27 31 301 2523 +27 79 748 0669 admin@howardfetcollege.co.za Copyright © 2025 Howard FET College. All Rights Reserved. Information Home About Us Durban Campus Ixopo Campus Events Gallery Contact Us Legal Privacy Policy Terms of Use Links Campuses Academic Calendar 2025 Student’s Academic Calendar – T1 2025 Head Office 21 Joe Slovo Street, 10th Floor, Zumaysha Building Durban, KwaZulu-Natal Tel: 031 301 2523 (WhatsApp) 079 745 0669 Fax: 086 665 1426 Ixopo Campus 17 Margaret Street, Ixopo Tel: 039 834 1451 (WhatsApp) 079 745 0669 Fax: 086 665 1426 Email: ixopocampus@howardfetcollege.co.za BOOK A TOUR",
+      "visibleWordCount": 685
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 4291410,
+      "jsBytes": 1028659,
+      "cssBytes": 630576,
+      "imgBytes": 1948212,
+      "fontBytes": 394944,
+      "htmlBytes": 289019,
+      "mediaBytes": 0,
+      "requestCount": 90,
+      "largestJs": "js/rs6.min.js (406 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.howardfetcollege.co.za/wp-content/uploads/2022/07/Banner_new_001.jpg",
+          "kind": "img",
+          "bytes": 769964
+        },
+        {
+          "url": "https://www.howardfetcollege.co.za/wp-content/plugins/revslider/public/assets/js/rs6.min.js?ver=6.6.14",
+          "kind": "js",
+          "bytes": 415776
+        },
+        {
+          "url": "https://www.howardfetcollege.co.za/",
+          "kind": "html",
+          "bytes": 280827
+        },
+        {
+          "url": "https://www.howardfetcollege.co.za/wp-content/uploads/2022/07/training-facilitation.jpg",
+          "kind": "img",
+          "bytes": 206969
+        },
+        {
+          "url": "https://www.howardfetcollege.co.za/wp-content/uploads/2022/05/pic02-1.jpg",
+          "kind": "img",
+          "bytes": 193873
+        },
+        {
+          "url": "https://www.howardfetcollege.co.za/wp-content/plugins/tatsu/includes/icons/tatsu_icons/fonts/tatsu-icons.ttf?1deqen",
+          "kind": "font",
+          "bytes": 167916
+        },
+        {
+          "url": "https://www.howardfetcollege.co.za/wp-content/uploads/2022/05/pic03-1.jpg",
+          "kind": "img",
+          "bytes": 167763
+        },
+        {
+          "url": "https://www.howardfetcollege.co.za/wp-content/plugins/revslider/public/assets/js/rbtools.min.js?ver=6.6.14",
+          "kind": "js",
+          "bytes": 165505
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 4,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#363636",
+          "weight": 940
+        },
+        {
+          "hex": "#98012e",
+          "weight": 178
+        },
+        {
+          "hex": "#313233",
+          "weight": 27
+        },
+        {
+          "hex": "#003263",
+          "weight": 20
+        },
+        {
+          "hex": "#72777c",
+          "weight": 8
+        },
+        {
+          "hex": "#323232",
+          "weight": 8
+        },
+        {
+          "hex": "#222222",
+          "weight": 6
+        },
+        {
+          "hex": "#cccccc",
+          "weight": 5
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#4a8eff",
+          "why": "css --color-primary"
+        },
+        {
+          "hex": "#98012e",
+          "why": "button bg"
+        },
+        {
+          "hex": "#98012e",
+          "why": "button bg"
+        },
+        {
+          "hex": "#98012e",
+          "why": "button border"
+        },
+        {
+          "hex": "#98012e",
+          "why": "button bg"
+        },
+        {
+          "hex": "#f8f8f8",
+          "why": "button border"
+        },
+        {
+          "hex": "#98012e",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Hind, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "\"Times New Roman\"",
+        "\"Proxima Nova\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif"
+      ],
+      "logoUrl": "https://www.howardfetcollege.co.za/wp-content/uploads/2022/07/Howard_FET_College-Logo.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 280827,
+    "_rendered": true
+  }
+}

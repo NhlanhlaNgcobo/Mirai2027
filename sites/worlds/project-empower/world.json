@@ -1,0 +1,7 @@
+{
+  "images": [
+    { "name": "circle", "src": "https://www.projectempower.org.za/images/feature-2.jpg", "width": 1200 },
+    { "name": "floor", "src": "https://www.projectempower.org.za/images/programmes.jpg", "width": 958 },
+    { "name": "women", "src": "https://www.projectempower.org.za/images/feature-3.jpg", "width": 1200 }
+  ]
+}

@@ -1,0 +1,182 @@
+<header class="top" data-fix="logo brand">
+  <div class="wrap top-in">
+    <a class="brand" href="#main">{{logo}}<span>Bike &amp; Bean <em>On Point</em></span></a>
+    <nav aria-label="Main">
+      <a href="#services">Menu</a><a href="#about">About us</a><a href="#enquire">Pop-up catering</a><a href="#visit">Find us</a>
+    </nav>
+    <a class="top-call" href="{{tel}}" data-fix="call phone">082 065 7096</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="shade" data-hero aria-labelledby="h1">
+  <div class="wrap shade-in">
+    <div class="table" data-fix="headline value-prop title mobile">
+      <h1 id="h1">Coffee with a harbour view at On Point, Durban</h1>
+      <p class="lede">Perfectly brewed coffee, fresh baked goods and simple, delicious meals at On Point Waterfront. We open at 05:30, so you can have your coffee while the sun rises over the harbour.</p>
+      <div class="acts">
+        <a class="b b-green" href="{{tel}}" data-fix="call phone">Call 082 065 7096</a>
+        <a class="b b-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bike%20and%20Bean%2C%20On%20Point%20Waterfront%2C%201%20Mahatma%20Gandhi%20Road%2C%20Durban" rel="noopener">Get directions</a>
+      </div>
+      <figure class="view">
+        <img src="{{asset:harbour}}" {{size:harbour}} alt="Red umbrellas and tables at On Point Waterfront, looking over Durban harbour" fetchpriority="high">
+      </figure>
+    </div>
+
+    <div class="side">
+      <div class="status" data-open="unknown">
+        <svg class="umb" viewBox="-115 -115 230 230" aria-hidden="true" focusable="false"><g class="canopy"><path class="gore" style="--i:0" fill="var(--gore-a)" d="M0 0L-38.3 -92.4Q0.0 -112.0 38.3 -92.4Z"/><path class="gore" style="--i:1" fill="var(--gore-b)" d="M0 0L38.3 -92.4Q79.2 -79.2 92.4 -38.3Z"/><path class="gore" style="--i:2" fill="var(--gore-a)" d="M0 0L92.4 -38.3Q112.0 0.0 92.4 38.3Z"/><path class="gore" style="--i:3" fill="var(--gore-b)" d="M0 0L92.4 38.3Q79.2 79.2 38.3 92.4Z"/><path class="gore" style="--i:4" fill="var(--gore-a)" d="M0 0L38.3 92.4Q0.0 112.0 -38.3 92.4Z"/><path class="gore" style="--i:5" fill="var(--gore-b)" d="M0 0L-38.3 92.4Q-79.2 79.2 -92.4 38.3Z"/><path class="gore" style="--i:6" fill="var(--gore-a)" d="M0 0L-92.4 38.3Q-112.0 0.0 -92.4 -38.3Z"/><path class="gore" style="--i:7" fill="var(--gore-b)" d="M0 0L-92.4 -38.3Q-79.2 -79.2 -38.3 -92.4Z"/></g><g class="ribs"><line class="rib" x1="0" y1="0" x2="-38.3" y2="-92.4"/><line class="rib" x1="0" y1="0" x2="38.3" y2="-92.4"/><line class="rib" x1="0" y1="0" x2="92.4" y2="-38.3"/><line class="rib" x1="0" y1="0" x2="92.4" y2="38.3"/><line class="rib" x1="0" y1="0" x2="38.3" y2="92.4"/><line class="rib" x1="0" y1="0" x2="-38.3" y2="92.4"/><line class="rib" x1="0" y1="0" x2="-92.4" y2="38.3"/><line class="rib" x1="0" y1="0" x2="-92.4" y2="-38.3"/></g><circle class="finial" r="9"/></svg>
+        <div class="status-text">
+          <p class="open-now">Open every day from 05:30</p>
+          <p class="today">On Point Waterfront, 1 Mahatma Gandhi Road</p>
+        </div>
+      </div>
+
+      <form class="order" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="form-h">
+        <h2 id="form-h">Ask about <span class="nw">pop-up</span> catering</h2>
+        <p class="lead">We bring coffee, meals and refreshments to corporate gatherings, weddings and community events. Tell us the date and the kind of event.</p>
+        <div class="two">
+          <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+        </div>
+        <div class="two">
+          <label>Event date<input type="date" name="date"></label>
+          <label>Type of event
+            <select name="event">
+              <option>Corporate gathering</option>
+              <option>Wedding</option>
+              <option>Community event</option>
+              <option>Something else</option>
+            </select>
+          </label>
+        </div>
+        <button class="b b-green" type="submit">Send my catering request</button>
+        <p class="note">Four quick fields. We get back to you to talk through the details.</p>
+        {{formmsg}}
+      </form>
+    </div>
+  </div>
+  <div class="valance" aria-hidden="true"></div>
+</section>
+
+<section class="board" id="services" data-fix="services pages seo" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="board-head">
+      <h2 id="menu-h">What's on the menu at On Point</h2>
+      <p>Coffee is at the centre of what we do, made with Grade 1 coffee beans.</p>
+    </div>
+    <div class="board-in">
+      <div class="drinks">
+        <h3>Hot drinks</h3>
+        <table>
+          <caption class="vh">Hot drink prices</caption>
+          <thead><tr><td></td><th scope="col">250 ml</th><th scope="col">350 ml</th><th scope="col">Almond milk</th></tr></thead>
+          <tbody>
+              <tr><th scope="row">Cappuccino</th><td>R32</td><td>R42</td><td>R48</td></tr>
+              <tr><th scope="row">Americano</th><td>R30</td><td>R36</td><td>R48</td></tr>
+              <tr><th scope="row">Red cappuccino</th><td>R36</td><td>R42</td><td>R48</td></tr>
+              <tr><th scope="row">Chai latte</th><td>R36</td><td>R42</td><td>R48</td></tr>
+              <tr><th scope="row">Mocha</th><td>R36</td><td>R42</td><td>R48</td></tr>
+              <tr><th scope="row">Flat white</th><td>R36</td><td><span class="vh">not served</span></td><td>R42</td></tr>
+              <tr><th scope="row">Cortado</th><td>R30</td><td><span class="vh">not served</span></td><td>R36</td></tr>
+              <tr><th scope="row">Double macchiato</th><td>R30</td><td><span class="vh">not served</span></td><td>R36</td></tr>
+              <tr><th scope="row">Hot chocolate</th><td>R36</td><td>R42</td><td><span class="vh">not served</span></td></tr>
+              <tr><th scope="row">Five Roses tea</th><td><span class="vh">not served</span></td><td>R26</td><td><span class="vh">not served</span></td></tr>
+              <tr><th scope="row">Rooibos tea</th><td><span class="vh">not served</span></td><td>R26</td><td><span class="vh">not served</span></td></tr>
+          </tbody>
+        </table>
+        <p class="small">Tea includes 100% pure Ceylon single-origin tea.</p>
+      </div>
+      <div class="cold">
+        <div class="item"><h3>Waffles <b>R36</b></h3><p>Golden, crisp and fluffy warm waffles served with creamy ice cream.</p></div>
+        <div class="item"><h3>Crush <b>R48</b></h3><p>Icy and slushy, in berry, mango or lemonade.</p></div>
+        <div class="item"><h3>Milkshakes <b>R48</b></h3><p>Custard, custard and coffee, berry, mango and lemonade, or the classics: chocolate, lime, strawberry, banana and bubblegum.</p></div>
+        <div class="item"><h3>Cakes, bakes and pastries</h3><p>Baked fresh every day.</p></div>
+        <div class="item"><h3>Simple, delicious meals</h3><p>A snack or a meal to go with your coffee.</p></div>
+      </div>
+    </div>
+    <p class="board-note">Prices from our current menu board.</p>
+  </div>
+</section>
+
+<section class="seats" id="more" data-fix="photos view gallery" aria-labelledby="seats-h">
+  <div class="wrap">
+    <div class="seats-head">
+      <h2 id="seats-h">The best seats on the harbour</h2>
+      <p>On Point looks out over the entrance to Durban harbour, the largest natural harbour entrance in the Southern Hemisphere.</p>
+    </div>
+    <div class="seats-grid">
+      <figure class="s1"><img src="{{asset:ship}}" {{size:ship}} alt="A ship passing On Point Waterfront at the Durban harbour entrance" loading="lazy"></figure>
+      <figure class="s2"><img src="{{asset:counter}}" {{size:counter}} alt="The Bike &amp; Bean counter at On Point Waterfront" loading="lazy"></figure>
+      <figure class="s3"><img src="{{asset:croissant}}" {{size:croissant}} alt="Two coffees and a croissant at Bike &amp; Bean On Point" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about" data-fix="about team trust" aria-labelledby="about-h">
+  <div class="wrap about-in">
+    <figure class="viki"><img src="{{asset:viki}}" {{size:viki}} alt="Viki Ferreira, owner of Bike &amp; Bean" loading="lazy"></figure>
+    <div>
+      <h2 id="about-h">A Durban coffee shop with the community at its heart</h2>
+      <p>Bike &amp; Bean is named for the bike hire it offered before Covid. Today it is all about coffee: a vibrant place for Durban residents and visitors to meet over a perfectly brewed cup, fresh baked goods or a simple meal.</p>
+      <p>Viki Ferreira, Durban's 'Coffee Queen', is the hands-on owner and runs the business day to day with her team. Bike &amp; Bean also runs Forest Caf&eacute; on the Umhlanga boardwalk, and has catered for MSC Cruises passengers, the Logos Hope and Mercy Ships volunteers in Durban.</p>
+    </div>
+  </div>
+</section>
+
+<section class="event" data-fix="cta closing" aria-labelledby="event-h">
+  <div class="wrap event-in">
+    <div>
+      <h2 id="event-h">Planning an event?</h2>
+      <p>From a corporate gathering to a wedding, Bike &amp; Bean brings the coffee, meals and refreshments to you.</p>
+      <div class="acts">
+        <a class="b b-cream" href="#enquire">Ask about pop-up catering</a>
+        <a class="b b-ghost" href="{{tel}}" data-fix="call phone">Call 082 065 7096</a>
+      </div>
+    </div>
+    <figure><img src="{{asset:popup}}" {{size:popup}} alt="The Bike &amp; Bean team in matching shirts at their pop-up coffee stand, with a cruise ship behind" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="visit" id="visit" data-fix="contact address map hours" aria-labelledby="visit-h">
+  <div class="wrap visit-in">
+    <div>
+      <h2 id="visit-h">Find us on the Point</h2>
+      <p>At On Point Waterfront, 1 Mahatma Gandhi Road, overlooking the harbour entrance. Keep an eye on On Point Waterfront's socials for entertainment and events.</p>
+      <dl class="facts">
+        <dt>Address</dt><dd>{{address}}</dd>
+        <dt>Phone</dt><dd><a href="{{tel}}" data-fix="call phone">{{phone}}</a></dd>
+        <dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd>
+      </dl>
+    </div>
+    <div>
+      <table class="hours">
+        <caption>Opening hours</caption>
+        <tbody>
+          <tr data-days="1,2,3,4,5"><th scope="row">Mon to Fri</th><td>05:30 to 17:00</td></tr>
+          <tr data-days="6"><th scope="row">Saturday</th><td>05:30 to 19:00</td></tr>
+          <tr data-days="0"><th scope="row">Sunday</th><td>05:30 to 17:00</td></tr>
+          <tr><th scope="row">Public holidays</th><td>05:30 to 19:00</td></tr>
+        </tbody>
+      </table>
+      <div class="acts map">
+        <a class="b b-green" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bike%20and%20Bean%2C%20On%20Point%20Waterfront%2C%201%20Mahatma%20Gandhi%20Road%2C%20Durban" rel="noopener">Get directions</a>
+        <button class="b b-line" type="button" data-map="Bike and Bean, On Point Waterfront, 1 Mahatma Gandhi Road, Durban">Show the map</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><strong>Bike &amp; Bean On Point</strong><br>{{address}}</p>
+    <p><a href="{{tel}}">{{phone}}</a><br><a href="mailto:{{email}}">{{email}}</a></p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a href="{{tel}}">Call</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Bike%20and%20Bean%2C%20On%20Point%20Waterfront%2C%201%20Mahatma%20Gandhi%20Road%2C%20Durban" rel="noopener">Directions</a>
+  <a href="#enquire" class="dock-main">Catering</a>
+</nav>

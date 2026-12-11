@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "professional_services_ui_ux_design_reference",
+  "created_at": "2026-09-14",
+  "locale": "en-ZA",
+  "currency": "ZAR",
+  "timezone": "Africa/Johannesburg",
+  "next_agent_instructions": {
+    "purpose": "Use this JSON to design a website mockup. It is not a website implementation.",
+    "authored_by": "MiraiStack audit engine — derived from the live-site crawl plus Sept 2026 professional-services UX research.",
+    "must_preserve": [
+      "The firm's own brand hue (tokens are contrast-adjusted, never re-hued)",
+      "Separation of verified facts from draft positioning copy",
+      "Absence of any fabricated credential, fee, accreditation or review"
+    ],
+    "do_not_infer": [
+      "Admission dates, professional registrations or B-BBEE levels",
+      "Fee structures or whether a consultation is free",
+      "Named practitioners not published on the firm's own site"
+    ],
+    "mockup_mode": "No real enquiries, appointments or marketing signups are submitted."
+  },
+  "business": {
+    "prospect_name": "NCM Quantity Surveyors",
+    "folder": "ncm-quantity-surveyors",
+    "industry": "Quantity surveying & project management",
+    "location": "Durban Central, KwaZulu-Natal",
+    "positioning_proposal": "A multi-disciplinary built-environment practice working from Corporate Place, Dorothy Nyembe Street.",
+    "facts": []
+  },
+  "evidence_and_unknowns": {
+    "audit": {
+      "path": "../../../output/ncm-quantity-surveyors/audit.json",
+      "observed_issues": [
+        "Enquiry form does not deliver.",
+        "No clickable phone number.",
+        "No analytics installed; 2.4 MB page weight."
+      ]
+    },
+    "owner_inputs_required": [
+      "Named principals and SACQSP / SACPCMP registrations",
+      "Projects that may be published as references",
+      "Direct phone for new enquiries"
+    ],
+    "do_not_publish_without_verification": [
+      "Fees, hourly rates and whether the first consultation is free",
+      "Professional registrations, admission dates and practice numbers",
+      "B-BBEE level and ownership claims",
+      "Client names, testimonials, reviews and case outcomes",
+      "Years-in-practice and project counts"
+    ],
+    "generated_copy_status": "Draft positioning only; not verified operational copy."
+  },
+  "brand": {
+    "strategy": "Primary is the firm's own extracted brand hue, darkened only as far as needed for white text to clear 4.5:1. Source colour #2A3757.",
+    "proposed_ui_colours": [
+      {
+        "token": "primary",
+        "hex": "#2A3757",
+        "role": "Buttons, links and selected controls",
+        "provenance": "firm_brand_contrast_adjusted"
+      },
+      {
+        "token": "accent",
+        "hex": "#5F6981",
+        "role": "Highlights and secondary emphasis",
+        "provenance": "firm_brand_tint"
+      },
+      {
+        "token": "background",
+        "hex": "#F8F7F5",
+        "role": "Page background",
+        "provenance": "proposed_accessible_ui"
+      },
+      {
+        "token": "surface",
+        "hex": "#FFFFFF",
+        "role": "Cards and panels",
+        "provenance": "proposed_accessible_ui"
+      },
+      {
+        "token": "text",
+        "hex": "#1E1E1E",
+        "role": "Body and heading text",
+        "provenance": "proposed_accessible_ui"
+      },
+      {
+        "token": "muted",
+        "hex": "#5C5C5C",
+        "role": "Secondary text",
+        "provenance": "proposed_accessible_ui"
+      },
+      {
+        "token": "border",
+        "hex": "#7E7E7E",
+        "role": "Borders and dividers",
+        "provenance": "proposed_accessible_ui"
+      }
+    ],
+    "typography": {
+      "heading": {
+        "family": "IBM Plex Sans",
+        "fallback": "Helvetica, Arial, sans-serif",
+        "weights": [
+          600,
+          700
+        ],
+        "status": "proposed"
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "Arial, sans-serif",
+        "weights": [
+          400,
+          600
+        ],
+        "status": "proposed"
+      },
+      "font_delivery": "Obtain licensed WOFF2 files for production; font-display: swap.",
+      "max_line_length": "68ch"
+    },
+    "shape": {
+      "radius_px": 6,
+      "shadow": "Minimal; rely on spacing and rules for hierarchy."
+    },
+    "voice": [
+      "precise",
+      "plain",
+      "unhurried"
+    ],
+    "motion": {
+      "avoid": [
+        "Autoplay video",
+        "Scroll-jacking",
+        "Auto-rotating carousels"
+      ],
+      "reduced_motion": "Disable nonessential animation."
+    },
+    "contrast_checks": [
+      {
+        "role": "primary button",
+        "foreground": "#FFFFFF",
+        "background": "#2A3757",
+        "ratio": 11.78,
+        "minimum": 4.5,
+        "passes": true
+      },
+      {
+        "role": "body",
+        "foreground": "#1E1E1E",
+        "background": "#F8F7F5",
+        "ratio": 15.57,
+        "minimum": 4.5,
+        "passes": true
+      }
+    ]
+  },
+  "assets": {
+    "logo": {
+      "path": "scraped",
+      "handling": "Use the logo downloaded from the live site by the audit engine. Copy verbatim; never re-encode or recolour. Replace with an owner-supplied vector on approval.",
+      "approval_status": "source_asset_needs_owner_brand_confirmation"
+    },
+    "images": [],
+    "photography_policy": "NO photography is supplied and none is fabricated. Presenting a generated office or team image as this firm's premises would misrepresent the business. The hero is typographic (heroStyle: panel) until the owner provides real photography.",
+    "authentic_photography_shot_list": [
+      "Actual reception or boardroom",
+      "Named practitioners, with permission",
+      "Building exterior and approach for directions"
+    ]
+  },
+  "conversion_strategy": {
+    "primary_outcome": "Booked consultation attributed to this firm",
+    "secondary_outcomes": [
+      "Phone call from the website",
+      "Qualified enquiry form submission"
+    ],
+    "primary_cta": "Book a free consultation",
+    "secondary_cta": "See our services",
+    "conversion_priority": "Click-to-call is first-class on mobile. Sector research indicates phone contact converts to retained clients markedly better than form submissions in legal and advisory work, and a free first consultation removes the cost barrier that prevents the first contact.",
+    "business_specific_feature": {
+      "name": "Discipline selector",
+      "specification": "Route the visitor to the right area of work before asking for contact details."
+    },
+    "trust_design": [
+      "Publish only current, verifiable credentials and registrations.",
+      "State how fees work — cost uncertainty is the main barrier to the first call.",
+      "Give each practitioner a profile with credentials and area of practice.",
+      "No invented reviews, ratings or case outcomes."
+    ],
+    "avoid": [
+      "Fabricated urgency",
+      "Preselected marketing consent",
+      "Guaranteed-outcome language"
+    ]
+  },
+  "information_architecture": {
+    "primary_navigation": [
+      "Services",
+      "Projects",
+      "Our people",
+      "Contact"
+    ],
+    "home_sections": [
+      {
+        "order": 1,
+        "id": "hero",
+        "purpose": "Identify the firm, the work and the next step.",
+        "layout": "Typographic panel in the brand colour; no photography."
+      },
+      {
+        "order": 2,
+        "id": "services",
+        "purpose": "Areas of work, each linking to its own landing page."
+      },
+      {
+        "order": 3,
+        "id": "process",
+        "purpose": "What happens after making contact, and how fees work."
+      },
+      {
+        "order": 4,
+        "id": "faq",
+        "purpose": "Remove the objections that stop the first call."
+      },
+      {
+        "order": 5,
+        "id": "contact",
+        "purpose": "Call, WhatsApp or a short qualifying form."
+      }
+    ],
+    "mobile": {
+      "bottom_actions": "Persistent Call / WhatsApp / Book bar, 48px targets."
+    }
+  },
+  "components": {
+    "signature_component": {
+      "id": "business-specific-module",
+      "name": "Discipline selector"
+    }
+  },
+  "content_reference": {
+    "hero_heading_draft": "Quantity surveying and project management, Durban.",
+    "hero_support_draft": "A multi-disciplinary built-environment practice working from Corporate Place, Dorothy Nyembe Street.",
+    "primary_cta": "Book a free consultation",
+    "secondary_cta": "See our services",
+    "services_draft": [
+      "Quantity surveying",
+      "Project management",
+      "Cost control",
+      "Feasibility studies"
+    ],
+    "copy_constraints": [
+      "Use en-ZA spelling and rand formatting.",
+      "No \"leading\", \"best\" or \"award-winning\" without evidence.",
+      "Never imply a guaranteed legal or financial outcome."
+    ],
+    "faq_prompts": [
+      "What does a first consultation cost?",
+      "How quickly will someone come back to me?",
+      "What do I need to bring or send?",
+      "Where are you and is there parking?"
+    ],
+    "faq_answers": {}
+  },
+  "accessibility": {
+    "target": "WCAG 2.2 AA as a design objective",
+    "requirements": [
+      "48px interactive targets",
+      "Visible two-tone focus",
+      "Semantic heading order",
+      "Labels on every field"
+    ]
+  },
+  "performance_and_seo": {
+    "proposed_budgets": {
+      "initial_transfer_kb": 700,
+      "hero_image_kb": 0,
+      "font_files_max": 4
+    },
+    "local_search": {
+      "title_draft": "NCM Quantity Surveyors | Quantity surveying & project management | Durban Central",
+      "requirements": [
+        "Crawlable text on every service page",
+        "Consistent NAP across site and listings",
+        "LocalBusiness / LegalService structured data from verified details only"
+      ]
+    }
+  },
+  "measurement_plan": {
+    "primary_kpi": {
+      "name": "booked_consultation_rate",
+      "not_equivalent_to": [
+        "CTA clicks",
+        "Phone clicks",
+        "Form submissions"
+      ]
+    },
+    "events": [
+      "call_click",
+      "whatsapp_click",
+      "form_submit",
+      "cta_click"
+    ],
+    "baseline": "Collect actual session and enquiry counts before claiming any improvement."
+  },
+  "acceptance_criteria": [
+    "Parseable JSON with no fabricated credential, fee or review.",
+    "Primary button passes 4.5:1 against white.",
+    "Hero carries the brand without any photograph of the firm."
+  ]
+}

@@ -1,0 +1,222 @@
+﻿[
+  {
+    "name": "Steak & Ale",
+    "url": "steakandale.co.za",
+    "score": 29,
+    "health": 59,
+    "crit": 5,
+    "high": 6,
+    "pages": 1,
+    "analytics": false,
+    "formBroken": false,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 270,
+    "title": "301 Moved Permanently",
+    "h1": "Moved Permanently",
+    "topIssues": [
+      "analytics",
+      "phone-visible",
+      "email-visible"
+    ]
+  },
+  {
+    "name": "Swaadisht Foods Royale",
+    "url": "swaadishtfoods.co.za",
+    "score": 32,
+    "health": 35,
+    "crit": 4,
+    "high": 7,
+    "pages": 16,
+    "analytics": false,
+    "formBroken": true,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 23923,
+    "title": "Swaadisht Foods – Welcome to Swaadisht Foods",
+    "h1": "",
+    "topIssues": [
+      "form-delivers",
+      "analytics",
+      "phone-visible"
+    ]
+  },
+  {
+    "name": "Signature Umhlanga",
+    "url": "signatureumhlanga.co.za",
+    "score": 48,
+    "health": 50,
+    "crit": 2,
+    "high": 4,
+    "pages": 7,
+    "analytics": false,
+    "formBroken": true,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 1968,
+    "title": "HOME | Signature Umhlanga | Fine Dining",
+    "h1": "",
+    "topIssues": [
+      "form-delivers",
+      "analytics",
+      "h1-present"
+    ]
+  },
+  {
+    "name": "Lord Prawn Umhlanga",
+    "url": "lordprawnumhlanga.co.za",
+    "score": 49,
+    "health": 50,
+    "crit": 2,
+    "high": 5,
+    "pages": 9,
+    "analytics": false,
+    "formBroken": false,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 6360,
+    "title": "Lord Prawn Umhlanga",
+    "h1": "Click here to leave a review",
+    "topIssues": [
+      "analytics",
+      "form-present",
+      "value-prop"
+    ]
+  },
+  {
+    "name": "Grimaldi's Umhlanga",
+    "url": "grimaldis.co.za",
+    "score": 49,
+    "health": 68,
+    "crit": 3,
+    "high": 2,
+    "pages": 3,
+    "analytics": true,
+    "formBroken": false,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 1294,
+    "title": "Grimaldi's | Umhlanga Restaurant",
+    "h1": "",
+    "topIssues": [
+      "phone-visible",
+      "email-visible",
+      "form-present"
+    ]
+  },
+  {
+    "name": "The Baron",
+    "url": "thebaron.co.za",
+    "score": 53,
+    "health": 71,
+    "crit": 4,
+    "high": 1,
+    "pages": 18,
+    "analytics": false,
+    "formBroken": false,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 4613,
+    "title": "The Baron Group - Est 1993 | Home Style meals and beer on tap",
+    "h1": "Download and Sign Up to our App!",
+    "topIssues": [
+      "analytics",
+      "phone-visible",
+      "email-visible"
+    ]
+  },
+  {
+    "name": "Olive & Oil",
+    "url": "oliveandoil.co.za",
+    "score": 55,
+    "health": 74,
+    "crit": 4,
+    "high": 3,
+    "pages": 6,
+    "analytics": false,
+    "formBroken": false,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 3051,
+    "title": "Olive and Oil – Modern Mediterranean",
+    "h1": "Where good people and good food meet",
+    "topIssues": [
+      "analytics",
+      "phone-visible",
+      "email-visible"
+    ]
+  },
+  {
+    "name": "The Chefs' Table",
+    "url": "thechefstable.co.za",
+    "score": 56,
+    "health": 40,
+    "crit": 1,
+    "high": 4,
+    "pages": 20,
+    "analytics": true,
+    "formBroken": true,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 5980,
+    "title": "The Chefs' Table",
+    "h1": "",
+    "topIssues": [
+      "form-delivers",
+      "h1-present",
+      "value-prop"
+    ]
+  },
+  {
+    "name": "The Village Table",
+    "url": "villagetable.co.za",
+    "score": 58,
+    "health": 55,
+    "crit": 2,
+    "high": 1,
+    "pages": 31,
+    "analytics": true,
+    "formBroken": true,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 6367,
+    "title": "The Village Table Restaurant in The Pearls of Umhlanga",
+    "h1": "",
+    "topIssues": [
+      "form-delivers",
+      "phone-visible",
+      "h1-present"
+    ]
+  },
+  {
+    "name": "Marco's Italian Umhlanga",
+    "url": "marcositalian.co.za",
+    "score": 58,
+    "health": 63,
+    "crit": 3,
+    "high": 3,
+    "pages": 11,
+    "analytics": false,
+    "formBroken": false,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 8457,
+    "title": "Home - Marcos Italian Restaurant Umhlanga",
+    "h1": "",
+    "topIssues": [
+      "analytics",
+      "phone-visible",
+      "email-visible"
+    ]
+  },
+  {
+    "name": "Crane & Feathers",
+    "url": "craneandfeathers.co.za",
+    "error": "fetch failed"
+  },
+  {
+    "name": "Mundo Vida",
+    "url": "mundovida.co.za",
+    "error": "fetch failed"
+  }
+]

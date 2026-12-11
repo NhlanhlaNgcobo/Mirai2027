@@ -1,0 +1,146 @@
+<header class="top" data-fix="logo brand">
+  <div class="wrap top-in">
+    <a class="brand" href="#main">{{logo}}</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a><a href="#about">About us</a><a href="#crew">Our team</a><a href="#visit">Contact</a>
+    </nav>
+    <a class="top-call" href="{{tel}}" data-fix="call phone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>{{phone}}</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="sheet" data-hero data-fix="headline value-prop title mobile">
+  <div class="wrap pitch">
+    <div class="say">
+      <h1>Building repairs and maintenance in Durban <span>for homes, businesses and insurance claims</span></h1>
+      <p class="lede">A Level 1 B&#8209;BBEE building contractor for domestic and commercial buildings. We combine construction skills with an inside understanding of insurance claims.</p>
+      <div class="acts">
+        <a class="b b-teal" href="{{tel}}" data-fix="call phone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call 066 357 9413</a>
+        <a class="b b-line" href="mailto:{{email}}">Email {{email}}</a>
+      </div>
+    </div>
+
+    <form class="quote" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="quote-h">
+      <h2 id="quote-h">Request a quote</h2>
+      <p class="quote-lead">Tell us what needs doing and where. We reply as soon as we can.</p>
+      <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+      <label>Type of work
+        <select name="service">
+          <option>Roofing</option>
+          <option>Ceiling and partitioning</option>
+          <option>Painting</option>
+          <option>Tiling</option>
+          <option>Electrical works</option>
+          <option>Plumbing</option>
+          <option>Carpentry</option>
+          <option>General repairs</option>
+        </select>
+      </label>
+      <label>Tell us about the job and the address<textarea name="job" rows="3"></textarea></label>
+      <button class="b b-teal" type="submit">Request my quote</button>
+      {{formmsg}}
+    </form>
+
+    <figure class="crew-shot" data-fix="photos">
+      <img src="{{asset:crew}}" {{size:crew}} alt="The Lamphivi Con team in branded overalls loading a ladder onto the company bakkie" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<section class="trades" id="services" data-fix="services pages seo">
+  <div class="wrap pitch">
+    <div class="trades-head">
+      <h2>Our services</h2>
+      <p>For domestic and commercial buildings. Pick the work you need and we put it on your quote request.</p>
+    </div>
+    <ul class="wall">
+      <li><button type="button" data-trade="Roofing"><span class="vh">Quote for </span>Roofing</button></li>
+      <li><button type="button" data-trade="Ceiling and partitioning"><span class="vh">Quote for </span>Ceiling and partitioning</button></li>
+      <li><button type="button" data-trade="Painting"><span class="vh">Quote for </span>Painting</button></li>
+      <li><button type="button" data-trade="Tiling"><span class="vh">Quote for </span>Tiling</button></li>
+      <li><button type="button" data-trade="Electrical works"><span class="vh">Quote for </span>Electrical works</button></li>
+      <li><button type="button" data-trade="Plumbing"><span class="vh">Quote for </span>Plumbing</button></li>
+      <li><button type="button" data-trade="Carpentry"><span class="vh">Quote for </span>Carpentry</button></li>
+      <li><button type="button" data-trade="General repairs"><span class="vh">Quote for </span>General repairs</button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="know" id="about" data-fix="about team trust">
+  <div class="wrap pitch">
+    <h2>Insurance and construction know&#8209;how under one roof</h2>
+    <div class="know-text">
+      <p>Lamphivi Con was established in 2018 and began operating in late 2019, after seeing a gap for women-led construction companies in the insurance-based industry. Today it is a complete construction services company for domestic and commercial buildings, and a Level 1 B&#8209;BBEE contractor.</p>
+      <p>We pride ourselves on quality workmanship, and on our combination of insurance and construction expertise.</p>
+      <p>Our values are accountability, innovation, integrity, transparency and a customer focused approach.</p>
+    </div>
+    <div class="director">
+      <figure>
+        <img src="{{asset:achina}}" {{size:achina}} alt="Achina Busisiwe Vicente, director of Lamphivi Con" loading="lazy">
+        <figcaption><strong>Achina Busisiwe Vicente</strong>Director</figcaption>
+      </figure>
+      <h3>Our director knows claims from the inside</h3>
+      <p>Achina spent five years as an Executive Director at JBC Roof Cover (Pty) Ltd, where she handled accounts from insurers such as Standard Bank, Absa, Nedbank and Old Mutual every day.</p>
+      <p>She also helped set up its Roofing Academy, which trains building contractors and tradespeople to build, repair and maintain roofs to SANS building regulations.</p>
+    </div>
+  </div>
+</section>
+
+<section class="crew" id="crew" data-fix="photos gallery">
+  <div class="wrap">
+    <div class="crew-head">
+      <h2>Our team</h2>
+      <p>Our own people, in Lamphivi Con overalls.</p>
+    </div>
+    <div class="squeeze">
+      <button type="button" class="leaf open" aria-pressed="true"><img src="{{asset:backs}}" {{size:backs}} alt="Six Lamphivi Con workers seen from behind in branded overalls" loading="lazy"><span>The crew, logo on every back</span></button>
+      <button type="button" class="leaf" aria-pressed="false"><img src="{{asset:brief}}" {{size:brief}} alt="The Lamphivi Con team gathered for a briefing" loading="lazy"><span>Briefing before the job</span></button>
+      <button type="button" class="leaf" aria-pressed="false"><img src="{{asset:pair}}" {{size:pair}} alt="Two Lamphivi Con team members in front of the company bakkie" loading="lazy"><span>With the company bakkie</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="close" data-fix="cta closing">
+  <div class="wrap close-in">
+    <h2>Insurance claim or building repair?</h2>
+    <p>Tell us what needs fixing. We work for homeowners, businesses and insurers.</p>
+    <div class="acts">
+      <a class="b b-teal" href="{{tel}}" data-fix="call phone">Call 066 357 9413</a>
+      <a class="b b-line" href="#enquire">Request a quote</a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" data-fix="contact address map hours">
+  <div class="wrap pitch">
+    <div class="visit-head">
+      <h2>Contact us</h2>
+      <p class="visit-lead">Call, email or send a quote request.</p>
+    </div>
+    <dl class="billing">
+      <div><dt>Office</dt><dd>{{address}}</dd></div>
+      <div><dt>Phone</dt><dd><a href="{{tel}}" data-fix="call phone">{{phone}}</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd></div>
+      <div><dt>Hours</dt><dd>Monday to Friday, 8am to 5pm</dd></div>
+    </dl>
+    <div class="acts map">
+      <a class="b b-ink" href="https://www.google.com/maps/dir/?api=1&amp;destination=56%20Bertha%20Mkhize%20Street%2C%20Durban%204001" rel="noopener">Get directions</a>
+      <button class="b b-line" type="button" data-map="56 Bertha Mkhize Street, Durban 4001">Show the map</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><strong>Lamphivi Con</strong><br>Building contractors and maintenance services<br>{{address}}</p>
+    <p><a href="{{tel}}">{{phone}}</a><br><a href="mailto:{{email}}">{{email}}</a></p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a href="{{tel}}">Call</a>
+  <a href="mailto:{{email}}">Email</a>
+  <a href="#enquire" class="dock-quote">Quote</a>
+</nav>

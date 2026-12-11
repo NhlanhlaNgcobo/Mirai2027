@@ -1,0 +1,731 @@
+{
+  "generatedAt": "2026-09-17T15:27:01.744Z",
+  "business": {
+    "name": "Swaadisht Foods Royale",
+    "location": "Umhlanga",
+    "sector": "Restaurant — Indian",
+    "website": "https://swaadishtfoods.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No owner named publicly — group has stores across KZN and Randburg. Ask for the Umhlanga Royale manager."
+  },
+  "conversionScore": 36,
+  "healthScore": 47,
+  "grade": {
+    "letter": "F",
+    "label": "Not generating enquiries"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 8,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 3,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 7,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 7,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 11,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "form-delivers",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "Contact form posts to a missing or unverifiable endpoint",
+      "evidence": "Form has no action attribute and no JS submit handler detected",
+      "effect": "Every submission is lost - zero leads from the website",
+      "points": 6
+    },
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "No tel: link in page code",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "email-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No email address published",
+      "evidence": "No mailto: link in page code",
+      "effect": "No alternative way to enquire if the form fails",
+      "points": 3
+    },
+    {
+      "id": "h1-present",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No H1 heading on the page",
+      "evidence": "No <h1> in page source",
+      "effect": "Google and screen readers cannot identify the page subject",
+      "points": 4
+    },
+    {
+      "id": "value-prop",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No value proposition visible before scrolling",
+      "evidence": "First screen contains no descriptive copy",
+      "effect": "Visitors bounce before understanding the offer",
+      "points": 4
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "No <meta name=\"description\">",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "og-tags",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No social preview (Open Graph) tags",
+      "evidence": "No og: meta tags",
+      "effect": "Blank preview when shared on WhatsApp / LinkedIn",
+      "points": 2
+    },
+    {
+      "id": "sitemap",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No sitemap.xml",
+      "evidence": "/sitemap.xml -> HTTP 404",
+      "effect": "Google has no map of the site",
+      "points": 2
+    },
+    {
+      "id": "cta-above-fold",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No call to action in the first screen",
+      "evidence": "First CTA appears only after scrolling",
+      "effect": "Most visitors never scroll far enough to convert",
+      "points": 2
+    },
+    {
+      "id": "audience-named",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page never names who the service is for",
+      "evidence": "No industry, sector or customer type named on the page",
+      "effect": "Copy reads as generic; no self-identification by the buyer",
+      "points": 3
+    },
+    {
+      "id": "services-visible",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Services hidden behind click-to-open panels",
+      "evidence": "5 accordion/tab panels hide the service copy",
+      "effect": "A visitor has to work to discover what you sell",
+      "points": 3
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "page-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page weight is too heavy for mobile data",
+      "evidence": "23574 KB total transfer",
+      "effect": "Slow on mobile data; hurts Core Web Vitals and rankings",
+      "points": 3
+    },
+    {
+      "id": "case-studies",
+      "severity": "medium",
+      "effort": "project",
+      "title": "No portfolio, case studies or examples of work",
+      "evidence": "No work, portfolio or case-study section",
+      "effect": "The work is the sales pitch - and it is absent",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "ttfb",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Slow server response",
+      "evidence": "TTFB 2980 ms",
+      "effect": "Every page load starts late",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    }
+  ],
+  "wins": [
+    {
+      "id": "form-present",
+      "title": "Enquiry form present on the page",
+      "evidence": "1 <form> element(s) found"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"CONTACT US\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Oct 23 13:03:06 2026 GMT (39 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "301 -> https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: width=device-width, initial-scale=1"
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "16 page(s) detected"
+    },
+    {
+      "id": "form-friction",
+      "title": "Enquiry form is short and asks nothing invasive",
+      "evidence": "3 fields, none invasive"
+    },
+    {
+      "id": "title-good",
+      "title": "Page title is well-formed and keyword-bearing",
+      "evidence": "<title>Swaadisht Foods – Welcome to Swaadisht Foods</title> (44 chars)"
+    },
+    {
+      "id": "js-weight",
+      "title": "JavaScript payload is under control",
+      "evidence": "667 KB JavaScript (3% of page weight) - v8/swiper.min.js (140 KB)"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "16 distinct pages linked"
+    },
+    {
+      "id": "image-health",
+      "title": "Images load correctly and carry descriptive alt text",
+      "evidence": "26 images, all with descriptive alt text"
+    },
+    {
+      "id": "robots",
+      "title": "robots.txt published",
+      "evidence": "/robots.txt -> HTTP 200"
+    },
+    {
+      "id": "canonical",
+      "title": "Canonical tag set",
+      "evidence": "canonical -> https://swaadishtfoods.co.za/"
+    },
+    {
+      "id": "zoom-enabled",
+      "title": "Pinch-zoom permitted on mobile",
+      "evidence": "Zoom permitted"
+    },
+    {
+      "id": "client-logos",
+      "title": "Client logos displayed as trust signals",
+      "evidence": "26 client logo images"
+    },
+    {
+      "id": "awards",
+      "title": "Awards and credentials shown",
+      "evidence": "1 award/accreditation mention(s)"
+    },
+    {
+      "id": "about-team",
+      "title": "About / team information present",
+      "evidence": "About/team content present"
+    }
+  ],
+  "quickWins": [
+    "form-delivers",
+    "analytics",
+    "phone-visible",
+    "email-visible",
+    "h1-present",
+    "meta-description",
+    "og-tags",
+    "sitemap"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 3.17,
+    "packageTotal": 4149,
+    "customTotal": 13142,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Menu",
+      "Book a table",
+      "Gallery",
+      "About / Our story",
+      "Find us",
+      "Hue&I",
+      "PROMOTIONS",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "swaadishtfoods.co.za",
+    "fetchedAt": "2026-09-14T13:53:32.820Z",
+    "http": {
+      "finalUrl": "https://swaadishtfoods.co.za/",
+      "origin": "https://swaadishtfoods.co.za",
+      "status": 200,
+      "ttfbMs": 2980,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "31309",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 13:52:47 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://swaadishtfoods.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://swaadishtfoods.co.za/wp-json/wp/v2/pages/1580>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://swaadishtfoods.co.za/>; rel=shortlink",
+        "permissions-policy": "private-state-token-redemption=(self \"https://www.google.com\" \"https://www.gstatic.com\" \"https://recaptcha.net\" \"https://challenges.cloudflare.com\" \"https://hcaptcha.com\"), private-state-token-issuance=(self \"https://www.google.com\" \"https://www.gstatic.com\" \"https://recaptcha.net\" \"https://challenges.cloudflare.com\" \"https://hcaptcha.com\")",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "swaadishtfoods.co.za",
+      "validFrom": "Jul 25 13:03:07 2026 GMT",
+      "validTo": "Oct 23 13:03:06 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 39,
+      "altNames": [
+        "imap.swaadishtfoods.co.za",
+        "mail.swaadishtfoods.co.za",
+        "smtp.swaadishtfoods.co.za",
+        "swaadishtfoods.co.za",
+        "www.swaadishtfoods.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Swaadisht Foods – Welcome to Swaadisht Foods",
+      "description": "",
+      "canonical": "https://swaadishtfoods.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-ZA",
+      "generator": "WordPress 7.1"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "PROMOTIONS",
+        "OUR MENU",
+        "MAMA'S POT MENU",
+        "ABOUT US",
+        "STORES",
+        "SIGN UP",
+        "GET IN TOUCH"
+      ],
+      "h3": [
+        "Quality Ingredients, Tasty Meals",
+        "Local Flavours that hit home."
+      ],
+      "h4": [
+        "Location",
+        "Call Us",
+        "Email Us"
+      ],
+      "h5": []
+    },
+    "panelTitles": [
+      "Hue&I"
+    ],
+    "images": {
+      "total": 26,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 60,
+      "uniquePaths": 16,
+      "paths": [
+        "/",
+        "/pmb",
+        "/reservoir-hills",
+        "/malvern",
+        "/sarnia",
+        "/phoenix",
+        "/bluff",
+        "/randburg",
+        "/umhlanga",
+        "/chatsworth-centre",
+        "/gillitts",
+        "/web-menu",
+        "/more-about-us",
+        "/shallcross",
+        "/pinetown",
+        "/stanger"
+      ],
+      "estimatedPageCount": 16,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": true,
+      "accordionCount": 5
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CONTACT US",
+          "href": "#contact"
+        },
+        {
+          "text": "CONTACT US",
+          "href": "#contact"
+        },
+        {
+          "text": "CLICK TO VIEW",
+          "href": "#"
+        },
+        {
+          "text": "CLICK TO VIEW",
+          "href": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/A1-Daily-Fix-Poster-2025.jpg"
+        },
+        {
+          "text": "CLICK TO VIEW",
+          "href": "#"
+        },
+        {
+          "text": "DOWNLOAD T/AWAY MENU",
+          "href": "https://swaadishtfoods.co.za/web-menu/"
+        },
+        {
+          "text": "DESSERT MENU",
+          "href": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/Swaadisht-Foods-Dessert-Menu-2025_Web-Res.pdf"
+        },
+        {
+          "text": "DOWNLOAD MENU",
+          "href": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/Mamas-Pot-Menu-available-at-Swaadisht-Royale-only.pdf"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://swaadishtfoods.co.za/more-about-us/"
+        },
+        {
+          "text": "Subscribe",
+          "href": ""
+        },
+        {
+          "text": "Facebook",
+          "href": "https://www.facebook.com/SwaadishtFoods"
+        }
+      ],
+      "primaryCtaText": "CONTACT US",
+      "ctaAboveFold": false
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 26,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "",
+          "method": "get",
+          "fields": [
+            {
+              "name": "fname",
+              "type": "text",
+              "placeholder": "First Name",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "lname",
+              "type": "text",
+              "placeholder": "Last Name",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "Email",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " Skip to content PROMOTIONS MENU ABOUT US STORESMenu Toggle PMB RESERVOIR HILLS MALVERN SARNIA PHOENIX BLUFF RANDBURG UMHLANGA CHATSWORTH RAISETHORPE CONTACT US Main Menu PROMOTIONS MENU ABOUT US STORESMenu Toggle PMB RESERVOIR HILLS MALVERN SARNIA PHOENIX BLUFF RANDBURG UMHLANGA CHATSWORTH RAISETHORPE CONTACT US PROMOTIONS We run new promotion every now and then! Please check in on our current promotions. Click the special to expand the view. CLICK TO VIEW CLICK TO VIEW CLICK TO VIEW OUR MENU Quality Ingredients, Tasty Meals Swaadisht Foods has an array of authentic Indian and Chinese cuisine. The menu is diverse, ranging from the tastiest Curries, both North Indian and South African to it’s Eastern Chinese and Western Cuisine. The old favorite Bunny chow, Tandoori chicken, Shwarma’s,Burgers and Roti rolls are only some of the 120 dishes. DOWNLOAD T/AWAY MENU DESSERT MENU MAMA'S POT MENU Local Flavours that hit home. Experience the tantalising flavors of South Africa with these Durban-style delicacies. These vibrant dishes, originating from the coastal city of Durban, boasts a rich fusion of Indian and local culinary influences. Fresh ingredients simmered in a fragrant sauce bursting with spices like cumin, coriander, turmeric, curry leaves and all that good ‘ol flavours and aromas you expect when you pick up the lid just after Mama cooked. ONLY AVAILABLE AT SWAADISHT ROYALE UMHLANGA. DOWNLOAD MENU ABOUT US We serve Locally Crafted Food with a Traditional flavour. Swaadisht in the Hindi language means “Delicious and Tasty” and we are true to our slogan:We are the “MASTERS IN TASTE AND FLAVOUR”. The thousands of food lovers who support us will testify to this. Our highest accolades amongst others, is being the city’s Bunny Chow champs. Our menu extensively boasts over 120 dishes. Our pan-to-plate concept ensures that all meals are served freshly prepared. We employ highly skilled specialist chefs and grillers for our restaurants. Swaadisht Foods will always remain committed to the retention and development of our staff at all levels. READ MORE STORES Swaadisht Foods Stores are located througout KZN and a store in Randburg, Gauteng. All stores are Halaal stores with the exception of Swaadisht Royale Umhlanga which is a licensed store. SIGN UP Join our Newsletter to get access to the latest promotions. Subscribe Facebook Instagram GET IN TOUCH Location Shop1 The Ridge Mall Shallcross Main Road, Durban 4093 Call Us +27 31 706 2101 Email Us info@swaadishtfoods.co.za Copyright © 2025 Swaadisht Foods | Powered by Hue&I ",
+      "wordCount": 403,
+      "visible": "Skip to content PROMOTIONS MENU ABOUT US STORES CONTACT US PROMOTIONS We run new promotion every now and then! Please check in on our current promotions. Click the special to expand the view. CLICK TO VIEW CLICK TO VIEW CLICK TO VIEW OUR MENU Quality Ingredients, Tasty Meals Swaadisht Foods has an array of authentic Indian and Chinese cuisine. The menu is diverse, ranging from the tastiest Curries, both North Indian and South African to it’s Eastern Chinese and Western Cuisine. The old favorite Bunny chow, Tandoori chicken, Shwarma’s,Burgers and Roti rolls are only some of the 120 dishes. DOWNLOAD T/AWAY MENU DESSERT MENU MAMA'S POT MENU Local Flavours that hit home. Experience the tantalising flavors of South Africa with these Durban-style delicacies. These vibrant dishes, originating from the coastal city of Durban, boasts a rich fusion of Indian and local culinary influences. Fresh ingredients simmered in a fragrant sauce bursting with spices like cumin, coriander, turmeric, curry leaves and all that good ‘ol flavours and aromas you expect when you pick up the lid just after Mama cooked. ONLY AVAILABLE AT SWAADISHT ROYALE UMHLANGA. DOWNLOAD MENU ABOUT US We serve Locally Crafted Food with a Traditional flavour. Swaadisht in the Hindi language means “Delicious and Tasty” and we are true to our slogan:We are the “MASTERS IN TASTE AND FLAVOUR”. The thousands of food lovers who support us will testify to this. Our highest accolades amongst others, is being the city’s Bunny Chow champs. Our menu extensively boasts over 120 dishes. Our pan-to-plate concept ensures that all meals are served freshly prepared. We employ highly skilled specialist chefs and grillers for our restaurants. Swaadisht Foods will always remain committed to the retention and development of our staff at all levels. READ MORE STORES Swaadisht Foods Stores are located througout KZN and a store in Randburg, Gauteng. All stores are Halaal stores with the exception of Swaadisht Royale Umhlanga which is a licensed store. SIGN UP Join our Newsletter to get access to the latest promotions. Subscribe Facebook Instagram GET IN TOUCH Location Shop1 The Ridge Mall Shallcross Main Road, Durban 4093 Call Us +27 31 706 2101 Email Us info@swaadishtfoods.co.za Copyright © 2025 Swaadisht Foods | Powered by Hue&I",
+      "visibleWordCount": 370
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 24139404,
+      "jsBytes": 682703,
+      "cssBytes": 93558,
+      "imgBytes": 22875725,
+      "fontBytes": 454892,
+      "htmlBytes": 32394,
+      "mediaBytes": 11572070,
+      "requestCount": 100,
+      "largestJs": "v8/swiper.min.js (140 KB)",
+      "heaviest": [
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/Untitled-design-3.mp4",
+          "kind": "media",
+          "bytes": 11572070
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/Mamas-Pot-Home-banner-2.png",
+          "kind": "img",
+          "bytes": 10488913
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2021/11/aboutbgc.png",
+          "kind": "img",
+          "bytes": 2826211
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2022/03/Sliders-3.jpg",
+          "kind": "img",
+          "bytes": 1960135
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2022/03/menu-images6-1024x1024.png",
+          "kind": "img",
+          "bytes": 1615103
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2022/03/menu-images4-1024x1024.png",
+          "kind": "img",
+          "bytes": 1561938
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2022/03/Sliders2-3.jpg",
+          "kind": "img",
+          "bytes": 1510806
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/Web-1920-%E2%80%93-1.png",
+          "kind": "img",
+          "bytes": 507824
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 3,
+      "linksWithoutText": 25,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#8E260C",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#FF770F",
+          "weight": 99,
+          "source": "supplied"
+        },
+        {
+          "hex": "#9e0404",
+          "weight": 27,
+          "source": "page",
+          "support": 6
+        },
+        {
+          "hex": "#f8ac03",
+          "weight": 39,
+          "source": "page",
+          "support": 1
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#901515",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Noto Sans\", sans-serif",
+        "\"Times New Roman\"",
+        "\"Happy Icons\""
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "Swaadisht Foods Royale",
+      "tokens": {
+        "primary": "#8E260C",
+        "accent": "#FF770F",
+        "background": "#FCF6EB",
+        "surface": "#FFFFFF",
+        "text": "#313338",
+        "muted": "#59564F",
+        "border": "#817C72"
+      },
+      "logoOrigin": "https://swaadishtfoods.co.za/wp-content/uploads/2022/02/cropped-Lohgo-1-1-213x73.png",
+      "logoMono": false,
+      "darkest": "#212121",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 205506,
+    "_rendered": true
+  }
+}

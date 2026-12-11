@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:43:01.601Z",
+  "url": "dumaattorneysinc.co.za",
+  "slug": "duma-attorneys-inc",
+  "business": {
+    "name": "Duma Attorneys Inc",
+    "location": "Durban CBD",
+    "sector": "Attorneys",
+    "website": "https://dumaattorneysinc.co.za/",
+    "linkedin": "",
+    "phone": "(031) 301-0216",
+    "phoneRejected": "",
+    "email": "info@dumaattorneysinc.co.za",
+    "whatsapp": "",
+    "contactName": "Prudence Nokuphiwa Duma",
+    "contactRole": "founder",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\duma-attorneys-inc\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\duma-attorneys-inc\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 2560,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\duma-attorneys-inc\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\duma-attorneys-inc\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 3126,
+      "docWidth": 393,
+      "innerWidth": 393
+    }
+  },
+  "signals": {
+    "input": "dumaattorneysinc.co.za",
+    "fetchedAt": "2026-12-10T13:42:32.554Z",
+    "http": {
+      "finalUrl": "https://dumaattorneysinc.co.za/",
+      "origin": "https://dumaattorneysinc.co.za",
+      "status": 200,
+      "ttfbMs": 519,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "cache-control": "max-age=7200",
+        "connection": "Upgrade, Keep-Alive",
+        "content-security-policy": "upgrade-insecure-requests",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:42:10 GMT",
+        "expires": "Thu, 10 Dec 2026 15:42:10 GMT",
+        "keep-alive": "timeout=3, max=100",
+        "link": "<https://dumaattorneysinc.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://dumaattorneysinc.co.za/wp-json/wp/v2/pages/9>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://dumaattorneysinc.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "upgrade": "h2,h2c",
+        "x-endurance-cache-level": "2",
+        "x-nginx-cache": "WordPress",
+        "x-powered-by": "PHP/8.2.36",
+        "x-ua-compatible": "IE=edge"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "dumaattorneysinc.co.za",
+      "validFrom": "Nov 19 12:35:50 2026 GMT",
+      "validTo": "Feb 17 12:35:49 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 69,
+      "altNames": [
+        "*.dumaattorneysinc.co.za",
+        "dumaattorneysinc.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Duma Attorneys Inc. – A Better Legal System",
+      "description": "",
+      "canonical": "https://dumaattorneysinc.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Duma Attorneys",
+        "Duma Attorneys"
+      ],
+      "h2": [
+        "durban",
+        "durban",
+        "services",
+        "About the Firm"
+      ],
+      "h3": [
+        "Forensic Investigation",
+        "arbitration",
+        "Corporate Governance",
+        "Conveyancing",
+        "Litigation"
+      ],
+      "h4": [
+        "Some of the companies that experienced our services"
+      ],
+      "h5": []
+    },
+    "panelTitles": [
+      "Read More",
+      "Home",
+      "Services",
+      "Meet our team",
+      "About us",
+      "Practice Areas",
+      "Contact us",
+      "Facebook-f",
+      "Twitter",
+      "Envelope"
+    ],
+    "images": {
+      "total": 17,
+      "missingAlt": 0,
+      "genericAlt": 8,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 39,
+      "uniquePaths": 6,
+      "paths": [
+        "/",
+        "/services",
+        "/meet-our-team",
+        "/about-us",
+        "/practice-areas",
+        "/contact-us"
+      ],
+      "estimatedPageCount": 6,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "property"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact us",
+          "href": "https://dumaattorneysinc.co.za/contact-us/"
+        },
+        {
+          "text": "Contact us",
+          "href": "https://dumaattorneysinc.co.za/contact-us/"
+        },
+        {
+          "text": "Read More",
+          "href": "https://dumaattorneysinc.co.za/services/"
+        },
+        {
+          "text": "Read More",
+          "href": "https://dumaattorneysinc.co.za/practice-areas/"
+        },
+        {
+          "text": "Contact us",
+          "href": "https://dumaattorneysinc.co.za/contact-us/"
+        },
+        {
+          "text": "Facebook-f",
+          "href": "https://www.facebook.com/www.dumaattorneysinc.co.za/"
+        },
+        {
+          "text": "Contact us",
+          "href": "https://dumaattorneysinc.co.za/contact-us/"
+        },
+        {
+          "text": "Facebook-f",
+          "href": "https://www.facebook.com/www.dumaattorneysinc.co.za/"
+        }
+      ],
+      "primaryCtaText": "Contact us",
+      "ctaAboveFold": false
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 17,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:info@dumaattorneysinc.co.za",
+        "mailto:info@dumaattorneysinc.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Skip to content Main Menu HomeServicesMeet our teamAbout usPractice AreasContact us Press Escape to close the Main Menu panel HomeServicesMeet our teamAbout usPractice AreasContact usDuma Attorneysdurban Duma Attorneysdurban services Forensic Investigation arbitration Corporate Governance Conveyancing Litigation Read More Some of the companies that experienced our services About the FirmDuma Attorneys inc is a 100% black owned Law Firm, established in 2013, Founded by Ms. Prudence Nokuphiwa Duma.We offer comprehensive Planning Law, Employment Law, Commercial Law, Municipal, Compliance Legislation, Administrative Law, Corporate Governance and Property Law solutions to corporations, property developers, government and private individuals. Read More HomeServicesMeet our teamAbout usPractice AreasContact usAll rights reserved Facebook-f Twitter Envelope HomeServicesMeet our teamAbout usPractice AreasContact usAll rights reserved Facebook-f Twitter Envelope ",
+      "wordCount": 118,
+      "visible": "Skip to content Main Menu Duma Attorneys DURBAN Services Forensic Investigation Arbitration Corporate Governance Conveyancing Litigation READ MORE SOME OF THE COMPANIES THAT EXPERIENCED OUR SERVICES About the Firm Duma Attorneys inc is a 100% black owned Law Firm, established in 2013, Founded by Ms. Prudence Nokuphiwa Duma. We offer comprehensive Planning Law, Employment Law, Commercial Law, Municipal, Compliance Legislation, Administrative Law, Corporate Governance and Property Law solutions to corporations, property developers, government and private individuals. READ MORE Home Services Meet our team About us Practice Areas Contact us All rights reserved Facebook-f Twitter Envelope",
+      "visibleWordCount": 95
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 2312120,
+      "jsBytes": 669061,
+      "cssBytes": 551396,
+      "imgBytes": 589017,
+      "fontBytes": 409728,
+      "htmlBytes": 92918,
+      "mediaBytes": 0,
+      "requestCount": 85,
+      "largestJs": "v8/swiper.min.js (140 KB)",
+      "heaviest": [
+        {
+          "url": "https://dumaattorneysinc.co.za/wp-content/themes/oceanwp/assets/css/style.min.css?ver=4.2.9",
+          "kind": "css",
+          "bytes": 183952
+        },
+        {
+          "url": "https://dumaattorneysinc.co.za/wp-content/uploads/2019/08/cover-arcitecture.jpg",
+          "kind": "img",
+          "bytes": 157304
+        },
+        {
+          "url": "https://dumaattorneysinc.co.za/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+          "kind": "js",
+          "bytes": 143663
+        },
+        {
+          "url": "https://dumaattorneysinc.co.za/wp-content/uploads/2019/08/architecture-828596_960_720.jpg",
+          "kind": "img",
+          "bytes": 109565
+        },
+        {
+          "url": "https://dumaattorneysinc.co.za/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.57.0",
+          "kind": "font",
+          "bytes": 109048
+        },
+        {
+          "url": "https://dumaattorneysinc.co.za/",
+          "kind": "html",
+          "bytes": 92918
+        },
+        {
+          "url": "https://dumaattorneysinc.co.za/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "kind": "js",
+          "bytes": 87553
+        },
+        {
+          "url": "https://dumaattorneysinc.co.za/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2",
+          "kind": "font",
+          "bytes": 81612
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 2,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#4a4a4a",
+          "weight": 310
+        },
+        {
+          "hex": "#fd5e29",
+          "weight": 26
+        },
+        {
+          "hex": "#222329",
+          "weight": 19
+        },
+        {
+          "hex": "#69727d",
+          "weight": 16
+        },
+        {
+          "hex": "#602000",
+          "weight": 15
+        },
+        {
+          "hex": "#3a3a3a",
+          "weight": 12
+        },
+        {
+          "hex": "#dfaa0a",
+          "weight": 11
+        },
+        {
+          "hex": "#3b4f68",
+          "weight": 10
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ebebeb",
+          "why": "button border"
+        },
+        {
+          "hex": "#ebebeb",
+          "why": "button border"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "header bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Open Sans\", sans-serif",
+        "sans-serif",
+        "Michroma"
+      ],
+      "logoUrl": "https://dumaattorneysinc.co.za/wp-content/uploads/2019/03/output-onlinepngtools2.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 92918,
+    "_rendered": true
+  }
+}

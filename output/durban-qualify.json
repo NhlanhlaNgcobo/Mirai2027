@@ -1,0 +1,296 @@
+﻿[
+  {
+    "name": "SBDS Construction Cost Consultants",
+    "url": "sbds.co.za",
+    "score": 37,
+    "health": 54,
+    "crit": 5,
+    "high": 4,
+    "pages": 6,
+    "analytics": false,
+    "formBroken": false,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 1625,
+    "title": "Quantity Surveyors | SBDS Construction Cost Consultants",
+    "h1": "",
+    "topIssues": [
+      "analytics",
+      "phone-visible",
+      "email-visible"
+    ]
+  },
+  {
+    "name": "Mtshali & Sishi Inc",
+    "url": "mtshalisishi.co.za",
+    "score": 51,
+    "health": 47,
+    "crit": 2,
+    "high": 5,
+    "pages": 3,
+    "analytics": false,
+    "formBroken": true,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 1920,
+    "title": "Mtshali & Sishi Inc. – Attorneys in Durban | Abameli",
+    "h1": "About Our Firm",
+    "topIssues": [
+      "form-delivers",
+      "analytics",
+      "value-prop"
+    ]
+  },
+  {
+    "name": "NCM Quantity Surveyors",
+    "url": "ncmqs.co.za",
+    "score": 52,
+    "health": 42,
+    "crit": 4,
+    "high": 6,
+    "pages": 7,
+    "analytics": false,
+    "formBroken": true,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 2443,
+    "title": "NCM Quantity Suveyors",
+    "h1": "WELCOME TO NCM QUANTITY SURVEYORS",
+    "topIssues": [
+      "form-delivers",
+      "analytics",
+      "phone-visible"
+    ]
+  },
+  {
+    "name": "Goodway & Buck Attorneys",
+    "url": "goodwaybuck.co.za",
+    "score": 54,
+    "health": 65,
+    "crit": 4,
+    "high": 2,
+    "pages": 8,
+    "analytics": false,
+    "formBroken": false,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 3578,
+    "title": "Home of the best Attorneys in Durban  - Attorneys in Durban - Law firms in Durban - Divorce Durban Attorneys -  GOODWAY & BUCK -  Best Attorneys in Durban South Africa KZN Goodway & Buck  Refugee Travel Documents South African Identity Documents Permanent Residence Permits Birth Certificates (for your children) Status of a Refugee on an Ongoing Basis (\"forever\" in South Africa)",
+    "h1": "Home of the best Attorneys in Durban - Attorneys in Durban - Law firms in Durban - Divorce Durban Attorneys - GOODWAY & BUCK - Best Attorneys in Durban South Africa KZN Goodway & Buck Refugee Travel Documents South African Identity Documents Permanent Residence Permits Birth Certificates (for your children) Status of a Refugee on an Ongoing Basis (\"forever\" in South Africa)",
+    "topIssues": [
+      "analytics",
+      "phone-visible",
+      "email-visible"
+    ]
+  },
+  {
+    "name": "Khumalo Attorneys",
+    "url": "khumalo-law.co.za",
+    "score": 55,
+    "health": 60,
+    "crit": 4,
+    "high": 3,
+    "pages": 232,
+    "analytics": false,
+    "formBroken": true,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 3852,
+    "title": "MPO007: Link Akses Cepat Menuju Slot Dana Khsusus Mahjong RTP Tinggi",
+    "h1": "MPO007: Link Akses Cepat Menuju Slot Dana Khsusus Mahjong RTP Tinggi",
+    "topIssues": [
+      "form-delivers",
+      "analytics",
+      "testimonials-real"
+    ]
+  },
+  {
+    "name": "Sinolwazi Accountants",
+    "url": "sinolwazi.co.za",
+    "score": 59,
+    "health": 60,
+    "crit": 1,
+    "high": 4,
+    "pages": 6,
+    "analytics": true,
+    "formBroken": true,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 405,
+    "title": "Sinolwazi Accountants (Pty) Ltd, Durban.",
+    "h1": "Secretarial",
+    "topIssues": [
+      "form-delivers",
+      "h1-descriptive",
+      "conversion-tracking"
+    ]
+  },
+  {
+    "name": "MHS Consulting",
+    "url": "mhsconsulting.co.za",
+    "score": 59,
+    "health": 51,
+    "crit": 2,
+    "high": 4,
+    "pages": 16,
+    "analytics": true,
+    "formBroken": true,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 2819,
+    "title": "MHS Consulting",
+    "h1": "Welcome to MHS Consulting",
+    "topIssues": [
+      "form-delivers",
+      "ssl-valid",
+      "h1-descriptive"
+    ]
+  },
+  {
+    "name": "SRS Quantity Surveyors",
+    "url": "srsqs.co.za",
+    "score": 59,
+    "health": 74,
+    "crit": 3,
+    "high": 4,
+    "pages": 13,
+    "analytics": false,
+    "formBroken": false,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 6638,
+    "title": "SRSQS - Quantity Surveying & Cost Management",
+    "h1": "Welcome to SRSQS",
+    "topIssues": [
+      "analytics",
+      "phone-visible",
+      "email-visible"
+    ]
+  },
+  {
+    "name": "P&I Associates",
+    "url": "pandi.co.za",
+    "score": 63,
+    "health": 76,
+    "crit": 2,
+    "high": 3,
+    "pages": 7,
+    "analytics": false,
+    "formBroken": false,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 883,
+    "title": "",
+    "h1": "COVID-19 Official Updates",
+    "topIssues": [
+      "analytics",
+      "form-present",
+      "conversion-tracking"
+    ]
+  },
+  {
+    "name": "CNG Attorneys",
+    "url": "cngattorneys.co.za",
+    "score": 63,
+    "health": 68,
+    "crit": 2,
+    "high": 3,
+    "pages": 14,
+    "analytics": true,
+    "formBroken": false,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 3744,
+    "title": "CNG Attorneys - Honest & Ethical Boutique Law Firm in Durban, KZN",
+    "h1": "Honest & EthicalBoutique Law Firm in Durban, KZN",
+    "topIssues": [
+      "phone-visible",
+      "form-present",
+      "conversion-tracking"
+    ]
+  },
+  {
+    "name": "MWS Chartered Accountants",
+    "url": "mwsca.co.za",
+    "score": 64,
+    "health": 63,
+    "crit": 3,
+    "high": 4,
+    "pages": 5,
+    "analytics": false,
+    "formBroken": true,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 937,
+    "title": "Chartered Accountants in Durban | Accounting & Tax Services | MWS Chartered Accountants",
+    "h1": "Accounting & TaxDone Right.",
+    "topIssues": [
+      "form-delivers",
+      "analytics",
+      "email-visible"
+    ]
+  },
+  {
+    "name": "Cox Yeats Attorneys",
+    "url": "coxyeats.co.za",
+    "score": 68,
+    "health": 81,
+    "crit": 2,
+    "high": 3,
+    "pages": 32,
+    "analytics": true,
+    "formBroken": false,
+    "noPhone": true,
+    "noWa": true,
+    "kb": 1456,
+    "title": "Home - CoxYeats",
+    "h1": "",
+    "topIssues": [
+      "phone-visible",
+      "email-visible",
+      "h1-present"
+    ]
+  },
+  {
+    "name": "D-Scape Quantity Surveyors",
+    "url": "dscape.co.za",
+    "score": 68,
+    "health": 76,
+    "crit": 1,
+    "high": 2,
+    "pages": 72,
+    "analytics": true,
+    "formBroken": false,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 8790,
+    "title": "Dscape Architects | Architecture Firm in Cape Town & Durban",
+    "h1": "",
+    "topIssues": [
+      "form-present",
+      "h1-present",
+      "conversion-tracking"
+    ]
+  },
+  {
+    "name": "Ash Naidoo Attorneys",
+    "url": "ashnaidoo.co.za",
+    "score": 73,
+    "health": 63,
+    "crit": 0,
+    "high": 3,
+    "pages": 17,
+    "analytics": true,
+    "formBroken": false,
+    "noPhone": false,
+    "noWa": true,
+    "kb": 18542,
+    "title": "Ash Naidoo Attorneys",
+    "h1": "",
+    "topIssues": [
+      "h1-present",
+      "conversion-tracking",
+      "title-good"
+    ]
+  }
+]

@@ -1,0 +1,724 @@
+{
+  "generatedAt": "2026-09-17T15:28:59.832Z",
+  "business": {
+    "name": "Steak & Ale",
+    "location": "Umhlanga Rocks",
+    "sector": "Restaurant — steakhouse & pub",
+    "website": "https://www.steakandale.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "info@steakandale.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No owner named publicly — info@steakandale.co.za / 031 561 7234. Phone first and ask who handles the website."
+  },
+  "conversionScore": 59,
+  "healthScore": 44,
+  "grade": {
+    "letter": "C",
+    "label": "Underperforming"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 13,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 18,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 8,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 4,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 8,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 8,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "form-delivers",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "Contact form posts to a missing or unverifiable endpoint",
+      "evidence": "Form has no action attribute and no JS submit handler detected",
+      "effect": "Every submission is lost - zero leads from the website",
+      "points": 6
+    },
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "No tel: link in page code",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "domain-redirect",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "Typing the domain without \"www\" leads to a dead end",
+      "evidence": "steakandale.co.za redirects to https://www.steakandale.co.za/301.php (\"301 Moved Permanently\") — the real site is at https://www.steakandale.co.za/",
+      "effect": "Anyone typing the address without \"www\" never reaches the website",
+      "points": 3
+    },
+    {
+      "id": "multi-page",
+      "severity": "high",
+      "effort": "project",
+      "title": "Single page - no service or location pages",
+      "evidence": "1 page(s) detected",
+      "effect": "Cannot rank for individual service or location searches",
+      "points": 3
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "meta description (240 chars)",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "og-tags",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No social preview (Open Graph) tags",
+      "evidence": "No og: meta tags",
+      "effect": "Blank preview when shared on WhatsApp / LinkedIn",
+      "points": 2
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "page-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page weight is too heavy for mobile data",
+      "evidence": "6976 KB total transfer",
+      "effect": "Slow on mobile data; hurts Core Web Vitals and rankings",
+      "points": 3
+    },
+    {
+      "id": "js-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Excessive JavaScript for visual effects",
+      "evidence": "980 KB JavaScript (14% of page weight) - gtag/js (154 KB)",
+      "effect": "Blocks rendering; main thread busy before content appears",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "image-health",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "Images lack alt text or are broken",
+      "evidence": "5 of 55 images have missing or generic alt text",
+      "effect": "Accessibility and image search visibility",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "nav-real-pages",
+      "severity": "medium",
+      "effort": "project",
+      "title": "Navigation only scrolls one page",
+      "evidence": "All 63 nav links are #anchors on one page",
+      "effect": "Nothing for Google to rank beyond the homepage",
+      "points": 2
+    },
+    {
+      "id": "canonical",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No canonical tag",
+      "evidence": "No <link rel=\"canonical\">",
+      "effect": "Duplicate-content risk across www/non-www and query strings",
+      "points": 1
+    },
+    {
+      "id": "awards",
+      "severity": "low",
+      "effort": "quick",
+      "title": "Awards and credentials not shown",
+      "evidence": "No award, certification or accreditation on the page",
+      "effect": "Earned credibility left on the table",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    }
+  ],
+  "wins": [
+    {
+      "id": "analytics",
+      "title": "Analytics installed and collecting",
+      "evidence": "GA4 detected"
+    },
+    {
+      "id": "form-present",
+      "title": "Enquiry form present on the page",
+      "evidence": "1 <form> element(s) found"
+    },
+    {
+      "id": "email-visible",
+      "title": "Email address published",
+      "evidence": "mailto:info@steakandale.co.za"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"Get In Touch\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Dec  6 04:21:58 2026 GMT (83 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "301 -> https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: width=device-width, initial-scale=1, shrink-to-fi…"
+    },
+    {
+      "id": "h1-present",
+      "title": "Page has a proper H1 heading",
+      "evidence": "<h1>Serving great food including delicious boards to share and a wide range of meat cuts, to a bar that serves ice cold beer with many options on tap, the Steak & Ale has firmly established itself as one of the better dining locations in Durban</h1>"
+    },
+    {
+      "id": "h1-descriptive",
+      "title": "Headline states what the business does",
+      "evidence": "Hero text: \"Serving great food including delicious boards to share and a wide range of meat cuts, to a bar that serves ice cold beer with many options on tap, the Steak & Ale has firmly established itself as one of the better dining locations in Durban\""
+    },
+    {
+      "id": "value-prop",
+      "title": "Value proposition visible in the first screen",
+      "evidence": "First screen reads: \"The Story Where we came from, who we are, and what the future holds...\""
+    },
+    {
+      "id": "conversion-tracking",
+      "title": "Conversion and goal tracking configured",
+      "evidence": "Event/goal tracking detected"
+    },
+    {
+      "id": "form-friction",
+      "title": "Enquiry form is short and asks nothing invasive",
+      "evidence": "5 fields, none invasive"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"Get In Touch\" above the fold"
+    },
+    {
+      "id": "title-good",
+      "title": "Page title is well-formed and keyword-bearing",
+      "evidence": "<title>Steak and Ale, Umhlanga, Durban</title> (31 chars)"
+    },
+    {
+      "id": "sitemap",
+      "title": "sitemap.xml published for search engines",
+      "evidence": "/sitemap.xml -> HTTP 200"
+    },
+    {
+      "id": "audience-named",
+      "title": "Page names the industries and customers served",
+      "evidence": "Audience/sector terms present: energy, restaurant"
+    },
+    {
+      "id": "services-visible",
+      "title": "Services readable without clicking to open panels",
+      "evidence": "Service copy is visible without interaction"
+    },
+    {
+      "id": "case-studies",
+      "title": "Portfolio or case studies published",
+      "evidence": "8 case study / portfolio item(s)"
+    },
+    {
+      "id": "ttfb",
+      "title": "Fast server response",
+      "evidence": "TTFB 17 ms"
+    },
+    {
+      "id": "robots",
+      "title": "robots.txt published",
+      "evidence": "/robots.txt -> HTTP 200"
+    },
+    {
+      "id": "zoom-enabled",
+      "title": "Pinch-zoom permitted on mobile",
+      "evidence": "Zoom permitted"
+    },
+    {
+      "id": "client-logos",
+      "title": "Client logos displayed as trust signals",
+      "evidence": "1 client logo images"
+    },
+    {
+      "id": "about-team",
+      "title": "About / team information present",
+      "evidence": "About/team content present"
+    }
+  ],
+  "quickWins": [
+    "form-delivers",
+    "phone-visible",
+    "domain-redirect",
+    "meta-description",
+    "og-tags"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.77,
+    "packageTotal": 4149,
+    "customTotal": 11493,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Menu",
+      "Book a table",
+      "Gallery",
+      "About / Our story",
+      "Find us",
+      "The Story",
+      "The Food",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "steakandale.co.za",
+    "fetchedAt": "2026-09-14T13:52:08.633Z",
+    "http": {
+      "finalUrl": "https://www.steakandale.co.za/",
+      "origin": "https://www.steakandale.co.za",
+      "status": 200,
+      "ttfbMs": 17,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-length": "11105",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 13:51:52 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "server": "LiteSpeed",
+        "vary": "Accept-Encoding"
+      },
+      "server": "LiteSpeed",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "steakandale.co.za",
+      "validFrom": "Sep  7 04:21:59 2026 GMT",
+      "validTo": "Dec  6 04:21:58 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 83,
+      "altNames": [
+        "steakandale.co.za",
+        "www.steakandale.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": {
+      "requested": "https://steakandale.co.za",
+      "landedOn": "https://www.steakandale.co.za/301.php",
+      "landedTitle": "301 Moved Permanently",
+      "realSite": "https://www.steakandale.co.za/",
+      "evidence": "steakandale.co.za redirects to https://www.steakandale.co.za/301.php (\"301 Moved Permanently\") — the real site is at https://www.steakandale.co.za/"
+    },
+    "meta": {
+      "title": "Steak and Ale, Umhlanga, Durban",
+      "description": "Serving great food including delicious boards to share and a wide range of meat cuts, to a bar that serves ice cold beer with many options on tap, the Steak & Ale has firmly established itself as one of the better dining locations in Durban",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Serving great food including delicious boards to share and a wide range of meat cuts, to a bar that serves ice cold beer with many options on tap, the Steak & Ale has firmly established itself as one of the better dining locations in Durban"
+      ],
+      "h2": [
+        "The Story",
+        "The Food",
+        "The Vibe",
+        "The Team",
+        "Get In Touch",
+        "Address:",
+        "Email us:",
+        "Call us:"
+      ],
+      "h3": [
+        "Steak & Ale"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 55,
+      "missingAlt": 5,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 63,
+      "uniquePaths": 0,
+      "paths": [],
+      "estimatedPageCount": 1,
+      "isSinglePage": true
+    },
+    "clarity": {
+      "aboveFoldText": "The Story Where we came from, who we are, and what the future holds...",
+      "foldParts": [
+        "The Story Where we came from, who we are, and what the future holds..."
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 14,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "energy",
+        "restaurant"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 2
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Get In Touch",
+          "href": "#contact-us"
+        },
+        {
+          "text": "Contact the Steak & Ale",
+          "href": "#contact-us"
+        },
+        {
+          "text": "Food Menu",
+          "href": "javascript:;"
+        },
+        {
+          "text": "Cocktail Menu",
+          "href": "javascript:;"
+        },
+        {
+          "text": "Shooters Menu",
+          "href": "javascript:;"
+        },
+        {
+          "text": "Submit",
+          "href": ""
+        }
+      ],
+      "primaryCtaText": "Get In Touch",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 0,
+      "caseStudies": 8,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:info@steakandale.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "",
+          "method": "post",
+          "fields": [
+            {
+              "name": "Name",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "Surname",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "Email",
+              "type": "email",
+              "placeholder": "",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "Number",
+              "type": "tel",
+              "placeholder": "",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "Message",
+              "type": "textarea",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " The Story (current) The Food The Vibe The Team Get In Touch The Story Where we came from, who we are, and what the future holds... The Food We promise you’ll like what you see, but it tastes even better... The Vibe We do Good Food and we do Cold Beer, but it’s the Great Vibes that are contagious The Team The most important piece of the puzzle, the People that make it all possible... Contact Us Where we are, how to get in touch, and we hope to see you soon... Serving great food including delicious boards to share and a wide range of meat cuts, to a bar that serves ice cold beer with many options on tap, the Steak & Ale has firmly established itself as one of the better dining locations in Durban The Story The story of Steak & Ale stretches back a decade, when an investor decided to make a change to Umhlanga Rocks’ Chartwell Drive that would begin the legend of one of Durban’s most popular eating, drinking and socializing venues. On the foundations of Catz Café, a locally popular coffee shop, the idea of adding a new venue to support the impending Fifa World Cup 2010 was born. The risks were enormous as the venue would need a complete overhaul, and directly across the road sat one of Durban’s oldest and most popular Irish pubs, The George. Without the fear of the unknown the work got underway setting up the venue that now stands tall with pride, energy and heritage. As anyone who was around during the World Cup knows, Umhlanga was one of the central points in Durban’s success story, and Steak & Ale was no different. The bustling crowds enjoyed festivities lasting late into the nights, with both locals and internationals supporting this new venue on the Chartwell Drive strip. Like most of South Africa though, the good times came to an end, and with more fierce competition than ever the restaurant trade was not immune to the struggles. Changes in management ensued after some tough times, however the investor remained and so did his faith in the new team at the helm. From late in 2011 until today there has been a growing atmosphere of kinship between the big brother across the road, The George, and Steak & Ale that has seen most of their competitors from the good old days close down or fall by the wayside. This comradery see’s the venues patrons join together in the street to sing the national anthem for live sporting events, and the streets overflowing with customers on New Years eve. It is without doubt that Steak & Ale is now situated in the heart of not only Umhlanga, but also Chartwell Drive. Serving great food, from quick lunch meals, healthy wraps and salads, to delicious boards to share and wide range of meat cuts, Steak & Ale has firmly established itself as one of the better dining locations in Durban. With a bar that serves ice cold beer with many options on tap, it is a popular after work hangout for the locals, one of the busiest venues for live sport, and becomes one of the places to be over the weekend once the festivities get under way. Also offering midweek live music from local talent, the team are constantly staying ahead of the eight ball in terms of remaining the place to be in Umhlanga and Durban! Contact the Steak & Ale The Food Using the best of local suppliers, Steak & Ale provides an easy to navigate, concise menu that still offers many options to satisfy its guests. Due to the popularity of the restaurant you are guaranteed fresh produce, cooked to order and a scrumptious result. Food Menu Cocktail Menu Shooters Menu The Vibe It could be at lunchtime during the week, or after work drinks. Wednesday live music or a Springbok test match. Whenever you walk into Steak & Ale the atmosphere is welcoming to what your needs are. Proud to be one of the busiest venues in the Umhlanga Village, be sure to pop in over the weekend when the energy of the festivities is electric. But don’t forget to pop around at lunch time to grab a quick burger with your work colleagues either. The Team The staff that has become the family at Steak & Ale are possibly the most important part of this flourishing restaurant. The experienced managers that engage with regulars as their friends, and make sure that every customer enjoys an equally superb meal bring a level of control that allows the operation to run smoothly, even in the busiest of times. The friendly waitrons share friendships with their fellow staff and customers alike, making everyone feel welcome and want to come back at the soonest possible opportunity. The bar staff are always full of smiles and understand everyone’s urgency to get that next cold beer, so you can count on them to keep the drinks flowing. Back in the engine room, the Kitchen staff are some of the longest serving in the business. Always sticking to their tasks, they keep high standards and make sure that every time you come back for your favourite meal, you will leave smiling. The unsung heroes, the Supermen, that fly around unnoticed clearing glasses and plates without being noticed perform an equally integral part of this well oil machine. We all look forward to being at your service. Get In Touch Steak & Ale Address: 15 Chartwell Drive Umhlanga Durban 4319 Email us: info@steakandale.co.za Call us: +27 (0)31 561 7234 Monday - Sunday: Kitchen 10am – 10pm Bar 11am – 2am Name: Surname: Email Address: Phone Number: Message: Submit 2026 © Steak & Ale ",
+      "wordCount": 960,
+      "visible": "THE STORY (CURRENT) THE FOOD THE VIBE THE TEAM GET IN TOUCH The Story Where we came from, who we are, and what the future holds... Serving great food including delicious boards to share and a wide range of meat cuts, to a bar that serves ice cold beer with many options on tap, the Steak & Ale has firmly established itself as one of the better dining locations in Durban THE STORY The story of Steak & Ale stretches back a decade, when an investor decided to make a change to Umhlanga Rocks’ Chartwell Drive that would begin the legend of one of Durban’s most popular eating, drinking and socializing venues. On the foundations of Catz Café, a locally popular coffee shop, the idea of adding a new venue to support the impending Fifa World Cup 2010 was born. The risks were enormous as the venue would need a complete overhaul, and directly across the road sat one of Durban’s oldest and most popular Irish pubs, The George. Without the fear of the unknown the work got underway setting up the venue that now stands tall with pride, energy and heritage. As anyone who was around during the World Cup knows, Umhlanga was one of the central points in Durban’s success story, and Steak & Ale was no different. The bustling crowds enjoyed festivities lasting late into the nights, with both locals and internationals supporting this new venue on the Chartwell Drive strip. Like most of South Africa though, the good times came to an end, and with more fierce competition than ever the restaurant trade was not immune to the struggles. Changes in management ensued after some tough times, however the investor remained and so did his faith in the new team at the helm. From late in 2011 until today there has been a growing atmosphere of kinship between the big brother across the road, The George, and Steak & Ale that has seen most of their competitors from the good old days close down or fall by the wayside. This comradery see’s the venues patrons join together in the street to sing the national anthem for live sporting events, and the streets overflowing with customers on New Years eve. It is without doubt that Steak & Ale is now situated in the heart of not only Umhlanga, but also Chartwell Drive. Serving great food, from quick lunch meals, healthy wraps and salads, to delicious boards to share and wide range of meat cuts, Steak & Ale has firmly established itself as one of the better dining locations in Durban. With a bar that serves ice cold beer with many options on tap, it is a popular after work hangout for the locals, one of the busiest venues for live sport, and becomes one of the places to be over the weekend once the festivities get under way. Also offering midweek live music from local talent, the team are constantly staying ahead of the eight ball in terms of remaining the place to be in Umhlanga and Durban! Contact the Steak & Ale THE FOOD Using the best of local suppliers, Steak & Ale provides an easy to navigate, concise menu that still offers many options to satisfy its guests. Due to the popularity of the restaurant you are guaranteed fresh produce, cooked to order and a scrumptious result. Food Menu Cocktail Menu Shooters Menu THE VIBE It could be at lunchtime during the week, or after work drinks. Wednesday live music or a Springbok test match. Whenever you walk into Steak & Ale the atmosphere is welcoming to what your needs are. Proud to be one of the busiest venues in the Umhlanga Village, be sure to pop in over the weekend when the energy of the festivities is electric. But don’t forget to pop around at lunch time to grab a quick burger with your work colleagues either. THE TEAM The staff that has become the family at Steak & Ale are possibly the most important part of this flourishing restaurant. The experienced managers that engage with regulars as their friends, and make sure that every customer enjoys an equally superb meal bring a level of control that allows the operation to run smoothly, even in the busiest of times. The friendly waitrons share friendships with their fellow staff and customers alike, making everyone feel welcome and want to come back at the soonest possible opportunity. The bar staff are always full of smiles and understand everyone’s urgency to get that next cold beer, so you can count on them to keep the drinks flowing. Back in the engine room, the Kitchen staff are some of the longest serving in the business. Always sticking to their tasks, they keep high standards and make sure that every time you come back for your favourite meal, you will leave smiling. The unsung heroes, the Supermen, that fly around unnoticed clearing glasses and plates without being noticed perform an equally integral part of this well oil machine. We all look forward to being at your service. Get In Touch Steak & Ale Address: 15 Chartwell Drive Umhlanga Durban 4319 Email us: info@steakandale.co.za Call us: +27 (0)31 561 7234 Monday - Sunday: Kitchen 10am – 10pm Bar 11am – 2am Name: Surname: Email Address: Phone Number: Message: Submit 2026 © Steak & Ale ",
+      "visibleWordCount": 894
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": true,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 7143896,
+      "jsBytes": 1003214,
+      "cssBytes": 285032,
+      "imgBytes": 5671802,
+      "fontBytes": 171308,
+      "htmlBytes": 12517,
+      "mediaBytes": 0,
+      "requestCount": 137,
+      "largestJs": "gtag/js (154 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.steakandale.co.za/assets/img/wooden-sign.png",
+          "kind": "img",
+          "bytes": 428364
+        },
+        {
+          "url": "https://www.steakandale.co.za/assets/img/Home-Banner-04.jpg",
+          "kind": "img",
+          "bytes": 388682
+        },
+        {
+          "url": "https://www.steakandale.co.za/assets/img/Home-Banner-03.jpg",
+          "kind": "img",
+          "bytes": 380054
+        },
+        {
+          "url": "https://www.steakandale.co.za/assets/img/Home-Banner-01.jpg",
+          "kind": "img",
+          "bytes": 346215
+        },
+        {
+          "url": "https://www.steakandale.co.za/assets/img/Home-Banner-02.jpg",
+          "kind": "img",
+          "bytes": 287318
+        },
+        {
+          "url": "https://www.steakandale.co.za/assets/img/Home-Banner-05.jpg",
+          "kind": "img",
+          "bytes": 277149
+        },
+        {
+          "url": "https://www.steakandale.co.za/assets/img/Home-Banner-07.jpg",
+          "kind": "img",
+          "bytes": 204761
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-9FWVCLMM0C&cx=c&gtm=4e6992",
+          "kind": "js",
+          "bytes": 157529
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 5,
+      "linksWithoutText": 11,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#3D581A",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#76AE26",
+          "weight": 99,
+          "source": "supplied"
+        },
+        {
+          "hex": "#857b00",
+          "weight": 7,
+          "source": "logo",
+          "support": 3
+        },
+        {
+          "hex": "#9b6300",
+          "weight": 7,
+          "source": "logo",
+          "support": 1
+        },
+        {
+          "hex": "#eb001e",
+          "weight": 154,
+          "source": "page",
+          "support": 1
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#007bff",
+          "why": "css --primary"
+        },
+        {
+          "hex": "#76ae26",
+          "why": "button bg"
+        },
+        {
+          "hex": "#76ae26",
+          "why": "button bg"
+        },
+        {
+          "hex": "#76ae26",
+          "why": "button bg"
+        },
+        {
+          "hex": "#76ae26",
+          "why": "button bg"
+        },
+        {
+          "hex": "#76ae26",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "engraversgothic_btregular, Ubuntu, sans-serif",
+        "sans-serif",
+        "\"Passion One\", cursive"
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "Steak & Ale",
+      "tokens": {
+        "primary": "#3D581A",
+        "accent": "#76AE26",
+        "background": "#F9F6EE",
+        "surface": "#FFFFFF",
+        "text": "#26241D",
+        "muted": "#59564F",
+        "border": "#817C72"
+      },
+      "logoOrigin": "https://www.steakandale.co.za/assets/img/Steak-and-Ale-Original.png",
+      "logoMono": false,
+      "darkest": "#111111",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 78156,
+    "_rendered": true
+  }
+}

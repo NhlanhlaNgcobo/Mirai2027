@@ -1,0 +1,12 @@
+{
+  "images": [
+    { "name": "team", "src": "https://www.dabeautypalace.co.za/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-02-at-14.10.24-3.jpeg", "width": 1280 },
+    { "name": "front", "src": "https://www.dabeautypalace.co.za/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-02-at-14.10.24-2.jpeg", "width": 1000 },
+    { "name": "tattoo", "src": "https://www.dabeautypalace.co.za/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-02-at-14.10.23-2.jpeg", "width": 640 },
+    { "name": "nails", "src": "https://www.dabeautypalace.co.za/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-02-at-14.10.24.jpeg", "width": 640 },
+    { "name": "station", "src": "https://www.dabeautypalace.co.za/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-02-at-14.10.23.jpeg", "width": 640 },
+    { "name": "rooms", "src": "https://www.dabeautypalace.co.za/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-02-at-14.10.24-1.jpeg", "width": 640 },
+    { "name": "counter", "src": "https://www.dabeautypalace.co.za/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-02-at-14.10.23-3.jpeg", "width": 640 },
+    { "name": "chairs", "src": "https://www.dabeautypalace.co.za/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-02-at-14.10.23-1.jpeg", "width": 640 }
+  ]
+}

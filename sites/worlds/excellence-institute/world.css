@@ -1,0 +1,200 @@
+/* The Excellence College: a circuit board in the college's own green.
+   Solder-mask green ground, copper traces, gold pads, white silkscreen type.
+   The three fields and three ways to study are pads; choosing one lights its trace to the send pad.
+   Unchosen pads stay drawn in dim copper. The emblem's red marks only the send action.
+   Two surfaces only: the board and white. Chakra Petch for silkscreen, Figtree for reading. */
+
+#site {
+  --mask: #227f4c;           /* brand green: white text 4.9:1 */
+  --mask-deep: #165c36;
+  --mask-pad: #1b6a3f;
+  --silk: #f2f6f1;
+  --copper: #b9844a;
+  --copper-dim: rgba(185, 132, 74, .45);
+  --gold: #f0c75e;
+  --red: #d4352a;            /* emblem red: white text 4.9:1 */
+  --red-deep: #b0291f;
+  --paper: #f5f7f6;
+  --ink: #0f1f17;
+  --ink-2: #3f5248;
+  --rule: #cdd8d1;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --silkfont: "Chakra Petch", "Arial Narrow", sans-serif;
+  background: #fff;
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 "Figtree", system-ui, sans-serif;
+}
+:where(#site) :is(h1, h2, h3) { font-family: var(--silkfont); font-weight: 700; line-height: 1.02; letter-spacing: -.01em; margin: 0; text-wrap: balance; }
+:where(#site) p { margin: 0; text-wrap: pretty; }
+:where(#site) a { color: inherit; text-underline-offset: .18em; }
+:where(#site) :is(ul, dl, dd) { margin: 0; padding: 0; list-style: none; }
+:where(#site) fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+:where(#site) svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2.2; flex: none; }
+#site ::selection { background: var(--gold); color: var(--ink); }
+#site :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.wrap { width: min(1240px, 100% - 2.5rem); margin-inline: auto; }
+
+/* ---- buttons: angular ---------------------------------------------------- */
+.b { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 52px; padding: .7rem 1.25rem; border-radius: 2px; border: 2px solid transparent;
+  font: 700 1.05rem/1.1 var(--silkfont); text-decoration: none; cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease); }
+.b-white { background: var(--silk); color: var(--mask-deep); }
+.b-white:hover { background: var(--gold); color: var(--ink); }
+.b-line { background: transparent; color: var(--silk); border-color: var(--silk); }
+.b-line:hover { background: rgba(255,255,255,.1); }
+.b-green { background: var(--mask); color: #fff; }
+.b-green:hover { background: var(--mask-deep); }
+.b-ink-line { background: transparent; color: var(--ink); border-color: var(--ink); }
+.b-ink-line:hover { background: var(--paper); }
+.acts { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+/* ---- header ------------------------------------------------------------- */
+.top { background: #fff; border-bottom: 1px solid var(--rule); }
+.top-in { display: flex; align-items: center; gap: 2rem; min-height: 78px; }
+.brand { margin-right: auto; line-height: 0; }
+.brand img { height: 46px; width: auto; }
+.top nav { display: flex; gap: 1.8rem; }
+.top nav a { text-decoration: none; font-weight: 600; padding-block: .35rem; border-bottom: 2px solid transparent; }
+.top nav a:hover { border-color: var(--mask); }
+.top-call { display: inline-flex; align-items: center; gap: .5rem; text-decoration: none; background: var(--mask); color: #fff; padding: .75rem 1rem; border-radius: 2px; font: 700 1.1rem/1 var(--silkfont); }
+.top-call:hover { background: var(--mask-deep); }
+
+/* ---- the board: first viewport -------------------------------------------- */
+.board { background: var(--mask); color: var(--silk); padding: clamp(2rem, 4vw, 3.4rem) 0 clamp(2.5rem, 4.5vw, 3.8rem); }
+.head { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 1.5rem 3rem; align-items: end; }
+.board h1 { font-size: clamp(2.4rem, 4.8vw, 4.6rem); max-width: 17ch; }
+.side { display: grid; gap: 1.2rem; justify-items: start; }
+.side p { font-size: 1.1rem; color: var(--silk); }
+
+/* the enquiry, wired */
+.circuit { margin-top: clamp(2rem, 3.6vw, 3rem); border-top: 2px solid var(--copper); padding-top: 1.4rem; }
+.circuit-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1.5rem; margin-bottom: 1.4rem; }
+.circuit-head h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); color: #fff; }
+.circuit-head p { font-size: 1.05rem; }
+.wires { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.15fr); gap: 0 3.5rem; align-items: start; }
+.bank { position: relative; display: grid; gap: .6rem; padding-right: 1.75rem; }
+.bank legend { font: 600 1.05rem/1.3 "Figtree", sans-serif; margin-bottom: .7rem; padding: 0; color: var(--silk); }
+/* the bus: a vertical trace down the right of each bank, and its run across the gap */
+.bank::after, .bank::before { content: ""; position: absolute; pointer-events: none; transition: background-size .7s var(--ease); background: linear-gradient(var(--gold), var(--gold)) no-repeat, var(--copper-dim); }
+.bank::after { right: 0; top: 27px; bottom: 27px; width: 3px; background-size: 100% 0%, auto; background-position: top; }
+.bank::before { right: -3.5rem; top: 50%; width: 3.5rem; height: 3px; background-size: 0% 100%, auto; background-position: left; transition-delay: .25s; }
+.bank:has(:checked)::after { background-size: 100% 100%, auto; }
+.bank:has(:checked)::before { background-size: 100% 100%, auto; }
+
+.pad { position: relative; display: flex; align-items: center; gap: .8rem; min-height: 54px; padding: .55rem .9rem; background: var(--mask-pad); border: 2px solid var(--copper); border-radius: 2px; cursor: pointer;
+  font: 600 1.12rem/1.15 var(--silkfont); color: var(--silk); transition: border-color .2s var(--ease), background-color .2s var(--ease); }
+.pad input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+/* the plated hole: ring when idle, filled gold when chosen */
+.pad::before { content: ""; width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--copper); background: var(--mask-deep); flex: none; transition: background-color .2s var(--ease), border-color .2s var(--ease); }
+/* the stub: from the pad to its bus */
+.pad::after { content: ""; position: absolute; left: 100%; top: 50%; width: calc(1.75rem - 2px); height: 3px; margin-left: 2px; translate: 0 -50%;
+  background: linear-gradient(var(--gold), var(--gold)) left / 0% 100% no-repeat, var(--copper-dim); transition: background-size .45s var(--ease); }
+.pad:hover { border-color: var(--gold); }
+.pad:has(:checked) { border-color: var(--gold); background: var(--mask-deep); }
+.pad:has(:checked)::before { background: var(--gold); border-color: var(--gold); }
+.pad:has(:checked)::after { background-size: 100% 100%, auto; }
+.pad:has(:focus-visible) { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.you { display: grid; gap: .8rem; }
+.you label { display: grid; gap: .3rem; font-weight: 600; font-size: 1rem; }
+.you input { font: inherit; color: var(--ink); background: #fff; border: 2px solid var(--copper); border-radius: 2px; min-height: 52px; padding: .55rem .8rem; width: 100%; }
+.you input:focus { border-color: var(--gold); outline: 3px solid rgba(240, 199, 94, .5); outline-offset: 0; }
+.send { min-height: 56px; margin-top: .3rem; background: var(--red); color: #fff; border: 2px solid var(--red); border-radius: 2px; font: 700 1.15rem/1 var(--silkfont); cursor: pointer; transition: background-color .2s var(--ease), box-shadow .45s var(--ease); }
+.send:hover { background: var(--red-deep); border-color: var(--red-deep); }
+.circuit:has([name="field"]:checked):has([name="mode"]:checked) .send { box-shadow: 0 0 0 4px var(--mask), 0 0 0 7px var(--gold); }
+.note { font-size: .95rem; color: var(--silk); }
+.circuit .form-msg { margin-top: 1.2rem; }
+.circuit.flash .wires { animation: wireflash 1.2s var(--ease) 1; }
+@keyframes wireflash { 0% { outline: 0 solid var(--gold); } 25% { outline: 4px solid var(--gold); outline-offset: 8px; } 100% { outline: 4px solid transparent; outline-offset: 18px; } }
+
+/* ---- what you can study --------------------------------------------------- */
+.fields, .visit, .about { background: #fff; }
+.fields { padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(3rem, 6vw, 5rem); }
+.sec-head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: .8rem 3rem; align-items: end; margin-bottom: 2rem; }
+.sec-head h2 { font-size: clamp(2.1rem, 4vw, 3.4rem); }
+.sec-head p { font-size: 1.1rem; color: var(--ink-2); max-width: 48ch; }
+.field-rows { border-top: 3px solid var(--mask); }
+.field-rows li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 2rem; padding: 1.1rem 0; border-bottom: 2px solid var(--copper); }
+.word { font: 700 clamp(2.6rem, 7.4vw, 6rem)/1 var(--silkfont); color: var(--mask); letter-spacing: -.02em; }
+.field-rows button, .mode-cols button { min-height: 50px; padding: .6rem 1.1rem; background: transparent; color: var(--mask-deep); border: 2px solid var(--mask); border-radius: 2px; font: 700 1rem/1.1 var(--silkfont); cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease); }
+.field-rows button:hover, .mode-cols button:hover { background: var(--mask); color: #fff; }
+.field-rows button:focus-visible, .mode-cols button:focus-visible, .fields :focus-visible, .about :focus-visible, .visit :focus-visible { outline-color: var(--mask-deep); }
+
+/* ---- three ways to study (on the board) ----------------------------------- */
+.modes { background: var(--mask); color: var(--silk); padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+.modes .sec-head p { color: var(--silk); }
+.mode-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 2px solid var(--copper); }
+.mode-cols li { display: grid; gap: 1.4rem; align-content: space-between; padding: 1.5rem 1.5rem 1.6rem 0; }
+.mode-cols li + li { border-left: 2px solid var(--copper-dim); padding-left: 1.5rem; }
+.mode-cols h3 { font-size: clamp(1.6rem, 2.8vw, 2.4rem); }
+.mode-cols button { justify-self: start; color: var(--silk); border-color: var(--silk); }
+.mode-cols button:hover { background: var(--silk); color: var(--mask-deep); }
+.modes :focus-visible { outline-color: var(--gold) !important; }
+
+/* ---- about ----------------------------------------------------------------- */
+.about { padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.about-in { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 1.5rem 4rem; align-items: start; }
+.about h2 { font-size: clamp(2.4rem, 5vw, 4.4rem); color: var(--mask); max-width: 12ch; }
+.about-text { display: grid; gap: 1rem; font-size: 1.15rem; max-width: 52ch; }
+
+/* ---- close ----------------------------------------------------------------- */
+.close { background: var(--mask-deep); color: var(--silk); padding: clamp(3rem, 6vw, 4.5rem) 0; }
+.close-in { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 1.4rem 4rem; align-items: end; }
+.close h2 { font-size: clamp(2rem, 3.8vw, 3.3rem); max-width: 16ch; }
+.close p { font-size: 1.12rem; margin-bottom: 1.3rem; max-width: 44ch; }
+
+/* ---- visit ----------------------------------------------------------------- */
+.visit { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+.visit-in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem 4rem; align-items: start; }
+.visit h2 { font-size: clamp(2.1rem, 4vw, 3.4rem); }
+.visit-lead { margin-top: .9rem; font-size: 1.1rem; color: var(--ink-2); max-width: 40ch; }
+.facts { border-top: 3px solid var(--mask); margin-bottom: 1.6rem; }
+.facts > div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1.5rem; padding: .85rem 0; border-bottom: 1px solid var(--rule); }
+.facts dt { font: 700 1.05rem/1.5 var(--silkfont); color: var(--mask-deep); }
+.facts dd { overflow-wrap: anywhere; }
+.visit .map iframe { flex-basis: 100%; width: 100%; height: 340px; border: 0; border-radius: 2px; }
+
+/* ---- footer + phone dock -------------------------------------------------- */
+.foot { background: var(--ink); color: rgba(255,255,255,.82); padding: 2.3rem 0; }
+.foot-in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 3rem; }
+.foot strong { color: #fff; }
+.dock { grid-template-columns: 1fr 1fr 1.3fr; gap: 6px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); background: var(--mask-deep); }
+.dock a { display: grid; place-items: center; min-height: 48px; border-radius: 2px; font: 700 1rem/1 var(--silkfont); text-decoration: none; color: #fff; background: rgba(255,255,255,.12); }
+#site .dock a.dock-main { background: var(--red); }
+
+/* ---- smaller screens ------------------------------------------------------ */
+@media (max-width: 1080px) {
+  .wires { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 3.5rem; }
+  .you { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; align-items: end; }
+  .bank:nth-child(2)::before { display: none; }
+}
+@media (max-width: 860px) {
+  .top nav { display: none; }
+  .top-in { min-height: 64px; gap: 1rem; }
+  .brand img { height: 38px; }
+  .head, .sec-head, .about-in, .close-in, .visit-in { grid-template-columns: 1fr; }
+  .mode-cols { grid-template-columns: 1fr; }
+  .mode-cols li, .mode-cols li + li { padding: 1.2rem 0; border-left: 0; }
+  .mode-cols li + li { border-top: 2px solid var(--copper-dim); }
+  .foot { padding-bottom: 6rem; }
+}
+@media (max-width: 640px) {
+  .top-call { font-size: 1rem; padding: .65rem .75rem; }
+  .board h1 { font-size: 2.35rem; }
+  .side p { font-size: 1.02rem; }
+  .side .b { width: 100%; }
+  .wires { grid-template-columns: 1fr; gap: 1.6rem; }
+  .bank { grid-template-columns: 1fr 1fr; padding-right: 0; }
+  .bank legend { margin-bottom: .6rem; }
+  .bank::before, .bank::after { display: none; }
+  .pad { font-size: 1rem; padding: .5rem .6rem; gap: .55rem; }
+  .pad::before { width: 15px; height: 15px; }
+  .pad::after { display: none; }
+  .you { grid-template-columns: 1fr; }
+  .field-rows li { padding: .9rem 0; }
+  .facts > div { grid-template-columns: 1fr; gap: 0; }
+  .acts .b { flex: 1 1 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .circuit.flash .wires { animation: none; }
+  #site * { transition: none !important; }
+}

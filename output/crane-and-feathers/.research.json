@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T13:51:07.987Z",
+  "url": "craneandfeathers.co.za",
+  "slug": "crane-and-feathers",
+  "business": {
+    "name": "Crane & Feathers",
+    "location": "Umhlanga Rocks",
+    "sector": "Restaurant — contemporary fusion dining",
+    "website": "https://craneandfeathers.co.za/cgi-sys/suspendedpage.cgi",
+    "linkedin": "",
+    "phone": "",
+    "email": "webmaster@craneandfeathers.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\crane-and-feathers\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\crane-and-feathers\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 367,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\crane-and-feathers\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\crane-and-feathers\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 293,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "craneandfeathers.co.za",
+    "fetchedAt": "2026-09-14T13:50:55.812Z",
+    "http": {
+      "finalUrl": "https://craneandfeathers.co.za/cgi-sys/suspendedpage.cgi",
+      "origin": "https://craneandfeathers.co.za",
+      "status": 200,
+      "ttfbMs": 316,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": true,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, h3-Q050=\":443\"; ma=2592000, h3-Q046=\":443\"; ma=2592000, h3-Q043=\":443\"; ma=2592000, quic=\":443\"; ma=2592000; v=\"43,46\"",
+        "cache-control": "public, max-age=86400",
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-type": "text/html",
+        "date": "Mon, 14 Sep 2026 13:50:40 GMT",
+        "expires": "Tue, 15 Sep 2026 13:50:40 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "server": "LiteSpeed",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding,User-Agent,User-Agent",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "LiteSpeed",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "craneandfeathers.co.za",
+      "validFrom": "Jun  4 12:26:48 2026 GMT",
+      "validTo": "Sep  2 12:26:47 2026 GMT",
+      "expired": true,
+      "notYetValid": false,
+      "daysExpired": 12,
+      "daysToExpiry": 0,
+      "altNames": [
+        "*.craneandfeathers.co.za",
+        "craneandfeathers.co.za"
+      ],
+      "coversHost": true,
+      "valid": false
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Account Suspended",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=1",
+      "lang": "",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 0,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 1,
+      "uniquePaths": 0,
+      "paths": [],
+      "estimatedPageCount": 1,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Account Suspended · This Account has been suspended. Contact your hosting provider for more information.",
+      "foldParts": [
+        "Account Suspended",
+        "This Account has been suspended. Contact your hosting provider for more information."
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 15,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact your hosting provider",
+          "href": "mailto:webmaster@craneandfeathers.co.za"
+        }
+      ],
+      "primaryCtaText": "Contact your hosting provider",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:webmaster@craneandfeathers.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Account Suspended This Account has been suspended. Contact your hosting provider for more information. ",
+      "wordCount": 14,
+      "visible": " Account Suspended This Account has been suspended. Contact your hosting provider for more information.",
+      "visibleWordCount": 14
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 81156,
+      "jsBytes": 0,
+      "cssBytes": 34734,
+      "imgBytes": 0,
+      "fontBytes": 38784,
+      "htmlBytes": 7638,
+      "mediaBytes": 0,
+      "requestCount": 3,
+      "largestJs": "",
+      "heaviest": [
+        {
+          "url": "https://use.fontawesome.com/releases/v5.0.6/webfonts/fa-solid-900.woff2",
+          "kind": "font",
+          "bytes": 38784
+        },
+        {
+          "url": "https://use.fontawesome.com/releases/v5.0.6/css/all.css",
+          "kind": "css",
+          "bytes": 34734
+        },
+        {
+          "url": "https://craneandfeathers.co.za/cgi-sys/suspendedpage.cgi",
+          "kind": "html",
+          "bytes": 7638
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": true,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#9a5b34",
+          "weight": 40
+        },
+        {
+          "hex": "#c79a6b",
+          "weight": 20
+        },
+        {
+          "hex": "#20201e",
+          "weight": 30
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "Inter"
+      ],
+      "logoUrl": "",
+      "wordmark": "Crane & Feathers"
+    },
+    "rawHtmlBytes": 7638,
+    "_rendered": true
+  }
+}

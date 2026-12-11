@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T15:30:50.074Z",
+  "url": "mhsconsulting.co.za",
+  "slug": "mhs-consulting",
+  "business": {
+    "name": "MHS Consulting",
+    "location": "Durban",
+    "sector": "Quantity surveying, project management & insurance consulting",
+    "website": "https://www.mhsconsulting.co.za/",
+    "linkedin": "",
+    "phone": "0312660223",
+    "email": "admin@mhsqs.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No principal named publicly."
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mhs-consulting\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mhs-consulting\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 4261,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mhs-consulting\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mhs-consulting\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 7249,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "mhsconsulting.co.za",
+    "fetchedAt": "2026-09-14T15:30:28.336Z",
+    "http": {
+      "finalUrl": "https://www.mhsconsulting.co.za/",
+      "origin": "https://www.mhsconsulting.co.za",
+      "status": 200,
+      "ttfbMs": 1186,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "229740",
+        "content-encoding": "gzip",
+        "content-length": "25369",
+        "content-type": "text/html;charset=utf-8",
+        "date": "Fri, 11 Sep 2026 23:41:02 GMT",
+        "etag": "W/\"7e27ea105dcacabcd3e1f563658a3031\"",
+        "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+        "server": "Squarespace",
+        "set-cookie": "crumb=BZt2+8o4DERaNmIxOTk2M2U3MmJjNmIzYjFjN2Y3ODdkZjZhMmU4;Secure;Path=/",
+        "strict-transport-security": "max-age=15552000",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-contextid": "rMl7rgPI/Vo1jM5RJ"
+      },
+      "server": "Squarespace",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "DigiCert Inc",
+      "subject": "*.squarespace.com",
+      "validFrom": "Feb 10 00:00:00 2026 GMT",
+      "validTo": "Mar  3 23:59:59 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 170,
+      "altNames": [
+        "*.squarespace.com",
+        "squarespace.com",
+        "*.campaign-preferences.com",
+        "campaign-preferences.com",
+        "*.sqsp.net",
+        "sqsp.net",
+        "*.sqspcdn.com",
+        "static1.1.sqspcdn.com",
+        "static2.1.sqspcdn.com",
+        "static1.2.sqspcdn.com",
+        "cdn1.1.sqspcdn.com",
+        "sqspcdn.com",
+        "*.engage.squarespace-mail.com",
+        "engage.squarespace-mail.com"
+      ],
+      "coversHost": false,
+      "valid": false
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "MHS Consulting",
+      "description": "MHS Consulting are leading Durban, KZN quantity surveyors specialising in cost management, project management and insurance claims for industrial, commercial and large-scale developments.",
+      "canonical": "https://www.mhsconsulting.co.za",
+      "robotsMeta": "",
+      "viewport": "initial-scale=1",
+      "lang": "en-GB",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "http://static1.squarespace.com/static/5bb7a4883560c31947253e5d/t/5bc65020419202705c90be0e/1539723355887/5+triton-pomona_8.jpg?format=1500w",
+      "ogTitle": "MHS Consulting"
+    },
+    "headings": {
+      "h1": [
+        "Welcome to MHS Consulting",
+        "About us",
+        "our Services",
+        "Sectors"
+      ],
+      "h2": [
+        "Quantity Surveying | Project Management | Insurance Services",
+        "Quantity Surveying",
+        "Project Management",
+        "Insurance services",
+        "Industrial",
+        "Hotels",
+        "Commercial",
+        "Retail",
+        "Education",
+        "Data CENTRES",
+        "Residential",
+        "Insurance claims"
+      ],
+      "h3": [
+        "address",
+        "Contact"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [
+      "Home",
+      "Insurance Claims",
+      "Contact",
+      "Quantity Surveying",
+      "Project Management",
+      "Insurance Services",
+      "Industrial",
+      "Hotels",
+      "Commercial",
+      "Retail",
+      "Education",
+      "Residential",
+      "Specialist",
+      "Our Services",
+      "Our Projects",
+      "quantity surveying",
+      "project management",
+      "insurance services",
+      "Download our company profile",
+      "View Services »",
+      "Data CENTRES",
+      "Insurance claims",
+      "Intro",
+      "About",
+      "Services",
+      "Sectors-intro",
+      "Partners",
+      "address",
+      "admin@mhsqs.co.za",
+      "031 266 0223"
+    ],
+    "images": {
+      "total": 19,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 68,
+      "uniquePaths": 16,
+      "paths": [
+        "/",
+        "/search",
+        "/insurance-claims",
+        "/contact",
+        "/quantity-surveying",
+        "/project-management",
+        "/insurance-services",
+        "/industrial",
+        "/hotels",
+        "/commercial",
+        "/retail",
+        "/education",
+        "/residential",
+        "/specialist",
+        "/services",
+        "/projects"
+      ],
+      "estimatedPageCount": 16,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "insurance",
+        "industrial",
+        "retail",
+        "security",
+        "construction"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 4
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "text": "Download our company profile",
+          "href": "/s/MHS_Company-Profile_Sept-2025_v41-compressed.pdf"
+        },
+        {
+          "text": "View Services »",
+          "href": "/quantity-surveying"
+        },
+        {
+          "text": "View Services »",
+          "href": "/project-management"
+        },
+        {
+          "text": "View Services »",
+          "href": "/insurance-services"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "primaryCtaText": "Contact",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 19,
+      "awards": 0,
+      "caseStudies": 1,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:0312660223"
+      ],
+      "mailtoLinks": [
+        "mailto:admin@mhsqs.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get",
+          "fields": [
+            {
+              "name": "q",
+              "type": "text",
+              "placeholder": "Search",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 403,
+          "actionUrl": "https://www.mhsconsulting.co.za/search"
+        }
+      ]
+    },
+    "text": {
+      "body": " Home Our Services Our Projects Insurance Claims Contact Back Quantity Surveying Project Management Insurance Services Back Industrial Hotels Commercial Retail Education Residential Specialist Home Our Services Quantity Surveying Project Management Insurance Services Our Projects Industrial Hotels Commercial Retail Education Residential Specialist Insurance Claims Contact Scroll Welcome to MHS Consulting Quantity Surveying | Project Management | Insurance Services About us Formed in 2003, MHS Consulting is a specialist consulting firm, providing a full range of quantity surveying, project management and insurance services.MHS Consulting has an impressive portfolio of successfully completed projects within the built environment, including: warehouses, office blocks, shopping centres, hotels, schools and renovation projects.Our strength lies in our ability to provide clients with a personalised and professional partner, ensuring the most cost effective success of all projects we are involved with. We have offices in both Durban and Cape Town, and provide our services throughout Southern Africa, including the Seychelles and Mauritius. Download our company profile our Services Quantity SurveyingOur clients get the best of both worlds: the security of an expert quantity surveying team with the commitment and attention of a medium-sized practice. MHS Consulting has proven experience in managing costs relating to a diverse range of building and construction projects. From the initial estimates to the final account, we reduce risk and maximise value for our client every step of the way. View Services » Project ManagementMHS Consulting has gained extensive experience in managing medium to large infrastructure and construction projects. Our strength lies in our detailed project management strategy that involves the use of modern project management tools and techniques. Coupled with the extensive knowledge of our highly skilled team, we deliver projects on time, within budget and to the desired quality standards. View Services » Insurance servicesMHS Consulting has over 20 years’ experience servicing the short term insurance industry with regard to claims and claims settlement. Our extensive experience and knowledge allows our team to quantify the losses for large and complex material damage claims. We also provide a team of quantity surveyors and support staff for major disasters and catastrophes that occur throughout Sub-Saharan Africa. View Services » Sectors Industrial Hotels Commercial Retail Education Data CENTRES Residential Insurance claims Intro About Services Sectors-intro Partners addressSuite 401, 4th Floor, Strauss Daly Place, 41 Richefond Circle, Umhlanga Ridge, 43193rd Floor, Park Building, Black River Park North, 2 Fir Street, Observatory, Cape Town, 7925 Contactadmin@mhsqs.co.za 031 266 0223 Copyright 2025 | MHS Consulting ",
+      "wordCount": 406,
+      "visible": "HomeOur Services Quantity Surveying Project Management Insurance Services Our Projects Industrial Hotels Commercial Retail Education Residential Specialist Insurance Claims Contact WELCOME TO MHS CONSULTING QUANTITY SURVEYING | PROJECT MANAGEMENT | INSURANCE SERVICES ABOUT US Formed in 2003, MHS Consulting is a specialist consulting firm, providing a full range of quantity surveying, project management and insurance services. MHS Consulting has an impressive portfolio of successfully completed projects within the built environment, including: warehouses, office blocks, shopping centres, hotels, schools and renovation projects. Our strength lies in our ability to provide clients with a personalised and professional partner, ensuring the most cost effective success of all projects we are involved with. We have offices in both Durban and Cape Town, and provide our services throughout Southern Africa, including the Seychelles and Mauritius. DOWNLOAD OUR COMPANY PROFILE OUR SERVICES QUANTITY SURVEYING Our clients get the best of both worlds: the security of an expert quantity surveying team with the commitment and attention of a medium-sized practice. MHS Consulting has proven experience in managing costs relating to a diverse range of building and construction projects. From the initial estimates to the final account, we reduce risk and maximise value for our client every step of the way. VIEW SERVICES » PROJECT MANAGEMENT MHS Consulting has gained extensive experience in managing medium to large infrastructure and construction projects. Our strength lies in our detailed project management strategy that involves the use of modern project management tools and techniques. Coupled with the extensive knowledge of our highly skilled team, we deliver projects on time, within budget and to the desired quality standards. VIEW SERVICES » INSURANCE SERVICES MHS Consulting has over 20 years’ experience servicing the short term insurance industry with regard to claims and claims settlement. Our extensive experience and knowledge allows our team to quantify the losses for large and complex material damage claims. We also provide a team of quantity surveyors and support staff for major disasters and catastrophes that occur throughout Sub-Saharan Africa. VIEW SERVICES » SECTORS INDUSTRIAL HOTELS COMMERCIAL RETAIL EDUCATION DATA CENTRES RESIDENTIAL INSURANCE CLAIMS ADDRESS Suite 401, 4th Floor, Strauss Daly Place, 41 Richefond Circle, Umhlanga Ridge, 4319 3rd Floor, Park Building, Black River Park North, 2 Fir Street, Observatory, Cape Town, 7925 CONTACT admin@mhsqs.co.za 031 266 0223 Copyright 2025 | MHS Consulting",
+      "visibleWordCount": 384
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": true,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 2886473,
+      "jsBytes": 1092074,
+      "cssBytes": 88234,
+      "imgBytes": 1435038,
+      "fontBytes": 245724,
+      "htmlBytes": 25369,
+      "mediaBytes": 0,
+      "requestCount": 65,
+      "largestJs": "scripts-compressed/common-d7c92d41ce7d52ad-min.en-US.js (251 KB)",
+      "heaviest": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/5bb7a4883560c31947253e5d/1549481129285-XX9Z3VHD0DZGRJU2APVP/MHS_Header-Website-NEW.png?format=2500w",
+          "kind": "img",
+          "bytes": 1128846
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/common-d7c92d41ce7d52ad-min.en-US.js",
+          "kind": "js",
+          "bytes": 257185
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/common-vendors-b318b15483dd810a-min.en-US.js",
+          "kind": "js",
+          "bytes": 183638
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-H2NTXC9Y1F&cx=c&gtm=4e6992",
+          "kind": "js",
+          "bytes": 157513
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=UA-135195110-1",
+          "kind": "js",
+          "bytes": 134713
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/5bb7a4883560c31947253e5d/1544432378662-DMI96QWGFPBD6LF1FNCT/mhs-consulting-insurance-claim?format=500w",
+          "kind": "img",
+          "bytes": 99256
+        },
+        {
+          "url": "https://static1.squarespace.com/static/sitecss/5bb7a4883560c31947253e5d/169/55f0aac0e4b0f0a5b7e0b22e/5bc4ef1eb208fcb14dff10a6/360/site.css?nocustom=true",
+          "kind": "css",
+          "bytes": 83756
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/common-vendors-stable-784b947826b4c445-min.en-US.js",
+          "kind": "js",
+          "bytes": 70831
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain;charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml;charset=utf-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "url": "https://www.mhsconsulting.co.za",
+          "name": "MHS Consulting",
+          "description": "<p class=\"\" style=\"white-space:pre-wrap;\"><span style=\"color: oklch(0.2642 0.013 93.9)\"><span style=\"background-color:oklch(0.9798 0.005 78.3)\">Quantity Surveyors Durban KZN large projects</span></span></p>",
+          "image": "//images.squarespace-cdn.com/content/v1/5bb7a4883560c31947253e5d/1541761677756-ERIJKQJU376B8ECHO0JV/MHS_Logo.png",
+          "@context": "http://schema.org",
+          "@type": "WebSite"
+        }
+      ],
+      "types": [
+        "WebSite"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 1,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#8c161d",
+          "weight": 40
+        },
+        {
+          "hex": "#292929",
+          "weight": 16
+        },
+        {
+          "hex": "#222222",
+          "weight": 14
+        },
+        {
+          "hex": "#800000",
+          "weight": 11
+        },
+        {
+          "hex": "#dfdfdf",
+          "weight": 8
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#8c161d",
+          "why": "button bg"
+        },
+        {
+          "hex": "#8c161d",
+          "why": "button bg"
+        },
+        {
+          "hex": "#8c161d",
+          "why": "button border"
+        },
+        {
+          "hex": "#8c161d",
+          "why": "button border"
+        },
+        {
+          "hex": "#8c161d",
+          "why": "button border"
+        },
+        {
+          "hex": "#fcfcfc",
+          "why": "header bg"
+        },
+        {
+          "hex": "#8c161d",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Lato",
+        "sans-serif",
+        "Arial, Helvetica, sans-serif"
+      ],
+      "logoUrl": "https://images.squarespace-cdn.com/content/v1/5bb7a4883560c31947253e5d/1541761677756-ERIJKQJU376B8ECHO0JV/MHS_Logo.png?format=500w",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 176298,
+    "_rendered": true
+  }
+}

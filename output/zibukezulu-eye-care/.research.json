@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:53:38.023Z",
+  "url": "zibukezulu.com",
+  "slug": "zibukezulu-eye-care",
+  "business": {
+    "name": "Zibukezulu Eye Care",
+    "location": "Durban CBD",
+    "sector": "Optometrist",
+    "website": "https://zibukezulu.com/",
+    "linkedin": "",
+    "phone": "031 944 4452",
+    "phoneRejected": "",
+    "email": "",
+    "whatsapp": "+27734402643",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\zibukezulu-eye-care\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\zibukezulu-eye-care\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 4460,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\zibukezulu-eye-care\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\zibukezulu-eye-care\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 7422,
+      "docWidth": 540,
+      "innerWidth": 540
+    }
+  },
+  "signals": {
+    "input": "zibukezulu.com",
+    "fetchedAt": "2026-12-10T13:53:21.244Z",
+    "http": {
+      "finalUrl": "https://zibukezulu.com/",
+      "origin": "https://zibukezulu.com",
+      "status": 200,
+      "ttfbMs": 879,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000",
+        "cache-control": "public, max-age=86400",
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:53:12 GMT",
+        "expires": "Fri, 11 Dec 2026 13:53:12 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://zibukezulu.com/index.php?rest_route=/>; rel=\"https://api.w.org/\", <https://zibukezulu.com/index.php?rest_route=/wp/v2/pages/8>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://zibukezulu.com/>; rel=shortlink",
+        "server": "LiteSpeed",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding,User-Agent,User-Agent",
+        "x-powered-by": "PHP/8.2.36",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "LiteSpeed",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "www.zibukezulu.com.mlacs.co.za",
+      "validFrom": "Oct 11 11:39:33 2026 GMT",
+      "validTo": "Jan  9 11:39:32 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 30,
+      "altNames": [
+        "mail.zibukezulu.com",
+        "www.zibukezulu.com",
+        "www.zibukezulu.com.mlacs.co.za",
+        "zibukezulu.com",
+        "zibukezulu.com.mlacs.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Zibukezulu Eye Care – Eye care with no borders",
+      "description": "",
+      "canonical": "https://zibukezulu.com/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-ZA",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "ZIBUKEZULU"
+      ],
+      "h2": [
+        "Our Brands",
+        "Providing exceptional eye care services.",
+        "Our services",
+        "4 Common Visual Defects",
+        "ZIBUKEZULU EYE CARE"
+      ],
+      "h3": [
+        "Providing top-notch eye care services across the country that cater to all your visual needs and requirements with utmost professionalism and excellence.",
+        "Eye Strain",
+        "Driving difficulties",
+        "Refractive Error",
+        "Ocular Pathology",
+        "LOCATIONS",
+        "QUICK LINKS"
+      ],
+      "h4": [
+        "Zibukezulu Eye Care"
+      ],
+      "h5": []
+    },
+    "panelTitles": [
+      "Home",
+      "About us",
+      "Mobile Clinic",
+      "Contact"
+    ],
+    "images": {
+      "total": 13,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 16,
+      "uniquePaths": 4,
+      "paths": [
+        "/",
+        "/contact",
+        "/home",
+        "/mobile-clinic"
+      ],
+      "estimatedPageCount": 4,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "ZIBUKEZULU · EYE CARE · Eye care with no borders. · Contact us  Rated 4.8 out of 5 5.0 rating on Google",
+      "foldParts": [
+        "ZIBUKEZULU",
+        "EYE CARE",
+        "Eye care with no borders.",
+        "Contact us  Rated 4.8 out of 5 5.0 rating on Google"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 23,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "clinic",
+        "medical"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 2
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Facebook",
+          "href": "https://web.facebook.com/ZibukezuluEyeCare"
+        },
+        {
+          "text": "Contact",
+          "href": "https://zibukezulu.com/?page_id=114"
+        },
+        {
+          "text": "Contact us",
+          "href": "https://zibukezulu.com/contact/"
+        },
+        {
+          "text": "Know more about us",
+          "href": "#"
+        },
+        {
+          "text": "Contact us",
+          "href": "https://zibukezulu.com/contact"
+        }
+      ],
+      "primaryCtaText": "Facebook",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 13,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [
+        "https://wa.me/+27734402643"
+      ],
+      "forms": [
+        {
+          "action": "http://zibukezulu.com/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "search",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "http://zibukezulu.com/"
+        }
+      ]
+    },
+    "text": {
+      "body": " Zibukezulu Eye Care Facebook Instagram Whatsapp Menu Home About us Mobile Clinic Contact ZIBUKEZULU EYE CARE Eye care with no borders. Contact us  Rated 4.8 out of 5 5.0 rating on Google Our Brands At our practices, we are proud to offer a wide selection of high-quality frame brands to suit your unique style and vision needs. From classic styles to trendy designs, we have it all. You can choose from some of the best brands available in the market that complements your personal aesthetic, all tried and tested for their durability and style. Come visit us and explore our brand collection today! About us Providing exceptional eye care services. We offer a wide range of services ranging from licence certificate screening, eye tests, spectacle prescription, contact lenses all the way to diagnostics and referrals. Our aim is to ensure that you receive the best possible care and attention. We believe that our patients deserve nothing but the best.At Zibukezulu Eye Care, we are passionate about eye care and aim to provide the best possible service to our clients. We are always happy to answer any of your queries and look forward to hearing from you soon. Know more about us Our services License Certificate Screening. Prescribe Spectacles Screening Comprehensive Eye Test Improve Night vision Providing top-notch eye care services across the country that cater to all your visual needs and requirements with utmost professionalism and excellence. Zibukezulu Eye Care 4 Common Visual Defects Eye Strain Due to the computer being a greater part of our daily lives. Eye Strain accompanied by headaches has increased significantly over the years. Driving difficulties Night vision problem is very common with drivers who travel long distances and who travel at night. Refractive Error This is for those who are Short sighted, Far sighted and those who are over 40 years of age and struggle reading small prints. Ocular Pathology Diabetes, Hypertension and sudden blurry vision is something that should be screened with immediate effect to ensure early detection and intervention. ZIBUKEZULU EYE CARE LOCATIONS 320 Anton Lembede Street,Mercury House Shop 5,Durban 110 Hulett St,Adams Medical Centre,KwaDukuza Moodie Blue Centre,Shop 9,Pinetown QUICK LINKS Contact usMobile ClinicDurban: 031 944 4452Pinetown: 031 944 4659Stanger: 032 001 0064 Copyright © 2017 – 2024 ZIBUKEZULU EYE CARE (PTY) LTD. All rights reserved. By Code Vortex Labs ",
+      "wordCount": 389,
+      "visible": "Facebook Instagram Whatsapp Home About us Mobile Clinic Contact ZIBUKEZULU EYE CARE Eye care with no borders. Contact us  Rated 4.8 out of 5 5.0 rating on Google Our Brands At our practices, we are proud to offer a wide selection of high-quality frame brands to suit your unique style and vision needs. From classic styles to trendy designs, we have it all. You can choose from some of the best brands available in the market that complements your personal aesthetic, all tried and tested for their durability and style. Come visit us and explore our brand collection today! About us Providing exceptional eye care services. We offer a wide range of services ranging from licence certificate screening, eye tests, spectacle prescription, contact lenses all the way to diagnostics and referrals. Our aim is to ensure that you receive the best possible care and attention. We believe that our patients deserve nothing but the best. At Zibukezulu Eye Care, we are passionate about eye care and aim to provide the best possible service to our clients. We are always happy to answer any of your queries and look forward to hearing from you soon. Know more about us ZIBUKEZULU EYE CARE LOCATIONS 320 Anton Lembede Street, Mercury House Shop 5, Durban 110 Hulett St, Adams Medical Centre, KwaDukuza Moodie Blue Centre, Shop 9, Pinetown QUICK LINKS Contact us Mobile Clinic Durban: 031 944 4452 Pinetown: 031 944 4659 Stanger: 032 001 0064 Copyright © 2017 – 2024 ZIBUKEZULU EYE CARE (PTY) LTD. All rights reserved. By Code Vortex Labs",
+      "visibleWordCount": 260
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 1437956,
+      "jsBytes": 90168,
+      "cssBytes": 186663,
+      "imgBytes": 843357,
+      "fontBytes": 227036,
+      "htmlBytes": 90732,
+      "mediaBytes": 1678673,
+      "requestCount": 52,
+      "largestJs": "jquery/jquery.min.js (29 KB)",
+      "heaviest": [
+        {
+          "url": "https://zibukezulu.com/wp-content/uploads/2024/05/78820-567333122_tiny.mp4",
+          "kind": "media",
+          "bytes": 1678673
+        },
+        {
+          "url": "https://zibukezulu.com/wp-content/uploads/2024/05/IMG_0637B6FC39C5-1.jpeg",
+          "kind": "img",
+          "bytes": 517886
+        },
+        {
+          "url": "https://zibukezulu.com/wp-content/uploads/2024/05/sunglasses-555649_1280.jpg",
+          "kind": "img",
+          "bytes": 256236
+        },
+        {
+          "url": "https://zibukezulu.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.48.0",
+          "kind": "font",
+          "bytes": 105704
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+          "kind": "css",
+          "bytes": 100422
+        },
+        {
+          "url": "https://zibukezulu.com/",
+          "kind": "html",
+          "bytes": 90732
+        },
+        {
+          "url": "https://zibukezulu.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+          "kind": "font",
+          "bytes": 78196
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+          "kind": "font",
+          "bytes": 43136
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#333333",
+          "weight": 216
+        },
+        {
+          "hex": "#f8951d",
+          "weight": 71
+        },
+        {
+          "hex": "#cc3366",
+          "weight": 41
+        },
+        {
+          "hex": "#69727d",
+          "weight": 16
+        },
+        {
+          "hex": "#037cc1",
+          "weight": 12
+        },
+        {
+          "hex": "#eaeaea",
+          "weight": 9
+        },
+        {
+          "hex": "#494c4f",
+          "weight": 5
+        },
+        {
+          "hex": "#25d366",
+          "weight": 4
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#3b5998",
+          "why": "button bg"
+        },
+        {
+          "hex": "#037cc1",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "button border"
+        },
+        {
+          "hex": "#cc3366",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "Roboto, sans-serif",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "https://zibukezulu.com/wp-content/uploads/2024/05/logo2-300x213.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 90732,
+    "_rendered": true
+  }
+}

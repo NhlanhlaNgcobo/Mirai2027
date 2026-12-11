@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T15:30:05.890Z",
+  "url": "sinolwazi.co.za",
+  "slug": "sinolwazi-accountants",
+  "business": {
+    "name": "Sinolwazi Accountants",
+    "location": "Durban Central",
+    "sector": "Accounting & business consulting",
+    "website": "https://sinolwazi.co.za/",
+    "linkedin": "",
+    "phone": "031 301 8489",
+    "email": "info@sinolwazi.co.za",
+    "whatsapp": "",
+    "contactName": "Siphiwe Nkwanyana",
+    "contactRole": "Managing Director",
+    "contactRoute": "Email pattern s***@sinolwazi.co.za per ZoomInfo - confirm. Est. 2008, Durban CBD."
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\sinolwazi-accountants\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\sinolwazi-accountants\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 2037,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\sinolwazi-accountants\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\sinolwazi-accountants\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 3092,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "sinolwazi.co.za",
+    "fetchedAt": "2026-09-14T15:29:48.240Z",
+    "http": {
+      "finalUrl": "https://sinolwazi.co.za/",
+      "origin": "https://sinolwazi.co.za",
+      "status": 200,
+      "ttfbMs": 43,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, h3-Q050=\":443\"; ma=2592000, h3-Q046=\":443\"; ma=2592000, h3-Q043=\":443\"; ma=2592000, quic=\":443\"; ma=2592000; v=\"43,46\"",
+        "cache-control": "public, max-age=86400",
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-length": "3687",
+        "content-type": "text/html",
+        "date": "Mon, 14 Sep 2026 15:29:38 GMT",
+        "expires": "Tue, 15 Sep 2026 15:29:38 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Tue, 05 Oct 2021 09:29:16 GMT",
+        "server": "LiteSpeed",
+        "vary": "Accept-Encoding,User-Agent,User-Agent",
+        "x-clacks-overhead": "GNU Terry Pratchett",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "LiteSpeed",
+      "lastModified": "Tue, 05 Oct 2021 09:29:16 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "sinolwazi.co.za",
+      "validFrom": "Jul 28 18:03:22 2026 GMT",
+      "validTo": "Oct 26 18:03:21 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 42,
+      "altNames": [
+        "autoconfig.sinolwazi.co.za",
+        "autodiscover.sinolwazi.co.za",
+        "cpanel.sinolwazi.co.za",
+        "cpcalendars.sinolwazi.co.za",
+        "cpcontacts.sinolwazi.co.za",
+        "ipv6.sinolwazi.co.za",
+        "mail.sinolwazi.co.za",
+        "sinolwazi.co.za",
+        "webdisk.sinolwazi.co.za",
+        "webmail.sinolwazi.co.za",
+        "www.sinolwazi.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Sinolwazi Accountants (Pty) Ltd, Durban.",
+      "description": "Sinolwazi Accountants (Pty) Ltd provides General Accounting, Tax Consulting and Secretarial Services. Registered with SAIPA.",
+      "canonical": "",
+      "robotsMeta": "index, follow",
+      "viewport": "width=device-width, initial-scale=1, maximum-scale=1",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Secretarial",
+        "Tax Consulting",
+        "Accounting",
+        "Welcome to Sinolwazi Accountants (Pty) Ltd. We are registered with SAIPA."
+      ],
+      "h2": [
+        "What We Do",
+        "Business Coaching and mentoring",
+        "More About Think",
+        "Join Our Newsletter",
+        "Recent Comment"
+      ],
+      "h3": [
+        "info@sinolwazi.co.za 031 301 8489",
+        "General Accounting Services",
+        "Tax Consultant Services",
+        "Secretarial Services"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 10,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": [
+        "images/content/think.png"
+      ]
+    },
+    "pages": {
+      "internalLinks": 17,
+      "uniquePaths": 6,
+      "paths": [
+        "/index.html",
+        "/about.html",
+        "/accounting.html",
+        "/tax-consulting.html",
+        "/secretarial-service.html",
+        "/contact.html"
+      ],
+      "estimatedPageCount": 6,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "SECRETARIAL · Welcome to Sinolwazi Accountants (Pty) Ltd. We are registered with SAIPA.",
+      "foldParts": [
+        "SECRETARIAL",
+        "Welcome to Sinolwazi Accountants (Pty) Ltd. We are registered with SAIPA."
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 13,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "accounting",
+        "financial",
+        "small business"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Tax Consulting",
+          "href": "tax-consulting.html"
+        },
+        {
+          "text": "Contact",
+          "href": "contact.html"
+        },
+        {
+          "text": "Find out More",
+          "href": "about.html"
+        },
+        {
+          "text": "Contact Us",
+          "href": "contact.html"
+        },
+        {
+          "text": "More about Sinolwazi",
+          "href": "about.html"
+        }
+      ],
+      "primaryCtaText": "Tax Consulting",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:031 301 8489"
+      ],
+      "mailtoLinks": [
+        "mailto:info@sinolwazi.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " info@sinolwazi.co.za 031 301 8489 Menu Home About Us Accounting Tax Consulting Secretarial Contact Secretarial Tax Consulting Accounting 123 Welcome to Sinolwazi Accountants (Pty) Ltd. We are registered with SAIPA. Find out More Contact Us What We Do General Accounting Services We assist businesses with a range of accounting services, from bookkeeping to full payroll services. Visit our Accounting page for more information. Tax Consultant Services Sinolwazi Accountants (Pty) Ltd offer a comprehensive solution as a Tax Consultant to manage your risks effectively. See our Tax Consulting section for details. Secretarial Services Sinolwazi Accountants (Pty) Ltd Secretarial Services can ensure that you comply with all legislated requirements. Further details are on our Secretarial page. The firm was established in 2008 and is practicing as Sinolwazi Accountants (Pty) Ltd. Our offices are currently based in Durban CBD but we provide services to clients from all over the country. The firm currently consists of one partner. In addition to the general Accounting services, which is associated with the accountancy profession, our partner is an indepth Business Consultant and has through their existing client base, acquired a general level of expertise in all areas of accounting, finance and related activities. Our partner has varied experience over and above the traditional small and medium sized audit, and we are continuously enhancing our training methods and audit strategy. We provide an excellent accounting, business consulting and financial advisory services, which is facilitated through the solid, friendly and accessible partnerships built with our clients. we recruit exceptionally talented, skill and committed staff, who produces top-quality work in a positive and nurturing work environment. Our clients' needs are our priority, and we go all out to find the best solutions, and provide excellent service at all times. Our firm is registered with: — South African Institute of Professional Accountants ( SAIPA) Business Coaching and mentoring Any business' success depends largely on creating a vision, designing a plan, then following-through. Our business coaching services aim to hold a hand of a small business owner and ensure that they follow the right path in achieving their business goals. Small Business Coaching is mostly for those who are self-employed, to help you stay focused and motivated, and create results. More about Sinolwazi More About Think Sed convallis sagittis felis sed lacinia. sdsdsdsds Donec cursus fringilla aliquet. Nulla ultrices elit ut.bibendum id sollicitudin tortor blandit. Ut consectetur libero ut tortor condimentum eu egestas est viverra. In eget turpis dui, sed auctor nisi. Join Our Newsletter Recent Comment templatesquare on Post with Sidebar templatesquare on Post with Full Width templatesquare on Post with Different Thumbnail templatesquare on Post with Anothere page Copyright Sinolwazi Accountants (Pty) Ltd © 2016-2026,. All Rights Reserved. Website by WEBlogic ^ Back to Top ",
+      "wordCount": 455,
+      "visible": "info@sinolwazi.co.za 031 301 8489 HOME ABOUT US ACCOUNTING TAX CONSULTING SECRETARIAL CONTACT SECRETARIAL 1 2 3 Welcome to Sinolwazi Accountants (Pty) Ltd. We are registered with SAIPA. FIND OUT MORE CONTACT US What We Do General Accounting Services We assist businesses with a range of accounting services, from bookkeeping to full payroll services. Visit our Accounting page for more information. Tax Consultant Services Sinolwazi Accountants (Pty) Ltd offer a comprehensive solution as a Tax Consultant to manage your risks effectively. See our Tax Consulting section for details. Secretarial Services Sinolwazi Accountants (Pty) Ltd Secretarial Services can ensure that you comply with all legislated requirements. Further details are on our Secretarial page. The firm was established in 2008 and is practicing as Sinolwazi Accountants (Pty) Ltd. Our offices are currently based in Durban CBD but we provide services to clients from all over the country. The firm currently consists of one partner. In addition to the general Accounting services, which is associated with the accountancy profession, our partner is an indepth Business Consultant and has through their existing client base, acquired a general level of expertise in all areas of accounting, finance and related activities. Our partner has varied experience over and above the traditional small and medium sized audit, and we are continuously enhancing our training methods and audit strategy. We provide an excellent accounting, business consulting and financial advisory services, which is facilitated through the solid, friendly and accessible partnerships built with our clients. we recruit exceptionally talented, skill and committed staff, who produces top-quality work in a positive and nurturing work environment. Our clients' needs are our priority, and we go all out to find the best solutions, and provide excellent service at all times. Our firm is registered with: — South African Institute of Professional Accountants ( SAIPA) Business Coaching and mentoring Any business' success depends largely on creating a vision, designing a plan, then following-through. Our business coaching services aim to hold a hand of a small business owner and ensure that they follow the right path in achieving their business goals. Small Business Coaching is mostly for those who are self-employed, to help you stay focused and motivated, and create results. MORE ABOUT SINOLWAZI Copyright Sinolwazi Accountants (Pty) Ltd © 2016-2026,. All Rights Reserved. Website by WEBlogic",
+      "visibleWordCount": 382
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": true,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 415010,
+      "jsBytes": 231677,
+      "cssBytes": 11248,
+      "imgBytes": 128112,
+      "fontBytes": 39020,
+      "htmlBytes": 4938,
+      "mediaBytes": 0,
+      "requestCount": 30,
+      "largestJs": "gtag/js (167 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-7M4J30KVQG&cx=c&_slc=1",
+          "kind": "js",
+          "bytes": 171041
+        },
+        {
+          "url": "https://sinolwazi.co.za/images/content/sinolwazi-slide1.jpg",
+          "kind": "img",
+          "bytes": 37345
+        },
+        {
+          "url": "https://sinolwazi.co.za/images/content/sinolwazi-slide2.jpg",
+          "kind": "img",
+          "bytes": 31069
+        },
+        {
+          "url": "https://sinolwazi.co.za/js/jquery-1.6.4.min.js",
+          "kind": "js",
+          "bytes": 30931
+        },
+        {
+          "url": "https://www.google-analytics.com/analytics.js",
+          "kind": "js",
+          "bytes": 20802
+        },
+        {
+          "url": "https://sinolwazi.co.za/images/content/sinolwazi-slide3.jpg",
+          "kind": "img",
+          "bytes": 20769
+        },
+        {
+          "url": "https://sinolwazi.co.za/fonts/OpenSans-Regular-webfont.woff",
+          "kind": "font",
+          "bytes": 19624
+        },
+        {
+          "url": "https://sinolwazi.co.za/fonts/OpenSans-Light-webfont.woff",
+          "kind": "font",
+          "bytes": 19396
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": ""
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": ""
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#888888",
+          "weight": 89
+        },
+        {
+          "hex": "#d0d0d0",
+          "weight": 33
+        },
+        {
+          "hex": "#bec604",
+          "weight": 32
+        },
+        {
+          "hex": "#4f5b70",
+          "weight": 14
+        },
+        {
+          "hex": "#d3dc0e",
+          "weight": 13
+        },
+        {
+          "hex": "#2a313c",
+          "weight": 12
+        },
+        {
+          "hex": "#1d1d1d",
+          "weight": 5
+        },
+        {
+          "hex": "#505c70",
+          "weight": 4
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#505c70",
+          "why": "button border"
+        },
+        {
+          "hex": "#505c70",
+          "why": "button border"
+        },
+        {
+          "hex": "#505c70",
+          "why": "button border"
+        }
+      ],
+      "fonts": [
+        "Arial, Helvetica, sans-serif",
+        "\"Times New Roman\"",
+        "OpenSansRegular, Arial"
+      ],
+      "logoUrl": "https://sinolwazi.co.za/images/sinolwazi-logo2.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 15426,
+    "_rendered": true
+  }
+}

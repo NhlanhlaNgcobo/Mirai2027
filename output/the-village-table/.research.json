@@ -1,0 +1,568 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T13:59:10.598Z",
+  "url": "villagetable.co.za",
+  "slug": "the-village-table",
+  "business": {
+    "name": "The Village Table",
+    "location": "Umhlanga",
+    "sector": "Restaurant - Afro-Portuguese / Mediterranean",
+    "website": "https://villagetable.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "info@villagetable.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\the-village-table\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\the-village-table\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 6987,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\the-village-table\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\the-village-table\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 16783,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "villagetable.co.za",
+    "fetchedAt": "2026-09-14T13:58:44.189Z",
+    "http": {
+      "finalUrl": "https://villagetable.co.za/",
+      "origin": "https://villagetable.co.za",
+      "status": 200,
+      "ttfbMs": 61,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, h3-Q050=\":443\"; ma=2592000, h3-Q046=\":443\"; ma=2592000, h3-Q043=\":443\"; ma=2592000, quic=\":443\"; ma=2592000; v=\"43,46\"",
+        "cache-control": "public, max-age=86400",
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-length": "18370",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 13:58:32 GMT",
+        "etag": "\"1478-1789366836;br\"",
+        "expires": "Tue, 15 Sep 2026 06:20:36 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://villagetable.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://villagetable.co.za/wp-json/wp/v2/pages/4440>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://villagetable.co.za/>; rel=shortlink",
+        "server": "LiteSpeed",
+        "vary": "Accept-Encoding,User-Agent,User-Agent",
+        "x-litespeed-cache": "hit",
+        "x-powered-by": "PHP/7.4.33",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "LiteSpeed",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "villagetable.co.za",
+      "validFrom": "Sep 12 10:18:25 2026 GMT",
+      "validTo": "Dec 11 10:18:24 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 88,
+      "altNames": [
+        "*.villagetable.co.za",
+        "villagetable.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "The Village Table Restaurant in The Pearls of Umhlanga",
+      "description": "The stylish and buzzing Village Table situated in The Pearls Shopping Centre is much more than just a restaurant – it is an experience",
+      "canonical": "https://villagetable.co.za/",
+      "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "wordpress"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "",
+      "ogTitle": "The Village Table Restaurant in The Pearls of Umhlanga"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "THE VILLAGE TABLE",
+        "SPECIAL - R199.99 per person",
+        "Three Course Meal - Choice of one Starter, one Main and one Dessert",
+        "ABOUT THE VILLAGE TABLE",
+        "Keep updated with our news, functions and promotions",
+        "FOOD MENU",
+        "OUR DELICIOUS MENU",
+        "OUR CONTACTS"
+      ],
+      "h3": [
+        "STARTER",
+        "CROSTINI",
+        "CHICKEN LIVERS",
+        "CRISPY SQUIDHEADS",
+        "TABBOULEH SALAD",
+        "MAIN",
+        "200g RUMP OR SIRLOIN",
+        "CRANBERRY DIJON GAMMON",
+        "PORK NECK",
+        "HALF CHICKEN",
+        "MARGHERITA PIZZA",
+        "DEEP FRIED OR GRILLED HAKE",
+        "BUDDHA BOWL",
+        "VEG STIR-FRY",
+        "DESSERT",
+        "CHOCOLATE BROWNIES WITH ICE CREAM",
+        "MALVA PUDDING WITH WARM CUSTARD",
+        "FRUIT SALAD OF THE DAY",
+        "BEEF BURGER",
+        "PORK NECK CHOPS",
+        "MADAGASCAN PEPPER FILLET",
+        "DUCK CONFIT",
+        "CHICKEN THAI RED CURRY",
+        "KINGKLIP",
+        "6 QUEEN PRAWNS"
+      ],
+      "h4": [],
+      "h5": [
+        "THE PEARLS - UMHLANGA - DURBAN"
+      ]
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 41,
+      "missingAlt": 1,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 84,
+      "uniquePaths": 31,
+      "paths": [
+        "/",
+        "/kiddies-menu",
+        "/breakfast-menu",
+        "/starters-menu",
+        "/crostini",
+        "/salads-menu",
+        "/grill",
+        "/seafood-2",
+        "/poultry",
+        "/pasta",
+        "/vegan-dishes",
+        "/side-dishes",
+        "/sauces",
+        "/desserts-3",
+        "/pizza-umhlanga",
+        "/pizza",
+        "/combo-selection",
+        "/platter-selection",
+        "/boosters",
+        "/cigars",
+        "/cocktails",
+        "/hot-cold-beverages",
+        "/soft-drinks",
+        "/freezos-smoothies",
+        "/shooters",
+        "/function-events",
+        "/wedding-venues",
+        "/book-your-event",
+        "/gallery",
+        "/book-your-event-3",
+        "/seafood"
+      ],
+      "estimatedPageCount": 31,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "THE PEARLS - UMHLANGA - DURBAN · THE VILLAGE TABLE · Much more than just a restaurant – it is an experience · info@villagetable.co.za · 6 Lagoon Drive Umhlanga, Durban, KwaZulu-Natal · 087 288 4235 · TRADING HOURS: Mon - Closed | Fri - Sun 9am to 10pm | Public holiday 9am to 9pm. · How can I help you?",
+      "foldParts": [
+        "THE PEARLS - UMHLANGA - DURBAN",
+        "THE VILLAGE TABLE",
+        "Much more than just a restaurant – it is an experience",
+        "info@villagetable.co.za",
+        "6 Lagoon Drive Umhlanga, Durban, KwaZulu-Natal",
+        "087 288 4235",
+        "TRADING HOURS: Mon - Closed | Fri - Sun 9am to 10pm | Public holiday 9am to 9pm.",
+        "How can I help you?"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 60,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "restaurant"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 9
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Bookings",
+          "href": "https://villagetable.co.za/book-your-event/"
+        },
+        {
+          "text": "Contact",
+          "href": "https://villagetable.co.za/book-your-event/"
+        },
+        {
+          "text": "Bookings",
+          "href": "https://villagetable.co.za/book-your-event-3/"
+        },
+        {
+          "text": "SEE MORE",
+          "href": "https://villagetable.co.za/grill/"
+        },
+        {
+          "text": "SEE MORE",
+          "href": "https://villagetable.co.za/poultry/"
+        },
+        {
+          "text": "SEE MORE",
+          "href": "https://villagetable.co.za/seafood"
+        },
+        {
+          "text": "SEND MESSAGE",
+          "href": ""
+        }
+      ],
+      "primaryCtaText": "Bookings",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [
+        "ent/uploads/sb-instagram-feed-images/\",\"placeholder\":\"https://villagetable.co.za/wp-content/plugins/instagram-feed/img/p"
+      ],
+      "clientLogos": 4,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:info@villagetable.co.za",
+        "mailto:info@villagetable.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://villagetable.co.za",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search for ...",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://villagetable.co.za/"
+        },
+        {
+          "action": "",
+          "method": "post",
+          "fields": [
+            {
+              "name": "FNAME",
+              "type": "text",
+              "placeholder": "",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "LNAME",
+              "type": "text",
+              "placeholder": "",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "EMAIL",
+              "type": "email",
+              "placeholder": "Your email address",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "_mc4wp_honeypot",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        },
+        {
+          "action": "https://villagetable.co.za/wp-content/plugins/hybrid-composer/scripts/php/contact-form.php",
+          "method": "post",
+          "fields": [
+            {
+              "name": "Name and surname",
+              "type": "text",
+              "placeholder": "",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "Email",
+              "type": "email",
+              "placeholder": "",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "Phone",
+              "type": "text",
+              "placeholder": "",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "Message",
+              "type": "textarea",
+              "placeholder": "",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://villagetable.co.za/wp-content/plugins/hybrid-composer/scripts/php/contact-form.php"
+        }
+      ]
+    },
+    "text": {
+      "body": " HomeMENUKiddies MenuBreakfastStartersCrostini & FoccaciaSaladsFrom our GrillFrom our OceanPoultryPastaVegan OptionsSidesSaucesDessertsPizzaBuild your own PizzaVillage PizzaSet MenuR199 SpecialSet Menu R320Set Menu R550Set Menu R600Platters / CombosCombo SelectionPlatter SelectionBoostersCigarsDrinksHot & Cold BeveragesSoft DrinksFreezo’s & SmoothiesCocktailsShootersWine ListBeers, Ciders & SpiritsBottle ServiceFunction & EventsWeddingsFunctions/EventsBookingsGalleryContactBookings 1234 THE PEARLS - UMHLANGA - DURBANTHE VILLAGE TABLEMuch more than just a restaurant – it is an experience Write usinfo@villagetable.co.za Find us6 Lagoon Drive Umhlanga, Durban, KwaZulu-Natal Call us087 288 4235 TRADING HOURS:Mon - Closed | Fri - Sun 9am to 10pm | Public holiday 9am to 9pm. SPECIAL - R199.99 per person Three Course Meal - Choice of one Starter, one Main and one Dessert STARTER CROSTINIToasted French banquette topped with chopped tomatoes, basil & drizzled with Olive oil & Balsamic vinegarCHICKEN LIVERSPeri peri or lemon herbCRISPY SQUIDHEADSDeep-fried squids served with sweet chilli sauceTABBOULEH SALADBulgur wheat, tomatoes, cucumber, parsley, apple, mint, onions, lemon juice & olive oil MAIN 200g RUMP OR SIRLOINServed with salad or chipsCRANBERRY DIJON GAMMON250g Gammon, served with salad or chipsPORK NECK250g Pork neck, served with salad or chipsHALF CHICKENFlame grilled to perfection with delicious lemon & herb or peri- peri sauce. Served with chipsMARGHERITA PIZZAPizza base with tomato & mozzarellaDEEP FRIED OR GRILLED HAKEServed with chips or saladBUDDHA BOWLBulgur wheat, tomatoes, cucumber, parsley, mint, onions, carrots, chick peas, apple, Avocado & fried tofuVEG STIR-FRYCarrots, baby marrow, mixed peppers, mushrooms, and onions tossed with rice noodles or spaghetti & soya sauce DESSERT CHOCOLATE BROWNIES WITH ICE CREAMMALVA PUDDING WITH WARM CUSTARDFRUIT SALAD OF THE DAY ABOUT THE VILLAGE TABLE Some interesting information about us Bringing people together in a central meeting place in the village of Umhlanga. The stylish and buzzing Village Table situated in The Pearls Shopping Centre is much more than just a restaurant – it is an experience. The cosmopolitan ambiance is ideal for intimate dinners and group gatherings alike. fusing cuisine, cocktails and culture in a fashionable setting. Our menu offers a selection of Afro-Portuguese, Mediterranean and continental cuisine with our personal flair. Fresh ingredients are guaranteed by The Village Market located in our backyard makes every dish shine and is full of colour and bursting with flavour. Keep updated with our news, functions and promotions First Name Last Name Email address: Leave this field empty if you're human: FOOD MENU Our foods range from simple to elaborate. Good dishes take no longer to prepare, than bad one’s . Those who allow themselves the pleasures of new tastes will discover the constant change of beautiful flavours and savour them. For our foreign guests we would like to draw your attention to the South African Custom of ‘tipping’: it’s up to you to add on 10 %, if you feel the service was Satisfactory, if you really enjoyed it, please feel free to give more, if it was not up To standard please insist on a manager. On parties of 8 or more a 10% service charge will automatically be added. We have a Wide & acclaimed selection of South African wines, however, if you wish To bring your own, there will be a corkage fee of R 75.00 per bottle, Champagne @ R 150.00 (750ml). OUR DELICIOUS MENU Enjoy a complete food experience BEEF BURGER150g beef patty, lettuce, tomato & onion served with chips120PORK NECK CHOPS500g Pork Neck glazed with balsamic & mustard, served with your side of choice230 MADAGASCAN PEPPER FILLET250g Classic steak au poivre adjusted with Madagascan green pepper corns is a simple Village Table conversion of seared fillet steak with a creamy pepper sauce, served with your choice of side220 SEE MORE DUCK CONFITDuck leg cooked in its own garlic & thyme infused fat, served with a choice of side465 CHICKEN THAI RED CURRYCurry paste, chicken fillet cubes, chilli, coconut milk, lime, aubergines, snow peas & coriander served with basmati rice lemon & orange zest160 SEE MORE KINGKLIPServed with a butter, mustard, caper & white wine sauce, with new potatoes & ratatouille.260 6 QUEEN PRAWNSDrizzled with a creamy lemon, garlic, butter & parsley sauce230 SEE MORE A day dedicated to the most amazing woman in our l Serving you spectacular dishes from the ocean all Not sure what to have for dinner? Tuck into our de The setting is set Take a seat at our table & l OUR CONTACTS We love our clients to get in touch with us. We would love to hear from you. Send us your comments and suggestions and we will follow them up. Please allow for 24-48 hours response time.Village Table is committed to the safety of our team and our customers and have implemented stringent hygiene practices according to health and safety guidelines and legislation. For official info and updated on Covid-19 visit https://sacoronavirus.co.za/ Location: 6 Lagoon Drive Umhlanga, Durban, KwaZulu-Natal Phone: 087 288 4235/ 031 035 1401 Whatsapp: 067 313 5842 Email: info@villagetable.co.za Name and surname Email Phone Message SEND MESSAGE Congratulations. Your message has been sent successfully. Error, please retry. Your message has not been sent. ©2017 The Village Table - info@villagetable.co.za - 087 288 4235 - 6 Lagoon Drive Umhlanga, Durban, KwaZulu-Natal - Website Design & Hosting - Web Dynamix How can I help you? ",
+      "wordCount": 855,
+      "visible": "HOME MENU PIZZA SET MENU PLATTERS / COMBOS BOOSTERS CIGARS DRINKS FUNCTION & EVENTS GALLERY CONTACT 1 2 3 4 THE PEARLS - UMHLANGA - DURBAN THE VILLAGE TABLE Much more than just a restaurant – it is an experience Write us info@villagetable.co.za Find us 6 Lagoon Drive Umhlanga, Durban, KwaZulu-Natal Call us 087 288 4235 TRADING HOURS: Mon - Closed | Fri - Sun 9am to 10pm | Public holiday 9am to 9pm. SPECIAL - R199.99 PER PERSON THREE COURSE MEAL - CHOICE OF ONE STARTER, ONE MAIN AND ONE DESSERT STARTER CROSTINI Toasted French banquette topped with chopped tomatoes, basil & drizzled with Olive oil & Balsamic vinegar CHICKEN LIVERS Peri peri or lemon herb CRISPY SQUIDHEADS Deep-fried squids served with sweet chilli sauce TABBOULEH SALAD Bulgur wheat, tomatoes, cucumber, parsley, apple, mint, onions, lemon juice & olive oil MAIN 200g RUMP OR SIRLOIN Served with salad or chips CRANBERRY DIJON GAMMON 250g Gammon, served with salad or chips PORK NECK 250g Pork neck, served with salad or chips HALF CHICKEN Flame grilled to perfection with delicious lemon & herb or peri- peri sauce. Served with chips MARGHERITA PIZZA Pizza base with tomato & mozzarella DEEP FRIED OR GRILLED HAKE Served with chips or salad BUDDHA BOWL Bulgur wheat, tomatoes, cucumber, parsley, mint, onions, carrots, chick peas, apple, Avocado & fried tofu VEG STIR-FRY Carrots, baby marrow, mixed peppers, mushrooms, and onions tossed with rice noodles or spaghetti & soya sauce DESSERT CHOCOLATE BROWNIES WITH ICE CREAM MALVA PUDDING WITH WARM CUSTARD FRUIT SALAD OF THE DAY ABOUT THE VILLAGE TABLE Some interesting information about us Bringing people together in a central meeting place in the village of Umhlanga. The stylish and buzzing Village Table situated in The Pearls Shopping Centre is much more than just a restaurant – it is an experience. The cosmopolitan ambiance is ideal for intimate dinners and group gatherings alike. fusing cuisine, cocktails and culture in a fashionable setting. Our menu offers a selection of Afro-Portuguese, Mediterranean and continental cuisine with our personal flair. Fresh ingredients are guaranteed by The Village Market located in our backyard makes every dish shine and is full of colour and bursting with flavour. Keep updated with our news, functions and promotions First Name Last Name Email address: FOOD MENU Our foods range from simple to elaborate. Good dishes take no longer to prepare, than bad one’s . Those who allow themselves the pleasures of new tastes will discover the constant change of beautiful flavours and savour them. For our foreign guests we would like to draw your attention to the South African Custom of ‘tipping’: it’s up to you to add on 10 %, if you feel the service was Satisfactory, if you really enjoyed it, please feel free to give more, if it was not up To standard please insist on a manager. On parties of 8 or more a 10% service charge will automatically be added. We have a Wide & acclaimed selection of South African wines, however, if you wish To bring your own, there will be a corkage fee of R 75.00 per bottle, Champagne @ R 150.00 (750ml). OUR DELICIOUS MENU Enjoy a complete food experience BEEF BURGER 150g beef patty, lettuce, tomato & onion served with chips 120 PORK NECK CHOPS 500g Pork Neck glazed with balsamic & mustard, served with your side of choice 230 MADAGASCAN PEPPER FILLET 250g Classic steak au poivre adjusted with Madagascan green pepper corns is a simple Village Table conversion of seared fillet steak with a creamy pepper sauce, served with your choice of side 220 SEE MORE DUCK CONFIT Duck leg cooked in its own garlic & thyme infused fat, served with a choice of side 465 CHICKEN THAI RED CURRY Curry paste, chicken fillet cubes, chilli, coconut milk, lime, aubergines, snow peas & coriander served with basmati rice lemon & orange zest 160 SEE MORE KINGKLIP Served with a butter, mustard, caper & white wine sauce, with new potatoes & ratatouille. 260 6 QUEEN PRAWNS Drizzled with a creamy lemon, garlic, butter & parsley sauce 230 SEE MORE A day dedicated to the most amazing woman in our l Serving you spectacular dishes from the ocean all Not sure what to have for dinner? Tuck into our de The setting is set Take a seat at our table & l OUR CONTACTS We love our clients to get in touch with us. We would love to hear from you. Send us your comments and suggestions and we will follow them up. Please allow for 24-48 hours response time. Village Table is committed to the safety of our team and our customers and have implemented stringent hygiene practices according to health and safety guidelines and legislation. For official info and updated on Covid-19 visit https://sacoronavirus.co.za/ Location: 6 Lagoon Drive Umhlanga, Durban, KwaZulu-Natal Phone: 087 288 4235/ 031 035 1401 Whatsapp: 067 313 5842 Email: info@villagetable.co.za Name and surname Email Phone Message SEND MESSAGE ©2017 The Village Table - info@villagetable.co.za - 087 288 4235 - 6 Lagoon Drive Umhlanga, Durban, KwaZulu-Natal - Website Design & Hosting - Web Dynamix How can I help you?",
+      "visibleWordCount": 859
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": false,
+      "gtm": true,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 6607866,
+      "jsBytes": 1452660,
+      "cssBytes": 242708,
+      "imgBytes": 3499740,
+      "fontBytes": 1328768,
+      "htmlBytes": 74351,
+      "mediaBytes": 0,
+      "requestCount": 94,
+      "largestJs": "BnqMGSY_YP4cCmbNINHpJPkd/recaptcha__en.js (347 KB)",
+      "heaviest": [
+        {
+          "url": "https://villagetable.co.za/wp-content/plugins/hybrid-composer/scripts/iconsmind/line-icons-fonts/icomoon.woff",
+          "kind": "font",
+          "bytes": 1177484
+        },
+        {
+          "url": "https://villagetable.co.za/wp-content/uploads/2025/07/restaurants-near-me-1920x972.jpg",
+          "kind": "img",
+          "bytes": 367165
+        },
+        {
+          "url": "https://villagetable.co.za/wp-content/uploads/2025/07/restaurants-umhlanga-1-1920x972.jpg",
+          "kind": "img",
+          "bytes": 361518
+        },
+        {
+          "url": "https://www.gstatic.com/recaptcha/releases/BnqMGSY_YP4cCmbNINHpJPkd/recaptcha__en.js",
+          "kind": "js",
+          "bytes": 354940
+        },
+        {
+          "url": "https://villagetable.co.za/wp-content/uploads/2016/12/logo-1.png",
+          "kind": "img",
+          "bytes": 305408
+        },
+        {
+          "url": "https://villagetable.co.za/wp-content/uploads/2025/07/best-restaurants-1920x972.jpg",
+          "kind": "img",
+          "bytes": 219881
+        },
+        {
+          "url": "https://villagetable.co.za/wp-content/uploads/2020/07/restaurants-in-durban.jpg",
+          "kind": "img",
+          "bytes": 204876
+        },
+        {
+          "url": "https://villagetable.co.za/wp-content/uploads/2018/02/bg-13.jpg",
+          "kind": "img",
+          "bytes": 179896
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://villagetable.co.za/",
+              "url": "https://villagetable.co.za/",
+              "name": "The Village Table Restaurant in The Pearls of Umhlanga",
+              "isPartOf": {
+                "@id": "https://villagetable.co.za/#website"
+              },
+              "datePublished": "2017-06-04T10:50:16+00:00",
+              "dateModified": "2026-01-09T07:38:09+00:00",
+              "description": "The stylish and buzzing Village Table situated in The Pearls Shopping Centre is much more than just a restaurant – it is an experience",
+              "breadcrumb": {
+                "@id": "https://villagetable.co.za/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://villagetable.co.za/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://villagetable.co.za/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://villagetable.co.za/#website",
+              "url": "https://villagetable.co.za/",
+              "name": "The Village Table",
+              "description": "The Village Table",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://villagetable.co.za/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 9,
+      "linksWithoutText": 31,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#737373",
+          "weight": 441
+        },
+        {
+          "hex": "#525252",
+          "weight": 61
+        },
+        {
+          "hex": "#484848",
+          "weight": 44
+        },
+        {
+          "hex": "#bbbbbb",
+          "weight": 33
+        },
+        {
+          "hex": "#808080",
+          "weight": 32
+        },
+        {
+          "hex": "#797979",
+          "weight": 22
+        },
+        {
+          "hex": "#2e2e2e",
+          "weight": 22
+        },
+        {
+          "hex": "#e4e4e4",
+          "weight": 21
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "Montserrat, sans-serif",
+        "sans-serif",
+        "icomoon"
+      ],
+      "logoUrl": "https://villagetable.co.za/wp-content/uploads/2016/12/logo-1.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 87289,
+    "_rendered": true
+  }
+}

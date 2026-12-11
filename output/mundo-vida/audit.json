@@ -1,0 +1,586 @@
+{
+  "generatedAt": "2026-09-17T15:26:32.015Z",
+  "business": {
+    "name": "Mundo Vida",
+    "location": "Umdloti Beach",
+    "sector": "Restaurant — contemporary beachfront dining",
+    "website": "https://mundovida.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No owner named publicly. 1 South Beach Road, Umdloti — phone the restaurant and ask who manages the website."
+  },
+  "conversionScore": 0,
+  "healthScore": 32,
+  "grade": {
+    "letter": "F",
+    "label": "No website published"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 0,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 0,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 0,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 0,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 0,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "no-website",
+      "severity": "critical",
+      "effort": "project",
+      "title": "Domain is not connected to any website",
+      "evidence": "<title>Squarespace - Domain Not Claimed</title> · HTTP 404",
+      "effect": "There is nothing for a customer to find, and nothing for Google to rank",
+      "points": 0
+    },
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "No tel: link in page code",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "email-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No email address published",
+      "evidence": "No mailto: link in page code",
+      "effect": "No alternative way to enquire if the form fails",
+      "points": 3
+    },
+    {
+      "id": "ssl-valid",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "SSL certificate is invalid — every visitor sees a security warning",
+      "evidence": "Certificate is for \"*.squarespace.com\", which does not cover this domain",
+      "effect": "Browsers block the page with a full-screen warning — visitors leave before seeing it",
+      "points": 3
+    },
+    {
+      "id": "form-present",
+      "severity": "critical",
+      "effort": "standard",
+      "title": "No enquiry form on the site",
+      "evidence": "No <form> element in page source",
+      "effect": "Visitors have no structured way to enquire",
+      "points": 3
+    },
+    {
+      "id": "cta-present",
+      "severity": "critical",
+      "effort": "standard",
+      "title": "No call to action anywhere on the page",
+      "evidence": "No button or CTA link found in page source",
+      "effect": "Visitors don't know what to do next",
+      "points": 3
+    },
+    {
+      "id": "viewport",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No mobile viewport meta tag",
+      "evidence": "No <meta name=\"viewport\">",
+      "effect": "Desktop layout shrunk on phones - unusable",
+      "points": 2
+    },
+    {
+      "id": "h1-present",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No H1 heading on the page",
+      "evidence": "No <h1> in page source",
+      "effect": "Google and screen readers cannot identify the page subject",
+      "points": 4
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "multi-page",
+      "severity": "high",
+      "effort": "project",
+      "title": "Single page - no service or location pages",
+      "evidence": "1 page(s) detected",
+      "effect": "Cannot rank for individual service or location searches",
+      "points": 3
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "No <meta name=\"description\">",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "og-tags",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No social preview (Open Graph) tags",
+      "evidence": "No og: meta tags",
+      "effect": "Blank preview when shared on WhatsApp / LinkedIn",
+      "points": 2
+    },
+    {
+      "id": "sitemap",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No sitemap.xml",
+      "evidence": "/sitemap.xml -> HTTP 404",
+      "effect": "Google has no map of the site",
+      "points": 2
+    },
+    {
+      "id": "audience-named",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page never names who the service is for",
+      "evidence": "No industry, sector or customer type named on the page",
+      "effect": "Copy reads as generic; no self-identification by the buyer",
+      "points": 3
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "js-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Excessive JavaScript for visual effects",
+      "evidence": "827 KB JavaScript (90% of page weight) - scripts-compressed/common-12fd9751f7f3bb66-min.en-US.js (251 KB)",
+      "effect": "Blocks rendering; main thread busy before content appears",
+      "points": 3
+    },
+    {
+      "id": "case-studies",
+      "severity": "medium",
+      "effort": "project",
+      "title": "No portfolio, case studies or examples of work",
+      "evidence": "No work, portfolio or case-study section",
+      "effect": "The work is the sales pitch - and it is absent",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "robots",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No robots.txt",
+      "evidence": "/robots.txt -> HTTP 404",
+      "effect": "No crawl guidance for search engines",
+      "points": 1
+    },
+    {
+      "id": "canonical",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No canonical tag",
+      "evidence": "No <link rel=\"canonical\">",
+      "effect": "Duplicate-content risk across www/non-www and query strings",
+      "points": 1
+    },
+    {
+      "id": "awards",
+      "severity": "low",
+      "effort": "quick",
+      "title": "Awards and credentials not shown",
+      "evidence": "No award, certification or accreditation on the page",
+      "effect": "Earned credibility left on the table",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    },
+    {
+      "id": "client-logos",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No client logos displayed",
+      "evidence": "No client/partner logo strip found",
+      "effect": "Missing instant trust signal",
+      "points": 2
+    },
+    {
+      "id": "about-team",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No About or team information",
+      "evidence": "No about or team section",
+      "effect": "Buyers cannot see who they would be working with",
+      "points": 1
+    }
+  ],
+  "wins": [],
+  "quickWins": [
+    "analytics",
+    "phone-visible",
+    "email-visible",
+    "ssl-valid",
+    "viewport",
+    "h1-present",
+    "meta-description",
+    "og-tags",
+    "sitemap"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.92,
+    "packageTotal": 3849,
+    "customTotal": 11243,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Menu",
+      "Book a table",
+      "Gallery",
+      "About / Our story",
+      "Find us",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "mundovida.co.za",
+    "fetchedAt": "2026-09-14T13:51:19.184Z",
+    "http": {
+      "finalUrl": "https://mundovida.co.za/",
+      "origin": "https://mundovida.co.za",
+      "status": 404,
+      "ttfbMs": 633,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "age": "0",
+        "content-length": "2999",
+        "content-type": "text/html;charset=utf-8",
+        "date": "Mon, 14 Sep 2026 13:51:08 GMT",
+        "server": "Squarespace",
+        "set-cookie": "crumb=BZOgDF2egD2XN2RhZDA4NTZjYWJjNWZkYTQ3NTYzYzM5MmQ2NzJl;Secure;Path=/",
+        "x-contextid": "tfwXqxOc/nZuI0XNU"
+      },
+      "server": "Squarespace",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "DigiCert Inc",
+      "subject": "*.squarespace.com",
+      "validFrom": "Feb 10 00:00:00 2026 GMT",
+      "validTo": "Mar  3 23:59:59 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 170,
+      "altNames": [
+        "*.squarespace.com",
+        "squarespace.com",
+        "*.campaign-preferences.com",
+        "campaign-preferences.com",
+        "*.sqsp.net",
+        "sqsp.net",
+        "*.sqspcdn.com",
+        "static1.1.sqspcdn.com",
+        "static2.1.sqspcdn.com",
+        "static1.2.sqspcdn.com",
+        "cdn1.1.sqspcdn.com",
+        "sqspcdn.com",
+        "*.engage.squarespace-mail.com",
+        "engage.squarespace-mail.com"
+      ],
+      "coversHost": false,
+      "valid": false
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Squarespace - Domain Not Claimed",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "",
+      "lang": "",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 0,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 0,
+      "uniquePaths": 0,
+      "paths": [],
+      "estimatedPageCount": 1,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Domain Not Claimed This domain has been mapped to Squarespace, but it has not yet been claimed by a website. If this is your domain, claim it in the Domains tab of your Website Manager.",
+      "foldParts": [
+        "Domain Not Claimed This domain has been mapped to Squarespace, but it has not yet been claimed by a website. If this is your domain, claim it in the Domains tab of your Website Manager."
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 35,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [],
+      "primaryCtaText": "",
+      "ctaAboveFold": false
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Domain Not ClaimedThis domain has been mapped to Squarespace, but it has not yet been claimed by a website. If this is your domain, claim it in the Domains tab of your Website Manager.",
+      "wordCount": 34,
+      "visible": " Domain Not Claimed This domain has been mapped to Squarespace, but it has not yet been claimed by a website. If this is your domain, claim it in the Domains tab of your Website Manager.",
+      "visibleWordCount": 35
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 940099,
+      "jsBytes": 846845,
+      "cssBytes": 88096,
+      "imgBytes": 2159,
+      "fontBytes": 0,
+      "htmlBytes": 2999,
+      "mediaBytes": 0,
+      "requestCount": 14,
+      "largestJs": "scripts-compressed/common-12fd9751f7f3bb66-min.en-US.js (251 KB)",
+      "heaviest": [
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/common-12fd9751f7f3bb66-min.en-US.js",
+          "kind": "js",
+          "bytes": 256911
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/common-vendors-5001a530f667e618-min.en-US.js",
+          "kind": "js",
+          "bytes": 183888
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/dialog-1e1958ae91f2c08d-min.en-US.js",
+          "kind": "js",
+          "bytes": 144437
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/common-vendors-stable-784b947826b4c445-min.en-US.js",
+          "kind": "js",
+          "bytes": 70831
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/system-page-d5ed4a86e5a0990e-min.en-US.js",
+          "kind": "js",
+          "bytes": 69722
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/extract-css-moment-js-vendor-a5cfdec1ae227f33-min.en-US.js",
+          "kind": "js",
+          "bytes": 45019
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/styles-compressed/system-page-b1a60248af115fb6-min.en-US.css",
+          "kind": "css",
+          "bytes": 44874
+        },
+        {
+          "url": "https://assets.squarespace.com/@sqs/polyfiller/1.6/modern.js",
+          "kind": "js",
+          "bytes": 42447
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html;charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html;charset=utf-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": true,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#174A55",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#D5B68A",
+          "weight": 99,
+          "source": "supplied"
+        },
+        {
+          "hex": "#2f7d94",
+          "weight": 38,
+          "source": "page",
+          "support": 1
+        },
+        {
+          "hex": "#d9b38a",
+          "weight": 20,
+          "source": "page",
+          "support": 1
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "Inter"
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "Mundo Vida / Rockpool legacy prospect",
+      "tokens": {
+        "primary": "#174A55",
+        "accent": "#D5B68A",
+        "background": "#F8F7F0",
+        "surface": "#FFFFFF",
+        "text": "#1D2A30",
+        "muted": "#59564F",
+        "border": "#817C72"
+      },
+      "logoOrigin": "",
+      "logoMono": true,
+      "darkest": "",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 2999,
+    "_rendered": true
+  }
+}

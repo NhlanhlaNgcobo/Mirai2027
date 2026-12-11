@@ -1,0 +1,466 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:45:08.664Z",
+  "url": "electrahw.co.za",
+  "slug": "electra-hardware",
+  "business": {
+    "name": "Electra Hardware",
+    "location": "Durban CBD",
+    "sector": "Hardware / building supplies",
+    "website": "https://electrahw.co.za/",
+    "linkedin": "",
+    "phone": "031 306 2386",
+    "phoneRejected": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\electra-hardware\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\electra-hardware\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 8333,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\electra-hardware\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\electra-hardware\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 12218,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "electrahw.co.za",
+    "fetchedAt": "2026-12-10T13:44:28.309Z",
+    "http": {
+      "finalUrl": "https://electrahw.co.za/",
+      "origin": "https://electrahw.co.za",
+      "status": 200,
+      "ttfbMs": 1379,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "31739",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:43:50 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://electrahw.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://electrahw.co.za/wp-json/wp/v2/pages/10>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://electrahw.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "electrahw.co.za",
+      "validFrom": "Nov 30 03:26:58 2026 GMT",
+      "validTo": "Feb 28 03:26:57 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 80,
+      "altNames": [
+        "electrahw.co.za",
+        "imap.electrahw.co.za",
+        "mail.electrahw.co.za",
+        "smtp.electrahw.co.za",
+        "www.electrahw.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Electra Hardware | All your building requirements under one roof",
+      "description": "",
+      "canonical": "https://electrahw.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0",
+      "lang": "en-US",
+      "generator": "Divi v.4.27.9"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "The hardware you’ve been looking for",
+        "Here’s what we stock"
+      ],
+      "h2": [
+        "Success!"
+      ],
+      "h3": [
+        "there’s No job too big or too small",
+        "Enquire Now",
+        "Check This Month In-Store Promotions",
+        "Shop our wide range of building equipment and hardware then request a quotation right here!",
+        "ARE YOU A CONTRACTOR WITH ONGOING NEEDS? OPEN AN ACCOUNT WITH US NOW FOR BULK OFFERS AND LOW RATES ON LARGER QUANTITIES",
+        "Sign Up To Our Newsletter",
+        "Our Hardware in Practice",
+        "Where We Are Based",
+        "Our Address",
+        "Phone",
+        "Get in touch or arrange for an appointment here"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [
+      "PRODEC HI - COVER ACRYLIC 5LT BLACK FRIDAY DEALS",
+      "Follow on Instagram"
+    ],
+    "images": {
+      "total": 18,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 26,
+      "uniquePaths": 1,
+      "paths": [
+        "/"
+      ],
+      "estimatedPageCount": 1,
+      "isSinglePage": true
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "small business"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 1
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "ENQUIRE NOW!",
+          "href": "#enquire-now"
+        },
+        {
+          "text": "Submit",
+          "href": ""
+        },
+        {
+          "text": "CLICK AND COLLECT",
+          "href": "#enquire-now"
+        },
+        {
+          "text": "Subscribe",
+          "href": "#"
+        },
+        {
+          "text": "Submit",
+          "href": ""
+        }
+      ],
+      "primaryCtaText": "ENQUIRE NOW!",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [
+        "ent/uploads/sb-instagram-feed-images/\",\"placeholder\":\"https://electrahw.co.za/wp-content/plugins/instagram-feed/img/plac"
+      ],
+      "clientLogos": 1,
+      "awards": 0,
+      "caseStudies": 4,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://electrahw.co.za/",
+          "method": "post",
+          "fields": [
+            {
+              "name": "et_pb_contact_name_0",
+              "type": "text",
+              "placeholder": "Name",
+              "required": false,
+              "label": "Name"
+            },
+            {
+              "name": "et_pb_contact_email_0",
+              "type": "text",
+              "placeholder": "Email Address",
+              "required": false,
+              "label": "Email Address"
+            },
+            {
+              "name": "et_pb_contact_product_selection_0",
+              "type": "select",
+              "placeholder": "",
+              "required": false,
+              "label": "Product Selection"
+            },
+            {
+              "name": "et_pb_contact_message_0",
+              "type": "textarea",
+              "placeholder": "Message",
+              "required": false,
+              "label": "Message"
+            },
+            {
+              "name": "et_pb_contact_captcha_0",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://electrahw.co.za/"
+        },
+        {
+          "action": "",
+          "method": "post",
+          "fields": [
+            {
+              "name": "et_pb_signup_firstname",
+              "type": "text",
+              "placeholder": "Name",
+              "required": false,
+              "label": "Name"
+            },
+            {
+              "name": "et_pb_signup_email",
+              "type": "text",
+              "placeholder": "Email",
+              "required": false,
+              "label": "Email"
+            }
+          ],
+          "jsHandled": false
+        },
+        {
+          "action": "https://electrahw.co.za/",
+          "method": "post",
+          "fields": [
+            {
+              "name": "et_pb_contact_name_1",
+              "type": "text",
+              "placeholder": "Name",
+              "required": false,
+              "label": "Name"
+            },
+            {
+              "name": "et_pb_contact_email_1",
+              "type": "text",
+              "placeholder": "Email Address",
+              "required": false,
+              "label": "Email Address"
+            },
+            {
+              "name": "et_pb_contact_message_1",
+              "type": "textarea",
+              "placeholder": "Message",
+              "required": false,
+              "label": "Message"
+            },
+            {
+              "name": "et_pb_contact_captcha_1",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://electrahw.co.za/"
+        }
+      ]
+    },
+    "text": {
+      "body": " Home Portfolio Products Services Select Page Home Portfolio Products Services all your building requirements under one roof With more than 50 years of providing solutions, Electra hardware now delivers to your door! Whether you’re a DIY enthusiast, a home owner, a small business or a large contractor, Electra Hardware has all your needs covered, and more! Electra Hardware stocks a full range of DIY and buildings materials making this the perfect one-stop for everyone. Electra Hardware caters for individuals wanting quality at the best price. Follow us on Facebook for our latest deals. At Electra Hardware, we know building and we know how to get things done. If it’s product you need or service you need, you’ll always find it at Durban Central’s number one building material and home improvement store. PreviousNext1234567 TILES BLACK FRIDAY DEALS 🪛🔧🔨⚒🛠⛏🪚🔩⚙️🧱🚿 🧰#BlackFrid ALUMINUM WINDOWS BLACK FRIDAY DEALS 🪛🔧🔨⚒🛠⛏🪚🔩⚙️🧱🚿 PRODEC HI - COVER ACRYLIC 5LT BLACK FRIDAY DEALS ALUMINUM DOORS 🚪 BLACK FRIDAY DEALS 🪛🔧🔨⚒🛠⛏🪚🔩⚙️🧱🚿 🧰 Load More... Follow on Instagram there’s No job too big or too small The hardware you’ve been looking for Welcome to the home of hardware, home improvement and building materials! Electra Hardware is your destination for all your quality building requirements under one roof. With more than 50 years of providing solutions that make lives better. Stocking a full range of building materials, making us the perfect one-stop for everyone, the DIY enthusiast, a home owner, a small business or a large contractor, Electra Hardware is your go-to retailer. If it’s product you need or service you need, you’ll always find it at Durban Central’s number one building material and home improvement store. Here’s what we stock ENQUIRE NOW! Enquire Now Name Email Address Product Selection Product SelectionBuilding MaterialsBoards & TimberDoors & WindowsToolsPlumbingTiles & FlooringPersonal Protection EquipmentPaintElectrical Message 13 + 2 = Submit Q Get started Check This Month In-Store Promotions Know what you looking for? Shop our wide range of building equipment and hardware then request a quotation right here! CLICK AND COLLECT Contractors and Supplier ARE YOU A CONTRACTOR WITH ONGOING NEEDS? OPEN AN ACCOUNT WITH US NOW FOR BULK OFFERS AND LOW RATES ON LARGER QUANTITIES Sign Up To Our Newsletter Success! Name Email Subscribe Q Showreel Our Hardware in Practice Find Us Where We Are Based Our Address 36 Bertha Mkhize St, Durban Central, Durban 4001 Phone Phone: 031 306 2386 WhatsApp: 074 052 9455 Contact Us Get in touch or arrange for an appointment here Name Email Address Message 13 + 1 = Submit 36 Bertha Mkhize St, Durban Central, Durban, 4001 ELECTRA HARDWARE ©2023 FollowFollow Hello! How can we help? ",
+      "wordCount": 437,
+      "visible": "Home Portfolio Products Services WHETHER YOU’RE A DIY ENTHUSIAST, A HOME OWNER, A SMALL BUSINESS OR A LARGE CONTRACTOR, ELECTRA HARDWARE HAS ALL YOUR NEEDS COVERED, AND MORE! 1234567 TILES BLACK FRIDAY DEALS 🪛🔧🔨⚒🛠⛏🪚🔩⚙️🧱🚿 🧰#BlackFrid ALUMINUM WINDOWS BLACK FRIDAY DEALS 🪛🔧🔨⚒🛠⛏🪚🔩⚙️🧱🚿 PRODEC HI - COVER ACRYLIC 5LT BLACK FRIDAY DEALS ALUMINUM DOORS 🚪 BLACK FRIDAY DEALS 🪛🔧🔨⚒🛠⛏🪚🔩⚙️🧱🚿 🧰 THERE’S NO JOB TOO BIG OR TOO SMALL THE HARDWARE YOU’VE BEEN LOOKING FOR Welcome to the home of hardware, home improvement and building materials! Electra Hardware is your destination for all your quality building requirements under one roof. With more than 50 years of providing solutions that make lives better. Stocking a full range of building materials, making us the perfect one-stop for everyone, the DIY enthusiast, a home owner, a small business or a large contractor, Electra Hardware is your go-to retailer. If it’s product you need or service you need, you’ll always find it at Durban Central’s number one building material and home improvement store. HERE’S WHAT WE STOCK ENQUIRE NOW! Get started Check This Month In-Store Promotions Know what you looking for? Shop our wide range of building equipment and hardware then request a quotation right here! CLICK AND COLLECT Contractors and Supplier ARE YOU A CONTRACTOR WITH ONGOING NEEDS? OPEN AN ACCOUNT WITH US NOW FOR BULK OFFERS AND LOW RATES ON LARGER QUANTITIES Showreel OUR HARDWARE IN PRACTICE Find Us WHERE WE ARE BASED Our Address 36 Bertha Mkhize St, Durban Central, Durban 4001 Phone Phone: 031 306 2386 WhatsApp: 074 052 9455 Contact Us Get in touch or arrange for an appointment here 13 + 1 = Submit 36 Bertha Mkhize St, Durban Central, Durban, 4001 ELECTRA HARDWARE ©2023 Hello! How can we help?",
+      "visibleWordCount": 289
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 11091957,
+      "jsBytes": 2074446,
+      "cssBytes": 176382,
+      "imgBytes": 8323445,
+      "fontBytes": 314605,
+      "htmlBytes": 192922,
+      "mediaBytes": 0,
+      "requestCount": 91,
+      "largestJs": "en_GB/base.js (572 KB)",
+      "heaviest": [
+        {
+          "url": "https://electrahw.co.za/wp-content/uploads/2020/02/Tools-3.jpg",
+          "kind": "img",
+          "bytes": 1208787
+        },
+        {
+          "url": "https://electrahw.co.za/wp-content/uploads/2020/02/Building-Materials-1.jpg",
+          "kind": "img",
+          "bytes": 921762
+        },
+        {
+          "url": "https://electrahw.co.za/wp-content/uploads/2020/02/Tiles-Flooring-1.jpg",
+          "kind": "img",
+          "bytes": 894889
+        },
+        {
+          "url": "https://electrahw.co.za/wp-content/uploads/2020/02/Electrical-1.jpg",
+          "kind": "img",
+          "bytes": 751116
+        },
+        {
+          "url": "https://electrahw.co.za/wp-content/uploads/2020/02/Doors-Windows-3.jpg",
+          "kind": "img",
+          "bytes": 703712
+        },
+        {
+          "url": "https://electrahw.co.za/wp-content/uploads/2020/02/Paint-3.jpg",
+          "kind": "img",
+          "bytes": 669360
+        },
+        {
+          "url": "https://electrahw.co.za/wp-content/uploads/2020/02/Plumbing-1.jpg",
+          "kind": "img",
+          "bytes": 611140
+        },
+        {
+          "url": "https://www.youtube.com/s/player/98ec7f09/player_embed_es6_tcl.vflset/en_GB/base.js",
+          "kind": "js",
+          "bytes": 585282
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 2,
+      "linksWithoutText": 14,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#2ea3f2",
+          "weight": 213
+        },
+        {
+          "hex": "#666666",
+          "weight": 211
+        },
+        {
+          "hex": "#29235c",
+          "weight": 29
+        },
+        {
+          "hex": "#e9530e",
+          "weight": 25
+        },
+        {
+          "hex": "#999999",
+          "weight": 20
+        },
+        {
+          "hex": "#959bac",
+          "weight": 11
+        },
+        {
+          "hex": "#eeeeee",
+          "weight": 8
+        },
+        {
+          "hex": "#333333",
+          "weight": 5
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#e9530e",
+          "why": "button bg"
+        },
+        {
+          "hex": "#e9530e",
+          "why": "button bg"
+        },
+        {
+          "hex": "#e9530e",
+          "why": "button bg"
+        },
+        {
+          "hex": "#25d366",
+          "why": "button bg"
+        },
+        {
+          "hex": "#29235c",
+          "why": "header bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Open Sans\", Arial, sans-serif",
+        "\"Times New Roman\"",
+        "\"Open Sans Condensed\", sans-serif"
+      ],
+      "logoUrl": "https://electrahw.co.za/wp-content/uploads/2020/01/logo.jpg",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 191273,
+    "_rendered": true
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T13:54:09.459Z",
+  "url": "swaadishtfoods.co.za",
+  "slug": "swaadisht-foods-royale",
+  "business": {
+    "name": "Swaadisht Foods Royale",
+    "location": "Umhlanga",
+    "sector": "Restaurant - Indian",
+    "website": "https://swaadishtfoods.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\swaadisht-foods-royale\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\swaadisht-foods-royale\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 6422,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\swaadisht-foods-royale\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\swaadisht-foods-royale\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 11104,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "swaadishtfoods.co.za",
+    "fetchedAt": "2026-09-14T13:53:32.820Z",
+    "http": {
+      "finalUrl": "https://swaadishtfoods.co.za/",
+      "origin": "https://swaadishtfoods.co.za",
+      "status": 200,
+      "ttfbMs": 2980,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "31309",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 13:52:47 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://swaadishtfoods.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://swaadishtfoods.co.za/wp-json/wp/v2/pages/1580>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://swaadishtfoods.co.za/>; rel=shortlink",
+        "permissions-policy": "private-state-token-redemption=(self \"https://www.google.com\" \"https://www.gstatic.com\" \"https://recaptcha.net\" \"https://challenges.cloudflare.com\" \"https://hcaptcha.com\"), private-state-token-issuance=(self \"https://www.google.com\" \"https://www.gstatic.com\" \"https://recaptcha.net\" \"https://challenges.cloudflare.com\" \"https://hcaptcha.com\")",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "swaadishtfoods.co.za",
+      "validFrom": "Jul 25 13:03:07 2026 GMT",
+      "validTo": "Oct 23 13:03:06 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 39,
+      "altNames": [
+        "imap.swaadishtfoods.co.za",
+        "mail.swaadishtfoods.co.za",
+        "smtp.swaadishtfoods.co.za",
+        "swaadishtfoods.co.za",
+        "www.swaadishtfoods.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Swaadisht Foods – Welcome to Swaadisht Foods",
+      "description": "",
+      "canonical": "https://swaadishtfoods.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-ZA",
+      "generator": "WordPress 7.1"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "PROMOTIONS",
+        "OUR MENU",
+        "MAMA'S POT MENU",
+        "ABOUT US",
+        "STORES",
+        "SIGN UP",
+        "GET IN TOUCH"
+      ],
+      "h3": [
+        "Quality Ingredients, Tasty Meals",
+        "Local Flavours that hit home."
+      ],
+      "h4": [
+        "Location",
+        "Call Us",
+        "Email Us"
+      ],
+      "h5": []
+    },
+    "panelTitles": [
+      "Hue&I"
+    ],
+    "images": {
+      "total": 26,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 60,
+      "uniquePaths": 16,
+      "paths": [
+        "/",
+        "/pmb",
+        "/reservoir-hills",
+        "/malvern",
+        "/sarnia",
+        "/phoenix",
+        "/bluff",
+        "/randburg",
+        "/umhlanga",
+        "/chatsworth-centre",
+        "/gillitts",
+        "/web-menu",
+        "/more-about-us",
+        "/shallcross",
+        "/pinetown",
+        "/stanger"
+      ],
+      "estimatedPageCount": 16,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": true,
+      "accordionCount": 5
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CONTACT US",
+          "href": "#contact"
+        },
+        {
+          "text": "CONTACT US",
+          "href": "#contact"
+        },
+        {
+          "text": "CLICK TO VIEW",
+          "href": "#"
+        },
+        {
+          "text": "CLICK TO VIEW",
+          "href": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/A1-Daily-Fix-Poster-2025.jpg"
+        },
+        {
+          "text": "CLICK TO VIEW",
+          "href": "#"
+        },
+        {
+          "text": "DOWNLOAD T/AWAY MENU",
+          "href": "https://swaadishtfoods.co.za/web-menu/"
+        },
+        {
+          "text": "DESSERT MENU",
+          "href": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/Swaadisht-Foods-Dessert-Menu-2025_Web-Res.pdf"
+        },
+        {
+          "text": "DOWNLOAD MENU",
+          "href": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/Mamas-Pot-Menu-available-at-Swaadisht-Royale-only.pdf"
+        },
+        {
+          "text": "READ MORE",
+          "href": "https://swaadishtfoods.co.za/more-about-us/"
+        },
+        {
+          "text": "Subscribe",
+          "href": ""
+        },
+        {
+          "text": "Facebook",
+          "href": "https://www.facebook.com/SwaadishtFoods"
+        }
+      ],
+      "primaryCtaText": "CONTACT US",
+      "ctaAboveFold": false
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 26,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "",
+          "method": "get",
+          "fields": [
+            {
+              "name": "fname",
+              "type": "text",
+              "placeholder": "First Name",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "lname",
+              "type": "text",
+              "placeholder": "Last Name",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "Email",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " Skip to content PROMOTIONS MENU ABOUT US STORESMenu Toggle PMB RESERVOIR HILLS MALVERN SARNIA PHOENIX BLUFF RANDBURG UMHLANGA CHATSWORTH RAISETHORPE CONTACT US Main Menu PROMOTIONS MENU ABOUT US STORESMenu Toggle PMB RESERVOIR HILLS MALVERN SARNIA PHOENIX BLUFF RANDBURG UMHLANGA CHATSWORTH RAISETHORPE CONTACT US PROMOTIONS We run new promotion every now and then! Please check in on our current promotions. Click the special to expand the view. CLICK TO VIEW CLICK TO VIEW CLICK TO VIEW OUR MENU Quality Ingredients, Tasty Meals Swaadisht Foods has an array of authentic Indian and Chinese cuisine. The menu is diverse, ranging from the tastiest Curries, both North Indian and South African to it’s Eastern Chinese and Western Cuisine. The old favorite Bunny chow, Tandoori chicken, Shwarma’s,Burgers and Roti rolls are only some of the 120 dishes. DOWNLOAD T/AWAY MENU DESSERT MENU MAMA'S POT MENU Local Flavours that hit home. Experience the tantalising flavors of South Africa with these Durban-style delicacies. These vibrant dishes, originating from the coastal city of Durban, boasts a rich fusion of Indian and local culinary influences. Fresh ingredients simmered in a fragrant sauce bursting with spices like cumin, coriander, turmeric, curry leaves and all that good ‘ol flavours and aromas you expect when you pick up the lid just after Mama cooked. ONLY AVAILABLE AT SWAADISHT ROYALE UMHLANGA. DOWNLOAD MENU ABOUT US We serve Locally Crafted Food with a Traditional flavour. Swaadisht in the Hindi language means “Delicious and Tasty” and we are true to our slogan:We are the “MASTERS IN TASTE AND FLAVOUR”. The thousands of food lovers who support us will testify to this. Our highest accolades amongst others, is being the city’s Bunny Chow champs. Our menu extensively boasts over 120 dishes. Our pan-to-plate concept ensures that all meals are served freshly prepared. We employ highly skilled specialist chefs and grillers for our restaurants. Swaadisht Foods will always remain committed to the retention and development of our staff at all levels. READ MORE STORES Swaadisht Foods Stores are located througout KZN and a store in Randburg, Gauteng. All stores are Halaal stores with the exception of Swaadisht Royale Umhlanga which is a licensed store. SIGN UP Join our Newsletter to get access to the latest promotions. Subscribe Facebook Instagram GET IN TOUCH Location Shop1 The Ridge Mall Shallcross Main Road, Durban 4093 Call Us +27 31 706 2101 Email Us info@swaadishtfoods.co.za Copyright © 2025 Swaadisht Foods | Powered by Hue&I ",
+      "wordCount": 403,
+      "visible": "Skip to content PROMOTIONS MENU ABOUT US STORES CONTACT US PROMOTIONS We run new promotion every now and then! Please check in on our current promotions. Click the special to expand the view. CLICK TO VIEW CLICK TO VIEW CLICK TO VIEW OUR MENU Quality Ingredients, Tasty Meals Swaadisht Foods has an array of authentic Indian and Chinese cuisine. The menu is diverse, ranging from the tastiest Curries, both North Indian and South African to it’s Eastern Chinese and Western Cuisine. The old favorite Bunny chow, Tandoori chicken, Shwarma’s,Burgers and Roti rolls are only some of the 120 dishes. DOWNLOAD T/AWAY MENU DESSERT MENU MAMA'S POT MENU Local Flavours that hit home. Experience the tantalising flavors of South Africa with these Durban-style delicacies. These vibrant dishes, originating from the coastal city of Durban, boasts a rich fusion of Indian and local culinary influences. Fresh ingredients simmered in a fragrant sauce bursting with spices like cumin, coriander, turmeric, curry leaves and all that good ‘ol flavours and aromas you expect when you pick up the lid just after Mama cooked. ONLY AVAILABLE AT SWAADISHT ROYALE UMHLANGA. DOWNLOAD MENU ABOUT US We serve Locally Crafted Food with a Traditional flavour. Swaadisht in the Hindi language means “Delicious and Tasty” and we are true to our slogan:We are the “MASTERS IN TASTE AND FLAVOUR”. The thousands of food lovers who support us will testify to this. Our highest accolades amongst others, is being the city’s Bunny Chow champs. Our menu extensively boasts over 120 dishes. Our pan-to-plate concept ensures that all meals are served freshly prepared. We employ highly skilled specialist chefs and grillers for our restaurants. Swaadisht Foods will always remain committed to the retention and development of our staff at all levels. READ MORE STORES Swaadisht Foods Stores are located througout KZN and a store in Randburg, Gauteng. All stores are Halaal stores with the exception of Swaadisht Royale Umhlanga which is a licensed store. SIGN UP Join our Newsletter to get access to the latest promotions. Subscribe Facebook Instagram GET IN TOUCH Location Shop1 The Ridge Mall Shallcross Main Road, Durban 4093 Call Us +27 31 706 2101 Email Us info@swaadishtfoods.co.za Copyright © 2025 Swaadisht Foods | Powered by Hue&I",
+      "visibleWordCount": 370
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 24139404,
+      "jsBytes": 682703,
+      "cssBytes": 93558,
+      "imgBytes": 22875725,
+      "fontBytes": 454892,
+      "htmlBytes": 32394,
+      "mediaBytes": 11572070,
+      "requestCount": 100,
+      "largestJs": "v8/swiper.min.js (140 KB)",
+      "heaviest": [
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/Untitled-design-3.mp4",
+          "kind": "media",
+          "bytes": 11572070
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/Mamas-Pot-Home-banner-2.png",
+          "kind": "img",
+          "bytes": 10488913
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2021/11/aboutbgc.png",
+          "kind": "img",
+          "bytes": 2826211
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2022/03/Sliders-3.jpg",
+          "kind": "img",
+          "bytes": 1960135
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2022/03/menu-images6-1024x1024.png",
+          "kind": "img",
+          "bytes": 1615103
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2022/03/menu-images4-1024x1024.png",
+          "kind": "img",
+          "bytes": 1561938
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2022/03/Sliders2-3.jpg",
+          "kind": "img",
+          "bytes": 1510806
+        },
+        {
+          "url": "https://swaadishtfoods.co.za/wp-content/uploads/2025/04/Web-1920-%E2%80%93-1.png",
+          "kind": "img",
+          "bytes": 507824
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 3,
+      "linksWithoutText": 25,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#313338",
+          "weight": 550
+        },
+        {
+          "hex": "#ff770f",
+          "weight": 166
+        },
+        {
+          "hex": "#f8ac03",
+          "weight": 39
+        },
+        {
+          "hex": "#f0ebe1",
+          "weight": 32
+        },
+        {
+          "hex": "#9e0404",
+          "weight": 27
+        },
+        {
+          "hex": "#212121",
+          "weight": 22
+        },
+        {
+          "hex": "#241200",
+          "weight": 13
+        },
+        {
+          "hex": "#901515",
+          "weight": 11
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#901515",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Noto Sans\", sans-serif",
+        "\"Times New Roman\"",
+        "\"Happy Icons\""
+      ],
+      "logoUrl": "https://swaadishtfoods.co.za/wp-content/uploads/2022/02/cropped-Lohgo-1-1-213x73.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 205506,
+    "_rendered": true
+  }
+}

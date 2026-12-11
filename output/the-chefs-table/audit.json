@@ -1,0 +1,818 @@
+{
+  "generatedAt": "2026-09-17T15:28:01.203Z",
+  "business": {
+    "name": "The Chefs' Table",
+    "location": "Umhlanga",
+    "sector": "Restaurant — fine dining",
+    "website": "https://www.thechefstable.co.za/",
+    "linkedin": "",
+    "phone": "0310010200",
+    "email": "info@thechefstable.co.za",
+    "whatsapp": "",
+    "contactName": "Soti Sonitis",
+    "contactRole": "Co-owner",
+    "contactRoute": "Co-owners Soti Sonitis and Sean Gray — approach either"
+  },
+  "conversionScore": 58,
+  "healthScore": 44,
+  "grade": {
+    "letter": "C",
+    "label": "Underperforming"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 17,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 6,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 7,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 11,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 7,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 10,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "form-delivers",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "Contact form posts to a missing or unverifiable endpoint",
+      "evidence": "/search -> HTTP 403",
+      "effect": "Every submission is lost - zero leads from the website",
+      "points": 6
+    },
+    {
+      "id": "h1-present",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No H1 heading on the page",
+      "evidence": "No <h1> in page source",
+      "effect": "Google and screen readers cannot identify the page subject",
+      "points": 4
+    },
+    {
+      "id": "value-prop",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No value proposition visible before scrolling",
+      "evidence": "First screen contains no descriptive copy",
+      "effect": "Visitors bounce before understanding the offer",
+      "points": 4
+    },
+    {
+      "id": "title-good",
+      "severity": "high",
+      "effort": "quick",
+      "title": "Page title is missing, too short or not keyword-bearing",
+      "evidence": "<title>The Chefs' Table</title> (16 chars)",
+      "effect": "Poor Google listing; no reason to click",
+      "points": 2
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "No <meta name=\"description\">",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "services-visible",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Services hidden behind click-to-open panels",
+      "evidence": "4 accordion/tab panels hide the service copy",
+      "effect": "A visitor has to work to discover what you sell",
+      "points": 3
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "page-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page weight is too heavy for mobile data",
+      "evidence": "5980 KB total transfer",
+      "effect": "Slow on mobile data; hurts Core Web Vitals and rankings",
+      "points": 3
+    },
+    {
+      "id": "js-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Excessive JavaScript for visual effects",
+      "evidence": "2175 KB JavaScript (36% of page weight) - config/100922743611053 (327 KB)",
+      "effect": "Blocks rendering; main thread busy before content appears",
+      "points": 3
+    },
+    {
+      "id": "case-studies",
+      "severity": "medium",
+      "effort": "project",
+      "title": "No portfolio, case studies or examples of work",
+      "evidence": "No work, portfolio or case-study section",
+      "effect": "The work is the sales pitch - and it is absent",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "image-health",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "Images lack alt text or are broken",
+      "evidence": "2 of 35 images have missing or generic alt text",
+      "effect": "Accessibility and image search visibility",
+      "points": 2
+    },
+    {
+      "id": "ttfb",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Slow server response",
+      "evidence": "TTFB 1085 ms",
+      "effect": "Every page load starts late",
+      "points": 2
+    }
+  ],
+  "wins": [
+    {
+      "id": "analytics",
+      "title": "Analytics installed and collecting",
+      "evidence": "GA4 detected"
+    },
+    {
+      "id": "phone-visible",
+      "title": "Clickable phone number published",
+      "evidence": "tel:0310010200"
+    },
+    {
+      "id": "form-present",
+      "title": "Enquiry form present on the page",
+      "evidence": "1 <form> element(s) found"
+    },
+    {
+      "id": "email-visible",
+      "title": "Email address published",
+      "evidence": "mailto:info@thechefstable.co.za"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"CONTACT\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Nov 10 02:12:51 2026 GMT (57 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "301 -> https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: initial-scale=1"
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "20 page(s) detected"
+    },
+    {
+      "id": "conversion-tracking",
+      "title": "Conversion and goal tracking configured",
+      "evidence": "Event/goal tracking detected"
+    },
+    {
+      "id": "form-friction",
+      "title": "Enquiry form is short and asks nothing invasive",
+      "evidence": "1 fields, none invasive"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"CONTACT\" above the fold"
+    },
+    {
+      "id": "og-tags",
+      "title": "Social preview (Open Graph) tags present",
+      "evidence": "og:title, og:image present"
+    },
+    {
+      "id": "sitemap",
+      "title": "sitemap.xml published for search engines",
+      "evidence": "/sitemap.xml -> HTTP 200"
+    },
+    {
+      "id": "audience-named",
+      "title": "Page names the industries and customers served",
+      "evidence": "Audience/sector terms present: hospitality, restaurant"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "20 distinct pages linked"
+    },
+    {
+      "id": "schema",
+      "title": "Structured data (schema.org) implemented",
+      "evidence": "JSON-LD: WebSite, Organization, LocalBusiness"
+    },
+    {
+      "id": "robots",
+      "title": "robots.txt published",
+      "evidence": "/robots.txt -> HTTP 200"
+    },
+    {
+      "id": "canonical",
+      "title": "Canonical tag set",
+      "evidence": "canonical -> https://www.thechefstable.co.za"
+    },
+    {
+      "id": "zoom-enabled",
+      "title": "Pinch-zoom permitted on mobile",
+      "evidence": "Zoom permitted"
+    },
+    {
+      "id": "client-logos",
+      "title": "Client logos displayed as trust signals",
+      "evidence": "35 client logo images"
+    },
+    {
+      "id": "awards",
+      "title": "Awards and credentials shown",
+      "evidence": "1 award/accreditation mention(s)"
+    },
+    {
+      "id": "remarketing-pixel",
+      "title": "Remarketing pixel installed",
+      "evidence": "Meta pixel"
+    },
+    {
+      "id": "about-team",
+      "title": "About / team information present",
+      "evidence": "About/team content present"
+    }
+  ],
+  "quickWins": [
+    "form-delivers",
+    "h1-present",
+    "title-good",
+    "meta-description"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.93,
+    "packageTotal": 4149,
+    "customTotal": 12144,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Menu",
+      "Book a table",
+      "Gallery",
+      "About / Our story",
+      "Find us",
+      "Cart 0",
+      "OUR EVENTS",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "thechefstable.co.za",
+    "fetchedAt": "2026-09-14T13:58:02.753Z",
+    "http": {
+      "finalUrl": "https://www.thechefstable.co.za/",
+      "origin": "https://www.thechefstable.co.za",
+      "status": 200,
+      "ttfbMs": 1085,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "11228",
+        "content-encoding": "gzip",
+        "content-length": "36893",
+        "content-type": "text/html;charset=utf-8",
+        "date": "Mon, 14 Sep 2026 10:46:00 GMT",
+        "etag": "W/\"c5b97458cb6fd0c06015d75a65b7b2e4\"",
+        "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+        "server": "Squarespace",
+        "set-cookie": "crumb=BTMJghZUTRDfODdlMzJmOTFlN2E5MGQxYTFhOGJiNjIwMWJjZjVk;Secure;Path=/",
+        "strict-transport-security": "max-age=0",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-contextid": "3jadazkS/PtyCGNag"
+      },
+      "server": "Squarespace",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "thechefstable.co.za",
+      "validFrom": "Aug 12 02:12:52 2026 GMT",
+      "validTo": "Nov 10 02:12:51 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 57,
+      "altNames": [
+        "thechefstable.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "The Chefs' Table",
+      "description": "",
+      "canonical": "https://www.thechefstable.co.za",
+      "robotsMeta": "",
+      "viewport": "initial-scale=1",
+      "lang": "en-GB",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "http://static1.squarespace.com/static/5a7052b729f187e04951ca47/t/5a705642419202410e893324/1517311555808/Logo_white+web-02.png?format=1500w",
+      "ogTitle": "The Chefs' Table"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "AUTHENTIC • FRESH • SEASONAL",
+        "THE CHEFS' TABLE",
+        "INSPIRED EATING EXPERIENCES",
+        "SPRING SMALL PLATES",
+        "FOOD & WINE PAIRING DINNER WITH DAVID NIEUWOUDT",
+        "OUR UPCOMING EVENTS",
+        "VOUCHERS",
+        "INTIMATE BIRTHDAYS & ANNIVERSARIES",
+        "PARTIES & FUNCTIONS",
+        "PRIVATE DINING ROOM",
+        "OFFSITE CATERING"
+      ],
+      "h3": [
+        "WELCOME TO OUR TABLE",
+        "PRIVATE DINING ROOM,LARGER GROUP BOOKINGS & VENUE HIRE",
+        "FRESH, FINE DINING MASTERPIECES,TO YOUR VENUE",
+        "FOLLOW US",
+        "THE CHEFS' TABLE",
+        "TRADING HOURS",
+        "HOMESAMPLE MENUOUR EVENTSYour OccasionsOFFSITE CATERINGContact",
+        "Birthdays & anniversariesFunctions & eventsPrivate dining roomMEET OUR CHEFPAST EVENTSVOUCHERSPRESSCAREERSGALLERYGET NOTIFIED"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [
+      "Cart 0",
+      "HOME",
+      "OUR EVENTS",
+      "OFFSITE CATERING",
+      "YEAR END FUNCTIONS",
+      "CONTACT",
+      "BOOK NOW",
+      "A La Carte Menu",
+      "Bar & Wine Cellar",
+      "Birthdays & Anniversaries",
+      "Parties & Functions",
+      "Private Dining Room",
+      "Vouchers",
+      "SAMPLE MENUS",
+      "YOUR OCCASIONS",
+      "SAMPLE MENU",
+      "OUR TEAM",
+      "Learn more",
+      "Sign Up",
+      "ENQUIRE NOW",
+      "Enquire now",
+      "Video",
+      "Content",
+      "Your occasions",
+      "Parties Functions",
+      "PDR",
+      "Offsite Catering Banner",
+      "Content awards",
+      "image",
+      "info@thechefstable.co.za",
+      "(031) 001 0200",
+      "Your Occasions",
+      "Contact",
+      "Birthdays & anniversaries",
+      "Functions & events",
+      "Private dining room",
+      "MEET OUR CHEF",
+      "PAST EVENTS",
+      "VOUCHERS",
+      "PRESS",
+      "CAREERS",
+      "GALLERY",
+      "GET NOTIFIED",
+      "JOIN THE INNER CIRCLE",
+      "031 001 0200",
+      "INFO@THECHEFSTABLE.CO.ZA",
+      "Privacy Policy"
+    ],
+    "images": {
+      "total": 35,
+      "missingAlt": 2,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 95,
+      "uniquePaths": 20,
+      "paths": [
+        "/",
+        "/cart",
+        "/search",
+        "/events",
+        "/offsite-catering",
+        "/year-end-functions",
+        "/contact",
+        "/menu",
+        "/bar-1",
+        "/occasions",
+        "/sample-menus",
+        "/special-occasions-1",
+        "/team",
+        "/event-lp",
+        "/vouchers-1",
+        "/home",
+        "/press",
+        "/careers",
+        "/gallery",
+        "/privacy-policy"
+      ],
+      "estimatedPageCount": 20,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "hospitality",
+        "restaurant"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 4
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CONTACT",
+          "href": "/contact"
+        },
+        {
+          "text": "BOOK NOW",
+          "href": "http://bit.ly/EatTCT"
+        },
+        {
+          "text": "CONTACT",
+          "href": "/contact"
+        },
+        {
+          "text": "BOOK NOW",
+          "href": "http://bit.ly/EatTCT"
+        },
+        {
+          "text": "BOOK NOW",
+          "href": "https://account.dineplan.com/widgetframe/625"
+        },
+        {
+          "text": "SAMPLE MENU",
+          "href": "/menu"
+        },
+        {
+          "text": "OUR TEAM",
+          "href": "/team"
+        },
+        {
+          "text": "Learn more",
+          "href": "/events"
+        },
+        {
+          "text": "Learn more",
+          "href": "https://www.thechefstable.co.za/events/#eventwine"
+        },
+        {
+          "text": "Sign Up",
+          "href": "/event-lp"
+        },
+        {
+          "text": "Learn more",
+          "href": "/vouchers-1"
+        },
+        {
+          "text": "ENQUIRE NOW",
+          "href": "mailto:info@thechefstable.co.za"
+        },
+        {
+          "text": "Learn more",
+          "href": "/occasions/#occasionsheader"
+        },
+        {
+          "text": "Enquire now",
+          "href": "mailto:info@thechefstable.co.za"
+        },
+        {
+          "text": "Learn more",
+          "href": "/occasions/#functionsheader"
+        },
+        {
+          "text": "ENQUIRE NOW",
+          "href": "mailto:info@thechefstable.co.za"
+        },
+        {
+          "text": "Learn more",
+          "href": "/occasions/#private-dining-occasions"
+        },
+        {
+          "text": "Learn more",
+          "href": "/offsite-catering"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact"
+        },
+        {
+          "text": "JOIN THE INNER CIRCLE",
+          "href": "https://confirmsubscription.com/h/r/57B9DEAEFED65E23"
+        }
+      ],
+      "primaryCtaText": "CONTACT",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 35,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:0310010200",
+        "tel:031 001 0200"
+      ],
+      "mailtoLinks": [
+        "mailto:info@thechefstable.co.za",
+        "mailto:info@thechefstable.co.za",
+        "mailto:info@thechefstable.co.za",
+        "mailto:info@thechefstable.co.za",
+        "mailto:info@thechefstable.co.za",
+        "mailto:info@thechefstable.co.za",
+        "mailto:INFO@THECHEFSTABLE.CO.ZA"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get",
+          "fields": [
+            {
+              "name": "q",
+              "type": "text",
+              "placeholder": "Search",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 403,
+          "actionUrl": "https://www.thechefstable.co.za/search"
+        }
+      ]
+    },
+    "text": {
+      "body": " HOME SAMPLE MENUS YOUR OCCASIONS OUR EVENTS OFFSITE CATERING YEAR END FUNCTIONS CONTACT BOOK NOW Back A La Carte Menu Bar & Wine Cellar Back Birthdays & Anniversaries Parties & Functions Private Dining Room Vouchers HOME SAMPLE MENUS A La Carte Menu Bar & Wine Cellar YOUR OCCASIONS Birthdays & Anniversaries Parties & Functions Private Dining Room Vouchers OUR EVENTSOFFSITE CATERINGYEAR END FUNCTIONSCONTACT BOOK NOW Scroll WELCOME TO OUR TABLEAUTHENTIC • FRESH • SEASONAL BOOK NOW SAMPLE MENU THE CHEFS' TABLESince opening in 2016, The Chefs' Table has earned its place as one of the more sophisticated, fine dining experiences in Durban, while remaining contemporary and approachable. Beautifully designed, with luxurious detail The Chefs' Table offers gracious hospitality, located in the heart of the Umhlanga village.The restaurant presents a modern, seasonal menu inspired by the best fresh, seasonal ingredients that Kwa-Zulu Natal has to offer. The open plan kitchen is at the heart of the restaurant, allowing diners to watch the chefs at work and feel the connection to the food and the beautifully plated dishes being prepared.A world class wine cellar, stocked with unique, vintage wines from South Africa, as well as a selection of International wines, specifically French and New Zealand wines, rank among the noteworthy highlights of the restaurants wine programme. INSPIRED EATING EXPERIENCESEach dish is carefully sculptured around exceptional flavours and plated as a work of art on hand crafted ceramic dishes, further reinforcing the artisanal nature of the dining experience. The full wine cellar boasts an impressive array of fine South African wines as well as vintage bottles that can be viewed on request.The interior of the restaurant reflects the philosophy of the food: natural materials, raw, luxurious yet simple... comfortable and familiar, yet exhilarating and adventurous. OUR TEAM SPRING SMALL PLATESSpring is here, and we’re celebrating with a menu made for sharing.Join us at The Chefs’ Table for four courses of fresh, seasonal small plates, created for two to enjoy together, for R895 per couple including a complimentary beverage. Expect delicious flavours, beautiful ingredients and a little something different with every course. Learn more FOOD & WINE PAIRING DINNER WITH DAVID NIEUWOUDTJoin us on Wednesday, 16 September for an exceptional six-course Food & Wine Pairing Dinner with Cederberg, hosted by fifth-generation winemaker David Nieuwoudt. Learn more OUR UPCOMING EVENTSJoin our mailing list to get all the information on upcoming events. Sign Up VOUCHERSWhether you're looking for a personal or a corporate gift, a voucher for The Chefs' Table is ideal. Learn more INTIMATE BIRTHDAYS & ANNIVERSARIESIs your anniversary or birthday coming up? Celebrate your special day at The Chefs’ Table. To make your time truly special, we can customise your dining experience with us. Depending on your budget, we can organise a bunch of flowers, bubbly on arrival, and/or a small cake for two on request. We look forward to putting together something special for you! ENQUIRE NOW Learn more PRIVATE DINING ROOM,LARGER GROUP BOOKINGS & VENUE HIREPARTIES & FUNCTIONSWhether you are planning a two or three-course luncheon or an elaborate dinner, a special celebration or a professional meeting our team will be delighted to create a special experience for you and your guests. Enquire now Learn more PRIVATE DINING ROOMOur Private Dining Room is the perfect setting for an intimate get-together or business booking. ENQUIRE NOW Learn more FRESH, FINE DINING MASTERPIECES,TO YOUR VENUEOFFSITE CATERINGOrganising an event, but you need something exceptional?!You have loved our in-house sophisticated dining experience, and now we offer an offsite dining experience. We can bring our contemporary, innovative, fresh, fine dining concepts to you and your event, to make your special occasion stand out! Gather all your family and friends to your grand dining affair; be it a wedding, party, bridal shower, baby shower, corporate event; in the venue of your choice, and allow us to create bespoke menus moulded according to your desires, your wish is our command!Our menu is versatile and adaptable - get in touch to book your event today! Learn more FOLLOW US Video Content Your occasions Parties Functions PDR Offsite Catering Banner Content awards image THE CHEFS' TABLE25/28 First Floor, Protea Mall, Chartwell Drive,Umhlanga Rocks, Durban, South Africainfo@thechefstable.co.za(031) 001 0200 TRADING HOURSMonday - Saturday: 11:30am - 3:30pm, 5:30pm - 10:00pm. Last bookings at 8:30pm.Sunday: Closed. HOMESAMPLE MENUOUR EVENTSYour OccasionsOFFSITE CATERINGContact Birthdays & anniversariesFunctions & eventsPrivate dining roomMEET OUR CHEFPAST EVENTSVOUCHERSPRESSCAREERSGALLERYGET NOTIFIED JOIN THE INNER CIRCLE The Chefs' Table Chartwell Dr, Umhlanga, 4320, South Africa 031 001 0200 INFO@THECHEFSTABLE.CO.ZA Hours Mon 12:00 to 14:30, 17:30 to 22:30 Tue 12:00 to 14:30, 17:30 to 22:30 Wed 12:00 to 14:30, 17:30 to 22:30 Thu 12:00 to 14:30, 17:30 to 22:30 Fri 12:00 to 14:30, 17:30 to 22:30 Sat 12:00 to 14:30, 17:30 to 22:30 Sun Closed Privacy Policy UPCOMING EVENTS First…we eat, then we do everything else – join us?Simply subscribe and be the first to hear about our upcoming events. GET NOTIFIED Powered by Dineplan Book Now",
+      "wordCount": 822,
+      "visible": "HOMESAMPLE MENUS A La Carte Menu Bar & Wine Cellar YOUR OCCASIONS Birthdays & Anniversaries Parties & Functions Private Dining Room Vouchers OUR EVENTSOFFSITE CATERINGYEAR END FUNCTIONSCONTACT BOOK NOW WELCOME TO OUR TABLE AUTHENTIC • FRESH • SEASONAL BOOK NOW SAMPLE MENU THE CHEFS' TABLE Since opening in 2016, The Chefs' Table has earned its place as one of the more sophisticated, fine dining experiences in Durban, while remaining contemporary and approachable. Beautifully designed, with luxurious detail The Chefs' Table offers gracious hospitality, located in the heart of the Umhlanga village. The restaurant presents a modern, seasonal menu inspired by the best fresh, seasonal ingredients that Kwa-Zulu Natal has to offer. The open plan kitchen is at the heart of the restaurant, allowing diners to watch the chefs at work and feel the connection to the food and the beautifully plated dishes being prepared. A world class wine cellar, stocked with unique, vintage wines from South Africa, as well as a selection of International wines, specifically French and New Zealand wines, rank among the noteworthy highlights of the restaurants wine programme. INSPIRED EATING EXPERIENCES Each dish is carefully sculptured around exceptional flavours and plated as a work of art on hand crafted ceramic dishes, further reinforcing the artisanal nature of the dining experience. The full wine cellar boasts an impressive array of fine South African wines as well as vintage bottles that can be viewed on request. The interior of the restaurant reflects the philosophy of the food: natural materials, raw, luxurious yet simple... comfortable and familiar, yet exhilarating and adventurous. OUR TEAM SPRING SMALL PLATES Spring is here, and we’re celebrating with a menu made for sharing. Join us at The Chefs’ Table for four courses of fresh, seasonal small plates, created for two to enjoy together, for R895 per couple including a complimentary beverage. Expect delicious flavours, beautiful ingredients and a little something different with every course. LEARN MORE FOOD & WINE PAIRING DINNER WITH DAVID NIEUWOUDT Join us on Wednesday, 16 September for an exceptional six-course Food & Wine Pairing Dinner with Cederberg, hosted by fifth-generation winemaker David Nieuwoudt. LEARN MORE OUR UPCOMING EVENTS Join our mailing list to get all the information on upcoming events. SIGN UP VOUCHERS Whether you're looking for a personal or a corporate gift, a voucher for The Chefs' Table is ideal. LEARN MORE INTIMATE BIRTHDAYS & ANNIVERSARIES Is your anniversary or birthday coming up? Celebrate your special day at The Chefs’ Table. To make your time truly special, we can customise your dining experience with us. Depending on your budget, we can organise a bunch of flowers, bubbly on arrival, and/or a small cake for two on request. We look forward to putting together something special for you! ENQUIRE NOW LEARN MORE PRIVATE DINING ROOM, LARGER GROUP BOOKINGS & VENUE HIRE PARTIES & FUNCTIONS Whether you are planning a two or three-course luncheon or an elaborate dinner, a special celebration or a professional meeting our team will be delighted to create a special experience for you and your guests. ENQUIRE NOW LEARN MORE PRIVATE DINING ROOM Our Private Dining Room is the perfect setting for an intimate get-together or business booking. ENQUIRE NOW LEARN MORE FRESH, FINE DINING MASTERPIECES, TO YOUR VENUE OFFSITE CATERING Organising an event, but you need something exceptional?! You have loved our in-house sophisticated dining experience, and now we offer an offsite dining experience. We can bring our contemporary, innovative, fresh, fine dining concepts to you and your event, to make your special occasion stand out! Gather all your family and friends to your grand dining affair; be it a wedding, party, bridal shower, baby shower, corporate event; in the venue of your choice, and allow us to create bespoke menus moulded according to your desires, your wish is our command! Our menu is versatile and adaptable - get in touch to book your event today! LEARN MORE FOLLOW US THE CHEFS' TABLE 25/28 First Floor, Protea Mall, Chartwell Drive, Umhlanga Rocks, Durban, South Africa info@thechefstable.co.za (031) 001 0200 TRADING HOURS Monday - Saturday: 11:30am - 3:30pm, 5:30pm - 10:00pm. Last bookings at 8:30pm. Sunday: Closed. HOME SAMPLE MENU OUR EVENTS YOUR OCCASIONS OFFSITE CATERING CONTACT BIRTHDAYS & ANNIVERSARIES FUNCTIONS & EVENTS PRIVATE DINING ROOM MEET OUR CHEF PAST EVENTS VOUCHERS PRESS CAREERS GALLERY GET NOTIFIED JOIN THE INNER CIRCLE PRIVACY POLICY UPCOMING EVENTS First…we eat, then we do everything else – join us? Simply subscribe and be the first to hear about our upcoming events. GET NOTIFIED Powered by Dineplan Book Now",
+      "visibleWordCount": 756
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": true,
+      "gtm": false,
+      "metaPixel": true,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 6123434,
+      "jsBytes": 2227412,
+      "cssBytes": 195597,
+      "imgBytes": 2945439,
+      "fontBytes": 188028,
+      "htmlBytes": 57354,
+      "mediaBytes": 24244675,
+      "requestCount": 132,
+      "largestJs": "config/100922743611053 (327 KB)",
+      "heaviest": [
+        {
+          "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1789397869~acl=%2F0a33f4a9-0e38-45ef-bd03-db7b91d11afc%2Fpsid%3D0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269%2F%2A~hmac=d07dbfdf69d751cab24afc65402209bf1f2ab00809eb5ca48066871fd0dc4040/0a33f4a9-0e38-45ef-bd03-db7b91d11afc/psid=0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269/v2/remux/avf/48666df7-d5ac-44d4-a5d0-0386da6271df/segment.m4s?pathsig=8c953e4f~HUBn03qC5Lk-OrIdKl7auHAv31l_b5e3NGc4uU1v91k&r=dXMtd2VzdDE%3D&sid=1&st=video",
+          "kind": "media",
+          "bytes": 4695757
+        },
+        {
+          "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1789397869~acl=%2F0a33f4a9-0e38-45ef-bd03-db7b91d11afc%2Fpsid%3D0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269%2F%2A~hmac=d07dbfdf69d751cab24afc65402209bf1f2ab00809eb5ca48066871fd0dc4040/0a33f4a9-0e38-45ef-bd03-db7b91d11afc/psid=0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269/v2/remux/avf/48666df7-d5ac-44d4-a5d0-0386da6271df/segment.m4s?pathsig=8c953e4f~HUBn03qC5Lk-OrIdKl7auHAv31l_b5e3NGc4uU1v91k&r=dXMtd2VzdDE%3D&sid=5&st=video",
+          "kind": "media",
+          "bytes": 4637370
+        },
+        {
+          "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1789397869~acl=%2F0a33f4a9-0e38-45ef-bd03-db7b91d11afc%2Fpsid%3D0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269%2F%2A~hmac=d07dbfdf69d751cab24afc65402209bf1f2ab00809eb5ca48066871fd0dc4040/0a33f4a9-0e38-45ef-bd03-db7b91d11afc/psid=0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269/v2/remux/avf/48666df7-d5ac-44d4-a5d0-0386da6271df/segment.m4s?pathsig=8c953e4f~HUBn03qC5Lk-OrIdKl7auHAv31l_b5e3NGc4uU1v91k&r=dXMtd2VzdDE%3D&sid=3&st=video",
+          "kind": "media",
+          "bytes": 4110057
+        },
+        {
+          "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1789397869~acl=%2F0a33f4a9-0e38-45ef-bd03-db7b91d11afc%2Fpsid%3D0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269%2F%2A~hmac=d07dbfdf69d751cab24afc65402209bf1f2ab00809eb5ca48066871fd0dc4040/0a33f4a9-0e38-45ef-bd03-db7b91d11afc/psid=0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269/v2/remux/avf/48666df7-d5ac-44d4-a5d0-0386da6271df/segment.m4s?pathsig=8c953e4f~HUBn03qC5Lk-OrIdKl7auHAv31l_b5e3NGc4uU1v91k&r=dXMtd2VzdDE%3D&sid=2&st=video",
+          "kind": "media",
+          "bytes": 3943282
+        },
+        {
+          "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1789397869~acl=%2F0a33f4a9-0e38-45ef-bd03-db7b91d11afc%2Fpsid%3D0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269%2F%2A~hmac=d07dbfdf69d751cab24afc65402209bf1f2ab00809eb5ca48066871fd0dc4040/0a33f4a9-0e38-45ef-bd03-db7b91d11afc/psid=0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269/v2/remux/avf/48666df7-d5ac-44d4-a5d0-0386da6271df/segment.m4s?pathsig=8c953e4f~HUBn03qC5Lk-OrIdKl7auHAv31l_b5e3NGc4uU1v91k&r=dXMtd2VzdDE%3D&sid=4&st=video",
+          "kind": "media",
+          "bytes": 3681623
+        },
+        {
+          "url": "https://vod-adaptive-ak.vimeocdn.com/exp=1789397869~acl=%2F0a33f4a9-0e38-45ef-bd03-db7b91d11afc%2Fpsid%3D0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269%2F%2A~hmac=d07dbfdf69d751cab24afc65402209bf1f2ab00809eb5ca48066871fd0dc4040/0a33f4a9-0e38-45ef-bd03-db7b91d11afc/psid=0c54d6c9325cc52f5e620e2f29bfde45cd6967ad1789394269/v2/remux/avf/e4680ce2-f539-4fba-a2a6-597bb8b39d59/segment.m4s?pathsig=8c953e4f~2vf59xJ2I-sWySyJa3nHXACufUniDdmHqc69Bvf3sPc&r=dXMtY2VudHJhbDE%3D&sid=1&st=video",
+          "kind": "media",
+          "bytes": 2210659
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/5a7052b729f187e04951ca47/1740647784958-O3TCBNQ50YZZWI26AUWP/Chefs-51.jpg?format=1500w",
+          "kind": "img",
+          "bytes": 560862
+        },
+        {
+          "url": "https://connect.facebook.net/signals/config/100922743611053?v=2.9.398&r=stable&domain=www.thechefstable.co.za&hme=457e068698591ac437afb4b2e5fbe0266b08712615b8792436a91385ebda0da3&ex_m=115%2C227%2C166%2C26%2C80%2C81%2C158%2C76%2C75%2C11%2C176%2C100%2C20%2C150%2C138%2C45%2C83%2C88%2C146%2C171%2C178%2C31%2C17%2C30%2C18%2C32%2C33%2C34%2C36%2C54%2C159%2C85%2C123%2C22%2C24%2C50%2C46%2C48%2C47%2C93%2C102%2C106%2C121%2C157%2C160%2C52%2C122%2C28%2C25%2C130%2C77%2C42%2C162%2C161%2C163%2C154%2C152%2C29%2C41%2C65%2C120%2C173%2C78%2C21%2C125%2C91%2C74%2C23%2C95%2C96%2C127%2C94%2C148%2C147%2C151%2C107%2C172%2C175%2C40%2C55%2C124%2C53%2C8%2C4%2C5%2C7%2C6%2C3%2C101%2C112%2C180%2C179%2C194%2C241%2C82%2C255%2C254%2C253%2C14%2C27%2C39%2C61%2C114%2C67%2C10%2C71%2C108%2C109%2C110%2C116%2C141%2C37%2C35%2C143%2C144%2C145%2C140%2C139%2C167%2C84%2C170%2C168%2C169%2C56%2C66%2C134%2C19%2C174%2C51%2C305%2C306%2C307%2C304%2C320%2C344%2C234%2C223%2C68%2C224%2C222%2C347%2C338%2C58%2C235%2C118%2C142%2C90%2C132%2C60%2C131%2C137%2C136%2C64%2C72%2C70%2C164%2C86%2C87%2C126%2C43%2C38%2C59%2C62%2C111%2C177%2C1%2C135%2C16%2C133%2C12%2C2%2C63%2C103%2C15%2C73%2C69%2C129%2C99%2C98%2C182%2C183%2C104%2C105%2C9%2C113%2C181%2C57%2C155%2C97%2C89%2C79%2C128%2C117%2C49%2C156%2C0%2C92%2C149%2C153%2C165%2C44%2C119%2C13%2C184",
+          "kind": "js",
+          "bytes": 334742
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain;charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml;charset=utf-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "url": "https://www.thechefstable.co.za",
+          "name": "The Chefs' Table",
+          "description": "<p>Executive Chef Kayla-Ann Osborn and her brigade of 12 qualified chefs have crafted their menu around fresh, local and seasonal ingredients. &nbsp;The dishes are inspired by what is readily available on the day. &nbsp;Fresh produce from local, organic farmers arrives in the morning and the dishes are tweaked and arranged accordingly. &nbsp;The menu changes slightly every day and each season will see different ingredients and new dishes to enjoy.</p><p>The open plan kitchen is at the heart of the restaurant - for the theatre of it but also for the chefs, to stay connected to the energy of the diners. Watch the chefs at work and feel the connection to the food and the beautifully plated dishes being prepared.</p>",
+          "image": "//images.squarespace-cdn.com/content/v1/5a7052b729f187e04951ca47/1517311555268-NDUG12YYI54DGYOG7T8J/Logo_white+web-02.png",
+          "@context": "http://schema.org",
+          "@type": "WebSite"
+        },
+        {
+          "legalName": "The Chefs' Table",
+          "address": "Chartwell Dr\nUmhlanga, 4320\nSouth Africa",
+          "email": "INFO@THECHEFSTABLE.CO.ZA",
+          "telephone": "031 001 0200",
+          "sameAs": [
+            "http://www.facebook.com/chefstableZA",
+            "https://www.instagram.com/thechefstableza/",
+            "mailto:info@thechefstable.co.za"
+          ],
+          "@context": "http://schema.org",
+          "@type": "Organization"
+        },
+        {
+          "address": "Chartwell Dr\nUmhlanga, 4320\nSouth Africa",
+          "image": "https://static1.squarespace.com/static/5a7052b729f187e04951ca47/t/5a705642419202410e893324/1789382518541/",
+          "name": "The Chefs' Table",
+          "openingHours": "Mo 12:00-14:30, Mo 17:30-22:30, Tu 12:00-14:30, Tu 17:30-22:30, We 12:00-14:30, We 17:30-22:30, Th 12:00-14:30, Th 17:30-22:30, Fr 12:00-14:30, Fr 17:30-22:30, Sa 12:00-14:30, Sa 17:30-22:30, ",
+          "@context": "http://schema.org",
+          "@type": "LocalBusiness"
+        }
+      ],
+      "types": [
+        "WebSite",
+        "Organization",
+        "LocalBusiness"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 3,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#424242",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#E1C1A8",
+          "weight": 99,
+          "source": "supplied"
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ffffff",
+          "why": "button border"
+        },
+        {
+          "hex": "#000000",
+          "why": "header bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Fira Sans\"",
+        "sans-serif",
+        "fira-sans"
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "The Chefs' Table",
+      "tokens": {
+        "primary": "#424242",
+        "accent": "#E1C1A8",
+        "background": "#F8F5F0",
+        "surface": "#FFFFFF",
+        "text": "#252321",
+        "muted": "#59564F",
+        "border": "#817C72"
+      },
+      "logoOrigin": "https://images.squarespace-cdn.com/content/v1/5a7052b729f187e04951ca47/1517311555268-NDUG12YYI54DGYOG7T8J/Logo_white+web-02.png?format=500w",
+      "logoMono": true,
+      "darkest": "#000000",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 237957,
+    "_rendered": true
+  }
+}

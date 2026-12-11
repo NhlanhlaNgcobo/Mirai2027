@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:54:09.973Z",
+  "url": "semart.co.za",
+  "slug": "semart-wholesalers",
+  "business": {
+    "name": "seMart Wholesalers",
+    "location": "Durban CBD",
+    "sector": "Wholesaler - spices, rice, Indian groceries, kitchenware",
+    "website": "https://www.semart.co.za/",
+    "linkedin": "",
+    "phone": "+27 31 332 5888",
+    "phoneRejected": "",
+    "email": "sales@semart.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\semart-wholesalers\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\semart-wholesalers\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 3195,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\semart-wholesalers\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\semart-wholesalers\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 6183,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "semart.co.za",
+    "fetchedAt": "2026-12-10T13:53:51.365Z",
+    "http": {
+      "finalUrl": "https://www.semart.co.za/",
+      "origin": "https://www.semart.co.za",
+      "status": 200,
+      "ttfbMs": 2024,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "19282",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:53:38 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://www.semart.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://www.semart.co.za/wp-json/wp/v2/pages/11>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.semart.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "set-cookie": "mailchimp_landing_site=https%3A%2F%2Fwww.semart.co.za%2F; expires=Thu, 07 Jan 2027 13:53:39 GMT; Max-Age=2419200; path=/; secure; SameSite=Strict",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "semart.co.za",
+      "validFrom": "Nov 15 20:04:36 2026 GMT",
+      "validTo": "Feb 13 20:04:35 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 65,
+      "altNames": [
+        "semart.co.za",
+        "www.semart.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Wholesalers of spice, rice, Indian groceries, kitchenware & more - seMart",
+      "description": "With over 80 years in the industry, seMart is an established wholesale distributer servicing Southern Africa. A division of The Spice Emporium group.",
+      "canonical": "https://www.semart.co.za/",
+      "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "viewport": "width=device-width, initial-scale=1, maximum-scale=1",
+      "lang": "en-ZA",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "",
+      "ogTitle": "Wholesalers of spice, rice, Indian groceries, kitchenware & more - seMart"
+    },
+    "headings": {
+      "h1": [
+        "WELCOME TO seMart",
+        "What we do"
+      ],
+      "h2": [
+        "WHOLE, GROUND AND BLENDED SPICES",
+        "CATERING AND KITCHENWARE",
+        "RICE",
+        "SNACKS, BISCUITS, SWEETS AND DRINKS",
+        "GRAINS, LENTILS AND PULSES",
+        "Incense Sticks, Oils and Lobaan",
+        "FROZEN FOODS",
+        "DRIED FRUIT AND NUTS",
+        "AND SO MUCH MORE!",
+        "Want to know more? Get in touch today."
+      ],
+      "h3": [
+        "5000+ Products",
+        "Experience",
+        "Quality",
+        "Want quality products and services? Get in touch today.",
+        "Login"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 7,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 48,
+      "uniquePaths": 12,
+      "paths": [
+        "/",
+        "/about-us",
+        "/our-products",
+        "/our-products/bhimdi-basmati-rice",
+        "/our-products/catering-and-kitchenware",
+        "/our-products/tandoor-ovens",
+        "/our-products/diwali-fancy-diyas-clay-lamps",
+        "/our-products/incense-fragrance-oil-lobaan",
+        "/our-products/snacks-biscuits-sweets-drinks",
+        "/our-products/whole-ground-pure-spices",
+        "/contact-us",
+        "/wp-login.php"
+      ],
+      "estimatedPageCount": 12,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "manufacture",
+        "manufacturers",
+        "manufactured"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 1
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://www.semart.co.za/contact-us/"
+        },
+        {
+          "text": "email us",
+          "href": "mailto:sales@semart.co.za"
+        },
+        {
+          "text": "email",
+          "href": "mailto:sales@semart.co.za"
+        },
+        {
+          "text": "Call",
+          "href": "tel:0027313325888"
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://www.semart.co.za/contact-us/"
+        },
+        {
+          "text": "Log in",
+          "href": ""
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 2,
+      "awards": 0,
+      "caseStudies": 12,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:+27 31 332 5888",
+        "tel:+27 31 332 5888",
+        "tel:0027313325888",
+        "tel:0027313325888",
+        "tel:+27 31 332 5888"
+      ],
+      "mailtoLinks": [
+        "mailto:sales@semart.co.za",
+        "mailto:sales@semart.co.za",
+        "mailto:sales@semart.co.za",
+        "mailto:sales@semart.co.za",
+        "mailto:sales@semart.co.za",
+        "mailto:sales@semart.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://www.semart.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "search",
+              "placeholder": "Search…",
+              "required": false,
+              "label": "Search for:"
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://www.semart.co.za/"
+        },
+        {
+          "action": "https://www.semart.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "search",
+              "placeholder": "Search…",
+              "required": false,
+              "label": "Search for:"
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://www.semart.co.za/"
+        },
+        {
+          "action": "",
+          "method": "post",
+          "fields": [
+            {
+              "name": "username",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": "Username or email address *"
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "placeholder": "",
+              "required": false,
+              "label": "Password *"
+            },
+            {
+              "name": "rememberme",
+              "type": "checkbox",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " Skip to content EMAIL +27 31 332 5888 EMAIL +27 31 332 5888 Home About Us Our Products Bhimdi, Basmati and Other Rice Catering and Kitchenware Tandoor Ovens Diwali Fancy Diya Clay Lamps Incense (Agarbathi) Sticks, Oils and Lobaan Snacks, Biscuits, Sweets and Drinks Whole, Ground and Blended Spices Contact Us Search for: WELCOME TO seMart What we do seMart is an established, family run wholesale distributer of spices, rice, Indian groceries, health foods, stainless steel kitchenware, incense and so much more. We import, manufacture, distribute and export throughout South Africa, Africa and the world. seMart was established as the procurement and distribution arm of The Spice Emporium group and now supplies independent and corporate retailers, restaurants, manufacturers and shipping chandlers. 5000+ Products We offer a comprehensive range of products that span imported and locally manufactured consumer goods to bulk packs for manufacture. What we don’t stock, we can source. Experience With over 60 years of combined management experience and an over 100 year wholesale business legacy, seMart has the knowledge and skills to consistently and successfully meet your business needs. Quality For us, quality always come first. We specially select each and every product and all manufactured grains, lentils and pulses are pre-cleaned to remove stick and stones ensuring utmost customer satisfaction. OUR FAVOURITE BRANDS Want quality products and services? Get in touch today. email us WHOLE, GROUND AND BLENDED SPICES CATERING AND KITCHENWARE RICE SNACKS, BISCUITS, SWEETS AND DRINKS GRAINS, LENTILS AND PULSES Incense Sticks, Oils and Lobaan FROZEN FOODS DRIED FRUIT AND NUTS AND SO MUCH MORE! Want to know more? Get in touch today. email Call About Us seMart is a wholesale distributor of spices, rice, Indian groceries, health foods, kitchenware, incense and so much more. We import, manufacture, distribute and export throughout South Africa, Africa and the world. seMart is a division of The Spice Emporium group. Contact Us CALL: +27 31 332 5888 EMAIL: Click here ADDRESS: 33 Monty Naicker Street, Durban KwaZulul Natal, 4068 South Africa Copyright 2026 © seMart Wholesalers Search for: Home About Us Our Products Bhimdi, Basmati and Other Rice Catering and Kitchenware Tandoor Ovens Diwali Fancy Diya Clay Lamps Incense (Agarbathi) Sticks, Oils and Lobaan Snacks, Biscuits, Sweets and Drinks Whole, Ground and Blended Spices Contact Us EMAIL +27 31 332 5888 Login Username or email address * Password * Remember me Log in Lost your password? ",
+      "wordCount": 398,
+      "visible": "Skip to content EMAIL +27 31 332 5888 HOME ABOUT US OUR PRODUCTS CONTACT US WELCOME TO seMart WHAT WE DO seMart is an established, family run wholesale distributer of spices, rice, Indian groceries, health foods, stainless steel kitchenware, incense and so much more. We import, manufacture, distribute and export throughout South Africa, Africa and the world. seMart was established as the procurement and distribution arm of The Spice Emporium group and now supplies independent and corporate retailers, restaurants, manufacturers and shipping chandlers. 5000+ PRODUCTS We offer a comprehensive range of products that span imported and locally manufactured consumer goods to bulk packs for manufacture. What we don’t stock, we can source. EXPERIENCE With over 60 years of combined management experience and an over 100 year wholesale business legacy, seMart has the knowledge and skills to consistently and successfully meet your business needs. QUALITY For us, quality always come first. We specially select each and every product and all manufactured grains, lentils and pulses are pre-cleaned to remove stick and stones ensuring utmost customer satisfaction. OUR FAVOURITE BRANDS Want quality products and services? Get in touch today. EMAIL US WHOLE, GROUND AND BLENDED SPICES CATERING AND KITCHENWARE RICE SNACKS, BISCUITS, SWEETS AND DRINKS GRAINS, LENTILS AND PULSES INCENSE STICKS, OILS AND LOBAAN FROZEN FOODS DRIED FRUIT AND NUTS AND SO MUCH MORE! Want to know more? Get in touch today. EMAIL CALL ABOUT US seMart is a wholesale distributor of spices, rice, Indian groceries, health foods, kitchenware, incense and so much more. We import, manufacture, distribute and export throughout South Africa, Africa and the world. seMart is a division of The Spice Emporium group. CONTACT US CALL: +27 31 332 5888 EMAIL: Click here ADDRESS: 33 Monty Naicker Street, Durban KwaZulul Natal, 4068 South Africa Copyright 2026 © seMart Wholesalers",
+      "visibleWordCount": 300
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 3303131,
+      "jsBytes": 450829,
+      "cssBytes": 36245,
+      "imgBytes": 2754347,
+      "fontBytes": 42144,
+      "htmlBytes": 19287,
+      "mediaBytes": 0,
+      "requestCount": 48,
+      "largestJs": "jquery/jquery.min.js (86 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.semart.co.za/wp-content/uploads/2019/04/seMart-Home-Page-Header-Image.jpg",
+          "kind": "img",
+          "bytes": 842745
+        },
+        {
+          "url": "https://www.semart.co.za/wp-content/uploads/2019/04/Bhimdi-Logo-Square-1024x931.png",
+          "kind": "img",
+          "bytes": 380184
+        },
+        {
+          "url": "https://www.semart.co.za/wp-content/uploads/2019/04/seMart-Home-Page-Images-Spices.jpg",
+          "kind": "img",
+          "bytes": 193361
+        },
+        {
+          "url": "https://www.semart.co.za/wp-content/uploads/2019/04/seMart-Home-Page-Images-Grains-Dhalls-Pulses.jpg",
+          "kind": "img",
+          "bytes": 183889
+        },
+        {
+          "url": "https://www.semart.co.za/wp-content/uploads/2019/04/seMart-Home-Page-Images-Dried-Fruit-and-Nuts.jpg",
+          "kind": "img",
+          "bytes": 176042
+        },
+        {
+          "url": "https://www.semart.co.za/wp-content/uploads/2019/04/seMart-Home-Page-Images-Incense-Oils-Lobaan-Cones.jpg",
+          "kind": "img",
+          "bytes": 162157
+        },
+        {
+          "url": "https://www.semart.co.za/wp-content/uploads/2019/04/seMart-Home-Page-Images-Snacks.jpg",
+          "kind": "img",
+          "bytes": 159990
+        },
+        {
+          "url": "https://www.semart.co.za/wp-content/uploads/2019/04/seMart-Home-Page-Images-Rice.jpg",
+          "kind": "img",
+          "bytes": 148950
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.semart.co.za/",
+              "url": "https://www.semart.co.za/",
+              "name": "Wholesalers of spice, rice, Indian groceries, kitchenware & more - seMart",
+              "isPartOf": {
+                "@id": "https://www.semart.co.za/#website"
+              },
+              "datePublished": "2019-04-20T10:11:26+00:00",
+              "dateModified": "2022-07-12T07:23:43+00:00",
+              "description": "With over 80 years in the industry, seMart is an established wholesale distributer servicing Southern Africa. A division of The Spice Emporium group.",
+              "breadcrumb": {
+                "@id": "https://www.semart.co.za/#breadcrumb"
+              },
+              "inLanguage": "en-ZA",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.semart.co.za/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.semart.co.za/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.semart.co.za/#website",
+              "url": "https://www.semart.co.za/",
+              "name": "seMart",
+              "description": "Wholesalers of quality spices, rice, Indian groceries and more",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.semart.co.za/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-ZA"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 13,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#777777",
+          "weight": 385
+        },
+        {
+          "hex": "#aad4f1",
+          "weight": 141
+        },
+        {
+          "hex": "#446084",
+          "weight": 78
+        },
+        {
+          "hex": "#f1f1f1",
+          "weight": 48
+        },
+        {
+          "hex": "#666666",
+          "weight": 32
+        },
+        {
+          "hex": "#334862",
+          "weight": 26
+        },
+        {
+          "hex": "#555555",
+          "weight": 19
+        },
+        {
+          "hex": "#5b5b5b",
+          "weight": 11
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#446084",
+          "why": "button border"
+        },
+        {
+          "hex": "#446084",
+          "why": "button border"
+        },
+        {
+          "hex": "#446084",
+          "why": "button border"
+        },
+        {
+          "hex": "#334862",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Lato, sans-serif",
+        "sans-serif",
+        "fl-icons"
+      ],
+      "logoUrl": "https://www.semart.co.za/wp-content/uploads/2019/04/seMart-logo-1-836x1024.jpg",
+      "wordmark": "HOME ABOUT US OUR PRODUCTS CONTACT US"
+    },
+    "rawHtmlBytes": 89963,
+    "_rendered": true
+  }
+}

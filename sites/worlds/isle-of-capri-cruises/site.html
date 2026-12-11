@@ -1,0 +1,165 @@
+<header class="top" data-fix="logo brand">
+  <div class="wrap top-in">
+    <a class="brand" href="#main">{{logo}}<span>Isle of Capri Cruises</span></a>
+    <nav aria-label="Main">
+      <a href="#cruises">Cruises</a><a href="#whales">Whales</a><a href="#charter">Charters</a><a href="#visit">Find us</a>
+    </nav>
+    <a class="top-call" href="{{tel}}" data-fix="call phone">031 305 3099</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hull" data-hero data-fix="headline value-prop title mobile">
+  <div class="wrap">
+    <div class="intro">
+    <h1>Harbour, sea and whale cruises in Durban</h1>
+    <div>
+      <p>Cruise Durban's harbour any day from 10 am to 4 pm, or the beachfront at 12:30 and 14:00. From May to October we take you out to the humpback whales, as a whale and dolphin watching permit holder.</p>
+      <div class="acts">
+        <a class="b b-navy" href="{{tel}}" data-fix="call phone">Call 031 305 3099</a>
+        <a class="b b-line" href="{{wa}}" data-fix="whatsapp">WhatsApp us</a>
+      </div>
+    </div>
+    </div>
+
+    <div class="deck">
+      <div class="board" aria-labelledby="board-h">
+        <h2 id="board-h">Sailing from Wilson's Wharf</h2>
+        <dl>
+          <div><dt>Harbour cruise</dt><dd class="when">Every day, 10:00 to 16:00</dd><dd class="fare">R120</dd></div>
+          <div><dt>Sea cruise</dt><dd class="when">12:30 and 14:00</dd><dd class="fare">R200</dd></div>
+          <div><dt>Whale watching</dt><dd class="when">May to October</dd><dd class="fare">R1650</dd></div>
+          <div><dt>Sea safari</dt><dd class="when">January to May</dd><dd class="fare">R550</dd></div>
+        </dl>
+        <p class="board-note">Prices per person. Show your ticket 15 minutes before sailing.</p>
+      </div>
+
+      <form class="book" id="enquire" data-preview data-fix="form enquiry booking" aria-labelledby="book-h">
+        <h2 id="book-h">Book a cruise</h2>
+        <p class="book-lead">Choose the cruise and the day. We confirm the sailing time and seats with you by phone or WhatsApp.</p>
+        <label>Which cruise?
+          <select name="cruise" required>
+            <option>Harbour cruise</option>
+            <option>Sea cruise</option>
+            <option>Whale watching (May to October)</option>
+            <option>Sea safari (January to May)</option>
+            <option>Private charter on Da Boss</option>
+            <option>Private charter on a small boat</option>
+            <option>School booking</option>
+          </select>
+        </label>
+        <label>Date<input type="date" name="date" required></label>
+        <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Phone or WhatsApp number<input type="tel" name="phone" autocomplete="tel" required></label>
+        <button class="b b-yellow" type="submit">Request my booking</button>
+        <p class="book-note">We confirm every booking by phone or WhatsApp before you pay.</p>
+        {{formmsg}}
+      </form>
+
+      <div class="boat-col">
+      <figure class="boat">
+        <img src="{{asset:apb}}" {{size:apb}} alt="African Princess B, an Isle of Capri boat with a yellow canopy, crossing Durban harbour with the port cranes behind" fetchpriority="high">
+        <figcaption>African Princess B runs the sea cruise on weekdays.</figcaption>
+      </figure>
+      <a class="party" href="#charter"><strong>Planning a party?</strong> Da Boss takes up to 47 guests, with no corkage fee.</a>
+      </div>
+    </div>
+  </div>
+  <div class="boot" aria-hidden="true"></div>
+</section>
+
+<section class="water" id="cruises" data-fix="services pages seo">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Cruises and prices</h2>
+      <p>Prices are per person unless stated. Call us for group bookings.</p>
+    </div>
+    <ul class="fares">
+      <li><div><h3>Harbour cruise</h3><p>A guided or music cruise around the port. Daily from 10 am to 4 pm, minimum 6 people.</p></div><b>R120</b><button type="button" data-book="Harbour cruise">Book this</button></li>
+      <li><div><h3>Sea cruise</h3><p>Durban's beachfront from the water, at 12:30 and 14:00. African Princess B on weekdays, Da Boss at weekends. Minimum 6 people.</p></div><b>R200</b><button type="button" data-book="Sea cruise">Book this</button></li>
+      <li><div><h3>Whale watching</h3><p>May to October, minimum 2 people. Trips only sail when waves are under 1.5 metres.</p></div><b>R1650</b><button type="button" data-book="Whale watching (May to October)">Book this</button></li>
+      <li><div><h3>Sea safari</h3><p>January to May only, on 12-seater boats. Minimum 4 people.</p></div><b>R550</b><button type="button" data-book="Sea safari (January to May)">Book this</button></li>
+      <li><div><h3>Da Boss private charter</h3><p>Our catamaran for birthdays, weddings and functions, minimum 2 hours. Up to 47 guests, bring your own drinks with no corkage fee.</p></div><b><small>from</small> R7000</b><button type="button" data-book="Private charter on Da Boss">Book this</button></li>
+      <li><div><h3>Small-boat charter</h3><p>A private trip on one of our small boats for up to 11 people.</p></div><b>R2000 <small>an hour</small></b><button type="button" data-book="Private charter on a small boat">Book this</button></li>
+      <li><div><h3>School bookings</h3><p>An outdoor lesson on how Durban's port works. Minimum 6 learners.</p></div><b>R60 <small>a learner</small></b><button type="button" data-book="School booking">Book this</button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="deep" id="whales" data-fix="photos boats about team trust">
+  <div class="wrap whale-head">
+    <h2>Whale season runs from May to October</h2>
+    <p>Humpback whales pass Durban on their migration from Antarctica between May and November. Our whale watching boats are allowed closer because we hold a permit.</p>
+  </div>
+  <div class="window"><img src="{{asset:tail}}" {{size:tail}} alt="A humpback whale's tail above the water off Durban" loading="lazy"></div>
+  <div class="wrap permit">
+    <figure><img src="{{asset:breach}}" {{size:breach}} alt="A humpback whale breaching off Durban" loading="lazy"></figure>
+    <div>
+      <h3>A whale and dolphin watching permit holder</h3>
+      <p>By law, boats may not come within 300 m of a whale without a permit. Isle of Capri Cruises holds one, and runs boat-based whale watching in Durban under a strict code of conduct.</p>
+      <p>Every trip has a qualified crew, and the skipper decides how far beyond the harbour we go, for your safety and comfort.</p>
+      <button class="b b-yellow" type="button" data-book="Whale watching (May to October)">Book whale watching</button>
+    </div>
+  </div>
+</section>
+
+<section class="season" aria-labelledby="season-h">
+  <div class="wrap">
+    <h2 id="season-h">What sails when</h2>
+    <p class="season-lead">Harbour and sea cruises sail every day of the year. Two trips follow the season:</p>
+    <div class="cal" role="table" aria-label="Seasonal cruises by month">
+      <div class="cal-row cal-months" role="row"><span role="columnheader" class="cal-name"><span class="vh">Cruise</span></span><span role="columnheader" data-m="0" aria-label="January"><span class="mf" aria-hidden="true">Jan</span><span class="ms" aria-hidden="true">J</span></span><span role="columnheader" data-m="1" aria-label="February"><span class="mf" aria-hidden="true">Feb</span><span class="ms" aria-hidden="true">F</span></span><span role="columnheader" data-m="2" aria-label="March"><span class="mf" aria-hidden="true">Mar</span><span class="ms" aria-hidden="true">M</span></span><span role="columnheader" data-m="3" aria-label="April"><span class="mf" aria-hidden="true">Apr</span><span class="ms" aria-hidden="true">A</span></span><span role="columnheader" data-m="4" aria-label="May"><span class="mf" aria-hidden="true">May</span><span class="ms" aria-hidden="true">M</span></span><span role="columnheader" data-m="5" aria-label="June"><span class="mf" aria-hidden="true">Jun</span><span class="ms" aria-hidden="true">J</span></span><span role="columnheader" data-m="6" aria-label="July"><span class="mf" aria-hidden="true">Jul</span><span class="ms" aria-hidden="true">J</span></span><span role="columnheader" data-m="7" aria-label="August"><span class="mf" aria-hidden="true">Aug</span><span class="ms" aria-hidden="true">A</span></span><span role="columnheader" data-m="8" aria-label="September"><span class="mf" aria-hidden="true">Sep</span><span class="ms" aria-hidden="true">S</span></span><span role="columnheader" data-m="9" aria-label="October"><span class="mf" aria-hidden="true">Oct</span><span class="ms" aria-hidden="true">O</span></span><span role="columnheader" data-m="10" aria-label="November"><span class="mf" aria-hidden="true">Nov</span><span class="ms" aria-hidden="true">N</span></span><span role="columnheader" data-m="11" aria-label="December"><span class="mf" aria-hidden="true">Dec</span><span class="ms" aria-hidden="true">D</span></span></div>
+      <div class="cal-row" role="row"><span role="rowheader" class="cal-name">Whale watching</span><span class="run whale" style="--from:6;--to:12" role="cell">May to October</span></div>
+      <div class="cal-row" role="row"><span role="rowheader" class="cal-name">Sea safari</span><span class="run safari" style="--from:2;--to:7" role="cell">January to May</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="canopy" id="charter" data-fix="cta closing">
+  <div class="wrap canopy-in">
+    <div>
+      <h2>Planning a party on the water?</h2>
+      <p>Da Boss takes up to 47 guests for birthdays, weddings and private functions, from R7000 for a minimum of 2 hours. Bring your own drinks: there is no corkage fee. Call us and we will plan the trip with you.</p>
+      <div class="acts">
+        <a class="b b-navy" href="{{tel}}" data-fix="call phone">Call 031 305 3099</a>
+        <button class="b b-line" type="button" data-book="Private charter on Da Boss">Ask about a date</button>
+      </div>
+    </div>
+    <figure><img src="{{asset:daboss}}" {{size:daboss}} alt="Da Boss, the Isle of Capri catamaran, with guests on deck" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="visit" id="visit" data-fix="contact address map hours">
+  <div class="wrap visit-in">
+    <figure class="wharf"><img src="{{asset:wharf}}" {{size:wharf}} alt="An Isle of Capri boat at the wharf, with Durban's city buildings behind" loading="lazy"></figure>
+    <div>
+      <h2>Find us at Wilson's Wharf</h2>
+      <p>Please show your ticket 15 minutes before sailing time.</p>
+      <dl class="facts">
+        <dt>Address</dt><dd>{{address}}</dd>
+        <dt>Cruises</dt><dd>Daily, 10:00 to 16:00</dd>
+        <dt>Sea cruises</dt><dd>12:30 and 14:00</dd>
+        <dt>Phone</dt><dd><a href="{{tel}}" data-fix="call phone">{{phone}}</a></dd>
+        <dt>WhatsApp</dt><dd><a href="{{wa}}">{{whatsapp}}</a></dd>
+        <dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd>
+      </dl>
+      <div class="acts map">
+        <a class="b b-navy" href="https://www.google.com/maps/dir/?api=1&amp;destination=Isle%20of%20Capri%20Cruises%2C%20Wilson's%20Wharf%2C%20Durban" rel="noopener">Get directions</a>
+      <button class="b b-line" type="button" data-map="Isle of Capri Cruises, Wilson's Wharf, Durban">Show the map</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><strong>Isle of Capri Cruises</strong><br>{{address}}</p>
+    <p><a href="{{tel}}">{{phone}}</a><br><a href="mailto:{{email}}">{{email}}</a></p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a href="{{tel}}">Call</a>
+  <a href="{{wa}}">WhatsApp</a>
+  <a href="#enquire" class="dock-book">Book</a>
+</nav>

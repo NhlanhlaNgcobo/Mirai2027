@@ -1,0 +1,600 @@
+{
+  "generatedAt": "2026-09-17T15:31:25.050Z",
+  "business": {
+    "name": "P&I Associates",
+    "location": "Durban Central",
+    "sector": "Marine consultants & P&I correspondents",
+    "website": "https://pandi.co.za/",
+    "linkedin": "",
+    "phone": "+27832503398",
+    "email": "pidurban@pandi.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No principal named publicly. 333 Anton Lembede St - true CBD."
+  },
+  "conversionScore": 63,
+  "healthScore": 76,
+  "grade": {
+    "letter": "C",
+    "label": "Underperforming"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 18,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 17,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 7,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 8,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 13,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "form-present",
+      "severity": "critical",
+      "effort": "standard",
+      "title": "No enquiry form on the site",
+      "evidence": "No <form> element in page source",
+      "effect": "Visitors have no structured way to enquire",
+      "points": 3
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "title-good",
+      "severity": "high",
+      "effort": "quick",
+      "title": "Page title is missing, too short or not keyword-bearing",
+      "evidence": "No <title> tag",
+      "effect": "Poor Google listing; no reason to click",
+      "points": 2
+    },
+    {
+      "id": "og-tags",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No social preview (Open Graph) tags",
+      "evidence": "No og: meta tags",
+      "effect": "Blank preview when shared on WhatsApp / LinkedIn",
+      "points": 2
+    },
+    {
+      "id": "audience-named",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page never names who the service is for",
+      "evidence": "No industry, sector or customer type named on the page",
+      "effect": "Copy reads as generic; no self-identification by the buyer",
+      "points": 3
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "case-studies",
+      "severity": "medium",
+      "effort": "project",
+      "title": "No portfolio, case studies or examples of work",
+      "evidence": "No work, portfolio or case-study section",
+      "effect": "The work is the sales pitch - and it is absent",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "image-health",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "Images lack alt text or are broken",
+      "evidence": "7 of 10 images have missing or generic alt text",
+      "effect": "Accessibility and image search visibility",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "canonical",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No canonical tag",
+      "evidence": "No <link rel=\"canonical\">",
+      "effect": "Duplicate-content risk across www/non-www and query strings",
+      "points": 1
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    }
+  ],
+  "wins": [
+    {
+      "id": "phone-visible",
+      "title": "Clickable phone number published",
+      "evidence": "tel:+27832503398"
+    },
+    {
+      "id": "email-visible",
+      "title": "Email address published",
+      "evidence": "mailto:pidurban@pandi.co.za"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"Contact\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Nov 19 13:07:35 2026 GMT (66 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "301 -> https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: width=device-width, initial-scale=1.0"
+    },
+    {
+      "id": "h1-present",
+      "title": "Page has a proper H1 heading",
+      "evidence": "<h1>COVID-19 Official Updates</h1>"
+    },
+    {
+      "id": "h1-descriptive",
+      "title": "Headline states what the business does",
+      "evidence": "Hero text: \"COVID-19 Official Updates\""
+    },
+    {
+      "id": "value-prop",
+      "title": "Value proposition visible in the first screen",
+      "evidence": "First screen reads: \"1 · 2 · 3 · 4 · After Hours / Weekend Survey Requests Please Phone The Duty Number Below …\""
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "7 page(s) detected"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"Contact\" above the fold"
+    },
+    {
+      "id": "meta-description",
+      "title": "Meta description written and correctly sized",
+      "evidence": "meta description (144 chars)"
+    },
+    {
+      "id": "sitemap",
+      "title": "sitemap.xml published for search engines",
+      "evidence": "/sitemap.xml -> HTTP 200"
+    },
+    {
+      "id": "services-visible",
+      "title": "Services readable without clicking to open panels",
+      "evidence": "Service copy is visible without interaction"
+    },
+    {
+      "id": "page-weight",
+      "title": "Page weight is reasonable for mobile data",
+      "evidence": "883 KB total transfer"
+    },
+    {
+      "id": "js-weight",
+      "title": "JavaScript payload is under control",
+      "evidence": "129 KB JavaScript (15% of page weight) - 1.11.1/jquery-ui.min.js (62 KB)"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "7 distinct pages linked"
+    },
+    {
+      "id": "ttfb",
+      "title": "Fast server response",
+      "evidence": "TTFB 592 ms"
+    },
+    {
+      "id": "robots",
+      "title": "robots.txt published",
+      "evidence": "/robots.txt -> HTTP 200"
+    },
+    {
+      "id": "zoom-enabled",
+      "title": "Pinch-zoom permitted on mobile",
+      "evidence": "Zoom permitted"
+    },
+    {
+      "id": "client-logos",
+      "title": "Client logos displayed as trust signals",
+      "evidence": "1 client logo images"
+    },
+    {
+      "id": "awards",
+      "title": "Awards and credentials shown",
+      "evidence": "1 award/accreditation mention(s)"
+    },
+    {
+      "id": "about-team",
+      "title": "About / team information present",
+      "evidence": "About/team content present"
+    }
+  ],
+  "quickWins": [
+    "analytics",
+    "title-good",
+    "og-tags"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.99,
+    "packageTotal": 3999,
+    "customTotal": 11943,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Services",
+      "Our people",
+      "Fees & how we work",
+      "Insights / Articles",
+      "Book a consultation",
+      "YOUR P&I SOLUTION IN AFRICA",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "pandi.co.za",
+    "fetchedAt": "2026-09-14T15:31:41.401Z",
+    "http": {
+      "finalUrl": "https://pandi.co.za/",
+      "origin": "https://pandi.co.za",
+      "status": 200,
+      "ttfbMs": 592,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 15:31:30 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "upgrade": "h2,h2c"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "cpanel.pandi.co.za",
+      "validFrom": "Aug 21 13:07:36 2026 GMT",
+      "validTo": "Nov 19 13:07:35 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 66,
+      "altNames": [
+        "cpanel.pandi.co.za",
+        "pandi.co.za",
+        "www.pandi.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "",
+      "description": "P&I Associates are correspondents and surveyors to all of the International Group of P&I Clubs and most other Protection and Indemnity Insurers.",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "lang": "en-US",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "COVID-19 Official Updates",
+        "EMERGENCY 24 HOUR CONTACT",
+        "+27 83 250 3398",
+        "COVID-19 Official Updates"
+      ],
+      "h2": [],
+      "h3": [
+        "YOUR P&I SOLUTION IN AFRICA"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 10,
+      "missingAlt": 6,
+      "genericAlt": 1,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 20,
+      "uniquePaths": 7,
+      "paths": [
+        "/index.php",
+        "/about.php",
+        "/services.php",
+        "/staff.php",
+        "/head.php",
+        "/messages.php",
+        "/contact.php"
+      ],
+      "estimatedPageCount": 7,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "1 · 2 · 3 · 4 · After Hours / Weekend Survey Requests Please Phone The Duty Number Below , Thank You.",
+      "foldParts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "After Hours / Weekend Survey Requests Please Phone The Duty Number Below , Thank You."
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 23,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "legal"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact",
+          "href": "contact.php"
+        },
+        {
+          "text": "Emergency Click To Call",
+          "href": "tel:+27832503398"
+        }
+      ],
+      "primaryCtaText": "Contact",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:+27832503398",
+        "tel:+27832503398",
+        "tel:+27832503398"
+      ],
+      "mailtoLinks": [
+        "mailto:pidurban@pandi.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " YOUR P&I SOLUTION IN AFRICA About Services Staff H.O.R Local Advice Contact 1234 COVID-19 Official Updates Emergency Click To Call EMERGENCY 24 HOUR CONTACT +27 83 250 3398 COVID-19 Official Updates We are commercial correspondents and surveyors for the Protection and Indemnity industry and we represent all the International Group of P&I Clubs. We serve those interests throughout South Africa and along the East and West coasts of Southern Africa. To ascertain how we can help you or to find out what we do, select one of the several topics above. If you have any comments or questions then select the contact link above to contact one of our specialist team members or email us at pidurban@pandi.co.za Legal and Documentation Data Protection Policy | Corporate Governance Policy | Vendor Application forms | ISO 9001:2015 verification certificate | PAIA Manual Hi ThereAfter Hours / Weekend Survey Requests Please Phone The Duty Number Below , Thank You.+27 83 250 3398",
+      "wordCount": 158,
+      "visible": "YOUR P&I SOLUTION IN AFRICA About Services Staff H.O.R Local Advice Contact 1234 COVID-19 Official Updates EMERGENCY 24 HOUR CONTACT +27 83 250 3398 COVID-19 Official Updates We are commercial correspondents and surveyors for the Protection and Indemnity industry and we represent all the International Group of P&I Clubs. We serve those interests throughout South Africa and along the East and West coasts of Southern Africa. To ascertain how we can help you or to find out what we do, select one of the several topics above. If you have any comments or questions then select the contact link above to contact one of our specialist team members or email us at pidurban@pandi.co.za Legal and Documentation Data Protection Policy | Corporate Governance Policy | Vendor Application forms | ISO 9001:2015 verification certificate | PAIA Manual Hi There After Hours / Weekend Survey Requests Please Phone The Duty Number Below , Thank You. +27 83 250 3398",
+      "visibleWordCount": 156
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 904016,
+      "jsBytes": 132452,
+      "cssBytes": 94435,
+      "imgBytes": 667726,
+      "fontBytes": 0,
+      "htmlBytes": 9403,
+      "mediaBytes": 0,
+      "requestCount": 22,
+      "largestJs": "1.11.1/jquery-ui.min.js (62 KB)",
+      "heaviest": [
+        {
+          "url": "https://pandi.co.za/_include/img/slider/slider1.jpg",
+          "kind": "img",
+          "bytes": 182778
+        },
+        {
+          "url": "https://pandi.co.za/_include/img/slider/slider3.jpg",
+          "kind": "img",
+          "bytes": 171251
+        },
+        {
+          "url": "https://pandi.co.za/_include/img/slider/slider0.jpg",
+          "kind": "img",
+          "bytes": 156780
+        },
+        {
+          "url": "https://pandi.co.za/_include/img/slider/slider2.jpg",
+          "kind": "img",
+          "bytes": 136590
+        },
+        {
+          "url": "https://pandi.co.za/_include/css/iziModal.min.css",
+          "kind": "css",
+          "bytes": 85914
+        },
+        {
+          "url": "https://code.jquery.com/ui/1.11.1/jquery-ui.min.js",
+          "kind": "js",
+          "bytes": 63672
+        },
+        {
+          "url": "https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js",
+          "kind": "js",
+          "bytes": 32954
+        },
+        {
+          "url": "https://pandi.co.za/_include/js/iziModal.min.js",
+          "kind": "js",
+          "bytes": 26264
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 2,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#C00000",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#D04040",
+          "weight": 99,
+          "source": "supplied"
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#c00000",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Roboto, sans-serif",
+        "Helvetica, Roboto, sans-serif",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "P&I Associates",
+      "tokens": {
+        "primary": "#C00000",
+        "accent": "#D04040",
+        "background": "#F8F7F5",
+        "surface": "#FFFFFF",
+        "text": "#1E1E1E",
+        "muted": "#5C5C5C",
+        "border": "#7E7E7E"
+      },
+      "logoOrigin": "https://pandi.co.za/_include/img/layout/logo-pandi.png",
+      "logoMono": true,
+      "darkest": "#333333",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 9403,
+    "_rendered": true
+  }
+}

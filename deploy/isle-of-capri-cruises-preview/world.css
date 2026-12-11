@@ -1,0 +1,216 @@
+/* Isle of Capri Cruises: the boats' own livery.
+   White fibreglass hull, the yellow canopy (the rope in their logo), the painted boot stripe
+   where hull meets water, brand water blue below it, deep-water navy for whale season.
+   One family, Archivo, used across its width axis: wide for hull lettering, normal for reading. */
+
+#site {
+  --hull: #fbfcfd;
+  --hull-2: #eef3f7;
+  --ink: #07243c;
+  --ink-2: #3d5568;
+  --water: #2299f5;          /* brand blue */
+  --water-ink: #03213a;      /* text on water: 5.6:1 */
+  --deep: #0a3557;
+  --deep-2: #0f4670;
+  --act: #0b5fa8;            /* brand blue, darkened for white text (6.8:1) */
+  --canopy: #f7c514;
+  --canopy-deep: #e0ad00;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --wide: "Archivo", "Arial Narrow", Arial, sans-serif;
+  background: var(--hull);
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 "Archivo", Arial, sans-serif;
+  font-stretch: 100%;
+}
+:where(#site) :is(h1, h2, h3) { font-family: var(--wide); font-stretch: 125%; font-weight: 800; line-height: 1.02; letter-spacing: -.01em; margin: 0; text-wrap: balance; }
+:where(#site) p { margin: 0; }
+:where(#site) a { color: inherit; }
+#site :focus-visible { outline: 3px solid var(--act); outline-offset: 3px; }
+.wrap { width: min(1240px, 100% - 2.5rem); margin-inline: auto; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ---- buttons: flat painted planes, no shadows -------------------------- */
+.b { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .75rem 1.3rem; border-radius: 6px; border: 2px solid transparent;
+  font: 700 1rem/1.1 var(--wide); font-stretch: 112%; text-decoration: none; cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease); }
+.b-navy { background: var(--act); color: #fff; }
+.b-navy:hover { background: var(--deep); }
+.b-yellow { background: var(--canopy); color: var(--ink); }
+.b-yellow:hover { background: var(--canopy-deep); }
+.b-line { background: transparent; color: var(--ink); border-color: currentColor; }
+.b-line:hover { background: rgba(7, 36, 60, .07); }
+.acts { display: flex; flex-wrap: wrap; gap: .7rem; }
+
+/* ---- header ------------------------------------------------------------ */
+.top { background: var(--hull); border-bottom: 1px solid var(--hull-2); }
+.top-in { display: flex; align-items: center; gap: 1.5rem; min-height: 76px; }
+.brand { display: flex; align-items: center; gap: .75rem; text-decoration: none; margin-right: auto; }
+.brand img { width: 56px; height: 56px; }
+.brand span { font: 800 1.05rem/1 var(--wide); font-stretch: 118%; }
+.top nav { display: flex; gap: 1.6rem; }
+.top nav a { text-decoration: none; font-weight: 600; padding-block: .4rem; border-bottom: 2px solid transparent; }
+.top nav a:hover { border-color: var(--canopy); }
+.top-call { font: 800 1.05rem/1 var(--wide); font-stretch: 112%; text-decoration: none; background: var(--canopy); padding: .8rem 1rem; border-radius: 6px; }
+.top-call:hover { background: var(--canopy-deep); }
+
+/* ---- the hull: first viewport ----------------------------------------- */
+.hull { padding-top: clamp(2rem, 4.5vw, 3.6rem); }
+.hull h1 { font-size: clamp(2.3rem, 4.9vw, 4.5rem); max-width: 16ch; }
+.intro { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: 1.4rem 3.5rem; align-items: end; }
+.intro .acts { margin-top: 1.4rem; }
+.intro p { color: var(--ink-2); font-size: 1.125rem; max-width: 46ch; }
+.deck { display: grid; grid-template-columns: 1fr 1.05fr 1.15fr; gap: 1.25rem; margin-top: clamp(2rem, 3.5vw, 2.8rem); align-items: start; }
+
+.board { background: var(--ink); color: #fff; border-radius: 10px; padding: 1.4rem 1.4rem 1.2rem; display: flex; flex-direction: column; }
+.board h2 { font-size: 1.15rem; font-stretch: 118%; color: var(--canopy); }
+.board dl { margin: 1rem 0 0; }
+.board dl > div { display: grid; grid-template-columns: 1fr auto; gap: .1rem 1rem; padding: .9rem 0; border-top: 1px solid rgba(255,255,255,.16); }
+.board dt { font: 700 1.1rem/1.2 var(--wide); font-stretch: 110%; }
+.board .when { grid-column: 1; margin: 0; color: rgba(255,255,255,.78); font-size: .98rem; }
+.board .fare { grid-column: 2; grid-row: 1 / span 2; align-self: center; margin: 0; font: 800 1.5rem/1 var(--wide); font-stretch: 120%; color: var(--canopy); font-variant-numeric: tabular-nums; }
+.board-note { padding-top: .9rem; border-top: 1px solid rgba(255,255,255,.16); font-size: .9rem; color: rgba(255,255,255,.72); }
+
+.book { background: var(--hull-2); border-radius: 10px; padding: 1.4rem; display: grid; gap: .8rem; align-content: start; }
+.book h2 { font-size: 1.5rem; }
+.book-lead { color: var(--ink-2); font-size: .98rem; }
+.book label { display: grid; gap: .3rem; font-weight: 600; font-size: .95rem; }
+.book input, .book select { font: inherit; font-weight: 400; color: var(--ink); background: #fff; border: 1.5px solid #b7c6d2; border-radius: 6px; min-height: 48px; padding: .55rem .75rem; width: 100%; }
+.book input:focus, .book select:focus { border-color: var(--act); outline: 3px solid rgba(11, 95, 168, .25); outline-offset: 0; }
+.book .b { width: 100%; margin-top: .2rem; font-size: 1.05rem; }
+.book-note { font-size: .88rem; color: var(--ink-2); }
+.book.flash { animation: bookflash 1.4s var(--ease) 1; }
+@keyframes bookflash { 0% { box-shadow: 0 0 0 0 var(--canopy); } 30% { box-shadow: 0 0 0 6px var(--canopy); } 100% { box-shadow: 0 0 0 0 transparent; } }
+
+.boat-col { display: flex; flex-direction: column; gap: 1rem; }
+.boat { margin: 0; }
+.boat img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; }
+.party { display: block; background: var(--canopy); border-radius: 10px; padding: 1.1rem 1.2rem; text-decoration: none; font-size: 1rem; line-height: 1.45; transition: background-color .2s var(--ease); }
+.party strong { display: block; font: 800 1.2rem/1.15 var(--wide); font-stretch: 118%; margin-bottom: .25rem; }
+.party:hover { background: var(--canopy-deep); }
+.boat figcaption { font-size: .88rem; color: var(--ink-2); margin-top: .55rem; }
+
+/* the boot stripe: hull meets water, painted once */
+.boot { height: 22px; margin-top: clamp(2.5rem, 5vw, 4rem); background: linear-gradient(var(--hull) 0 4px, var(--ink) 4px 10px, var(--hull) 10px 13px, var(--canopy) 13px 17px, var(--water) 17px); }
+
+/* ---- water: cruises and prices ---------------------------------------- */
+.water { background: var(--water); color: var(--water-ink); padding: clamp(3rem, 6vw, 5rem) 0 clamp(3.5rem, 7vw, 6rem); }
+.sec-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem 3rem; margin-bottom: 2rem; }
+.sec-head h2 { font-size: clamp(2rem, 4.2vw, 3.6rem); }
+.sec-head p { max-width: 40ch; font-size: 1.05rem; }
+.fares { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--water-ink); }
+.fares li { display: grid; grid-template-columns: minmax(0, 1fr) 13rem 8.5rem; gap: .4rem 2rem; align-items: center; padding: 1.25rem 0; border-bottom: 1px solid rgba(3, 33, 58, .3); }
+.fares h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); font-stretch: 118%; }
+.fares p { margin-top: .3rem; max-width: 66ch; }
+.fares b { font: 800 clamp(1.4rem, 2.3vw, 1.9rem)/1 var(--wide); font-stretch: 122%; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fares small { font-size: 1rem; font-weight: 700; font-stretch: 100%; }
+.fares button { justify-self: end; font: 700 .98rem/1 var(--wide); font-stretch: 110%; color: var(--water-ink); background: transparent; border: 2px solid var(--water-ink); border-radius: 6px; min-height: 46px; padding: 0 1rem; cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease); }
+.fares button:hover { background: var(--water-ink); color: #fff; }
+.fares button:focus-visible { outline-color: var(--water-ink) !important; }
+
+/* ---- deep water: whale season (the one motion moment) ----------------- */
+.deep { background: var(--deep); color: #fff; padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(3.5rem, 7vw, 6rem); }
+.whale-head { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 1rem 3rem; align-items: end; }
+.whale-head h2 { font-size: clamp(2rem, 4.6vw, 4rem); max-width: 14ch; }
+.whale-head p { color: rgba(255,255,255,.85); font-size: 1.1rem; max-width: 52ch; }
+.window { margin: clamp(2rem, 4vw, 3rem) 0; overflow: hidden; }
+.window img { display: block; width: 100%; height: clamp(300px, 56vw, 720px); object-fit: cover; object-position: 50% 45%; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .window img { animation: open-window linear both; animation-timeline: view(); animation-range: entry 10% cover 50%; }
+    @keyframes open-window {
+      from { clip-path: inset(6% 24% round 18px); transform: scale(1.08); }
+      to { clip-path: inset(0 0 round 0); transform: scale(1); }
+    }
+  }
+}
+.permit { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 2rem 3.5rem; align-items: center; }
+.permit figure { margin: 0; }
+.permit img { border-radius: 10px; display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.permit h3 { font-size: clamp(1.5rem, 2.6vw, 2.2rem); color: var(--canopy); max-width: 18ch; }
+.permit p { margin-top: 1rem; color: rgba(255,255,255,.86); max-width: 60ch; }
+.permit .b { margin-top: 1.6rem; }
+
+/* ---- season calendar --------------------------------------------------- */
+.season { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+.season h2 { font-size: clamp(1.8rem, 3.4vw, 2.8rem); }
+.season-lead { margin-top: .8rem !important; color: var(--ink-2); font-size: 1.1rem; }
+.cal { margin-top: 2rem; display: grid; gap: .5rem; }
+.cal-row { display: grid; grid-template-columns: 11rem repeat(12, minmax(0, 1fr)); gap: 4px; align-items: center; }
+.cal-months > span { font: 700 .9rem/1 var(--wide); font-stretch: 105%; color: var(--ink-2); text-align: center; padding: .55rem 0; border-radius: 4px; }
+.cal-months .ms { display: none; }
+.cal-months > span.now { background: var(--ink); color: #fff; }
+.cal-name { font: 700 1rem/1.2 var(--wide); font-stretch: 110%; text-align: left !important; }
+.run { grid-column: var(--from) / var(--to); min-height: 44px; display: flex; align-items: center; padding: 0 .9rem; border-radius: 6px; font-weight: 600; font-size: .95rem; }
+.run.whale { background: var(--deep); color: #fff; }
+.run.safari { background: var(--water); color: var(--water-ink); }
+
+/* ---- canopy: the Da Boss charter --------------------------------------- */
+.canopy { background: var(--canopy); color: var(--ink); padding: clamp(3rem, 6vw, 5rem) 0; }
+.canopy-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 4rem; align-items: center; }
+.canopy h2 { font-size: clamp(2rem, 4.4vw, 3.8rem); max-width: 13ch; }
+.canopy p { margin: 1.2rem 0 1.8rem; font-size: 1.1rem; max-width: 52ch; }
+.canopy .b-line:hover { background: rgba(7, 36, 60, .1); }
+.canopy figure { margin: 0; }
+.canopy img { display: block; width: 100%; border-radius: 10px; aspect-ratio: 3 / 2; object-fit: cover; }
+
+/* ---- visit -------------------------------------------------------------- */
+.visit { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+.visit-in { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: 2rem 4rem; align-items: start; }
+.wharf { margin: 0; }
+.wharf img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 70%; border-radius: 10px; }
+.visit h2 { font-size: clamp(1.8rem, 3.4vw, 2.8rem); }
+.visit-in > div > p { margin-top: .8rem; color: var(--ink-2); font-size: 1.1rem; }
+.facts { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: .65rem 1.5rem; margin: 1.8rem 0; padding-top: 1.4rem; border-top: 2px solid var(--ink); }
+.facts dt { font: 700 .95rem/1.5 var(--wide); font-stretch: 110%; }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+.acts.map iframe { flex-basis: 100%; }
+.visit .map iframe { width: 100%; height: 340px; border: 0; border-radius: 10px; }
+
+/* ---- footer + phone dock ---------------------------------------------- */
+.foot { background: var(--ink); color: rgba(255,255,255,.85); padding: 2.2rem 0 2.4rem; }
+.foot-in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 3rem; }
+.foot strong { color: #fff; font-family: var(--wide); font-stretch: 115%; }
+.dock { grid-template-columns: 1fr 1fr 1.2fr; gap: 6px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); background: var(--ink); }
+.dock a { display: grid; place-items: center; min-height: 48px; border-radius: 6px; font: 700 1rem/1 var(--wide); font-stretch: 112%; text-decoration: none; color: #fff; background: rgba(255,255,255,.1); }
+#site .dock a.dock-book { background: var(--canopy); color: var(--ink); }
+
+/* ---- smaller screens -------------------------------------------------- */
+@media (max-width: 1080px) {
+  .deck { grid-template-columns: 1fr 1fr; }
+  .boat-col { grid-column: 1 / -1; display: grid; grid-template-columns: 1.4fr 1fr; }
+  .fares li { grid-template-columns: minmax(0, 1fr) auto; }
+  .fares b { grid-column: 2; grid-row: 1; }
+  .fares button { grid-column: 2; grid-row: 2; }
+}
+@media (max-width: 860px) {
+  .top nav { display: none; }
+  .top-in { min-height: 64px; }
+  .brand img { width: 46px; height: 46px; }
+  .intro, .whale-head, .permit, .canopy-in, .visit-in { grid-template-columns: 1fr; }
+  .deck { grid-template-columns: 1fr; }
+  .boat-col { grid-template-columns: 1fr; }
+  .wharf { order: 2; }
+  .wharf img { aspect-ratio: 16 / 10; }
+  .foot { padding-bottom: 6rem; }
+}
+@media (max-width: 560px) {
+  .brand span { display: none; }
+  .top-call { font-size: .98rem; padding: .7rem .8rem; }
+  .intro p { font-size: 1.05rem; }
+  .acts .b { flex: 1 1 auto; }
+  .fares li { grid-template-columns: minmax(0, 1fr) auto; padding: 1.1rem 0; }
+  .fares div { grid-column: 1 / -1; }
+  .fares b { grid-column: 1; grid-row: 2; text-align: left; }
+  .fares button { grid-column: 2; grid-row: 2; }
+  .cal-row { grid-template-columns: 6.2rem repeat(12, minmax(0, 1fr)); gap: 2px; }
+  .cal-months > span { font-size: .8rem; padding: .45rem 0; }
+  .cal-months .mf { display: none; }
+  .cal-months .ms { display: inline; }
+  .cal-name { font-size: .85rem; }
+  .run { padding: 0 .4rem; font-size: .78rem; min-height: 40px; }
+  .facts { grid-template-columns: 1fr; gap: .1rem; }
+  .facts dd { margin-bottom: .6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .book.flash { animation: none; }
+  #site * { transition: none !important; }
+}

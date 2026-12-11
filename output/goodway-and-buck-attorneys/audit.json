@@ -1,0 +1,615 @@
+{
+  "generatedAt": "2026-09-17T15:30:16.984Z",
+  "business": {
+    "name": "Goodway & Buck Attorneys",
+    "location": "Durban",
+    "sector": "Attorneys - immigration, RAF and family law",
+    "website": "https://goodwaybuck.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "Neil Goodway",
+    "contactRole": "Principal",
+    "contactRoute": "Principals Shakira Chetty and Neil Goodway. 031 303 4xxx / 031 811 8xxx per directories."
+  },
+  "conversionScore": 50,
+  "healthScore": 65,
+  "grade": {
+    "letter": "D",
+    "label": "Losing most enquiries"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 7,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 16,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 4,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 8,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 10,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 5,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "No tel: link in page code",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "email-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No email address published",
+      "evidence": "No mailto: link in page code",
+      "effect": "No alternative way to enquire if the form fails",
+      "points": 3
+    },
+    {
+      "id": "form-present",
+      "severity": "critical",
+      "effort": "standard",
+      "title": "No enquiry form on the site",
+      "evidence": "No <form> element in page source",
+      "effect": "Visitors have no structured way to enquire",
+      "points": 3
+    },
+    {
+      "id": "value-prop",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No value proposition visible before scrolling",
+      "evidence": "First screen contains no descriptive copy",
+      "effect": "Visitors bounce before understanding the offer",
+      "points": 4
+    },
+    {
+      "id": "title-good",
+      "severity": "high",
+      "effort": "quick",
+      "title": "Page title is missing, too short or not keyword-bearing",
+      "evidence": "<title>Home of the best Attorneys in Durban  - Attorneys in Durban - Law firms in Durban - Divorce Durban Attorneys -  GOODWAY & BUCK -  Best Attorneys in Durban South Africa KZN Goodway & Buck  Refugee Travel Documents South African Identity Documents Permanent Residence Permits Birth Certificates (for your children) Status of a Refugee on an Ongoing Basis (\"forever\" in South Africa)</title> (380 chars)",
+      "effect": "Poor Google listing; no reason to click",
+      "points": 2
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "meta description (176 chars)",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "page-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page weight is too heavy for mobile data",
+      "evidence": "3582 KB total transfer",
+      "effect": "Slow on mobile data; hurts Core Web Vitals and rankings",
+      "points": 3
+    },
+    {
+      "id": "js-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Excessive JavaScript for visual effects",
+      "evidence": "908 KB JavaScript (25% of page weight) - res/x5engine.deferrable.js (310 KB)",
+      "effect": "Blocks rendering; main thread busy before content appears",
+      "points": 3
+    },
+    {
+      "id": "case-studies",
+      "severity": "medium",
+      "effort": "project",
+      "title": "No portfolio, case studies or examples of work",
+      "evidence": "No work, portfolio or case-study section",
+      "effect": "The work is the sales pitch - and it is absent",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "canonical",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No canonical tag",
+      "evidence": "No <link rel=\"canonical\">",
+      "effect": "Duplicate-content risk across www/non-www and query strings",
+      "points": 1
+    },
+    {
+      "id": "client-logos",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No client logos displayed",
+      "evidence": "No client/partner logo strip found",
+      "effect": "Missing instant trust signal",
+      "points": 2
+    }
+  ],
+  "wins": [
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"Contact Us\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Oct 24 03:06:45 2026 GMT (39 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "301 -> https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: width=960"
+    },
+    {
+      "id": "h1-present",
+      "title": "Page has a proper H1 heading",
+      "evidence": "<h1>Home of the best Attorneys in Durban - Attorneys in Durban - Law firms in Durban - Divorce Durban Attorneys - GOODWAY & BUCK - Best Attorneys in Durban South Africa KZN Goodway & Buck Refugee Travel Documents South African Identity Documents Permanent Residence Permits Birth Certificates (for your children) Status of a Refugee on an Ongoing Basis (\"forever\" in South Africa)</h1>"
+    },
+    {
+      "id": "h1-descriptive",
+      "title": "Headline states what the business does",
+      "evidence": "Hero text: \"Home of the best Attorneys in Durban - Attorneys in Durban - Law firms in Durban - Divorce Durban Attorneys - GOODWAY & BUCK - Best Attorneys in Durban South Africa KZN Goodway & Buck Refugee Travel Documents South African Identity Documents Permanent Residence Permits Birth Certificates (for your children) Status of a Refugee on an Ongoing Basis (\"forever\" in South Africa)\""
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "8 page(s) detected"
+    },
+    {
+      "id": "conversion-tracking",
+      "title": "Conversion and goal tracking configured",
+      "evidence": "Event/goal tracking detected"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"Contact Us\" above the fold"
+    },
+    {
+      "id": "og-tags",
+      "title": "Social preview (Open Graph) tags present",
+      "evidence": "og:title, og:image present"
+    },
+    {
+      "id": "sitemap",
+      "title": "sitemap.xml published for search engines",
+      "evidence": "/sitemap.xml -> HTTP 200"
+    },
+    {
+      "id": "audience-named",
+      "title": "Page names the industries and customers served",
+      "evidence": "Audience/sector terms present: financial, medical"
+    },
+    {
+      "id": "services-visible",
+      "title": "Services readable without clicking to open panels",
+      "evidence": "Service copy is visible without interaction"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "8 distinct pages linked"
+    },
+    {
+      "id": "ttfb",
+      "title": "Fast server response",
+      "evidence": "TTFB 107 ms"
+    },
+    {
+      "id": "image-health",
+      "title": "Images load correctly and carry descriptive alt text",
+      "evidence": "2 images, all with descriptive alt text"
+    },
+    {
+      "id": "robots",
+      "title": "robots.txt published",
+      "evidence": "/robots.txt -> HTTP 200"
+    },
+    {
+      "id": "zoom-enabled",
+      "title": "Pinch-zoom permitted on mobile",
+      "evidence": "Zoom permitted"
+    },
+    {
+      "id": "awards",
+      "title": "Awards and credentials shown",
+      "evidence": "1 award/accreditation mention(s)"
+    },
+    {
+      "id": "remarketing-pixel",
+      "title": "Remarketing pixel installed",
+      "evidence": "Meta pixel"
+    },
+    {
+      "id": "about-team",
+      "title": "About / team information present",
+      "evidence": "About/team content present"
+    }
+  ],
+  "quickWins": [
+    "analytics",
+    "phone-visible",
+    "email-visible",
+    "title-good",
+    "meta-description"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.92,
+    "packageTotal": 3849,
+    "customTotal": 11243,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Practice areas",
+      "Our people",
+      "Fees & how we work",
+      "Insights / Articles",
+      "Book a consultation",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "goodwaybuck.co.za",
+    "fetchedAt": "2026-09-14T15:29:24.727Z",
+    "http": {
+      "finalUrl": "https://goodwaybuck.co.za/",
+      "origin": "https://goodwaybuck.co.za",
+      "status": 200,
+      "ttfbMs": 107,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "6777",
+        "content-type": "text/html",
+        "date": "Mon, 14 Sep 2026 15:29:15 GMT",
+        "etag": "\"9630-5c5fbcaf3ed00-gzip\"",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Wed, 30 Jun 2021 13:35:16 GMT",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": "Wed, 30 Jun 2021 13:35:16 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "goodwaybuck.co.za",
+      "validFrom": "Jul 26 03:06:46 2026 GMT",
+      "validTo": "Oct 24 03:06:45 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 39,
+      "altNames": [
+        "goodwaybuck.co.za",
+        "imap.goodwaybuck.co.za",
+        "mail.goodwaybuck.co.za",
+        "smtp.goodwaybuck.co.za",
+        "www.goodwaybuck.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Home of the best Attorneys in Durban  - Attorneys in Durban - Law firms in Durban - Divorce Durban Attorneys -  GOODWAY & BUCK -  Best Attorneys in Durban South Africa KZN Goodway & Buck  Refugee Travel Documents South African Identity Documents Permanent Residence Permits Birth Certificates (for your children) Status of a Refugee on an Ongoing Basis (\"forever\" in South Africa)",
+      "description": "Attorneys in Durban - Law firms in Durban - Durban Attorneys -  GOODWAY & BUCK -  Best Attorneys in Durban South Africa KZN Goodway & Buck<br />Shakira Chetty<br />Neil Goodway",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=960",
+      "lang": "en-GB",
+      "generator": "Incomedia WebSite X5 Pro 2021.3.3 - www.websitex5.com"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": "Home of the best Attorneys in Durban "
+    },
+    "headings": {
+      "h1": [
+        "Home of the best Attorneys in Durban - Attorneys in Durban - Law firms in Durban - Divorce Durban Attorneys - GOODWAY & BUCK - Best Attorneys in Durban South Africa KZN Goodway & Buck Refugee Travel Documents South African Identity Documents Permanent Residence Permits Birth Certificates (for your children) Status of a Refugee on an Ongoing Basis (\"forever\" in South Africa)"
+      ],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 2,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 10,
+      "uniquePaths": 8,
+      "paths": [
+        "/index.html",
+        "/services.html",
+        "/neil-goodway.html",
+        "/shakira-chetty-1.html",
+        "/reshavya-ramlall.html",
+        "/our-team.html",
+        "/gallery.html",
+        "/contact-us.html"
+      ],
+      "estimatedPageCount": 8,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "financial",
+        "medical"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "contact-us.html"
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Home of the best Attorneys in Durban - Attorneys in Durban - Law firms in Durban - Divorce Durban Attorneys - GOODWAY & BUCK - Best Attorneys in Durban South Africa KZN Goodway & Buck Refugee Travel Documents South African Identity Documents Permanent Residence Permits Birth Certificates (for your children) Status of a Refugee on an Ongoing Basis (\"forever\" in South Africa) × Home Services Attorneys NEIL GOODWAY SHAKIRA CHETTY RESHAVYA RAMLALL Our Team Gallery Contact Us 031 811 8200031 811 8201 shakira@macbuck.co.zaneil@macbuck.co.za View our Privacy Policy Go to content YOU HAVE RIGHTS ! UNAMALUNGELO !Give us a call at Goodway & BuckSishayele ucingo kwa-Goodway & Buck RAF ClaimsRoad Accident Fund 1) Serious injuries . . . motor vehicle accident?2) Death of a breadwinner . . . Motor vehicle accident?FREE consultationWe will tell you if you have a claim againstthe RAF:• Loss of Support . . . when there’s the death of a breadwinner (person who provides financial support)• Past and Future medical expenses• Past and Future loss of income• General Damages . . . which includes : pain & suffering, loss of amenities, disability and disfigurementContact: Neil GoodwayEmail: neil@macbuck.co.zaCell: 082 802 7779 Refugee Lawyers DurbanRights & Documents1) Living in SA as a Refugee?2) Still need SA to protect you?3) Delays with your Applications for Documents?FREE consultationLet us assist you get the following: • Appeal Dates• Refugee Status Documents• Refugee Identity Cards• Travel Documents & Passports• Certification to live in South Africa “forever” as a refugee• Permanent Residence Permits• South African Identity Documents• Certificates of Naturalization• Birth Certificates• Marriage Registers & CertificatesContact: Shakira ChettyEmail: shakira@macbuck.co.zaCell: 074 919 1696 CLICK HERE TOEMAIL US CLICK HERE TODIAL NOW CLICK HERE TOVIEW LOCATION View our Privacy Policy Back to content ",
+      "wordCount": 287,
+      "visible": "Home Services Attorneys Our Team Gallery Contact Us 031 811 8200 031 811 8201 shakira@macbuck.co.za neil@macbuck.co.za View our Privacy Policy YOU HAVE RIGHTS ! UNAMALUNGELO ! Give us a call at Goodway & Buck Sishayele ucingo kwa-Goodway & Buck RAF Claims Road Accident Fund 1) Serious injuries . . . motor vehicle accident? 2) Death of a breadwinner . . . Motor vehicle accident? FREE consultation We will tell you if you have a claim against the RAF: • Loss of Support . . . when there’s the death of a breadwinner (person who provides financial support) • Past and Future medical expenses • Past and Future loss of income • General Damages . . . which includes : pain & suffering, loss of amenities, disability and disfigurement Contact: Neil Goodway Email: neil@macbuck.co.za Cell: 082 802 7779 Refugee Lawyers Durban Rights & Documents 1) Living in SA as a Refugee? 2) Still need SA to protect you? 3) Delays with your Applications for Documents? FREE consultation Let us assist you get the following: • Appeal Dates • Refugee Status Documents • Refugee Identity Cards • Travel Documents & Passports • Certification to live in South Africa “forever” as a refugee • Permanent Residence Permits • South African Identity Documents • Certificates of Naturalization • Birth Certificates • Marriage Registers & Certificates Contact: Shakira Chetty Email: shakira@macbuck.co.za Cell: 074 919 1696 CLICK HERE TO EMAIL US CLICK HERE TO DIAL NOW CLICK HERE TO VIEW LOCATION View our Privacy Policy",
+      "visibleWordCount": 249
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": true,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 3667768,
+      "jsBytes": 929562,
+      "cssBytes": 24990,
+      "imgBytes": 2628975,
+      "fontBytes": 77160,
+      "htmlBytes": 7081,
+      "mediaBytes": 0,
+      "requestCount": 41,
+      "largestJs": "res/x5engine.deferrable.js (310 KB)",
+      "heaviest": [
+        {
+          "url": "https://goodwaybuck.co.za/gallery/1.png",
+          "kind": "img",
+          "bytes": 674894
+        },
+        {
+          "url": "https://goodwaybuck.co.za/gallery/4.png",
+          "kind": "img",
+          "bytes": 664254
+        },
+        {
+          "url": "https://goodwaybuck.co.za/gallery/3.png",
+          "kind": "img",
+          "bytes": 635210
+        },
+        {
+          "url": "https://goodwaybuck.co.za/gallery/2.png",
+          "kind": "img",
+          "bytes": 610265
+        },
+        {
+          "url": "https://goodwaybuck.co.za/res/x5engine.deferrable.js?2021-3-3-0",
+          "kind": "js",
+          "bytes": 317239
+        },
+        {
+          "url": "https://goodwaybuck.co.za/res/x5cartengine.js?2021-3-3-0",
+          "kind": "js",
+          "bytes": 310596
+        },
+        {
+          "url": "https://connect.facebook.net/signals/config/388974889117837?v=2.9.398&r=canary&domain=goodwaybuck.co.za&hme=457e068698591ac437afb4b2e5fbe0266b08712615b8792436a91385ebda0da3&ex_m=115%2C227%2C166%2C26%2C80%2C81%2C158%2C76%2C75%2C11%2C176%2C100%2C20%2C150%2C138%2C45%2C83%2C88%2C146%2C171%2C178%2C31%2C17%2C30%2C18%2C32%2C33%2C34%2C36%2C54%2C159%2C85%2C123%2C22%2C24%2C50%2C46%2C48%2C47%2C93%2C102%2C106%2C121%2C157%2C160%2C52%2C122%2C28%2C25%2C130%2C77%2C42%2C162%2C161%2C163%2C154%2C152%2C29%2C41%2C65%2C120%2C173%2C78%2C21%2C125%2C91%2C74%2C23%2C95%2C96%2C127%2C94%2C148%2C147%2C151%2C107%2C172%2C175%2C40%2C55%2C124%2C53%2C8%2C4%2C5%2C7%2C6%2C3%2C101%2C112%2C180%2C179%2C194%2C241%2C82%2C255%2C254%2C253%2C14%2C27%2C39%2C61%2C114%2C67%2C10%2C71%2C108%2C109%2C110%2C116%2C141%2C37%2C35%2C143%2C144%2C145%2C140%2C139%2C167%2C84%2C170%2C168%2C169%2C56%2C66%2C134%2C19%2C174%2C51%2C305%2C306%2C307%2C304%2C72%2C89%2C312%2C311%2C320%2C344%2C234%2C223%2C68%2C224%2C222%2C347%2C338%2C58%2C235%2C118%2C142%2C90%2C132%2C60%2C131%2C137%2C136%2C64%2C70%2C164%2C86%2C87%2C126%2C43%2C38%2C59%2C62%2C111%2C177%2C1%2C135%2C16%2C133%2C12%2C2%2C63%2C103%2C15%2C73%2C69%2C129%2C99%2C98%2C182%2C183%2C104%2C105%2C9%2C113%2C181%2C57%2C155%2C97%2C79%2C128%2C117%2C49%2C156%2C0%2C92%2C149%2C153%2C165%2C44%2C119%2C13%2C184",
+          "kind": "js",
+          "bytes": 131947
+        },
+        {
+          "url": "https://connect.facebook.net/en_US/fbevents.js",
+          "kind": "js",
+          "bytes": 113684
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 1,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#CC0000",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#D94040",
+          "weight": 99,
+          "source": "supplied"
+        },
+        {
+          "hex": "#c49851",
+          "weight": 30,
+          "source": "page",
+          "support": 6
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#815f39",
+          "why": "button bg"
+        },
+        {
+          "hex": "#815f39",
+          "why": "button bg"
+        },
+        {
+          "hex": "#815f39",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Tahoma",
+        "Arial",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "",
+      "wordmark": "Goodway & Buck Attorneys",
+      "tokens": {
+        "primary": "#CC0000",
+        "accent": "#D94040",
+        "background": "#F8F7F5",
+        "surface": "#FFFFFF",
+        "text": "#1E1E1E",
+        "muted": "#5C5C5C",
+        "border": "#7E7E7E"
+      },
+      "logoOrigin": "",
+      "logoMono": false,
+      "darkest": "#434343",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 38448,
+    "_rendered": true
+  }
+}

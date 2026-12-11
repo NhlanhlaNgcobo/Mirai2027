@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:06:12.845Z",
+  "url": "kunenetravelandtours.co.za",
+  "slug": "kunene-travel-and-tours",
+  "business": {
+    "name": "Kunene Travel & Tours",
+    "location": "Durban CBD",
+    "sector": "Tour operator",
+    "website": "https://www.kunenetravelandtours.co.za/",
+    "linkedin": "",
+    "phone": "079 953 9954",
+    "phoneRejected": "",
+    "email": "bookings@kunenetravelandtours.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\kunene-travel-and-tours\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\kunene-travel-and-tours\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 7601,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\kunene-travel-and-tours\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\kunene-travel-and-tours\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 12505,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "kunenetravelandtours.co.za",
+    "fetchedAt": "2026-12-10T16:05:41.617Z",
+    "http": {
+      "finalUrl": "https://www.kunenetravelandtours.co.za/",
+      "origin": "https://www.kunenetravelandtours.co.za",
+      "status": 200,
+      "ttfbMs": 1996,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 16:05:23 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://www.kunenetravelandtours.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://www.kunenetravelandtours.co.za/wp-json/wp/v2/pages/184>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.kunenetravelandtours.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "set-cookie": "change_currencyds=eNortjKwilGKUbIGAAx3Ak8%3D; expires=Sat, 09 Jan 2027 16:05:24 GMT; Max-Age=2592000; path=/",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "*.kunenetravelandtours.co.za",
+      "validFrom": "Dec  8 17:29:01 2026 GMT",
+      "validTo": "Mar  8 17:29:00 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 88,
+      "altNames": [
+        "*.kunenetravelandtours.co.za",
+        "kunenetravelandtours.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Kunene Travel and Tours",
+      "description": "",
+      "canonical": "https://www.kunenetravelandtours.co.za/",
+      "robotsMeta": "noindex, nofollow",
+      "viewport": "width=device-width, height=device-height, initial-scale=1, maximum-scale=2, minimum-scale=1 , user-scalable=0",
+      "lang": "en-US",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Kunene Travel and Tours"
+      ],
+      "h2": [
+        "Every Road Leads to Adventure!",
+        "Top destinations",
+        "Get inspired for your next trip",
+        "Our Customers",
+        "Trending tours",
+        "Review",
+        "Insightful",
+        "Cultural tour",
+        "What our clients say",
+        "Our Brand",
+        "Discover Our Travel Blog",
+        "About",
+        "Destinations",
+        "Contact",
+        "Social"
+      ],
+      "h3": [
+        "Johannesburg",
+        "Drakensberg",
+        "Cape Town",
+        "Durban city",
+        "5 Days 4 Nights Itinerary in Cape Town",
+        "5 Nights 6 Days South Africa Package 26",
+        "City and the Valley of 1000 Hills Tour",
+        "Drakensberg 3 Days and 2 Nights Tour",
+        "Durban 7 Days Festive Holiday Package",
+        "Inanda Half Day Tour Itinerary",
+        "Welcome To South Africa",
+        "Durban 7 Days Festive Holiday Package",
+        "5 Days 4 Nights Itinerary in Cape Town",
+        "5 Nights 6 Days South Africa Package 26",
+        "City and the Valley of 1000 Hills Tour",
+        "Drakensberg 3 Days and 2 Nights Tour",
+        "Inanda Half Day Tour Itinerary",
+        "Purpose",
+        "Vision",
+        "Mission",
+        "Values",
+        "Top Tour Destination of 2024",
+        "Amazing Tips for Tour Guides",
+        "Scuba Diving To Do’s & Don’t",
+        "Luxury Tours in Bahamas"
+      ],
+      "h4": [
+        "Lerato M.",
+        "Michael R.",
+        "Nomsa P.",
+        "Thabo N.",
+        "People who always support and endorse our good work"
+      ],
+      "h5": []
+    },
+    "panelTitles": [
+      "Lerato M.",
+      "Michael R.",
+      "Nomsa P.",
+      "Thabo N."
+    ],
+    "images": {
+      "total": 50,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 116,
+      "uniquePaths": 37,
+      "paths": [
+        "/",
+        "/about-us",
+        "/our-tours",
+        "/our-tours/local",
+        "/our-tours/international",
+        "/corporate",
+        "/educational",
+        "/group-tours",
+        "/posters",
+        "/gallery",
+        "/blog",
+        "/contact",
+        "/st_location/johannesburg",
+        "/search-tour-sidebar",
+        "/st_location/drakensberg",
+        "/st_location/cape-town",
+        "/st_location/durban-city",
+        "/destination/5-days-4-nights-itinerary-in-cape-town",
+        "/partner-page",
+        "/destination/5-nights-6-days-south-africa-package-26",
+        "/destination/city-and-the-valley-of-1000-hills-tour",
+        "/destination/drakensberg-3-days-and-2-nights-tour",
+        "/destination/durban-7-day-festive-holiday-package",
+        "/destination/inanda-half-day-tour-itinerary",
+        "/destination/welcome-to-south-africa",
+        "/top-tour-destination-of-2024",
+        "/category/luxury-travel",
+        "/amazing-tips-for-tour-guides",
+        "/category/travel-tips",
+        "/scuba-diving-to-dos-dont",
+        "/category/adventure-travel",
+        "/luxury-tours-in-bahamas",
+        "/terms-and-conditions",
+        "/our-values",
+        "/responsibility",
+        "/our-mission",
+        "/opportunity"
+      ],
+      "estimatedPageCount": 37,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 2
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "bookings@kunenetravelandtours.co.za",
+          "href": "mailto:bookings@kunenetravelandtours.co.za"
+        },
+        {
+          "text": "Contact",
+          "href": "https://www.kunenetravelandtours.co.za/contact/"
+        },
+        {
+          "text": "Sign Up",
+          "href": "#"
+        },
+        {
+          "text": "Search",
+          "href": ""
+        },
+        {
+          "text": "bookings@kunenetravelandtours.co.za",
+          "href": "mailto:bookings@kunenetravelandtours.co.za"
+        },
+        {
+          "text": "Facebook",
+          "href": "https://www.facebook.com/KuneneTours00"
+        },
+        {
+          "text": "Sign Up",
+          "href": "#"
+        }
+      ],
+      "primaryCtaText": "bookings@kunenetravelandtours.co.za",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 4,
+      "placeholderTestimonials": [],
+      "clientLogos": 8,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:+27%2079%20953%209954",
+        "tel:+27%2079%20953%209954"
+      ],
+      "mailtoLinks": [
+        "mailto:bookings@kunenetravelandtours.co.za",
+        "mailto:bookings@kunenetravelandtours.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://www.kunenetravelandtours.co.za/search-tour-sidebar/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "location_name",
+              "type": "text",
+              "placeholder": "Where are you going?",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "date",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://www.kunenetravelandtours.co.za/search-tour-sidebar/"
+        },
+        {
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "username",
+              "type": "text",
+              "placeholder": "Email or Username",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "placeholder": "Password",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "remember",
+              "type": "checkbox",
+              "placeholder": "",
+              "required": false,
+              "label": "Remember me"
+            }
+          ],
+          "jsHandled": false
+        },
+        {
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "username",
+              "type": "text",
+              "placeholder": "Username *",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "fullname",
+              "type": "text",
+              "placeholder": "Full Name",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "Email *",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "placeholder": "Password *",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "register_as",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "Normal User"
+            },
+            {
+              "name": "register_as",
+              "type": "radio",
+              "placeholder": "",
+              "required": false,
+              "label": "Partner User"
+            },
+            {
+              "name": "term",
+              "type": "checkbox",
+              "placeholder": "",
+              "required": false,
+              "label": "I have read and accept the Terms and Privacy Policy"
+            }
+          ],
+          "jsHandled": false
+        },
+        {
+          "action": "#",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "Email",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " +27 79 953 954bookings@kunenetravelandtours.co.za Kunene Travel and Tours About Us Tours Local Tours International Corporate Educational Group Tours Posters Gallery Blog Contact Login Sign Up Every Road Leads to Adventure! Find what makes you happy anytime, anywhere Location Cape Town Drakensberg Durban city Johannesburg Date Add date Check out Add date Search Top destinations Johannesburg 2 Tours Drakensberg 1 Tour Cape Town 2 Tours Durban city 5 Tours Johannesburg 2 Tours Drakensberg 1 Tour Cape Town 2 Tours Durban city 5 Tours Johannesburg 2 Tours Drakensberg 1 Tour Cape Town 2 Tours Durban city 5 Tours Get inspired for your next trip 5 Days 4 Nights Itinerary in Cape Town 0 (No Review) R0,00 5 days, 4 nights 5 Nights 6 Days South Africa Package 26 0 (No Review) R0,00 5 Nights 6 Days City and the Valley of 1000 Hills Tour 5 (1 Review) R0,00 Single Day Tour Drakensberg 3 Days and 2 Nights Tour 0 (No Review) R0,00 3 Days 2 Nights Durban 7 Days Festive Holiday Package 0 (No Review) R0,00 7 Days 6 Nights Inanda Half Day Tour Itinerary 0 (No Review) R0,00 Half Day Tour Welcome To South Africa 0 (No Review) R0,00 7 Days 6 Nights Our Customers International Local Corporate Educational Trending tours Durban 7 Days Festive Holiday Package 0 (No Review) R0,00 7 Days 6 Nights 5 Days 4 Nights Itinerary in Cape Town 0 (No Review) R0,00 5 days, 4 nights 5 Nights 6 Days South Africa Package 26 0 (No Review) R0,00 5 Nights 6 Days City and the Valley of 1000 Hills Tour 5 (1 Review) R0,00 Single Day Tour Drakensberg 3 Days and 2 Nights Tour 0 (No Review) R0,00 3 Days 2 Nights Inanda Half Day Tour Itinerary 0 (No Review) R0,00 Half Day Tour Review Thabo “Kunene Travel and Tours planned an amazing weekend getaway to the Drakensberg Mountains. The hiking trails were breathtaking, and the local guide was knowledgeable and friendly. Insightful Naledi R. “Our day trip to Soweto was incredibly insightful. Kunene Travel and Tours organized a comprehensive tour that included historical sites, local markets, and even a visit to a community project. Cultural tour Zanele “My friends and I booked a cultural tour of Durban with Kunene Travel and Tours, and it was fantastic. We learned so muchabout the local Zulu culture and enjoyed delicious traditional food. What our clients say Our Johannesburg and Soweto tour was an incredible experience. Kunene Travel and Tours gave us the opportunity to learn about South Africa’s history, visit important landmarks, and connect with the local community. The entire day was informative and well organised. Michael R. My friends and I had a fantastic cultural experience in Durban with Kunene Travel and Tours. We learned so much about Zulu heritage, visited fascinating local attractions, and enjoyed traditional South African food. It was a memorable experience from start to finish. Nomsa P. Our Cape Town tour with Kunene Travel and Tours was absolutely amazing. We explored Table Mountain, the waterfront, and some of the city’s most beautiful sights. Everything was organised perfectly, making the trip relaxing and enjoyable Thabo N. Kunene Travel and Tours made our South Africa trip truly unforgettable. From exploring the beautiful landscapes of Cape Town to experiencing local culture and delicious food, everything was well planned and enjoyable. Our guide was friendly, knowledgeable, and very helpful. Lerato M. Our Johannesburg and Soweto tour was an incredible experience. Kunene Travel and Tours gave us the opportunity to learn about South Africa’s history, visit important landmarks, and connect with the local community. The entire day was informative and well organised. Michael R. My friends and I had a fantastic cultural experience in Durban with Kunene Travel and Tours. We learned so much about Zulu heritage, visited fascinating local attractions, and enjoyed traditional South African food. It was a memorable experience from start to finish. Nomsa P. Our Cape Town tour with Kunene Travel and Tours was absolutely amazing. We explored Table Mountain, the waterfront, and some of the city’s most beautiful sights. Everything was organised perfectly, making the trip relaxing and enjoyable Thabo N. Kunene Travel and Tours made our South Africa trip truly unforgettable. From exploring the beautiful landscapes of Cape Town to experiencing local culture and delicious food, everything was well planned and enjoyable. Our guide was friendly, knowledgeable, and very helpful. Lerato M. Our Johannesburg and Soweto tour was an incredible experience. Kunene Travel and Tours gave us the opportunity to learn about South Africa’s history, visit important landmarks, and connect with the local community. The entire day was informative and well organised. Michael R. My friends and I had a fantastic cultural experience in Durban with Kunene Travel and Tours. We learned so much about Zulu heritage, visited fascinating local attractions, and enjoyed traditional South African food. It was a memorable experience from start to finish. Nomsa P. Our Brand Kunene Travel and Tours is a dynamic travel agency based in South Africa, offering a wide range of travel and tourism services. From organizing tailored tours to facilitating corporate travel arrangements, we specialize in creating unforgettable travel experiences for individuals and groups for both the local and international market. Purpose To inspire & facilitate exploration, connection, and discovery through travel. Vision To be the leading provider of immersive and authentic travel experiences in South Africa and beyond. Mission To craft personalized travel itineraries, foster meaningful connections with local communities, and deliver exceptional service to every traveler. Values Integrity, Innovation, Customer-Centricity, Sustainability. Discover Our Travel Blog Luxury Travel Top Tour Destination of 2024 Travel Tips Amazing Tips for Tour Guides Adventure Travel Scuba Diving To Do’s & Don’t Luxury Travel Luxury Tours in Bahamas People who always support and endorse our good work About Kunene Travel and Tours Terms and Conditions Our Values Responsibility Our Mission Opportunity Destinations Cape Town Durban city Johannesburg Drakensberg Contact bookings@kunenetravelandtours.co.za Durban KwaZulu - Natal South Africa +27 79 953 9954 Monday – Friday: 8:00 AM – 5:00 PM Social Facebook Instagram © Copyright Kunene Travel and Tours 2026 Log In Remember me Forgot Password? Do not have an account? Sign Up Sign Up Select User Type Normal User Partner User I have read and accept the Terms and Privacy Policy Already have an account? Log In Reset Password Enter the e-mail address associated with the account. We'll e-mail a link to reset your password. Back to Log In CancelApply ",
+      "wordCount": 1072,
+      "visible": " +27 79 953 954bookings@kunenetravelandtours.co.za ABOUT US TOURS LOCAL TOURS INTERNATIONAL CORPORATE EDUCATIONAL GROUP TOURS POSTERS GALLERY BLOG CONTACT Every Road Leads to Adventure! Find what makes you happy anytime, anywhere Top destinations Johannesburg 2 Tours Drakensberg 1 Tour Cape Town 2 Tours Durban city 5 Tours Johannesburg 2 Tours Drakensberg 1 Tour Cape Town 2 Tours Durban city 5 Tours Johannesburg 2 Tours Drakensberg 1 Tour Cape Town 2 Tours Durban city 5 Tours Get inspired for your next trip 5 Days 4 Nights Itinerary in Cape Town 0 (No Review) 5 days, 4 nights 5 Nights 6 Days South Africa Package 26 0 (No Review) 5 Nights 6 Days City and the Valley of 1000 Hills Tour 5 (1 Review) Single Day Tour Drakensberg 3 Days and 2 Nights Tour 0 (No Review) 3 Days 2 Nights Durban 7 Days Festive Holiday Package 0 (No Review) 7 Days 6 Nights Inanda Half Day Tour Itinerary 0 (No Review) Half Day Tour Welcome To South Africa 0 (No Review) 7 Days 6 Nights Our Customers Trending tours Durban 7 Days Festive Holiday Package 0 (No Review) 7 Days 6 Nights 5 Days 4 Nights Itinerary in Cape Town 0 (No Review) 5 days, 4 nights 5 Nights 6 Days South Africa Package 26 0 (No Review) 5 Nights 6 Days City and the Valley of 1000 Hills Tour 5 (1 Review) Single Day Tour Drakensberg 3 Days and 2 Nights Tour 0 (No Review) 3 Days 2 Nights Inanda Half Day Tour Itinerary 0 (No Review) Half Day Tour What our clients say Our Johannesburg and Soweto tour was an incredible experience. Kunene Travel and Tours gave us the opportunity to learn about South Africa’s history, visit important landmarks, and connect with the local community. The entire day was informative and well organised. Michael R. My friends and I had a fantastic cultural experience in Durban with Kunene Travel and Tours. We learned so much about Zulu heritage, visited fascinating local attractions, and enjoyed traditional South African food. It was a memorable experience from start to finish. Nomsa P. Our Cape Town tour with Kunene Travel and Tours was absolutely amazing. We explored Table Mountain, the waterfront, and some of the city’s most beautiful sights. Everything was organised perfectly, making the trip relaxing and enjoyable Thabo N. Kunene Travel and Tours made our South Africa trip truly unforgettable. From exploring the beautiful landscapes of Cape Town to experiencing local culture and delicious food, everything was well planned and enjoyable. Our guide was friendly, knowledgeable, and very helpful. Lerato M. Our Johannesburg and Soweto tour was an incredible experience. Kunene Travel and Tours gave us the opportunity to learn about South Africa’s history, visit important landmarks, and connect with the local community. The entire day was informative and well organised. Michael R. My friends and I had a fantastic cultural experience in Durban with Kunene Travel and Tours. We learned so much about Zulu heritage, visited fascinating local attractions, and enjoyed traditional South African food. It was a memorable experience from start to finish. Nomsa P. Our Cape Town tour with Kunene Travel and Tours was absolutely amazing. We explored Table Mountain, the waterfront, and some of the city’s most beautiful sights. Everything was organised perfectly, making the trip relaxing and enjoyable Thabo N. Kunene Travel and Tours made our South Africa trip truly unforgettable. From exploring the beautiful landscapes of Cape Town to experiencing local culture and delicious food, everything was well planned and enjoyable. Our guide was friendly, knowledgeable, and very helpful. Lerato M. Our Johannesburg and Soweto tour was an incredible experience. Kunene Travel and Tours gave us the opportunity to learn about South Africa’s history, visit important landmarks, and connect with the local community. The entire day was informative and well organised. Michael R. My friends and I had a fantastic cultural experience in Durban with Kunene Travel and Tours. We learned so much about Zulu heritage, visited fascinating local attractions, and enjoyed traditional South African food. It was a memorable experience from start to finish. Nomsa P. Our Brand Kunene Travel and Tours is a dynamic travel agency based in South Africa, offering a wide range of travel and tourism services. From organizing tailored tours to facilitating corporate travel arrangements, we specialize in creating unforgettable travel experiences for individuals and groups for both the local and international market. Discover Our Travel Blog LUXURY TRAVEL Top Tour Destination of 2024 TRAVEL TIPS Amazing Tips for Tour Guides ADVENTURE TRAVEL Scuba Diving To Do’s & Don’t LUXURY TRAVEL Luxury Tours in Bahamas People who always support and endorse our good work About Kunene Travel and Tours Terms and Conditions Our Values Responsibility Our Mission Opportunity Destinations Cape Town Durban city Johannesburg Drakensberg Contact bookings@kunenetravelandtours.co.za Durban KwaZulu - Natal South Africa +27 79 953 9954 Monday – Friday: 8:00 AM – 5:00 PM Social Facebook Instagram © Copyright Kunene Travel and Tours 2026",
+      "visibleWordCount": 824
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 8479160,
+      "jsBytes": 3538035,
+      "cssBytes": 1897598,
+      "imgBytes": 2510096,
+      "fontBytes": 282800,
+      "htmlBytes": 250452,
+      "mediaBytes": 0,
+      "requestCount": 140,
+      "largestJs": "v3/ (1216 KB)",
+      "heaviest": [
+        {
+          "url": "https://js.stripe.com/v3/",
+          "kind": "js",
+          "bytes": 1245475
+        },
+        {
+          "url": "https://www.kunenetravelandtours.co.za/wp-content/uploads/2026/09/kunene-slide3.jpg",
+          "kind": "img",
+          "bytes": 532172
+        },
+        {
+          "url": "https://www.kunenetravelandtours.co.za/wp-content/themes/traveler/inc/modules/layouts/elementorv2/assets/css/main.css?ver=7.2",
+          "kind": "css",
+          "bytes": 525156
+        },
+        {
+          "url": "https://www.kunenetravelandtours.co.za/wp-content/themes/traveler/v3/css/main.css?ver=7.2",
+          "kind": "css",
+          "bytes": 420222
+        },
+        {
+          "url": "https://maps.googleapis.com/maps/api/js?libraries=places&key=BIzaSyAbiWD8crgFpYN8GEeaL6QjgPlTpFJgmuk",
+          "kind": "js",
+          "bytes": 405282
+        },
+        {
+          "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+          "kind": "js",
+          "bytes": 366251
+        },
+        {
+          "url": "https://www.kunenetravelandtours.co.za/wp-content/uploads/2026/09/heighlights.jpg",
+          "kind": "img",
+          "bytes": 320681
+        },
+        {
+          "url": "https://www.kunenetravelandtours.co.za/",
+          "kind": "html",
+          "bytes": 249322
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 11,
+      "linksWithoutText": 19,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#1a2b48",
+          "weight": 1265
+        },
+        {
+          "hex": "#0d6efd",
+          "weight": 466
+        },
+        {
+          "hex": "#ffb21d",
+          "weight": 285
+        },
+        {
+          "hex": "#5e6d77",
+          "weight": 257
+        },
+        {
+          "hex": "#acb5be",
+          "weight": 105
+        },
+        {
+          "hex": "#4b1120",
+          "weight": 103
+        },
+        {
+          "hex": "#232323",
+          "weight": 74
+        },
+        {
+          "hex": "#07132c",
+          "weight": 41
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#4b1120",
+          "why": "theme-color"
+        },
+        {
+          "hex": "#4b1120",
+          "why": "css --main-color"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "button bg"
+        },
+        {
+          "hex": "#727272",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "\"Times New Roman\"",
+        "\"Font Awesome 6 Free\""
+      ],
+      "logoUrl": "https://www.kunenetravelandtours.co.za/wp-content/uploads/2022/04/kunene-logo.jpg",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 249322,
+    "_rendered": true
+  }
+}

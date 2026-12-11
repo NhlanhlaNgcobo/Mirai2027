@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T15:31:53.465Z",
+  "url": "pandi.co.za",
+  "slug": "p-and-i-associates",
+  "business": {
+    "name": "P&I Associates",
+    "location": "Durban Central",
+    "sector": "Marine consultants & P&I correspondents",
+    "website": "https://pandi.co.za/",
+    "linkedin": "",
+    "phone": "+27832503398",
+    "email": "pidurban@pandi.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No principal named publicly. 333 Anton Lembede St - true CBD."
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\p-and-i-associates\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\p-and-i-associates\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 1006,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\p-and-i-associates\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\p-and-i-associates\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 579,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "pandi.co.za",
+    "fetchedAt": "2026-09-14T15:31:41.401Z",
+    "http": {
+      "finalUrl": "https://pandi.co.za/",
+      "origin": "https://pandi.co.za",
+      "status": 200,
+      "ttfbMs": 592,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 15:31:30 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "upgrade": "h2,h2c"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "cpanel.pandi.co.za",
+      "validFrom": "Aug 21 13:07:36 2026 GMT",
+      "validTo": "Nov 19 13:07:35 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 66,
+      "altNames": [
+        "cpanel.pandi.co.za",
+        "pandi.co.za",
+        "www.pandi.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "",
+      "description": "P&I Associates are correspondents and surveyors to all of the International Group of P&I Clubs and most other Protection and Indemnity Insurers.",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "lang": "en-US",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "COVID-19 Official Updates",
+        "EMERGENCY 24 HOUR CONTACT",
+        "+27 83 250 3398",
+        "COVID-19 Official Updates"
+      ],
+      "h2": [],
+      "h3": [
+        "YOUR P&I SOLUTION IN AFRICA"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 10,
+      "missingAlt": 6,
+      "genericAlt": 1,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 20,
+      "uniquePaths": 7,
+      "paths": [
+        "/index.php",
+        "/about.php",
+        "/services.php",
+        "/staff.php",
+        "/head.php",
+        "/messages.php",
+        "/contact.php"
+      ],
+      "estimatedPageCount": 7,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "1 · 2 · 3 · 4 · After Hours / Weekend Survey Requests Please Phone The Duty Number Below , Thank You.",
+      "foldParts": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "After Hours / Weekend Survey Requests Please Phone The Duty Number Below , Thank You."
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 23,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "legal"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact",
+          "href": "contact.php"
+        },
+        {
+          "text": "Emergency Click To Call",
+          "href": "tel:+27832503398"
+        }
+      ],
+      "primaryCtaText": "Contact",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:+27832503398",
+        "tel:+27832503398",
+        "tel:+27832503398"
+      ],
+      "mailtoLinks": [
+        "mailto:pidurban@pandi.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " YOUR P&I SOLUTION IN AFRICA About Services Staff H.O.R Local Advice Contact 1234 COVID-19 Official Updates Emergency Click To Call EMERGENCY 24 HOUR CONTACT +27 83 250 3398 COVID-19 Official Updates We are commercial correspondents and surveyors for the Protection and Indemnity industry and we represent all the International Group of P&I Clubs. We serve those interests throughout South Africa and along the East and West coasts of Southern Africa. To ascertain how we can help you or to find out what we do, select one of the several topics above. If you have any comments or questions then select the contact link above to contact one of our specialist team members or email us at pidurban@pandi.co.za Legal and Documentation Data Protection Policy | Corporate Governance Policy | Vendor Application forms | ISO 9001:2015 verification certificate | PAIA Manual Hi ThereAfter Hours / Weekend Survey Requests Please Phone The Duty Number Below , Thank You.+27 83 250 3398",
+      "wordCount": 158,
+      "visible": "YOUR P&I SOLUTION IN AFRICA About Services Staff H.O.R Local Advice Contact 1234 COVID-19 Official Updates EMERGENCY 24 HOUR CONTACT +27 83 250 3398 COVID-19 Official Updates We are commercial correspondents and surveyors for the Protection and Indemnity industry and we represent all the International Group of P&I Clubs. We serve those interests throughout South Africa and along the East and West coasts of Southern Africa. To ascertain how we can help you or to find out what we do, select one of the several topics above. If you have any comments or questions then select the contact link above to contact one of our specialist team members or email us at pidurban@pandi.co.za Legal and Documentation Data Protection Policy | Corporate Governance Policy | Vendor Application forms | ISO 9001:2015 verification certificate | PAIA Manual Hi There After Hours / Weekend Survey Requests Please Phone The Duty Number Below , Thank You. +27 83 250 3398",
+      "visibleWordCount": 156
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 904016,
+      "jsBytes": 132452,
+      "cssBytes": 94435,
+      "imgBytes": 667726,
+      "fontBytes": 0,
+      "htmlBytes": 9403,
+      "mediaBytes": 0,
+      "requestCount": 22,
+      "largestJs": "1.11.1/jquery-ui.min.js (62 KB)",
+      "heaviest": [
+        {
+          "url": "https://pandi.co.za/_include/img/slider/slider1.jpg",
+          "kind": "img",
+          "bytes": 182778
+        },
+        {
+          "url": "https://pandi.co.za/_include/img/slider/slider3.jpg",
+          "kind": "img",
+          "bytes": 171251
+        },
+        {
+          "url": "https://pandi.co.za/_include/img/slider/slider0.jpg",
+          "kind": "img",
+          "bytes": 156780
+        },
+        {
+          "url": "https://pandi.co.za/_include/img/slider/slider2.jpg",
+          "kind": "img",
+          "bytes": 136590
+        },
+        {
+          "url": "https://pandi.co.za/_include/css/iziModal.min.css",
+          "kind": "css",
+          "bytes": 85914
+        },
+        {
+          "url": "https://code.jquery.com/ui/1.11.1/jquery-ui.min.js",
+          "kind": "js",
+          "bytes": 63672
+        },
+        {
+          "url": "https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js",
+          "kind": "js",
+          "bytes": 32954
+        },
+        {
+          "url": "https://pandi.co.za/_include/js/iziModal.min.js",
+          "kind": "js",
+          "bytes": 26264
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 2,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#0000ee",
+          "weight": 66
+        },
+        {
+          "hex": "#525252",
+          "weight": 16
+        },
+        {
+          "hex": "#c00000",
+          "weight": 15
+        },
+        {
+          "hex": "#333333",
+          "weight": 9
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#c00000",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Roboto, sans-serif",
+        "Helvetica, Roboto, sans-serif",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "https://pandi.co.za/_include/img/layout/logo-pandi.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 9403,
+    "_rendered": true
+  }
+}

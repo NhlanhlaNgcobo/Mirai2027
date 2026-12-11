@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:43:50.414Z",
+  "url": "mkattorneys-inc.co.za",
+  "slug": "mkhwanazi-khanyile-attorneys-inc",
+  "business": {
+    "name": "Mkhwanazi Khanyile Attorneys Inc",
+    "location": "Durban CBD",
+    "sector": "Attorneys",
+    "website": "https://mkattorneys-inc.co.za/",
+    "linkedin": "",
+    "phone": "(031) 944 4601",
+    "phoneRejected": "",
+    "email": "info@mkattorneys-inc.co.za",
+    "whatsapp": "",
+    "contactName": "Ayanda Brilliant Mkhwanazi; Sizwe Khanyile",
+    "contactRole": "co-founders and half shareholders",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mkhwanazi-khanyile-attorneys-inc\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mkhwanazi-khanyile-attorneys-inc\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 8035,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mkhwanazi-khanyile-attorneys-inc\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mkhwanazi-khanyile-attorneys-inc\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 9070,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "mkattorneys-inc.co.za",
+    "fetchedAt": "2026-12-10T13:43:25.864Z",
+    "http": {
+      "finalUrl": "https://mkattorneys-inc.co.za/",
+      "origin": "https://mkattorneys-inc.co.za",
+      "status": 200,
+      "ttfbMs": 677,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:43:01 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://mkattorneys-inc.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://mkattorneys-inc.co.za/wp-json/wp/v2/pages/44>; rel=\"alternate\"; type=\"application/json\", <https://mkattorneys-inc.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "cpanel.mkattorneys-inc.co.za",
+      "validFrom": "Nov 26 04:01:06 2026 GMT",
+      "validTo": "Feb 24 04:01:05 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 76,
+      "altNames": [
+        "cpanel.mkattorneys-inc.co.za",
+        "cpcalendars.mkattorneys-inc.co.za",
+        "cpcontacts.mkattorneys-inc.co.za",
+        "mail.mkattorneys-inc.co.za",
+        "mkattorneys-inc.co.za",
+        "mkattorneys-inc.co.za.197-242-144-150.cpanel.site",
+        "webdisk.mkattorneys-inc.co.za",
+        "webmail.mkattorneys-inc.co.za",
+        "www.mkattorneys-inc.co.za",
+        "www.mkattorneys-inc.co.za.197-242-144-150.cpanel.site"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Mkattorneys-Inc.",
+      "description": "Mkattorneys-inc is located in durban central. We are black owned company that deal with al, the matters that are affecting the human right.",
+      "canonical": "https://mkattorneys-inc.co.za/",
+      "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "lang": "en-US",
+      "generator": "WordPress 5.9.21"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "https://mkattorneys-inc.co.za/wp-content/uploads/2021/03/output-onlinepngtools-6-300x239.png",
+      "ogTitle": "Mkattorneys-Inc."
+    },
+    "headings": {
+      "h1": [
+        "Home"
+      ],
+      "h2": [
+        "Mkhwanazi Khanyile Attorneys - Inc.",
+        "About the Firm",
+        "SIZWE KHANYILE",
+        "Contact Us",
+        "Find Us"
+      ],
+      "h3": [
+        "Practice Areas",
+        "Criminal Law",
+        "Drafting of Trust Deeds",
+        "Domestic Violence",
+        "Maintenance",
+        "RAF Claims",
+        "Civil Matter",
+        "Medical Negligence",
+        "Drafting of Wills",
+        "Local Government Matters",
+        "Labour Matters",
+        "Firm Partners",
+        "Contact Us",
+        "21 Joe Slovo Street, Zumaysha House Suite 906, 9th Floor , Durban 4001",
+        "(031) 944 4601",
+        "info@mkattorneys-inc.co.za"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 3,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 15,
+      "uniquePaths": 1,
+      "paths": [
+        "/"
+      ],
+      "estimatedPageCount": 1,
+      "isSinglePage": true
+    },
+    "clarity": {
+      "aboveFoldText": "Mkhwanazi Khanyile Attorneys - Inc.",
+      "foldParts": [
+        "Mkhwanazi Khanyile Attorneys - Inc."
+      ],
+      "valuePropAboveFold": false,
+      "foldWords": 5,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "medical",
+        "legal",
+        "property",
+        "university"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 7
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact us",
+          "href": "#contact%20us"
+        },
+        {
+          "text": "Contact us",
+          "href": "#contact%20us"
+        }
+      ],
+      "primaryCtaText": "Contact us",
+      "ctaAboveFold": false
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "/",
+          "method": "post",
+          "fields": [
+            {
+              "name": "wpforms[fields][0][first]",
+              "type": "text",
+              "placeholder": "",
+              "required": true,
+              "label": "Name *First"
+            },
+            {
+              "name": "wpforms[fields][0][last]",
+              "type": "text",
+              "placeholder": "",
+              "required": true,
+              "label": "Last"
+            },
+            {
+              "name": "wpforms[fields][3]",
+              "type": "number",
+              "placeholder": "",
+              "required": true,
+              "label": "Numbers *"
+            },
+            {
+              "name": "wpforms[fields][1]",
+              "type": "email",
+              "placeholder": "",
+              "required": true,
+              "label": "Email *"
+            },
+            {
+              "name": "wpforms[fields][2]",
+              "type": "textarea",
+              "placeholder": "",
+              "required": true,
+              "label": "Comment or Message *"
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://mkattorneys-inc.co.za/"
+        }
+      ]
+    },
+    "text": {
+      "body": " Skip to the content Mkattorneys-Inc. Menu Home About Us Firm Partners Services Contact us Close Menu Home About UsShow sub menu Firm Partners Services Contact us Home Mkhwanazi Khanyile Attorneys - Inc. Practice Areas Criminal Law Drafting of Trust Deeds Domestic Violence Maintenance RAF Claims Civil Matter Medical Negligence Drafting of Wills Local Government Matters Labour Matters About the Firm MKHWANAZI KHANYILE ATTORNEYS- INC. is a 100% black youth owned and managed law firm that is serving individuals, companies and public interest organizations, and will subsidize its public interest work with local companies that provide specialized legal advices which addresses the specific needs of its clients. Our office is situated in 21 Joe Slovo Street, Zumaysha House Suite 906, 9th Floor, Durban 4001.MKHWANAZI KHANYILE ATTORNEYS- INC. is under the leadership of it co-directors are committed to realizing the developmental aspiration of our community and country within a framework of economic responsibilities and discipline so that we as professionals may advance our own pecuniary interests in a socially responsible fashion, and to provide our clients with speedy expert advice as well as reasonable solutions and/or remedies to their complex commercial litigation and property matters.We are committed to providing clients and the community at large with high degree of legal assistance and advice in a manner that is both professional and efficient by following the rules of the legal profession, and to develop an environment that is conducive of mutual respect; creativity and accomplishment.MKHWANAZI KHANYILE ATTORNEYS- INC. recognizes that businesses wishing to maintain a competitive advantage in today’s global market must develop a more sophisticated vision of success that includes environmental and socially responsible practices as well as economic prosperity. We have developed a low-cost, environmentally friendly firm model, a law firm that allows us to:Strive to help each client to attain sustainability;Be the leading law firm for the responsible business community;Increase our client base both in rural and urban areas;Support community and the individuals within the firm to succeed; andDevelop pro bono programs in support of the underprivileged. Firm Partners Ayanda Mkhwanazi Ayanda Brilliant Mkhwanazi is a Legal Practitioner. He is also the co-founder of Mkhwanazi Khanyile Attorneys; he is half shareholder of the black owned law firm based in Durban, South Africa. Before venturing on his own, he worked as Legal Consultant at B.M Legal Con­sultants, he then went on to join S.P Mncwango and Company as a Candidate Attorney. After completion of his articles as a Candidate he worked as a Litigating Attorney at S.P Mncwango and Company.Ayanda’s experience also includes drafting and reviewing of general commercial contract and general documents and advising on settlement agreement pertaining to claim dispute. Ayanda is also an admitted Attorney of High Court of South Africa. SIZWE KHANYILE Sizwe Khanyile is an admitted Le­gal Practitioner of the High Court of South Africa. He is half shareholder of the black owned law firm and a co-founder of Mkhwanazi Khanyile Attorneys, which based in Durban. He graduated with an LLB Degree from the University of Zululand. He served as a Candidate Attorney at S.P Mncwango and Company. He specializes in civil litigation, property/land law and labour matters. Sizwe is a focused hardworking individual with professional etiquette and very attentive at-tention to detail. He has wide experience in drafting of legal documents this includes but not limited to drafting of settlement agreements, drafting purchase and sale agreements as well as court pleadings. Contact Us 21 Joe Slovo Street, Zumaysha House Suite 906, 9th Floor , Durban 4001 (031) 944 4601 info@mkattorneys-inc.co.za Contact UsName *FirstLastNumbers *Email *Comment or Message *Submit Find Us Address: 21 Joe Slovo Street Zumaysha House Suite 906, 9th Floor Durban , 4001 Tel: (031) 944 4601 Email: info@mkattorneys-inc.co.za Hours Monday–Friday: 8:00AM–16:00PM Saturday & Sunday: Closed © 2026 Mkattorneys-Inc. Powered by WordPress To the top ↑ Up ↑ WhatsApp us ",
+      "wordCount": 636,
+      "visible": "Skip to the content Mkattorneys-Inc. Home About Us Firm Partners Services Contact us Mkhwanazi Khanyile Attorneys - Inc. Practice Areas Criminal Law Drafting of Trust Deeds Domestic Violence Maintenance RAF Claims Civil Matter Medical Negligence Drafting of Wills Local Government Matters Labour Matters About the Firm MKHWANAZI KHANYILE ATTORNEYS- INC. is a 100% black youth owned and managed law firm that is serving individuals, companies and public interest organizations, and will subsidize its public interest work with local companies that provide specialized legal advices which addresses the specific needs of its clients. Our office is situated in 21 Joe Slovo Street, Zumaysha House Suite 906, 9th Floor, Durban 4001. MKHWANAZI KHANYILE ATTORNEYS- INC. is under the leadership of it co-directors are committed to realizing the developmental aspiration of our community and country within a framework of economic responsibilities and discipline so that we as professionals may advance our own pecuniary interests in a socially responsible fashion, and to provide our clients with speedy expert advice as well as reasonable solutions and/or remedies to their complex commercial litigation and property matters. We are committed to providing clients and the community at large with high degree of legal assistance and advice in a manner that is both professional and efficient by following the rules of the legal profession, and to develop an environment that is conducive of mutual respect; creativity and accomplishment. MKHWANAZI KHANYILE ATTORNEYS- INC. recognizes that businesses wishing to maintain a competitive advantage in today’s global market must develop a more sophisticated vision of success that includes environmental and socially responsible practices as well as economic prosperity. We have developed a low-cost, environmentally friendly firm model, a law firm that allows us to: Strive to help each client to attain sustainability; Be the leading law firm for the responsible business community; Increase our client base both in rural and urban areas; Support community and the individuals within the firm to succeed; and Develop pro bono programs in support of the underprivileged. Firm Partners AYANDA MKHWANAZI Ayanda Brilliant Mkhwanazi is a Legal Practitioner. He is also the co-founder of Mkhwanazi Khanyile Attorneys; he is half shareholder of the black owned law firm based in Durban, South Africa. Before venturing on his own, he worked as Legal Consultant at B.M Legal Con­sultants, he then went on to join S.P Mncwango and Company as a Candidate Attorney. After completion of his articles as a Candidate he worked as a Litigating Attorney at S.P Mncwango and Company. Ayanda’s experience also includes drafting and reviewing of general commercial contract and general documents and advising on settlement agreement pertaining to claim dispute. Ayanda is also an admitted Attorney of High Court of South Africa. SIZWE KHANYILE Sizwe Khanyile is an admitted Le­gal Practitioner of the High Court of South Africa. He is half shareholder of the black owned law firm and a co-founder of Mkhwanazi Khanyile Attorneys, which based in Durban. He graduated with an LLB Degree from the University of Zululand. He served as a Candidate Attorney at S.P Mncwango and Company. He specializes in civil litigation, property/land law and labour matters. Sizwe is a focused hardworking individual with professional etiquette and very attentive at-tention to detail. He has wide experience in drafting of legal documents this includes but not limited to drafting of settlement agreements, drafting purchase and sale agreements as well as court pleadings. Contact Us 21 Joe Slovo Street, Zumaysha House Suite 906, 9th Floor , Durban 4001 (031) 944 4601 info@mkattorneys-inc.co.za Contact Us Name * First Last Numbers * Email * Comment or Message * Submit Find Us Address: 21 Joe Slovo Street Zumaysha House Suite 906, 9th Floor Durban , 4001 Tel: (031) 944 4601 Email: info@mkattorneys-inc.co.za Hours Monday–Friday: 8:00AM–16:00PM Saturday & Sunday: Closed © 2026 Mkattorneys-Inc. Powered by WordPress To the top ↑ WhatsApp us",
+      "visibleWordCount": 636
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 3026165,
+      "jsBytes": 1382261,
+      "cssBytes": 705266,
+      "imgBytes": 320897,
+      "fontBytes": 425184,
+      "htmlBytes": 186011,
+      "mediaBytes": 0,
+      "requestCount": 77,
+      "largestJs": "iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js (358 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+          "kind": "js",
+          "bytes": 366251
+        },
+        {
+          "url": "https://mkattorneys-inc.co.za/wp-content/themes/twentytwenty/assets/fonts/inter/Inter-upright-var.woff2",
+          "kind": "font",
+          "bytes": 223892
+        },
+        {
+          "url": "https://mkattorneys-inc.co.za/wp-content/uploads/2020/09/legal-background-8.jpg",
+          "kind": "img",
+          "bytes": 146053
+        },
+        {
+          "url": "https://mkattorneys-inc.co.za/wp-content/plugins/elementor/assets/lib/swiper/swiper.min.js?ver=5.3.6",
+          "kind": "js",
+          "bytes": 139153
+        },
+        {
+          "url": "https://mkattorneys-inc.co.za/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.5.6",
+          "kind": "css",
+          "bytes": 137254
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto+Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CPlayfair+Display+SC%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&display=auto&ver=5.9.21",
+          "kind": "css",
+          "bytes": 127456
+        },
+        {
+          "url": "https://mkattorneys-inc.co.za/wp-content/themes/twentytwenty/style.css?ver=1.9",
+          "kind": "css",
+          "bytes": 121457
+        },
+        {
+          "url": "https://mkattorneys-inc.co.za/wp-content/uploads/2021/03/output-onlinepngtools-6.png",
+          "kind": "img",
+          "bytes": 103787
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://mkattorneys-inc.co.za/#organization",
+              "name": "Mkhwanazi Khanyile Attorneys Inc.",
+              "url": "https://mkattorneys-inc.co.za/",
+              "sameAs": [],
+              "logo": {
+                "@type": "ImageObject",
+                "@id": "https://mkattorneys-inc.co.za/#logo",
+                "inLanguage": "en-US",
+                "url": "https://mkattorneys-inc.co.za/wp-content/uploads/2020/08/site-logo.png",
+                "contentUrl": "https://mkattorneys-inc.co.za/wp-content/uploads/2020/08/site-logo.png",
+                "width": 401,
+                "height": 287,
+                "caption": "Mkhwanazi Khanyile Attorneys Inc."
+              },
+              "image": {
+                "@id": "https://mkattorneys-inc.co.za/#logo"
+              }
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://mkattorneys-inc.co.za/#website",
+              "url": "https://mkattorneys-inc.co.za/",
+              "name": "Mkhwanazi Khanyile Attorneys inc",
+              "description": "",
+              "publisher": {
+                "@id": "https://mkattorneys-inc.co.za/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://mkattorneys-inc.co.za/?s={search_term_string}"
+                  },
+                  "query-input": "required name=search_term_string"
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "ImageObject",
+              "@id": "https://mkattorneys-inc.co.za/#primaryimage",
+              "inLanguage": "en-US",
+              "url": "https://mkattorneys-inc.co.za/wp-content/uploads/2021/03/output-onlinepngtools-6.png",
+              "contentUrl": "https://mkattorneys-inc.co.za/wp-content/uploads/2021/03/output-onlinepngtools-6.png",
+              "width": 589,
+              "height": 470
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://mkattorneys-inc.co.za/#webpage",
+              "url": "https://mkattorneys-inc.co.za/",
+              "name": "Mkattorneys-Inc.",
+              "isPartOf": {
+                "@id": "https://mkattorneys-inc.co.za/#website"
+              },
+              "about": {
+                "@id": "https://mkattorneys-inc.co.za/#organization"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://mkattorneys-inc.co.za/#primaryimage"
+              },
+              "datePublished": "2020-08-28T08:39:39+00:00",
+              "dateModified": "2021-03-16T07:06:26+00:00",
+              "description": "Mkattorneys-inc is located in durban central. We are black owned company that deal with al, the matters that are affecting the human right.",
+              "breadcrumb": {
+                "@id": "https://mkattorneys-inc.co.za/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://mkattorneys-inc.co.za/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://mkattorneys-inc.co.za/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "types": [
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 0,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#0002ff",
+          "weight": 40
+        },
+        {
+          "hex": "#cd2653",
+          "weight": 32
+        },
+        {
+          "hex": "#1815dc",
+          "weight": 29
+        },
+        {
+          "hex": "#ff0000",
+          "weight": 20
+        },
+        {
+          "hex": "#7f7d7d",
+          "weight": 12
+        },
+        {
+          "hex": "#6d6d6d",
+          "weight": 8
+        },
+        {
+          "hex": "#808080",
+          "weight": 6
+        },
+        {
+          "hex": "#333333",
+          "weight": 6
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ffffff",
+          "why": "header bg"
+        },
+        {
+          "hex": "#000000",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Inter var\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, sans-serif",
+        "NonBreakingSpaceOverride, \"Hoefler Text\", Garamond, \"Times New Roman\", serif",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 84571,
+    "_rendered": true
+  }
+}

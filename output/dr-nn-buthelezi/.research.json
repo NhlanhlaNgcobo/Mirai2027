@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T15:57:21.558Z",
+  "url": "drnnbuthelezi.co.za",
+  "slug": "dr-nn-buthelezi",
+  "business": {
+    "name": "Dr NN Buthelezi",
+    "location": "Durban CBD",
+    "sector": "Specialist physician",
+    "website": "https://drnnbuthelezi.co.za/",
+    "linkedin": "",
+    "phone": "031 309 4385",
+    "phoneRejected": "",
+    "email": "receptionist@drnnbuthelezi.co.za",
+    "whatsapp": "",
+    "contactName": "Dr NN Buthelezi",
+    "contactRole": "Specialist Physician and Gastroenterologist",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\dr-nn-buthelezi\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\dr-nn-buthelezi\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 2281,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\dr-nn-buthelezi\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\dr-nn-buthelezi\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 2397,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "drnnbuthelezi.co.za",
+    "fetchedAt": "2026-12-10T15:56:56.254Z",
+    "http": {
+      "finalUrl": "https://drnnbuthelezi.co.za/",
+      "origin": "https://drnnbuthelezi.co.za",
+      "status": 200,
+      "ttfbMs": 1175,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "16629",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 15:56:43 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://drnnbuthelezi.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://drnnbuthelezi.co.za/wp-json/wp/v2/pages/4581>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://drnnbuthelezi.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding,User-Agent"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "drnnbuthelezi.co.za",
+      "validFrom": "Oct 31 17:13:25 2026 GMT",
+      "validTo": "Jan 29 17:13:24 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 50,
+      "altNames": [
+        "*.drnnbuthelezi.co.za",
+        "drnnbuthelezi.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Dr NN Buthelezi ‣ Specialist Physician & Gastroenterologist",
+      "description": "Specialist Physician & Gastroenterologist",
+      "canonical": "https://drnnbuthelezi.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 6.9.7"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "https://drnnbuthelezi.co.za/wp-content/uploads/2022/01/Dr-B-Icon.png",
+      "ogTitle": "Dr NN Buthelezi ‣ Specialist Physician & Gastroenterologist"
+    },
+    "headings": {
+      "h1": [
+        "A consultation with a specialist is the first step towards diagnosing and treating your digestive disorder"
+      ],
+      "h2": [
+        "Specialist Physician & Gastroenterologist",
+        "The Benefits Of Seeing A Gastroenterologist",
+        "Why Choose Us?"
+      ],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 3,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 11,
+      "uniquePaths": 6,
+      "paths": [
+        "/",
+        "/about-us",
+        "/services",
+        "/procedures",
+        "/contact-us",
+        "/booking-page"
+      ],
+      "estimatedPageCount": 6,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "A consultation with a specialist is the first step towards diagnosing and treating your digestive disorder · Specialist Physician & Gastroenterologist",
+      "foldParts": [
+        "A consultation with a specialist is the first step towards diagnosing and treating your digestive disorder",
+        "Specialist Physician & Gastroenterologist"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 21,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "medical"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 2
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://drnnbuthelezi.co.za/contact-us/"
+        },
+        {
+          "text": "BOOK APPOINTMENT",
+          "href": "https://drnnbuthelezi.co.za/booking-page/"
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 3,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Skip to content Specialist Physician & Gastroenterologist Home About Us Services Procedures Contact Us Specialist Physician & Gastroenterologist Home About Us Services Procedures Contact Us A consultation with a specialist is the first step towards diagnosing and treating your digestive disorder A consultation with a specialist is the first step towards diagnosing and treating your digestive disorder Specialist Physician & Gastroenterologist Our expert gastroenterologists specialise in the diagnosis and management of a range of conditions affecting the gastrointestinal tract and liver, including bowel cancer screening, iron deficiency anaemia, irritable bowel syndrome, inflammatory bowel disease, coeliac disease, gastro-oesophageal reflux disease, hepatitis and more. We strive to provide quality, accessible and affordable care and services for our patients in the form of consultation, gastroscopy, colonoscopy and capsule endoscopy. The Benefits Of Seeing A Gastroenterologist Seeing a gastroenterologist may help you detect chronic abdominal illnesses early in order to get the right treatment before the illness can get worse. BOOK APPOINTMENT Why Choose Us? Our medical practice situated in the heart of Durban at Durban Medical Center. We provide comprehensive innovative medical and endoscopic disease management.Our expert Dr NN Buthelezi works tirelessly to give each patient undivided focus and attention. EASY ONLINE BOOKING EXTENSIVE EXPERIENCE CLEAN FACILITIES GREAT PATIENT SERVICE Copyright © 2026 Dr NN Buthelezi | Designed By Abuhle Business Projects ",
+      "wordCount": 219,
+      "visible": "Skip to content Specialist Physician & Gastroenterologist Home About Us Services Procedures Contact Us A consultation with a specialist is the first step towards diagnosing and treating your digestive disorder A consultation with a specialist is the first step towards diagnosing and treating your digestive disorder Specialist Physician & Gastroenterologist Our expert gastroenterologists specialise in the diagnosis and management of a range of conditions affecting the gastrointestinal tract and liver, including bowel cancer screening, iron deficiency anaemia, irritable bowel syndrome, inflammatory bowel disease, coeliac disease, gastro-oesophageal reflux disease, hepatitis and more. We strive to provide quality, accessible and affordable care and services for our patients in the form of consultation, gastroscopy, colonoscopy and capsule endoscopy. The Benefits Of Seeing A Gastroenterologist Seeing a gastroenterologist may help you detect chronic abdominal illnesses early in order to get the right treatment before the illness can get worse. BOOK APPOINTMENT Why Choose Us? Our medical practice situated in the heart of Durban at Durban Medical Center. We provide comprehensive innovative medical and endoscopic disease management. Our expert Dr NN Buthelezi works tirelessly to give each patient undivided focus and attention. EASY ONLINE BOOKING EXTENSIVE EXPERIENCE CLEAN FACILITIES GREAT PATIENT SERVICE Copyright © 2026 Dr NN Buthelezi | Designed By Abuhle Business Projects",
+      "visibleWordCount": 209
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 2302203,
+      "jsBytes": 842155,
+      "cssBytes": 323504,
+      "imgBytes": 1016356,
+      "fontBytes": 45840,
+      "htmlBytes": 60109,
+      "mediaBytes": 0,
+      "requestCount": 66,
+      "largestJs": "m202612070101/show_ads_impl_fy2021.js (174 KB)",
+      "heaviest": [
+        {
+          "url": "https://drnnbuthelezi.co.za/wp-content/uploads/2022/01/Gastro-2-e1641656819290.png",
+          "kind": "img",
+          "bytes": 563552
+        },
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612070101/show_ads_impl_fy2021.js",
+          "kind": "js",
+          "bytes": 177667
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto+Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CMontserrat%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CPoppins%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&display=auto&ver=6.9.7",
+          "kind": "css",
+          "bytes": 170654
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-3L26NSFTVK&cx=c&gtm=4e6c81",
+          "kind": "js",
+          "bytes": 165737
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-5V9KJCEJ7K&cx=c&gtm=4e6c81",
+          "kind": "js",
+          "bytes": 163111
+        },
+        {
+          "url": "https://drnnbuthelezi.co.za/wp-content/uploads/2022/02/photo_2022-02-24_15-53-08-e1646648738376.jpg",
+          "kind": "img",
+          "bytes": 146026
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=UA-222719855-1",
+          "kind": "js",
+          "bytes": 137225
+        },
+        {
+          "url": "https://drnnbuthelezi.co.za/wp-content/uploads/2021/12/pexels-pixabay-40568.jpg",
+          "kind": "img",
+          "bytes": 112428
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "@id": "https://drnnbuthelezi.co.za/#website",
+              "url": "https://drnnbuthelezi.co.za/",
+              "name": "Dr NN Buthelezi",
+              "description": "Specialist Physician & Gastroenterologist",
+              "inLanguage": "en-US",
+              "publisher": {
+                "@id": "https://drnnbuthelezi.co.za/#organization"
+              },
+              "potentialAction": {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://drnnbuthelezi.co.za/?s={search_term_string}"
+                },
+                "query-input": "required name=search_term_string"
+              }
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://drnnbuthelezi.co.za/#organization",
+              "name": "23 Sun Stone",
+              "url": "https://drnnbuthelezi.co.za/",
+              "logo": {
+                "@type": "ImageObject",
+                "@id": "https://drnnbuthelezi.co.za/#organizationLogo",
+                "url": "https://drnnbuthelezi.co.za/wp-content/uploads/2022/01/cropped-Dr-B-White-Background-e1641360789398.jpg",
+                "width": 1392,
+                "height": 428
+              },
+              "image": {
+                "@id": "https://drnnbuthelezi.co.za/#organizationLogo"
+              },
+              "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+27313094385",
+                "contactType": "Customer Support"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://drnnbuthelezi.co.za/#breadcrumblist",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "@id": "https://drnnbuthelezi.co.za/#listItem",
+                  "position": 1,
+                  "item": {
+                    "@type": "WebPage",
+                    "@id": "https://drnnbuthelezi.co.za/",
+                    "name": "Home",
+                    "description": "Specialist Physician & Gastroenterologist",
+                    "url": "https://drnnbuthelezi.co.za/"
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://drnnbuthelezi.co.za/#webpage",
+              "url": "https://drnnbuthelezi.co.za/",
+              "name": "Dr NN Buthelezi ‣ Specialist Physician & Gastroenterologist",
+              "description": "Specialist Physician & Gastroenterologist",
+              "inLanguage": "en-US",
+              "isPartOf": {
+                "@id": "https://drnnbuthelezi.co.za/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://drnnbuthelezi.co.za/#breadcrumblist"
+              },
+              "datePublished": "2019-11-30T13:32:10+00:00",
+              "dateModified": "2022-03-13T21:23:53+00:00"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 2,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#bbbbbb",
+          "weight": 56
+        },
+        {
+          "hex": "#492cdd",
+          "weight": 53
+        },
+        {
+          "hex": "#383e41",
+          "weight": 19
+        },
+        {
+          "hex": "#212529",
+          "weight": 9
+        },
+        {
+          "hex": "#145c99",
+          "weight": 6
+        },
+        {
+          "hex": "#9900ef",
+          "weight": 6
+        },
+        {
+          "hex": "#35ac39",
+          "weight": 6
+        },
+        {
+          "hex": "#eeeeee",
+          "weight": 5
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#5bc0de",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "header bg"
+        }
+      ],
+      "fonts": [
+        "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "\"Times New Roman\"",
+        "Poppins, sans-serif"
+      ],
+      "logoUrl": "https://drnnbuthelezi.co.za/wp-content/uploads/2022/01/cropped-Dr-B-White-Background-e1641360789398.jpg",
+      "wordmark": "Specialist Physician & Gastroenterologist"
+    },
+    "rawHtmlBytes": 94639,
+    "_rendered": true
+  }
+}

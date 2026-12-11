@@ -1,0 +1,298 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:13:40.087Z",
+  "url": "projectempower.org.za",
+  "slug": "project-empower",
+  "business": {
+    "name": "Project Empower",
+    "location": "Durban CBD",
+    "sector": "NGO",
+    "website": "https://projectempower.org.za/",
+    "linkedin": "",
+    "phone": "031 301 3581",
+    "phoneRejected": "",
+    "email": "info@projectempower.org.za",
+    "whatsapp": "",
+    "contactName": "Laura Washington",
+    "contactRole": "Director",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\project-empower\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\project-empower\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 1458,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\project-empower\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\project-empower\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 1373,
+      "docWidth": 1156,
+      "innerWidth": 1156
+    }
+  },
+  "signals": {
+    "input": "projectempower.org.za",
+    "fetchedAt": "2026-12-10T16:13:26.195Z",
+    "http": {
+      "finalUrl": "https://projectempower.org.za/",
+      "origin": "https://projectempower.org.za",
+      "status": 200,
+      "ttfbMs": 150,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "201",
+        "content-type": "text/html",
+        "date": "Thu, 10 Dec 2026 16:13:18 GMT",
+        "etag": "\"100-5afbd4f241dc0-gzip\"",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Sun, 20 Sep 2020 11:48:15 GMT",
+        "server": "Apache",
+        "upgrade": "h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": "Sun, 20 Sep 2020 11:48:15 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "projectempower.org.za",
+      "validFrom": "Nov 28 13:03:30 2026 GMT",
+      "validTo": "Feb 26 13:03:29 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 78,
+      "altNames": [
+        "projectempower.org.za",
+        "www.projectempower.org.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Project Empower",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "",
+      "lang": "",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [
+        "Click here..."
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 0,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 1,
+      "uniquePaths": 1,
+      "paths": [
+        "/web/index.html"
+      ],
+      "estimatedPageCount": 1,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Welcome To Project Empower",
+      "foldParts": [
+        "Welcome To Project Empower"
+      ],
+      "valuePropAboveFold": false,
+      "foldWords": 4,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "medical"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [],
+      "primaryCtaText": "",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Home About Us Our Team Programmes Our Partners Resources Gallery Contact Us Welcome To Project Empower Since our inception in 2002, Project Empower has worked with more than 100 community-based groups across the KZN province and also in the Eastern Cape and Limpopo to develop and implement interventions that prevent HIV and violence against women. This work was supported by Oxfam Australia, Oxfam in South Africa and NOVIB amongst other donors. Our work has also supported the formation of community-based activist women’s groups who have advocated for the realisation of their rights.. Eight women’s groups in eThekwini informal settlements and a further six in the rural community of Ndumo ensured that women’s health care needs were adequately addressed at primary health care clinics, that community policing forums addressed violence against women, and that women and their interests were represented on ward committees. This work was supported by Oxfam in South Africa, by the Canadian International Development Fund, and by the Joint Gender Fund. From 2011 to 2013, Project Empower partnered with UKZN and the South African Medical Research Council (SAMRC) to prevent violence against women and strengthening youth livelihoods in informal settlements. Together we developed Creating Futures, a livelihoods curriculum which we tested with young people alongside the existing gender transformative curriculum, Stepping Stones. Contact Tel: +27 31 3013581 Physical Address E310 Diakonia Centre, 20 Diakonia Avenue, Durban 4001 Email Address Email:info@projectempower.org.za Director Laura Washington Tel: +27 31 3013581 Email: laura@projectempower.org.za Directions Click here to view map Keep Updated: Subscribe to receive our monthly programmes! Copyright © Project Empower 2020 :: NPO Reg No. 021-763-NPO www.projectempower.org.za ",
+      "wordCount": 266,
+      "visible": " Home About Us Our Team Programmes Our Partners Resources Gallery Contact Us Welcome To Project Empower Since our inception in 2002, Project Empower has worked with more than 100 community-based groups across the KZN province and also in the Eastern Cape and Limpopo to develop and implement interventions that prevent HIV and violence against women. This work was supported by Oxfam Australia, Oxfam in South Africa and NOVIB amongst other donors. Our work has also supported the formation of community-based activist women’s groups who have advocated for the realisation of their rights.. Eight women’s groups in eThekwini informal settlements and a further six in the rural community of Ndumo ensured that women’s health care needs were adequately addressed at primary health care clinics, that community policing forums addressed violence against women, and that women and their interests were represented on ward committees. This work was supported by Oxfam in South Africa, by the Canadian International Development Fund, and by the Joint Gender Fund. From 2011 to 2013, Project Empower partnered with UKZN and the South African Medical Research Council (SAMRC) to prevent violence against women and strengthening youth livelihoods in informal settlements. Together we developed Creating Futures, a livelihoods curriculum which we tested with young people alongside the existing gender transformative curriculum, Stepping Stones. Contact Tel: +27 31 3013581 Physical Address E310 Diakonia Centre, 20 Diakonia Avenue, Durban 4001 Email Address Email:info@projectempower.org.za Director Laura Washington Tel: +27 31 3013581 Email: laura@projectempower.org.za Directions Click here to view map Keep Updated: Subscribe to receive our monthly programmes! Copyright © Project Empower 2020 :: NPO Reg No. 021-763-NPO www.projectempower.org.za",
+      "visibleWordCount": 266
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 669145,
+      "jsBytes": 157148,
+      "cssBytes": 821,
+      "imgBytes": 508007,
+      "fontBytes": 0,
+      "htmlBytes": 3169,
+      "mediaBytes": 0,
+      "requestCount": 17,
+      "largestJs": "js/jquery-1.7.1.min.js (92 KB)",
+      "heaviest": [
+        {
+          "url": "https://projectempower.org.za/images/feature-1.jpg",
+          "kind": "img",
+          "bytes": 141936
+        },
+        {
+          "url": "https://projectempower.org.za/images/feature-2.jpg",
+          "kind": "img",
+          "bytes": 106798
+        },
+        {
+          "url": "https://projectempower.org.za/js/jquery-1.7.1.min.js",
+          "kind": "js",
+          "bytes": 93868
+        },
+        {
+          "url": "https://projectempower.org.za/images/feature-3.jpg",
+          "kind": "img",
+          "bytes": 76382
+        },
+        {
+          "url": "https://projectempower.org.za/images/feature-5.jpg",
+          "kind": "img",
+          "bytes": 68983
+        },
+        {
+          "url": "https://projectempower.org.za/images/feature-4.jpg",
+          "kind": "img",
+          "bytes": 64663
+        },
+        {
+          "url": "https://projectempower.org.za/js/jquery.cycle.all.latest.js",
+          "kind": "js",
+          "bytes": 46061
+        },
+        {
+          "url": "https://projectempower.org.za/images/logo-2.png",
+          "kind": "img",
+          "bytes": 28085
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": true,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 2,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#0000ee",
+          "weight": 19
+        },
+        {
+          "hex": "#2e2f31",
+          "weight": 14
+        },
+        {
+          "hex": "#d69422",
+          "weight": 8
+        },
+        {
+          "hex": "#d69523",
+          "weight": 6
+        },
+        {
+          "hex": "#ff9900",
+          "weight": 5
+        },
+        {
+          "hex": "#231f20",
+          "weight": 2
+        },
+        {
+          "hex": "#eeeeee",
+          "weight": 1
+        },
+        {
+          "hex": "#333333",
+          "weight": 1
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "Verdana, Geneva, sans-serif",
+        "\"Times New Roman\"",
+        "Arial"
+      ],
+      "logoUrl": "",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 256,
+    "_rendered": true
+  }
+}

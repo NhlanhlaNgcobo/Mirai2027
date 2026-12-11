@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:49:45.488Z",
+  "url": "ipcellsa.com",
+  "slug": "ip-cell",
+  "business": {
+    "name": "IP Cell",
+    "location": "Durban CBD",
+    "sector": "Cellphone / electronics retail",
+    "website": "https://ipcellsa.com/",
+    "linkedin": "",
+    "phone": "+27 74 545 0609",
+    "phoneRejected": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\ip-cell\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\ip-cell\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 7703,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\ip-cell\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\ip-cell\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 15042,
+      "docWidth": 429,
+      "innerWidth": 429
+    }
+  },
+  "signals": {
+    "input": "ipcellsa.com",
+    "fetchedAt": "2026-12-10T13:49:22.504Z",
+    "http": {
+      "finalUrl": "https://ipcellsa.com/",
+      "origin": "https://ipcellsa.com",
+      "status": 200,
+      "ttfbMs": 619,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a67cb633ebcaaf5d-DUR",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-security-policy": "default-src 'self' * data: blob: filesystem: about: ws: wss:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://unpkg.com https://cdnjs.cloudflare.com https://app.mbgcart.com https://chatbotbe.digitalmbg.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://unpkg.com https://cdnjs.cloudflare.com https://app.mbgcart.com https://chatbotbe.digitalmbg.com; font-src 'self' https://fonts.gstatic.com data: https://cdn.jsdelivr.net https://unpkg.com https://cdnjs.cloudflare.com; img-src 'self' data: http: https:; connect-src 'self' *; frame-src 'self' *; frame-ancestors 'self' *; object-src 'none'",
+        "content-type": "text/html; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Thu, 10 Dec 2026 13:49:14 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "origin-agent-cluster": "?1",
+        "permissions-policy": "geolocation=(), microphone=(), camera=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cnzwSymyVyNwp7rZSSCLRc8435GglqQftLebu9laeLlL8Rtl5vVp7%2Fh7%2BE%2BlOvUl%2Fh2Lqj5B1zX3cP6XNplM4rj9n3glvmClyQl5kANXd9OKj9odInO4%2FWI48Cl9AiE%3D\"}]}",
+        "server": "cloudflare",
+        "strict-transport-security": "max-age=15552000; includeSubDomains",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding, Origin",
+        "x-content-type-options": "nosniff",
+        "x-dns-prefetch-control": "off",
+        "x-download-options": "noopen",
+        "x-frame-options": "SAMEORIGIN",
+        "x-permitted-cross-domain-policies": "none",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "cloudflare",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Google Trust Services",
+      "subject": "ipcellsa.com",
+      "validFrom": "Dec  4 20:21:29 2026 GMT",
+      "validTo": "Mar  4 21:20:11 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 84,
+      "altNames": [
+        "ipcellsa.com",
+        "*.ipcellsa.com"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Best Home Appliances in Durban | IP CELL",
+      "description": "IP CELL Durban specialises in mobile phones, accessories, LED TVs, laptops, home appliances and electronics. Best prices in Durban Central, KwaZulu-Natal. Call 9624368292.",
+      "canonical": "https://ipcellsa.com/",
+      "robotsMeta": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "",
+      "ogTitle": "Best Home Appliances in Durban | IP CELL"
+    },
+    "headings": {
+      "h1": [
+        "Best Home Appliances in Durban Electronics & Mobile Tech"
+      ],
+      "h2": [
+        "Durban's Trusted Home Appliances Store",
+        "Weekend Mega Sale",
+        "Home Appliances & Electronics in Durban",
+        "Hours & Contact",
+        "Home Appliances in Durban FAQs",
+        "Home Appliances Across Durban",
+        "Home Appliances in Durban for Every Home"
+      ],
+      "h3": [
+        "Mobile Phones",
+        "Phone Covers & Screen Glass",
+        "Earphones & AirPods",
+        "Speakers & Audio",
+        "LED & LCD TVs",
+        "Laptops & Accessories",
+        "Computer Accessories",
+        "Chargers & Power Banks",
+        "Cables & Networking",
+        "Mobile Repair",
+        "Home Appliances",
+        "Gadgets & Tech",
+        "🕐 Store Hours",
+        "📞 Get In Touch",
+        "Follow IP CELL on Social Media",
+        "Do you sell home appliances in Durban?",
+        "Do you repair mobile phones?",
+        "Where are you located?",
+        "Are you open every day?"
+      ],
+      "h4": [
+        "Quick Links",
+        "Contact"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 0,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 24,
+      "uniquePaths": 1,
+      "paths": [
+        "/cdn-cgi/l/email-protection"
+      ],
+      "estimatedPageCount": 1,
+      "isSinglePage": true
+    },
+    "clarity": {
+      "aboveFoldText": "DURBAN CENTRAL · SINCE 2017 · Best Home Appliances in Durban Electronics & Mobile Tech · Mobile phones, accessories, LED TVs, laptops, home appliances and the latest gadgets — all at competitive prices with expert advice in the heart of Durban. · 🛒 Browse Products 📍 Find Us · 📱 Open Now ⚡ Best Prices 🔧 Mobile Repair",
+      "foldParts": [
+        "DURBAN CENTRAL · SINCE 2017",
+        "Best Home Appliances in Durban Electronics & Mobile Tech",
+        "Mobile phones, accessories, LED TVs, laptops, home appliances and the latest gadgets — all at competitive prices with expert advice in the heart of Durban.",
+        "🛒 Browse Products 📍 Find Us",
+        "📱 Open Now ⚡ Best Prices 🔧 Mobile Repair"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 58,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact",
+          "href": "#contact"
+        },
+        {
+          "text": "📞 9624368292",
+          "href": "tel:9624368292"
+        },
+        {
+          "text": "🛒 Browse Products",
+          "href": "#services"
+        },
+        {
+          "text": "📍 Find Us",
+          "href": "#contact"
+        },
+        {
+          "text": "👍 Facebook",
+          "href": "https://www.facebook.com/share/15uKRixMV1c/?mibextid=wwXIfr"
+        },
+        {
+          "text": "Contact",
+          "href": "#contact"
+        }
+      ],
+      "primaryCtaText": "Contact",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:9624368292",
+        "tel:9624368292",
+        "tel:+27745450609",
+        "tel:9624368292",
+        "tel:+27745450609"
+      ],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " IPCELLSA Home About Products Contact 📞 9624368292 ☰ Durban Central · Since 2017 Best Home Appliances in Durban Electronics & Mobile Tech Mobile phones, accessories, LED TVs, laptops, home appliances and the latest gadgets — all at competitive prices with expert advice in the heart of Durban. 🛒 Browse Products 📍 Find Us 📱 Open Now ⚡ Best Prices 🔧 Mobile Repair Mobile Phones LED & LCD TVs Laptop Accessories Bluetooth Speakers AirPods & Earphones Power Banks HDMI & LAN Cables Mobile Repair Home Appliances Computer Accessories Chargers & Adapters Wireless Devices Mobile Phones LED & LCD TVs Laptop Accessories Bluetooth Speakers AirPods & Earphones Power Banks HDMI & LAN Cables Mobile Repair Home Appliances Computer Accessories Chargers & Adapters Wireless Devices 📱Phones 🎧Audio 📺TVs 💻Laptops 🔌Chargers 🏠Appliances 8+ Years Open 500+ Products 7/7 Open Daily About IP CELL Durban's Trusted Home Appliances Store At IP CELL Durban, we specialise in a wide range of mobile accessories, gadgets, electronics, home appliances, and technology products — offering quality products at competitive prices, backed by friendly customer service and expert advice. Located in the heart of Durban Central, we serve customers across KwaZulu-Natal with reliable products and great value for all your technology and home electronics needs. Quality products at competitive prices Expert advice from our knowledgeable team Open 7 days a week — 7 AM to 6 PM Mobile phone repair services available Huge selection of accessories & gadgets 🔥 Weekend Deals Weekend Mega Sale Every weekend we bring you exciting new deals on different products across our store. Enjoy amazing discounts on selected electronics, accessories, appliances, and much more. New offers every weekend — limited-time deals at unbeatable prices. 50% 50% OFF Products & Services Home Appliances & Electronics in Durban From mobile phones to home appliances, we stock a comprehensive range of quality electronics at great prices. 📱Mobile PhonesLatest smartphones and feature phones from top brands at competitive prices. 📲Phone Covers & Screen GlassPremium cellphone covers, tempered glass, and screen protectors for all models. 🎧Earphones & AirPodsWired earphones, AirPods, and true wireless earbuds from leading brands. 🔊Speakers & AudioBluetooth speakers, soundbars, and portable audio equipment for every need. 📺LED & LCD TVsSmart TVs and entertainment systems in a variety of sizes and specifications. 💻Laptops & AccessoriesLaptop accessories, bags, cooling pads, and peripherals to enhance productivity. ⌨️Computer AccessoriesKeyboards, mice, webcams, USB hubs, and everything for your workstation. 🔌Chargers & Power BanksFast chargers, wireless chargers, and high-capacity power banks for all devices. 🌐Cables & NetworkingHDMI cables, LAN cables, USB cables, adapters, and networking equipment. 🔧Mobile RepairProfessional cell phone repair services including screen replacements and parts. 🏠Home AppliancesElectronic home appliances and smart home devices for modern living. 🎮Gadgets & TechThe latest gadgets, smart wearables, and innovative technology products. Visit Us Hours & Contact 🕐 Store Hours Monday07:00 – 18:00Open Tuesday07:00 – 18:00Open Wednesday07:00 – 18:00Open Thursday07:00 – 18:00Open Friday07:00 – 18:00Open Saturday07:00 – 18:00Open Sunday07:00 – 18:00Open 📞 Get In Touch 📍 Address 63 Victoria Street, Durban Central Durban, KwaZulu-Natal, 4001 South Africa 📱 Phone 9624368292 +27 74 545 0609 ✉️ Email rafikmemon473@gmail.com Follow IP CELL on Social Media 👍 Facebook 📸 Instagram 🗺️ Google Maps FAQs Home Appliances in Durban FAQs Do you sell home appliances in Durban?Yes, we stock a wide selection of home appliances and electronics. Do you repair mobile phones?Yes, we offer professional repair services. Where are you located?63 Victoria Street, Durban Central. Are you open every day?Yes, Monday to Sunday from 7:00 AM to 6:00 PM. Service Areas Home Appliances Across Durban We proudly serve Durban Central, Berea, Glenwood, Musgrave, Morningside, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Amanzimtoti, Umhlanga, Durban North, Bluff, Hillcrest, Kloof, Queensburgh, Mount Edgecombe and surrounding areas. IP CELL offers mobile phones, LED TVs, laptops, accessories, computer peripherals, chargers, networking products and home appliances for customers across Durban. Our experienced team helps customers choose quality products at competitive prices with dependable after-sales support. Why Choose UsHome Appliances in Durban for Every HomeIP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IPCELLSA Your trusted electronics and mobile technology store in Durban Central. Quality products, competitive prices, and expert advice — open every day of the week. Quick Links Home About Us Products Contact Contact 9624368292 +27 74 545 0609 rafikmemon473@gmail.com 63 Victoria Street, Durban, 4001 © 2026 IP CELL. All rights reserved. | ipcellsa.com Powered By MBG Card Pvt. Ltd. ",
+      "wordCount": 1597,
+      "visible": "IPCELLSA Home About Products Contact 📞 9624368292 DURBAN CENTRAL · SINCE 2017 Best Home Appliances in Durban Electronics & Mobile Tech Mobile phones, accessories, LED TVs, laptops, home appliances and the latest gadgets — all at competitive prices with expert advice in the heart of Durban. 🛒 Browse Products 📍 Find Us 📱 Open Now ⚡ Best Prices 🔧 Mobile Repair MOBILE PHONES LED & LCD TVS LAPTOP ACCESSORIES BLUETOOTH SPEAKERS AIRPODS & EARPHONES POWER BANKS HDMI & LAN CABLES MOBILE REPAIR HOME APPLIANCES COMPUTER ACCESSORIES CHARGERS & ADAPTERS WIRELESS DEVICES MOBILE PHONES LED & LCD TVS LAPTOP ACCESSORIES BLUETOOTH SPEAKERS AIRPODS & EARPHONES POWER BANKS HDMI & LAN CABLES MOBILE REPAIR HOME APPLIANCES COMPUTER ACCESSORIES CHARGERS & ADAPTERS WIRELESS DEVICES 📱 PHONES 🎧 AUDIO 📺 TVS 💻 LAPTOPS 🔌 CHARGERS 🏠 APPLIANCES 8+ YEARS OPEN 500+ PRODUCTS 7/7 OPEN DAILY ABOUT IP CELL Durban's Trusted Home Appliances Store At IP CELL Durban, we specialise in a wide range of mobile accessories, gadgets, electronics, home appliances, and technology products — offering quality products at competitive prices, backed by friendly customer service and expert advice. Located in the heart of Durban Central, we serve customers across KwaZulu-Natal with reliable products and great value for all your technology and home electronics needs. Quality products at competitive prices Expert advice from our knowledgeable team Open 7 days a week — 7 AM to 6 PM Mobile phone repair services available Huge selection of accessories & gadgets 🔥 Weekend Deals Weekend Mega Sale Every weekend we bring you exciting new deals on different products across our store. Enjoy amazing discounts on selected electronics, accessories, appliances, and much more. New offers every weekend — limited-time deals at unbeatable prices. 50% 50% OFF PRODUCTS & SERVICES Home Appliances & Electronics in Durban From mobile phones to home appliances, we stock a comprehensive range of quality electronics at great prices. 📱 Mobile Phones Latest smartphones and feature phones from top brands at competitive prices. 📲 Phone Covers & Screen Glass Premium cellphone covers, tempered glass, and screen protectors for all models. 🎧 Earphones & AirPods Wired earphones, AirPods, and true wireless earbuds from leading brands. 🔊 Speakers & Audio Bluetooth speakers, soundbars, and portable audio equipment for every need. 📺 LED & LCD TVs Smart TVs and entertainment systems in a variety of sizes and specifications. 💻 Laptops & Accessories Laptop accessories, bags, cooling pads, and peripherals to enhance productivity. ⌨️ Computer Accessories Keyboards, mice, webcams, USB hubs, and everything for your workstation. 🔌 Chargers & Power Banks Fast chargers, wireless chargers, and high-capacity power banks for all devices. 🌐 Cables & Networking HDMI cables, LAN cables, USB cables, adapters, and networking equipment. 🔧 Mobile Repair Professional cell phone repair services including screen replacements and parts. 🏠 Home Appliances Electronic home appliances and smart home devices for modern living. 🎮 Gadgets & Tech The latest gadgets, smart wearables, and innovative technology products. VISIT US Hours & Contact 🕐 Store Hours Monday 07:00 – 18:00 OPEN Tuesday 07:00 – 18:00 OPEN Wednesday 07:00 – 18:00 OPEN Thursday 07:00 – 18:00 OPEN Friday 07:00 – 18:00 OPEN Saturday 07:00 – 18:00 OPEN Sunday 07:00 – 18:00 OPEN 📞 Get In Touch 📍 ADDRESS 63 Victoria Street, Durban Central Durban, KwaZulu-Natal, 4001 South Africa 📱 PHONE 9624368292 +27 74 545 0609 ✉️ EMAIL rafikmemon473@gmail.com Follow IP CELL on Social Media 👍 Facebook 📸 Instagram 🗺️ Google Maps FAQS Home Appliances in Durban FAQs Do you sell home appliances in Durban? Yes, we stock a wide selection of home appliances and electronics. Do you repair mobile phones? Yes, we offer professional repair services. Where are you located? 63 Victoria Street, Durban Central. Are you open every day? Yes, Monday to Sunday from 7:00 AM to 6:00 PM. SERVICE AREAS Home Appliances Across Durban We proudly serve Durban Central, Berea, Glenwood, Musgrave, Morningside, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Amanzimtoti, Umhlanga, Durban North, Bluff, Hillcrest, Kloof, Queensburgh, Mount Edgecombe and surrounding areas. IP CELL offers mobile phones, LED TVs, laptops, accessories, computer peripherals, chargers, networking products and home appliances for customers across Durban. Our experienced team helps customers choose quality products at competitive prices with dependable after-sales support. WHY CHOOSE US Home Appliances in Durban for Every Home IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IP CELL is a trusted destination for home appliances in Durban, offering reliable products for homes, offices and businesses. Customers visit our Durban Central showroom for kitchen appliances, entertainment products, televisions, chargers, accessories, networking devices, mobile phones, laptops and smart gadgets. We focus on genuine products, competitive pricing, knowledgeable assistance and dependable after-sales support. Whether you are replacing an old appliance, upgrading your television, purchasing accessories for your mobile phone or looking for practical home electronics, our team helps you choose the right solution. We proudly serve Durban Central, Berea, Musgrave, Morningside, Glenwood, Overport, Umbilo, Sydenham, Westville, Pinetown, Phoenix, Chatsworth, Durban North, Umhlanga, Bluff, Queensburgh, Hillcrest, Kloof and nearby communities. IPCELLSA Your trusted electronics and mobile technology store in Durban Central. Quality products, competitive prices, and expert advice — open every day of the week. QUICK LINKS Home About Us Products Contact CONTACT 9624368292 +27 74 545 0609 rafikmemon473@gmail.com 63 Victoria Street, Durban, 4001 © 2026 IP CELL. All rights reserved. | ipcellsa.com Powered By MBG Card Pvt. Ltd.",
+      "visibleWordCount": 1646
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 731774,
+      "jsBytes": 482832,
+      "cssBytes": 102678,
+      "imgBytes": 0,
+      "fontBytes": 91588,
+      "htmlBytes": 54598,
+      "mediaBytes": 0,
+      "requestCount": 26,
+      "largestJs": "4d/places.js (99 KB)",
+      "heaviest": [
+        {
+          "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/4d/places.js",
+          "kind": "js",
+          "bytes": 101820
+        },
+        {
+          "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/4d/main.js",
+          "kind": "js",
+          "bytes": 87355
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=en",
+          "kind": "css",
+          "bytes": 86825
+        },
+        {
+          "url": "https://maps.gstatic.com/maps-api-v3/embed/js/67/4d/init_embed.js",
+          "kind": "js",
+          "bytes": 75840
+        },
+        {
+          "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/4d/util.js",
+          "kind": "js",
+          "bytes": 72384
+        },
+        {
+          "url": "https://ipcellsa.com/",
+          "kind": "html",
+          "bytes": 53590
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "kind": "font",
+          "bytes": 48368
+        },
+        {
+          "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/4d/common.js",
+          "kind": "js",
+          "bytes": 38417
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain; charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "application/xml; charset=utf-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          "name": "IP CELL",
+          "url": "https://ipcellsa.com/",
+          "telephone": "+27 74 545 0609",
+          "email": "rafikmemon473@gmail.com",
+          "image": "https://ipcellsa.com/logo.png",
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "63 Victoria Street",
+            "addressLocality": "Durban",
+            "addressRegion": "KwaZulu-Natal",
+            "postalCode": "4001",
+            "addressCountry": "ZA"
+          },
+          "openingHours": "Mo-Su 07:00-18:00"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://ipcellsa.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Home Appliances Durban",
+              "item": "https://ipcellsa.com/"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you sell home appliances in Durban?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We stock quality home appliances and electronics."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you repair mobile phones?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We provide mobile phone repair services."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where are you located?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "63 Victoria Street, Durban Central."
+              }
+            }
+          ]
+        }
+      ],
+      "types": [
+        "LocalBusiness",
+        "PostalAddress",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#e8edf5",
+          "weight": 209
+        },
+        {
+          "hex": "#00d4ff",
+          "weight": 155
+        },
+        {
+          "hex": "#141b2d",
+          "weight": 85
+        },
+        {
+          "hex": "#8892a4",
+          "weight": 49
+        },
+        {
+          "hex": "#ff6b00",
+          "weight": 39
+        },
+        {
+          "hex": "#22c55e",
+          "weight": 28
+        },
+        {
+          "hex": "#1c2537",
+          "weight": 27
+        },
+        {
+          "hex": "#0a0e1a",
+          "weight": 26
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ff6b00",
+          "why": "button bg"
+        },
+        {
+          "hex": "#141b2d",
+          "why": "button bg"
+        },
+        {
+          "hex": "#0a0e1a",
+          "why": "header bg"
+        },
+        {
+          "hex": "#00d4ff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Inter, sans-serif",
+        "Rajdhani, sans-serif",
+        "Orbitron, monospace"
+      ],
+      "logoUrl": "",
+      "wordmark": "IPCELLSA"
+    },
+    "rawHtmlBytes": 53223,
+    "_rendered": true
+  }
+}

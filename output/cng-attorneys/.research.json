@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T15:32:53.834Z",
+  "url": "cngattorneys.co.za",
+  "slug": "cng-attorneys",
+  "business": {
+    "name": "CNG Attorneys",
+    "location": "La Lucia Ridge",
+    "sector": "Attorneys - full service",
+    "website": "https://cngattorneys.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "info@cngattorneys.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "All-female owned, B-BBEE Level 1. Head office La Lucia Ridge, also Ballito."
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\cng-attorneys\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\cng-attorneys\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 2902,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\cng-attorneys\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\cng-attorneys\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 3037,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "cngattorneys.co.za",
+    "fetchedAt": "2026-09-14T15:32:35.682Z",
+    "http": {
+      "finalUrl": "https://cngattorneys.co.za/",
+      "origin": "https://cngattorneys.co.za",
+      "status": 200,
+      "ttfbMs": 441,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, h3-Q050=\":443\"; ma=2592000, h3-Q046=\":443\"; ma=2592000, h3-Q043=\":443\"; ma=2592000, quic=\":443\"; ma=2592000; v=\"43,46\"",
+        "cache-control": "public, max-age=86400",
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 15:32:22 GMT",
+        "expires": "Tue, 15 Sep 2026 15:32:22 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://cngattorneys.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://cngattorneys.co.za/wp-json/wp/v2/pages/6>; rel=\"alternate\"; type=\"application/json\", <https://cngattorneys.co.za/>; rel=shortlink",
+        "server": "LiteSpeed",
+        "set-cookie": "_sfs_id=eb83d3762509efb7a163e477585510b41789399942; expires=Mon, 14-Sep-2026 16:32:22 GMT; Max-Age=3600; path=/; secure; HttpOnly",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding,User-Agent,User-Agent",
+        "x-powered-by": "PHP/7.4.33",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "LiteSpeed",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "*.cngattorneys.co.za",
+      "validFrom": "Sep  3 05:39:18 2026 GMT",
+      "validTo": "Dec  2 05:39:17 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 79,
+      "altNames": [
+        "*.cngattorneys.co.za",
+        "cngattorneys.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "CNG Attorneys - Honest & Ethical Boutique Law Firm in Durban, KZN",
+      "description": "",
+      "canonical": "https://cngattorneys.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "lang": "en-ZA",
+      "generator": "WordPress 6.0.14"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Honest & EthicalBoutique Law Firm in Durban, KZN"
+      ],
+      "h2": [
+        "WHOis CNG Attorneys?",
+        "YOU ARE OUR PRIORITY",
+        "WHATareas of law do we practice",
+        "CONNECTwith us",
+        "JURISDICTIONS"
+      ],
+      "h3": [
+        "Litigation",
+        "Commercial Law",
+        "Family Law",
+        "Wills & Estates",
+        "Construction Law",
+        "Trusts",
+        "Property Law",
+        "Criminal Law"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 12,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 41,
+      "uniquePaths": 14,
+      "paths": [
+        "/",
+        "/about-cng-attorneys",
+        "/what-is-litigation",
+        "/construction-law",
+        "/family-law",
+        "/wills-and-estates",
+        "/trusts",
+        "/property-law",
+        "/criminal-law",
+        "/commercial-law",
+        "/legal-news",
+        "/cost-calculator",
+        "/contact-us",
+        "/what-is-civil-litigation"
+      ],
+      "estimatedPageCount": 14,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Honest & Ethical Boutique Law Firm in Durban, KZN · BOOK A CONSULTATION AREAS OF LAW · COVID-19 sacoronavirus.co.za SA ONLINE RESOURCE & NEWS PORTAL Emergency Hotline 0800 029 999 Whatsapp Support Line 0600 123 456",
+      "foldParts": [
+        "Honest & Ethical Boutique Law Firm in Durban, KZN",
+        "BOOK A CONSULTATION AREAS OF LAW",
+        "COVID-19 sacoronavirus.co.za SA ONLINE RESOURCE & NEWS PORTAL Emergency Hotline 0800 029 999 Whatsapp Support Line 0600 123 456"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 36,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "construction",
+        "property",
+        "legal",
+        "engineering"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 1
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CONTACT",
+          "href": "https://cngattorneys.co.za/contact-us/"
+        },
+        {
+          "text": "BOOK A CONSULTATION",
+          "href": "https://cngattorneys.co.za/contact-us/"
+        },
+        {
+          "text": "BOOK A CONSULTATION",
+          "href": "https://cngattorneys.co.za/contact-us/"
+        },
+        {
+          "text": "AREAS OF LAW",
+          "href": "#areas-of-law"
+        },
+        {
+          "text": "LEARN MORE ABOUT US",
+          "href": "https://cngattorneys.co.za/about-cng-attorneys/"
+        },
+        {
+          "text": "LEARN MORE ABOUT US",
+          "href": "https://cngattorneys.co.za/about-cng-attorneys/"
+        },
+        {
+          "text": "BOOK A CONSULTATION",
+          "href": "https://cngattorneys.co.za/contact-us/"
+        },
+        {
+          "text": "Visit our Facebook",
+          "href": "https://www.facebook.com/cngattorneys"
+        },
+        {
+          "text": "Contact",
+          "href": "https://cngattorneys.co.za/contact-us/"
+        }
+      ],
+      "primaryCtaText": "CONTACT",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:info@cngattorneys.co.za",
+        "mailto:ballito@cngattorneys.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " HOME ABOUT AREAS OF LAW Litigation Construction Law Family Law Wills and Estates Trusts Property Law Criminal Law Commercial Law LEGAL NEWS COST CALCULATOR CONTACT BOOK A CONSULTATION Honest & EthicalBoutique Law Firm in Durban, KZNBOOK A CONSULTATIONAREAS OF LAWCOVID-19sacoronavirus.co.zaSA ONLINE RESOURCE & NEWS PORTALEmergency Hotline 0800 029 999Whatsapp Support Line 0600 123 456WHOis CNG Attorneys?LEARN MORE ABOUT USWe are an all female owned business and proud to be a B-BBEE Level 2 Contributor, but most importantly we’re passionate about people and helping them succeed. We strive to be one of the top law firms in Durban by truly connecting with our clients, as we create personal and hand-crafted solutions to meet your legal needs.Whether you’re an individual or large corporate we believe you deserve the best legal service.YOU ARE OUR PRIORITYWHATareas of law do we practiceBeing a full-service law firm, our attorneys are experts in multiple areas of law in order to suit all the needs of our clients.LitigationThe process of taking a case to a court of law so that a judgment can be made.Commercial LawCommercial Law is an area of the law that applies to the rights, relations, & conduct of persons & businesses engaged in commerce, merchandising, trade, and sales.Family LawFamily law is an area of the law that deals with family matters and domestic relations.Wills & EstatesWills & Estates is an area of the law which regulates wills, trusts, probate and other subjects related to the management of another’s property.Construction LawConstruction law is the area of law that deals with matters relating to building construction, engineering, and related fields.TrustsA trust is a relationship where property is held by one party for the benefit of another party.Property LawProperty law is the area of law that governs the various forms of ownership and tenancy in real property and in personal property.Criminal LawCriminal law is the area of law that relates to crime.CONNECTwith usWe’d love to connect with you and assistyou with any legal matter that we can.LEARN MORE ABOUT USJURISDICTIONSDurbanHigh Court, Magistrate’s Court& Masters OfficeOther Magistrate’s CourtsPinetown, Verulam, Chatsworth,Umlazi & NtuzumaBOOK A CONSULTATIONCNG Attorneys Inc. is a full service law ﬁrm based in Durban. We’re a B-BBEE Level 1 Contributor and an all female owned entity.Our attorneys are experts in multiple areas of law in order to serve our client's every need. Our mission is to see our clients succeed, as they are our number one priority.Visit our FacebookVisit our InstagramVisit our LinkedInLa Lucia Ridge Office Estate (Head Office) 7 Nollsworth Office Park,La Lucia Ridge Office Estate, Durban, 4302 031 826 4000F 086 762 3472 info@cngattorneys.co.zaBallito 3 Wimble Close, Ballito, 4420, KZN 031 003 4359 ballito@cngattorneys.co.za Post Box PostNet Suite 116, Private Bag X02, Glenashley, 4022Home | Areas of Law | Legal News | About | ContactCopyright ©2019 CNG Attorneys, All Rights Reserved. linkedin facebook pinterest youtube rss twitter instagram facebook-blank rss-blank linkedin-blank pinterest youtube twitter instagram ",
+      "wordCount": 480,
+      "visible": "HOME ABOUT AREAS OF LAW LEGAL NEWS COST CALCULATOR CONTACT BOOK A CONSULTATION Honest & Ethical Boutique Law Firm in Durban, KZN BOOK A CONSULTATION AREAS OF LAW COVID-19 sacoronavirus.co.za SA ONLINE RESOURCE & NEWS PORTAL Emergency Hotline 0800 029 999 Whatsapp Support Line 0600 123 456 WHO is CNG Attorneys? LEARN MORE ABOUT US We are an all female owned business and proud to be a B-BBEE Level 2 Contributor, but most importantly we’re passionate about people and helping them succeed. We strive to be one of the top law firms in Durban by truly connecting with our clients, as we create personal and hand-crafted solutions to meet your legal needs. Whether you’re an individual or large corporate we believe you deserve the best legal service. YOU ARE OUR PRIORITY WHAT areas of law do we practice Being a full-service law firm, our attorneys are experts in multiple areas of law in order to suit all the needs of our clients. Litigation The process of taking a case to a court of law so that a judgment can be made. Commercial Law Commercial Law is an area of the law that applies to the rights, relations, & conduct of persons & businesses engaged in commerce, merchandising, trade, and sales. Family Law Family law is an area of the law that deals with family matters and domestic relations. Wills & Estates Wills & Estates is an area of the law which regulates wills, trusts, probate and other subjects related to the management of another’s property. Construction Law Construction law is the area of law that deals with matters relating to building construction, engineering, and related fields. Trusts A trust is a relationship where property is held by one party for the benefit of another party. Property Law Property law is the area of law that governs the various forms of ownership and tenancy in real property and in personal property. Criminal Law Criminal law is the area of law that relates to crime. CONNECT with us We’d love to connect with you and assist you with any legal matter that we can. LEARN MORE ABOUT US JURISDICTIONS Durban High Court, Magistrate’s Court & Masters Office Other Magistrate’s Courts Pinetown, Verulam, Chatsworth, Umlazi & Ntuzuma BOOK A CONSULTATION CNG Attorneys Inc. is a full service law ﬁrm based in Durban. We’re a B-BBEE Level 1 Contributor and an all female owned entity. Our attorneys are experts in multiple areas of law in order to serve our client's every need. Our mission is to see our clients succeed, as they are our number one priority. La Lucia Ridge Office Estate (Head Office) 7 Nollsworth Office Park, La Lucia Ridge Office Estate, Durban, 4302 031 826 4000 F 086 762 3472 info@cngattorneys.co.za Ballito 3 Wimble Close, Ballito, 4420, KZN 031 003 4359 ballito@cngattorneys.co.za Post Box PostNet Suite 116, Private Bag X02, Glenashley, 4022 Home | Areas of Law | Legal News | About | Contact Copyright ©2019 CNG Attorneys, All Rights Reserved.",
+      "visibleWordCount": 499
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": true,
+      "gtm": true,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 3834239,
+      "jsBytes": 1322369,
+      "cssBytes": 28793,
+      "imgBytes": 2383581,
+      "fontBytes": 48264,
+      "htmlBytes": 51217,
+      "mediaBytes": 0,
+      "requestCount": 27,
+      "largestJs": "js/all.js (963 KB)",
+      "heaviest": [
+        {
+          "url": "https://cngattorneys.co.za/wp-content/uploads/2020/08/CNGWebsite_Homepage_2020Update1.png",
+          "kind": "img",
+          "bytes": 1907361
+        },
+        {
+          "url": "https://use.fontawesome.com/releases/v5.3.1/js/all.js",
+          "kind": "js",
+          "bytes": 986033
+        },
+        {
+          "url": "https://cngattorneys.co.za/wp-content/uploads/2019/11/accomplished-adults-business-deal-1124065.png",
+          "kind": "img",
+          "bytes": 340354
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-F6VY6H1PP2&cx=c&_slc=1",
+          "kind": "js",
+          "bytes": 159393
+        },
+        {
+          "url": "https://cngattorneys.co.za/wp-content/uploads/2020/01/accomplished-adults-business-deal-scaled_31cf641ad1ce7f09905332ecba2fcd5e.jpg",
+          "kind": "img",
+          "bytes": 126898
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtm.js?id=GTM-5NRKGNH",
+          "kind": "js",
+          "bytes": 125868
+        },
+        {
+          "url": "https://cngattorneys.co.za/",
+          "kind": "html",
+          "bytes": 51217
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptug8zYS_SKggPNyC0ITw.woff2",
+          "kind": "font",
+          "bytes": 48264
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 11,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#404040",
+          "weight": 254
+        },
+        {
+          "hex": "#e3a931",
+          "weight": 188
+        },
+        {
+          "hex": "#101226",
+          "weight": 82
+        },
+        {
+          "hex": "#666666",
+          "weight": 15
+        },
+        {
+          "hex": "#333333",
+          "weight": 7
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#101226",
+          "why": "button bg"
+        },
+        {
+          "hex": "#e3a931",
+          "why": "button border"
+        },
+        {
+          "hex": "#e3a931",
+          "why": "button bg"
+        },
+        {
+          "hex": "#e3a931",
+          "why": "button border"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "button border"
+        },
+        {
+          "hex": "#101226",
+          "why": "button border"
+        },
+        {
+          "hex": "#e3a931",
+          "why": "button border"
+        },
+        {
+          "hex": "#e3a931",
+          "why": "button border"
+        },
+        {
+          "hex": "#101226",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Raleway",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "https://cngattorneys.co.za/wp-content/uploads/2020/01/logo_Logo-1-copy.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 51217,
+    "_rendered": true
+  }
+}

@@ -1,0 +1,779 @@
+{
+  "generatedAt": "2026-09-17T15:28:36.867Z",
+  "business": {
+    "name": "Marco's Italian Umhlanga",
+    "location": "Umhlanga",
+    "sector": "Restaurant — Italian & wood-fired pizza",
+    "website": "https://marcositalian.co.za/",
+    "linkedin": "",
+    "phone": "031 561 1926",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "Marco",
+    "contactRole": "Owner",
+    "contactRoute": "031 561 1926 — family business; ask for Marco. Surname not published, confirm on the call."
+  },
+  "conversionScore": 60,
+  "healthScore": 65,
+  "grade": {
+    "letter": "C",
+    "label": "Underperforming"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 16,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 10,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 13,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 15,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 6,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "No tel: link in page code",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "email-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No email address published",
+      "evidence": "No mailto: link in page code",
+      "effect": "No alternative way to enquire if the form fails",
+      "points": 3
+    },
+    {
+      "id": "h1-present",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No H1 heading on the page",
+      "evidence": "No <h1> in page source",
+      "effect": "Google and screen readers cannot identify the page subject",
+      "points": 4
+    },
+    {
+      "id": "value-prop",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No value proposition visible before scrolling",
+      "evidence": "First screen contains no descriptive copy",
+      "effect": "Visitors bounce before understanding the offer",
+      "points": 4
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "page-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page weight is too heavy for mobile data",
+      "evidence": "8457 KB total transfer",
+      "effect": "Slow on mobile data; hurts Core Web Vitals and rankings",
+      "points": 3
+    },
+    {
+      "id": "js-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Excessive JavaScript for visual effects",
+      "evidence": "1340 KB JavaScript (16% of page weight) - BnqMGSY_YP4cCmbNINHpJPkd/recaptcha__en.js (347 KB)",
+      "effect": "Blocks rendering; main thread busy before content appears",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "image-health",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "Images lack alt text or are broken",
+      "evidence": "14 of 25 images have missing or generic alt text",
+      "effect": "Accessibility and image search visibility",
+      "points": 2
+    },
+    {
+      "id": "ttfb",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Slow server response",
+      "evidence": "TTFB 1011 ms",
+      "effect": "Every page load starts late",
+      "points": 2
+    },
+    {
+      "id": "zoom-enabled",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "Pinch-zoom disabled on mobile",
+      "evidence": "viewport meta: user-scalable=no",
+      "effect": "Accessibility failure flagged by Google",
+      "points": 1
+    },
+    {
+      "id": "awards",
+      "severity": "low",
+      "effort": "quick",
+      "title": "Awards and credentials not shown",
+      "evidence": "No award, certification or accreditation on the page",
+      "effect": "Earned credibility left on the table",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    }
+  ],
+  "wins": [
+    {
+      "id": "form-delivers",
+      "title": "Contact form posts to a live, working endpoint",
+      "evidence": "https://marcositalian.co.za/ -> HTTP 200"
+    },
+    {
+      "id": "testimonials-real",
+      "title": "Testimonials are genuine, with real names",
+      "evidence": "Testimonials carry real names"
+    },
+    {
+      "id": "form-present",
+      "title": "Enquiry form present on the page",
+      "evidence": "1 <form> element(s) found"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"Contact Us\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Nov 13 09:05:00 2026 GMT (60 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "301 -> https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: width=device-width, initial-scale=1.0, maximum-sc…"
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "11 page(s) detected"
+    },
+    {
+      "id": "form-friction",
+      "title": "Enquiry form is short and asks nothing invasive",
+      "evidence": "7 fields, none invasive"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"Contact Us\" above the fold"
+    },
+    {
+      "id": "title-good",
+      "title": "Page title is well-formed and keyword-bearing",
+      "evidence": "<title>Home - Marcos Italian Restaurant Umhlanga</title> (41 chars)"
+    },
+    {
+      "id": "meta-description",
+      "title": "Meta description written and correctly sized",
+      "evidence": "meta description (138 chars)"
+    },
+    {
+      "id": "og-tags",
+      "title": "Social preview (Open Graph) tags present",
+      "evidence": "og:title, og:image present"
+    },
+    {
+      "id": "sitemap",
+      "title": "sitemap.xml published for search engines",
+      "evidence": "/sitemap.xml -> HTTP 200"
+    },
+    {
+      "id": "audience-named",
+      "title": "Page names the industries and customers served",
+      "evidence": "Audience/sector terms present: restaurant, hotel"
+    },
+    {
+      "id": "services-visible",
+      "title": "Services readable without clicking to open panels",
+      "evidence": "Service copy is visible without interaction"
+    },
+    {
+      "id": "testimonials-present",
+      "title": "Testimonials or reviews on the site",
+      "evidence": "8 testimonial block(s)"
+    },
+    {
+      "id": "case-studies",
+      "title": "Portfolio or case studies published",
+      "evidence": "4 case study / portfolio item(s)"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "11 distinct pages linked"
+    },
+    {
+      "id": "schema",
+      "title": "Structured data (schema.org) implemented",
+      "evidence": "JSON-LD: WebPage, ReadAction, BreadcrumbList, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject"
+    },
+    {
+      "id": "robots",
+      "title": "robots.txt published",
+      "evidence": "/robots.txt -> HTTP 200"
+    },
+    {
+      "id": "canonical",
+      "title": "Canonical tag set",
+      "evidence": "canonical -> https://marcositalian.co.za/"
+    },
+    {
+      "id": "client-logos",
+      "title": "Client logos displayed as trust signals",
+      "evidence": "25 client logo images"
+    },
+    {
+      "id": "about-team",
+      "title": "About / team information present",
+      "evidence": "About/team content present"
+    }
+  ],
+  "quickWins": [
+    "analytics",
+    "phone-visible",
+    "email-visible",
+    "h1-present"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.7,
+    "packageTotal": 3999,
+    "customTotal": 10794,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Menu",
+      "Book a table",
+      "Gallery",
+      "About / Our story",
+      "Find us",
+      "Tuesdays",
+      "Thursday",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "marcositalian.co.za",
+    "fetchedAt": "2026-09-14T13:59:21.902Z",
+    "http": {
+      "finalUrl": "https://marcositalian.co.za/",
+      "origin": "https://marcositalian.co.za",
+      "status": 200,
+      "ttfbMs": 1011,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "34667",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 13:59:09 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://marcositalian.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://marcositalian.co.za/wp-json/wp/v2/pages/1904>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://marcositalian.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "marcositalian.co.za",
+      "validFrom": "Aug 15 09:05:01 2026 GMT",
+      "validTo": "Nov 13 09:05:00 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 60,
+      "altNames": [
+        "imap.marcositalian.co.za",
+        "mail.marcositalian.co.za",
+        "marcositalian.co.za",
+        "smtp.marcositalian.co.za",
+        "www.marcositalian.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Home - Marcos Italian Restaurant Umhlanga",
+      "description": "Visit Marcos in Umhlanga and give our delicious wood fired pizzas and authentic home made pastas a try! We know you won't be disappointed.",
+      "canonical": "https://marcositalian.co.za/",
+      "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0",
+      "lang": "en-ZA",
+      "generator": "Divi Child v.0.1.1"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": "Home - Marcos Italian Restaurant Umhlanga"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [
+        "Tuesdays",
+        "Thursday",
+        "PIZZA MENU",
+        "PASTA MENU",
+        "OTHER DISHES"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 25,
+      "missingAlt": 14,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 32,
+      "uniquePaths": 11,
+      "paths": [
+        "/",
+        "/starters",
+        "/light-lunch-menu",
+        "/tasting-menu-2",
+        "/pastas",
+        "/pizzas-2",
+        "/second-courses",
+        "/dessert",
+        "/wine-list",
+        "/contact-us",
+        "/cocktail-menu"
+      ],
+      "estimatedPageCount": 11,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "restaurant",
+        "hotel"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 1
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://marcositalian.co.za/contact-us/"
+        },
+        {
+          "text": "Submit",
+          "href": ""
+        },
+        {
+          "text": "LINKS",
+          "href": ""
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 8,
+      "placeholderTestimonials": [],
+      "clientLogos": 25,
+      "awards": 0,
+      "caseStudies": 4,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://marcositalian.co.za/",
+          "method": "post",
+          "fields": [
+            {
+              "name": "et_pb_contact_name_0",
+              "type": "text",
+              "placeholder": "Name",
+              "required": false,
+              "label": "Name"
+            },
+            {
+              "name": "et_pb_contact_number_0",
+              "type": "text",
+              "placeholder": "Number",
+              "required": false,
+              "label": "Number"
+            },
+            {
+              "name": "et_pb_contact_email_0",
+              "type": "text",
+              "placeholder": "Email",
+              "required": false,
+              "label": "Email"
+            },
+            {
+              "name": "et_pb_contact_date_0",
+              "type": "text",
+              "placeholder": "Date",
+              "required": false,
+              "label": "Date"
+            },
+            {
+              "name": "et_pb_contact_time_0",
+              "type": "text",
+              "placeholder": "Time",
+              "required": false,
+              "label": "Time"
+            },
+            {
+              "name": "et_pb_contact_table_0",
+              "type": "text",
+              "placeholder": "Table Size",
+              "required": false,
+              "label": "Table Size"
+            },
+            {
+              "name": "et_pb_contact_message_0",
+              "type": "textarea",
+              "placeholder": "Send us more info on your booking",
+              "required": false,
+              "label": "Send us more info on your booking"
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://marcositalian.co.za/"
+        }
+      ]
+    },
+    "text": {
+      "body": " Home Menu Starters Light Lunch Menu Tasting Menu Pastas Pizzas Second Courses Dessert Drinks Menu Contact Us Wine List Cocktail Menu Select Page Home Menu Starters Light Lunch Menu Tasting Menu Pastas Pizzas Second Courses Dessert Drinks Menu Contact Us Wine List Cocktail Menu authentic italian trattatoria Marco’s Italian our team “Without a team we’re nothing and without passion we struggle to move forward – my team at Marcos Italian Umhlanga make it easy to enjoy. The passion is in there everyday and that motivates me, that’s my passion to move forward, our team is everything” – Marco Thursday Pizza Night 50% off pizza No take-away | No sharing | A drink must be ordered to qualify Tuesdays Ladies Night Ladies dining with ladies get 50% off main meals. No take-away | No sharing | A drink must be ordered to qualify Thursday Pizza Night 50% off pizza No take-away | No sharing | A drink must be ordered to qualify Tuesdays Ladies Night Ladies dining with ladies get 50% off main meals. No take-away | No sharing | A drink must be ordered to qualify Feeling peckish? choose something from our menu PIZZA MENU Check out our delicious wood fired pizzas! We know you won’t be dissapointed. PASTA MENU Choose between our authentic home made pastas and house favorites. OTHER DISHES Treat yourself with something a little different. We know you’ll love it. We also do take aways, so you can enjoy the great italian aromas and flavors of marco’s in the comfort of your own home! Our Gallery a few of our favourite dishes Happy Customers how they felt From one Italian to another! Best seafood pasta and pizzas ever! Extra garlic extra chilli and loads of authentic flavours! The ambiance and vibe of Marcos Italian is so amazing even my 2 year old can’t get enough of her pasta and sugo! Grazie mile! Salute! Best in town! Kristin Alexandra Smith Marco’s Italian is an institution! There is no better Italian restaurant to go to in Durban/Umhlanga. Always a vibe, always smiles. You would have to look hard for a local who hasn’t heard of Marco’s. Matt Hill Restaurant Contact Number 031 5611 926 open hours Monday – Friday12:00 pm – 10:00 pm Saturday – Sunday12:00 pm – 10:00 pm Bookings make a reservation Name Number Email Date Time Table Size Send us more info on your booking Submit Location where to find us Address:shop47/48 protea hotel,chartwell drive,umhlanga rocks © 2020 Marco’s Italian. All rights reserved FollowFollow Website designed & hosted by My Web Developer PATIOLACE GAZEBOS & LACE AUTO MOTOR TECH MAMMA LUCIANAS MARCOS ITALIAN DURA EDGE LINKS ╳",
+      "wordCount": 442,
+      "visible": " Home Menu Drinks Menu Contact Us authentic italian trattatoria Marco’s Italian our team “Without a team we’re nothing and without passion we struggle to move forward – my team at Marcos Italian Umhlanga make it easy to enjoy. The passion is in there everyday and that motivates me, that’s my passion to move forward, our team is everything” – Marco Thursday Pizza Night 50% off pizza No take-away | No sharing | A drink must be ordered to qualify Tuesdays Ladies Night Ladies dining with ladies get 50% off main meals. No take-away | No sharing | A drink must be ordered to qualify Thursday Pizza Night 50% off pizza No take-away | No sharing | A drink must be ordered to qualify Tuesdays Ladies Night Ladies dining with ladies get 50% off main meals. No take-away | No sharing | A drink must be ordered to qualify Feeling peckish? choose something from our menu PIZZA MENU Check out our delicious wood fired pizzas! We know you won’t be dissapointed. PASTA MENU Choose between our authentic home made pastas and house favorites. OTHER DISHES Treat yourself with something a little different. We know you’ll love it. We also do take aways, so you can enjoy the great italian aromas and flavors of marco’s in the comfort of your own home! Our Gallery a few of our favourite dishes Happy Customers how they felt From one Italian to another! Best seafood pasta and pizzas ever! Extra garlic extra chilli and loads of authentic flavours! The ambiance and vibe of Marcos Italian is so amazing even my 2 year old can’t get enough of her pasta and sugo! Grazie mile! Salute! Best in town! Kristin Alexandra Smith Marco’s Italian is an institution! There is no better Italian restaurant to go to in Durban/Umhlanga. Always a vibe, always smiles. You would have to look hard for a local who hasn’t heard of Marco’s. Matt Hill Restaurant Contact Number 031 5611 926 open hours Monday – Friday 12:00 pm – 10:00 pm Saturday – Sunday 12:00 pm – 10:00 pm Bookings make a reservation Submit Location where to find us Address: shop47/48 protea hotel, chartwell drive, umhlanga rocks © 2020 Marco’s Italian. All rights reserved Website designed & hosted by My Web Developer LINKS",
+      "visibleWordCount": 380
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 8659873,
+      "jsBytes": 1372014,
+      "cssBytes": 62559,
+      "imgBytes": 6862897,
+      "fontBytes": 265912,
+      "htmlBytes": 90982,
+      "mediaBytes": 0,
+      "requestCount": 83,
+      "largestJs": "BnqMGSY_YP4cCmbNINHpJPkd/recaptcha__en.js (347 KB)",
+      "heaviest": [
+        {
+          "url": "https://marcositalian.co.za/wp-content/uploads/2021/10/20201002_114653-scaled.jpg",
+          "kind": "img",
+          "bytes": 900345
+        },
+        {
+          "url": "https://marcositalian.co.za/wp-content/uploads/2021/10/20201002_135034-scaled.jpg",
+          "kind": "img",
+          "bytes": 705977
+        },
+        {
+          "url": "https://marcositalian.co.za/wp-content/uploads/2021/11/Restaurant.jpg",
+          "kind": "img",
+          "bytes": 421806
+        },
+        {
+          "url": "https://marcositalian.co.za/wp-content/uploads/2020/05/Image-4.jpg",
+          "kind": "img",
+          "bytes": 397952
+        },
+        {
+          "url": "https://www.gstatic.com/recaptcha/releases/BnqMGSY_YP4cCmbNINHpJPkd/recaptcha__en.js",
+          "kind": "js",
+          "bytes": 354940
+        },
+        {
+          "url": "https://marcositalian.co.za/wp-content/uploads/2020/05/Image-9.jpg",
+          "kind": "img",
+          "bytes": 350887
+        },
+        {
+          "url": "https://marcositalian.co.za/wp-content/uploads/2020/05/Image-1.jpg",
+          "kind": "img",
+          "bytes": 345735
+        },
+        {
+          "url": "https://marcositalian.co.za/wp-content/uploads/2020/05/Image-2.jpg",
+          "kind": "img",
+          "bytes": 342818
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://marcositalian.co.za/",
+              "url": "https://marcositalian.co.za/",
+              "name": "Home - Marcos Italian Restaurant Umhlanga",
+              "isPartOf": {
+                "@id": "https://marcositalian.co.za/#website"
+              },
+              "about": {
+                "@id": "https://marcositalian.co.za/#organization"
+              },
+              "datePublished": "2020-05-21T14:13:21+00:00",
+              "dateModified": "2024-10-16T10:38:32+00:00",
+              "description": "Visit Marcos in Umhlanga and give our delicious wood fired pizzas and authentic home made pastas a try! We know you won't be disappointed.",
+              "breadcrumb": {
+                "@id": "https://marcositalian.co.za/#breadcrumb"
+              },
+              "inLanguage": "en-ZA",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://marcositalian.co.za/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://marcositalian.co.za/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://marcositalian.co.za/#website",
+              "url": "https://marcositalian.co.za/",
+              "name": "Marcos Italian Restaurant Umhlanga",
+              "description": "",
+              "publisher": {
+                "@id": "https://marcositalian.co.za/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://marcositalian.co.za/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-ZA"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://marcositalian.co.za/#organization",
+              "name": "Marco's Italian Restaurant Umhlanga",
+              "url": "https://marcositalian.co.za/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-ZA",
+                "@id": "https://marcositalian.co.za/#/schema/logo/image/",
+                "url": "https://marcositalian.co.za/wp-content/uploads/2020/06/Marcos-Logo-poor-2-1.jpg",
+                "contentUrl": "https://marcositalian.co.za/wp-content/uploads/2020/06/Marcos-Logo-poor-2-1.jpg",
+                "width": 456,
+                "height": 131,
+                "caption": "Marco's Italian Restaurant Umhlanga"
+              },
+              "image": {
+                "@id": "https://marcositalian.co.za/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://web.facebook.com/MarcosUmhlanga/",
+                "https://www.instagram.com/marcositalianumhlanga/"
+              ]
+            }
+          ]
+        }
+      ],
+      "types": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 25,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#365A46",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#7B9E8B",
+          "weight": 99,
+          "source": "supplied"
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#666666",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Poppins, Helvetica, Arial, Lucida, sans-serif",
+        "\"Times New Roman\"",
+        "\"Alex Brush\", handwriting"
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "Marco's Italian Umhlanga",
+      "tokens": {
+        "primary": "#365A46",
+        "accent": "#7B9E8B",
+        "background": "#FAF7EF",
+        "surface": "#FFFFFF",
+        "text": "#242B25",
+        "muted": "#59564F",
+        "border": "#817C72"
+      },
+      "logoOrigin": "https://marcositalian.co.za/wp-content/uploads/2021/10/Marcos-Logo-White-PNG-2.png",
+      "logoMono": true,
+      "darkest": "#171717",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 245283,
+    "_rendered": true
+  }
+}

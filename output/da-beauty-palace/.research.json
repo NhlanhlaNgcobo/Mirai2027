@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T15:56:15.055Z",
+  "url": "dabeautypalace.co.za",
+  "slug": "da-beauty-palace",
+  "business": {
+    "name": "Da Beauty Palace",
+    "location": "Durban CBD",
+    "sector": "Hair and beauty salon",
+    "website": "https://www.dabeautypalace.co.za/",
+    "linkedin": "",
+    "phone": "031 306 5059",
+    "phoneRejected": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "Michelle",
+    "contactRole": "Owner",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\da-beauty-palace\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\da-beauty-palace\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 3287,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\da-beauty-palace\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\da-beauty-palace\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 6397,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "dabeautypalace.co.za",
+    "fetchedAt": "2026-12-10T15:55:57.443Z",
+    "http": {
+      "finalUrl": "https://www.dabeautypalace.co.za/",
+      "origin": "https://www.dabeautypalace.co.za",
+      "status": 200,
+      "ttfbMs": 1744,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "17161",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 15:55:47 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://www.dabeautypalace.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://www.dabeautypalace.co.za/wp-json/wp/v2/pages/5>; rel=\"alternate\"; type=\"application/json\", <https://www.dabeautypalace.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "upgrade": "h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "dabeautypalace.co.za",
+      "validFrom": "Nov 28 13:05:33 2026 GMT",
+      "validTo": "Feb 26 13:05:32 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 78,
+      "altNames": [
+        "dabeautypalace.co.za",
+        "imap.dabeautypalace.co.za",
+        "mail.dabeautypalace.co.za",
+        "smtp.dabeautypalace.co.za",
+        "www.dabeautypalace.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Da Beauty Palace – Beauty | Hair | Spa | Nails",
+      "description": "",
+      "canonical": "https://www.dabeautypalace.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 6.3.15"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": false,
+      "ogImage": "https://www.dabeautypalace.co.za/wp-content/uploads/2023/05/DBP-Logo-3.png",
+      "ogTitle": "Home"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "Welcome to Da Beauty Palace",
+        "Our New Location",
+        "We are Proud Stockists of:",
+        "We offer these services and more :",
+        "Our Most Popular Services."
+      ],
+      "h3": [
+        "PERMANENT MAKEUP",
+        "TATTOO REMOVAL",
+        "PERMANENT TATTOOS",
+        "BODY PIERCING"
+      ],
+      "h4": [
+        "Established in 1997 Da Beauty Palace has been at the fore front of the Beauty industry. The salon has the reputation of being one of the very first Beauty Salons to be situated in a prominent Shopping centre. Da Beauty Palace has evolved from a single therapist salon (Michelle – owner) to a staff compliment of 11 therapists, technicians and stylists.",
+        "BOOK YOUR NEXT APPOINTMENT TODAY",
+        "LEARN MORE ABOUT US",
+        "CONTACT INFORMATION",
+        "POPULAR TREATMENTS"
+      ],
+      "h5": []
+    },
+    "panelTitles": [
+      "Skip to content",
+      "HOME",
+      "ABOUT",
+      "SERVICES",
+      "TATTOO REMOVAL",
+      "BODY PIERCING",
+      "SCAR REMOVALS",
+      "PERMANENT MAKEUP",
+      "PERMANENT TATTOOS",
+      "HAIR SALON",
+      "PRODUCTS",
+      "PRICELISTS",
+      "DOWNLOAD PRICELIST",
+      "CONTACT",
+      "DaB3@utP@l",
+      "LEARN MORE ABOUT US",
+      "Permanent Makeup",
+      "Tattoo Removal",
+      "Permanent Tattoos",
+      "Body Piercing",
+      "Hair Treatments",
+      "VIEW ALL TREATMENTS",
+      "Carver Media",
+      "Page load link",
+      "Go to Top"
+    ],
+    "images": {
+      "total": 25,
+      "missingAlt": 1,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 29,
+      "uniquePaths": 15,
+      "paths": [
+        "/",
+        "/about-us",
+        "/our-services",
+        "/our-services/tattoo-removal",
+        "/our-services/body-piercing",
+        "/our-services/scar-removals",
+        "/our-services/permanent-makeup",
+        "/our-services/permanent-tattoos-durban",
+        "/hair-salon",
+        "/our-products",
+        "/pricelists",
+        "/contact",
+        "/author/dab3utpl",
+        "/our-services/tattoo-remova",
+        "/our-services/permanent-tattoos"
+      ],
+      "estimatedPageCount": 15,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "salon"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CONTACT",
+          "href": "https://www.dabeautypalace.co.za/contact/"
+        },
+        {
+          "text": "VIEW ALL TREATMENTS",
+          "href": "/our-services"
+        }
+      ],
+      "primaryCtaText": "CONTACT",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 25,
+      "awards": 0,
+      "caseStudies": 3,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://www.dabeautypalace.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "search",
+              "placeholder": "Search...",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://www.dabeautypalace.co.za/"
+        }
+      ]
+    },
+    "text": {
+      "body": " Skip to content Search for: HOMEABOUTSERVICESTATTOO REMOVALBODY PIERCINGSCAR REMOVALSPERMANENT MAKEUPPERMANENT TATTOOSHAIR SALONPRODUCTSPRICELISTSDOWNLOAD PRICELISTCONTACT HOMEABOUTSERVICESTATTOO REMOVALBODY PIERCINGSCAR REMOVALSPERMANENT MAKEUPPERMANENT TATTOOSHAIR SALONPRODUCTSPRICELISTSDOWNLOAD PRICELISTCONTACT Indulge in a NewExperience! Visit our modern new store which unfolds over 200 squaremetres overlooking tranquil natural surroundings. LEARN MORE HomeDaB3@utP@l2023-05-04T06:32:49+00:00 Welcome to Da Beauty Palace Established in 1997 Da Beauty Palace has been at the fore front of the Beauty industry. The salon has the reputation of being one of the very first Beauty Salons to be situated in a prominent Shopping centre. Da Beauty Palace has evolved from a single therapist salon (Michelle – owner) to a staff compliment of 11 therapists, technicians and stylists. Our New Location We are Proud Stockists of: We offer these services and more : Permanent Make – Up Tattoo Removal Facials – Specialized Massages Exfoliate Gel / Acrylic Nails Nail Accessories Gift Vouchers Lash Extensions Waxing Threading Tinting Slimming Manicures Pedicures Our Most Popular Services. PERMANENT MAKEUPTATTOO REMOVALPERMANENT TATTOOSBODY PIERCING BOOK YOUR NEXT APPOINTMENT TODAY The Beauty Palace Team invites you to rediscover yourself. Enjoy and experience the ultimate in impeccable quality and service in a tranquil setting designed to rest, relax and rediscover your inner self. LEARN MORE ABOUT US CONTACT INFORMATION Shop 64, Upper Level, The Workshop Shopping Centre, 99 Samora Machel Street, Durban, 4001. Calls: 031 306 5059 Whatsapp: 071 846 2527 POPULAR TREATMENTS Permanent Makeup Tattoo Removal Permanent Tattoos Body Piercing Hair Treatments VIEW ALL TREATMENTS © Copyright 2017 - Da Beauty Palace | Powered by Carver Media Page load link Go to Top ",
+      "wordCount": 257,
+      "visible": "Skip to content HOME ABOUT SERVICES PERMANENT MAKEUP PERMANENT TATTOOS HAIR SALON PRODUCTS PRICELISTS CONTACT Indulge in a New Experience! Visit our modern new store which unfolds over 200 square metres overlooking tranquil natural surroundings. LEARN MORE Welcome to Da Beauty Palace Established in 1997 Da Beauty Palace has been at the fore front of the Beauty industry. The salon has the reputation of being one of the very first Beauty Salons to be situated in a prominent Shopping centre. Da Beauty Palace has evolved from a single therapist salon (Michelle – owner) to a staff compliment of 11 therapists, technicians and stylists. Our New Location We are Proud Stockists of: We offer these services and more : Permanent Make – Up Tattoo Removal Facials – Specialized Massages Exfoliate Gel / Acrylic Nails Nail Accessories Gift Vouchers Lash Extensions Waxing Threading Tinting Slimming Manicures Pedicures Our Most Popular Services. PERMANENT MAKEUP TATTOO REMOVAL PERMANENT TATTOOS BODY PIERCING BOOK YOUR NEXT APPOINTMENT TODAY The Beauty Palace Team invites you to rediscover yourself. Enjoy and experience the ultimate in impeccable quality and service in a tranquil setting designed to rest, relax and rediscover your inner self. LEARN MORE ABOUT US CONTACT INFORMATION Shop 64, Upper Level, The Workshop Shopping Centre, 99 Samora Machel Street, Durban, 4001. Calls: 031 306 5059 Whatsapp: 071 846 2527 POPULAR TREATMENTS Permanent Makeup Tattoo Removal Permanent Tattoos Body Piercing Hair Treatments VIEW ALL TREATMENTS © Copyright 2017 - Da Beauty Palace | Powered by Carver Media Go to Top",
+      "visibleWordCount": 252
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 3296717,
+      "jsBytes": 1354200,
+      "cssBytes": 1242154,
+      "imgBytes": 407578,
+      "fontBytes": 275624,
+      "htmlBytes": 17161,
+      "mediaBytes": 0,
+      "requestCount": 64,
+      "largestJs": "fusion-scripts/1c060091a59f96b0764b5db9fa0ccb7e.min.js (423 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.dabeautypalace.co.za/wp-content/uploads/fusion-styles/c084891cd30b9f27816018bc8a556958.min.css?ver=3.8.2",
+          "kind": "css",
+          "bytes": 1134930
+        },
+        {
+          "url": "https://www.dabeautypalace.co.za/wp-content/uploads/fusion-scripts/1c060091a59f96b0764b5db9fa0ccb7e.min.js?ver=3.8.2",
+          "kind": "js",
+          "bytes": 433615
+        },
+        {
+          "url": "https://www.dabeautypalace.co.za/wp-content/plugins/revslider/public/assets/js/rs6.min.js?ver=6.5.5",
+          "kind": "js",
+          "bytes": 375875
+        },
+        {
+          "url": "https://www.dabeautypalace.co.za/wp-content/plugins/photo-gallery/js/scripts.min.js?ver=1.8.18",
+          "kind": "js",
+          "bytes": 192618
+        },
+        {
+          "url": "https://dabeautypalace.co.za/wp-content/uploads/2017/06/banner3.jpg",
+          "kind": "img",
+          "bytes": 140718
+        },
+        {
+          "url": "https://www.dabeautypalace.co.za/wp-content/plugins/revslider/public/assets/js/rbtools.min.js?ver=6.5.5",
+          "kind": "js",
+          "bytes": 124272
+        },
+        {
+          "url": "https://www.dabeautypalace.co.za/wp-includes/js/jquery/jquery.min.js?ver=3.7.0",
+          "kind": "js",
+          "bytes": 87482
+        },
+        {
+          "url": "https://www.dabeautypalace.co.za/wp-content/themes/Avada/includes/lib/assets/fonts/fontawesome/webfonts/fa-solid-900.woff2",
+          "kind": "font",
+          "bytes": 78212
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 4,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#7e8890",
+          "weight": 466
+        },
+        {
+          "hex": "#ed1c24",
+          "weight": 92
+        },
+        {
+          "hex": "#666666",
+          "weight": 56
+        },
+        {
+          "hex": "#ed2f9d",
+          "weight": 52
+        },
+        {
+          "hex": "#3bafbf",
+          "weight": 40
+        },
+        {
+          "hex": "#333333",
+          "weight": 20
+        },
+        {
+          "hex": "#333c4e",
+          "weight": 20
+        },
+        {
+          "hex": "#2b2b2b",
+          "weight": 17
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ffffff",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "button border"
+        },
+        {
+          "hex": "#2b2b2b",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Source Sans Pro\", Arial, Helvetica, sans-serif",
+        "\"Times New Roman\"",
+        "\"Source Sans Pro\""
+      ],
+      "logoUrl": "https://www.dabeautypalace.co.za/wp-content/uploads/2023/05/DBP-Logo-3.png",
+      "wordmark": "HOME ABOUT SERVICES PERMANENT MAKEUP PERMANENT TATTOOS HAIR "
+    },
+    "rawHtmlBytes": 94299,
+    "_rendered": true
+  }
+}

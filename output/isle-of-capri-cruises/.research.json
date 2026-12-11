@@ -1,0 +1,551 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:08:11.075Z",
+  "url": "isleofcapri.co.za",
+  "slug": "isle-of-capri-cruises",
+  "business": {
+    "name": "Isle of Capri Cruises",
+    "location": "Durban CBD",
+    "sector": "Boat cruises",
+    "website": "https://isleofcapri.co.za/",
+    "linkedin": "",
+    "phone": "031 305 3099",
+    "phoneRejected": "",
+    "email": "info@isleofcapri.co.za",
+    "whatsapp": "27614358202",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\isle-of-capri-cruises\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\isle-of-capri-cruises\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 11111,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\isle-of-capri-cruises\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\isle-of-capri-cruises\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 21130,
+      "docWidth": 394,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "isleofcapri.co.za",
+    "fetchedAt": "2026-12-10T16:07:42.066Z",
+    "http": {
+      "finalUrl": "https://isleofcapri.co.za/",
+      "origin": "https://isleofcapri.co.za",
+      "status": 200,
+      "ttfbMs": 172,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "date": "Thu, 10 Dec 2026 16:07:28 GMT",
+        "last-modified": "Tue, 01 Dec 2026 19:14:13 GMT",
+        "server": "BitNinja-WafPro",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      },
+      "server": "BitNinja-WafPro",
+      "lastModified": "Tue, 01 Dec 2026 19:14:13 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "www.boatride.co.za",
+      "validFrom": "Oct 25 03:59:34 2026 GMT",
+      "validTo": "Jan 23 03:59:33 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 43,
+      "altNames": [
+        "*.isleofcapri.co.za",
+        "boatride.co.za",
+        "boatrides.co.za",
+        "durbanboatcruises.co.za",
+        "durbanboatrides.co.za",
+        "isleofcapri.co.za",
+        "mail.boatride.co.za",
+        "mail.boatrides.co.za",
+        "mail.durbanboatcruises.co.za",
+        "mail.durbanboatrides.co.za",
+        "mail.wilsonswharfboats.co.za",
+        "wilsonswharfboats.co.za",
+        "www.boatride.co.za",
+        "www.boatrides.co.za",
+        "www.durbanboatcruises.co.za",
+        "www.durbanboatrides.co.za",
+        "www.wilsonswharfboats.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "ISLE OF CAPRI CRUISES Home",
+      "description": "Boat cruises, Whale and Dolphin Watcing in Durban",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1, minimum-scale=1",
+      "lang": "",
+      "generator": "Mobirise v5.0.29, mobirise.com"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "assets/images/index-meta.jpg",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Your favorite boat. You haven't seen Durban until you've seen it from the sea! WHALE WATCHING PERMIT HOLDER",
+        "Your favorite Cruise Boat! DAILY HARBOUR AND SEA CRUISES! WHALE WATCHING PERMIT HOLDER"
+      ],
+      "h2": [
+        "Sea Cruises at 12:30 and 14:00"
+      ],
+      "h3": [
+        "OUR BOAT RIDES",
+        "OUR BOAT RIDES",
+        "Contacts",
+        "Contacts"
+      ],
+      "h4": [
+        "Why Choose Us for Your Durban Adventure?, how marvelous it would be to embark on a whale watching boat excursion in the enchanting waters of the Indian Ocean! Here are some essential aspects to consider for this incredible journey:Experience the breathtaking beauty of Durban's waters with Isle of Capri Cruises! Our Whale and Dolphin Watching Durban cruises invite you to explore the ocean's majestic creatures, take in the stunning views, and enjoy a memorable day filled with fun and adventure. Join us for an unforgettable journey of discovery! From MAY to OCTOBER every year The wave height for whale watching cruises must not exceed 1.5 meters. CHECK THE WEATHER HERE!!",
+        "Isle of Capri Cruises"
+      ],
+      "h5": [
+        "DA BOSS",
+        "African Princess B",
+        "BAFANA and AFRICAN QUEEN",
+        "African Princess",
+        "BAFANA AND AFRICAN QUEEN",
+        "DA BOSS",
+        "African Princess B",
+        "Daily Harbour cruise"
+      ]
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 10,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 63,
+      "uniquePaths": 2,
+      "paths": [
+        "/",
+        "/index.html"
+      ],
+      "estimatedPageCount": 2,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Your favorite boat. You haven't seen Durban until you've seen it from the sea! WHALE WATCHING PERMIT HOLDER",
+      "foldParts": [
+        "Your favorite boat. You haven't seen Durban until you've seen it from the sea! WHALE WATCHING PERMIT HOLDER"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 18,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "school"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 2
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "Contact Us",
+          "href": "index.html#contacts3-s"
+        },
+        {
+          "text": "\"CALL US FOR WHALE WATCHING RATES\"",
+          "href": "https://wa.me/27614358202"
+        },
+        {
+          "text": "Book Here",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "YOCO PAY HERE",
+          "href": "https://pay.yoco.com/isle-of-capri-cruises"
+        },
+        {
+          "text": "Harbour cruises BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/services/2102?adults=1&children=0&date=2025-02-17"
+        },
+        {
+          "text": "WHAT WHERE & WHEN MAGAZINE",
+          "href": "https://heyzine.com/flip-book/9b55103b15.html"
+        },
+        {
+          "text": "Sea Cruises BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/services/14556?adults=1&children=0&date=2025-02-23"
+        },
+        {
+          "text": "Whale Watching",
+          "href": "https://isleofcapri.activitar.com/services/2114"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/services/2114"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/services/2102"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/services/14515"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/services/14556"
+        },
+        {
+          "text": "Contact us for date and times",
+          "href": "index.html#contacts3-s"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://wa.me/27614358202"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://wa.me/27614358202"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://wa.me/27614358202"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://wa.me/27614358202"
+        },
+        {
+          "text": "All product",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "Whale Watching",
+          "href": "https://isleofcapri.activitar.com/services/2114"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "BOOK HERE",
+          "href": "https://isleofcapri.activitar.com/products"
+        },
+        {
+          "text": "Send message",
+          "href": ""
+        }
+      ],
+      "primaryCtaText": "BOOK HERE",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:+27 061 435 8202",
+        "tel:+270866556990"
+      ],
+      "mailtoLinks": [
+        "mailto:info@isleofcapri.co.za"
+      ],
+      "whatsappLinks": [
+        "https://wa.me/27614358202",
+        "https://wa.me/27614358202",
+        "https://wa.me/27614358202",
+        "https://wa.me/27614358202",
+        "https://wa.me/27614358202",
+        "https://wa.me/27 061 435 8202"
+      ],
+      "forms": [
+        {
+          "action": "https://mobirise.eu/",
+          "method": "post",
+          "fields": [
+            {
+              "name": "name",
+              "type": "text",
+              "placeholder": "Name",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "E-mail",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "textarea",
+              "type": "textarea",
+              "placeholder": "Message",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://mobirise.eu/"
+        }
+      ]
+    },
+    "text": {
+      "body": "Mobirise Alternative Mobirise v5.0.29 ISLE OF CAPRI CRUISES Home ISLE OF CAPRI CRUISES Afrikaans About Us Whale Watching More about our boats BOOK HERE T's and C's Contact Us website builder Your favorite boat. You haven't seen Durban until you've seen it from the sea! WHALE WATCHING PERMIT HOLDER \"You haven't seen Durban until you've seen it from the sea!\" Experience the breathtaking beauty of Durban's waters with Isle of Capri Cruises! Our Whale and Dolphin Watching Durban cruises invite you to explore the ocean's majestic creatures, take in the stunning views, and enjoy a memorable day filled with fun and adventure. Join us for an unforgettable journey of discovery! WHALE WATCHING SEASON from MAY to OCTOBER every year. Join us for an unforgettable experience on the water! Whether you're looking for whale watching, a relaxing Durban boat cruise, or a thrilling ocean safari, we've got you covered. Discover the beauty of Durban with us. #DurbanAdventures #ExploreDurban #DurbanVibes #VisitDurban #DurbanTourism #WhaleWatchingDurban #DurbanBoatCruise #KZNAdventures #SouthAfricaTravel A whale and dolphin watching PERMIT HOLDER \"CALL US FOR WHALE WATCHING RATES\" Book Here Your favorite Cruise Boat! DAILY HARBOUR AND SEA CRUISES! WHALE WATCHING PERMIT HOLDER Sea Cruises at 12:30 and 14:00 Embark on a scenic cruise with expert guides who will share fascinating insights into the local marine life. With a variety of packages to choose from, you're sure to find the perfect experience to suit your needs. Relax and take in the breathtaking ocean views as you explore the waters. Cruises are available DAILY from 10 am to 4 pm. Discover the stunning beauty of Durban’s coast with Isle of Capri Cruises! Our Whale and Dolphin Watching tours offer a chance to witness the majestic creatures of the ocean, enjoy spectacular views, and create unforgettable memories. Join us for a journey of adventure and discovery! From MAY to OCTOBER every yearWe always aim to accommodate everyone and create memorable experiences, while ensuring safety comes first and enjoyment follows. Thank you for trusting us to do just that. We look forward to welcoming you back for many more unforgettable cruises - whether it's whale & dolphin watching or a relaxing harbour or sunset cruise! YOCO PAY HERE Harbour cruises BOOK HEREWHAT WHERE & WHEN MAGAZINE Sea Cruises BOOK HERE WHALE WATCHING R1650 per person Minimum 2 pax 11 UP TO 40 pax From MAY to OCTOBER every year Call for group bookings Click here for BOOK HEREWhale Watching BOOK HERE HARBOUR CRUISES R120 Per person Minimum 6 pax Book EASILY online Guided or music Qualified crew Call for group bookings BOOK HERE SEA CRUISES (weekdays) R200 Per person Minimum 6 pax Book online easy Guided or music Qualified crew Call for group bookings BOOK HERE SEA CRUISES (weekend) R200 Per person Minimum 6 pax Book EASILY online Guided or music Qualified crew Call for group bookings BOOK HERE PRIVATE CHARTERS R7000 minimum 2 hours Luxury Yacht Da Boss only from R7000 / 2 hours Contact us for date and times Available 7 days a week BOOK HERE SCHOOL BOOKINGS R60 Per student Minimum 6 pax Book EASILY online Guided or music Qualified crew Call for group bookings BOOK HERE SEA SAFARI R550 Only available from January to May Minimum 4 pax Book online easy 12 seater boats Qualified crew Call for group bookings BOOK HERE PRIVATE CHARTERS R2000 Per hour Maximum 11 pax Book EASILY online On small boats only Qualified crew Call for group bookings BOOK HERE Whale Watching Scene. Why Choose Us for Your Durban Adventure?, how marvelous it would be to embark on a whale watching boat excursion in the enchanting waters of the Indian Ocean! Here are some essential aspects to consider for this incredible journey:Experience the breathtaking beauty of Durban's waters with Isle of Capri Cruises! Our Whale and Dolphin Watching Durban cruises invite you to explore the ocean's majestic creatures, take in the stunning views, and enjoy a memorable day filled with fun and adventure. Join us for an unforgettable journey of discovery! From MAY to OCTOBER every year The wave height for whale watching cruises must not exceed 1.5 meters. CHECK THE WEATHER HERE!! All product Whale Watching OUR BOAT RIDES DA BOSS Party Boat Sea Cruises & Harbour Cruises - Experience the Party Boat, a luxurious catamaran yacht designed for your comfort! - Perfect for birthdays, celebrations, and special events. Spacious & Comfortable - Accommodates up to 47 passengers, including children, babies, and catering staff. - Features a large lounge for relaxation. - Offers both indoor and covered spaces for added comfort. Bring Your Own Drinks - Enjoy your favorite beverages with no corkage fee. Exclusive Boat Hire in Durban - Ideal for parties, weddings, and private functions. - Create unforgettable moments on the water! BOOK HERE African Princess B Ferry Boat Boat Rides in the Port - Enjoy a scenic Harbour Cruise, offering a fascinating and informative tour. - Experience exciting Sea Cruises aboard the African Princess B. Updated Weekday Timeslots - Flexible scheduling for a more convenient experience. Educational & Engaging - A perfect outdoor learning experience. - Ideal for groups of up to 11 passengers. Expert Crew - Skilled and qualified crew ensure a safe and enjoyable trip. Cruise Options - Choose between a cruise boat experience or a boat cruise adventure. BOOK HERE BAFANA and AFRICAN QUEEN Whale Watching Boat The Ultimate Whale & Dolphin Viewing Experience - The best way to see whales and dolphins up close is from a boat. - By law, boats cannot approach within 300m of a whale unless they have a permit from the Department of Marine and Coastal Management. Responsible Whale Watching - Permit holders are members of the South African Boat-Based Whale Watching Association (SABBWWA). - They must adhere to a strict code of conduct and complete specialized training. - Isle of Capri Cruises operates boat-based whale watching with a permit in Durban. The Incredible Humpback Whale Migration - Humpback whales migrate from Antarctica between May and November. - They travel up to 5,000 km along South Africa’s east coast to breed and give birth in the warm waters of Mozambique and Madagascar. - This is one of the longest migrations of any mammal on Earth. BOOK HERE African Princess Ferry Boat Boat Rides in the Port - Enjoy a scenic Harbour Cruise with an informative tour. - Set sail on Sea Cruises aboard the African Princess. Updated Weekday Timeslots - New schedule changes for added convenience. Educational & Exciting - A fun outdoor learning experience. - Accommodates up to 11 passengers. Expert Crew - Skilled and qualified crew ensure safety and comfort. Cruising Options - Choose between a cruise boat experience or a oat cruise adventure. BOOK HERE OUR BOAT RIDES BAFANA AND AFRICAN QUEEN Whale Watching The Ultimate Whale & Dolphin Viewing Experience - The best way to see whales and dolphins up close is from a boat. - By law, boats cannot approach within 300m of a whale unless they have a permit from the Department of Marine and Coastal Management. Responsible Whale Watching - Permit holders are members of the South African Boat-Based Whale Watching Association (SABBWWA). - They must adhere to a strict code of conduct and complete specialized training. - Isle of Capri Cruises operates boat-based whale watching with a permit in Durban. The Incredible Humpback Whale Migration - Humpback whales migrate from Antarctica between May and November. - They travel up to 5,000 km along South Africa’s east coast to breed and give birth in the warm waters of Mozambique and Madagascar. - This is one of the longest migrations of any mammal on Earth. BOOK HERE DA BOSS Weekend Sea Cruise Weekend Cruises - Available on Saturday and Sunday for a perfect ocean adventure. Updated Weekday Time Slots - Enjoy more flexible cruise options with new weekday schedules. Best Way to View Durban’s Beachfront - Experience the stunning Durban coastline from the water. Certified Whale & Dolphin Watching - Isle of Capri Cruises is a permit holder for Whale and Dolphin Watching. Weather-Dependent Routes - Weather conditions will determine how far we go beyond the harbour. BOOK HERE African Princess B Weekday Sea Cruise Weekday Sea Cruises - Operating Monday to Friday for an unforgettable experience. Updated Weekday Time Slots - Enjoy more flexible scheduling with new time slots. Best Way to View Durban’s Beachfront - Take in stunning views of the Durban coastline from the water. Certified Whale & Dolphin Watching - Isle of Capri Cruises is a permit holder for Whale and Dolphin Watching. Weather-Dependent Routes - Weather conditions determine how far we go beyond the harbour. - The skipper's decision is final for safety and comfort.. BOOK HERE Daily Harbour cruise Daily Harbour Cruise Daily Cruises from 10 AM to 4 PM - Set sail for an unforgettable experience on the water! Something for Everyone - Whale watching, a relaxing Durban boat cruise, or an exciting ocean safari – the choice is yours! Guided by Experts - Our knowledgeable guides provide fascinating insights into local marine wildlife. Customizable Cruise Packages - Select from a variety of options to match your adventure style. Breathtaking Views - Sit back, relax, and soak in the stunning ocean scenery. Book in Advance! - Secure your spot early to avoid disappointment! BOOK HERE Contacts Thanks for filling out the form! Oops...! some problem! Send message Contacts Isle of Capri Cruises Phone Cell +27 061 435 8202 (WA) Tel +27 031 305 3099 Fax +27 086 655 6990 (Fax) Email info@isleofcapri.co.za Omtrent ons Dienste Kontak ons PAIA Work © Kopiereg voorbehou 2025 Isle of Capri . ",
+      "wordCount": 1598,
+      "visible": "ISLE OF CAPRI CRUISES Afrikaans About Us Whale Watching More about our boats BOOK HERE T's and C's Contact Us website builder Your favorite boat. You haven't seen Durban until you've seen it from the sea! WHALE WATCHING PERMIT HOLDER \"You haven't seen Durban until you've seen it from the sea!\" Experience the breathtaking beauty of Durban's waters with Isle of Capri Cruises! Our Whale and Dolphin Watching Durban cruises invite you to explore the ocean's majestic creatures, take in the stunning views, and enjoy a memorable day filled with fun and adventure. Join us for an unforgettable journey of discovery! WHALE WATCHING SEASON from MAY to OCTOBER every year. Join us for an unforgettable experience on the water! Whether you're looking for whale watching, a relaxing Durban boat cruise, or a thrilling ocean safari, we've got you covered. Discover the beauty of Durban with us. #DurbanAdventures #ExploreDurban #DurbanVibes #VisitDurban #DurbanTourism #WhaleWatchingDurban #DurbanBoatCruise #KZNAdventures #SouthAfricaTravel A whale and dolphin watching PERMIT HOLDER \"CALL US FOR WHALE WATCHING RATES\" Book Here Your favorite Cruise Boat! DAILY HARBOUR AND SEA CRUISES! WHALE WATCHING PERMIT HOLDER Sea Cruises at 12:30 and 14:00 Embark on a scenic cruise with expert guides who will share fascinating insights into the local marine life. With a variety of packages to choose from, you're sure to find the perfect experience to suit your needs. Relax and take in the breathtaking ocean views as you explore the waters. Cruises are available DAILY from 10 am to 4 pm. Discover the stunning beauty of Durban’s coast with Isle of Capri Cruises! Our Whale and Dolphin Watching tours offer a chance to witness the majestic creatures of the ocean, enjoy spectacular views, and create unforgettable memories. Join us for a journey of adventure and discovery! From MAY to OCTOBER every year We always aim to accommodate everyone and create memorable experiences, while ensuring safety comes first and enjoyment follows. Thank you for trusting us to do just that. We look forward to welcoming you back for many more unforgettable cruises - whether it's whale & dolphin watching or a relaxing harbour or sunset cruise! YOCO PAY HERE Harbour cruises BOOK HERE WHAT WHERE & WHEN MAGAZINE Sea Cruises BOOK HERE WHALE WATCHING R1650 per person Minimum 2 pax 11 UP TO 40 pax From MAY to OCTOBER every year Call for group bookings Click here for BOOK HERE Whale Watching BOOK HERE HARBOUR CRUISES R120 Per person Minimum 6 pax Book EASILY online Guided or music Qualified crew Call for group bookings BOOK HERE SEA CRUISES (weekdays) R200 Per person Minimum 6 pax Book online easy Guided or music Qualified crew Call for group bookings BOOK HERE SEA CRUISES (weekend) R200 Per person Minimum 6 pax Book EASILY online Guided or music Qualified crew Call for group bookings BOOK HERE PRIVATE CHARTERS R7000 minimum 2 hours Luxury Yacht Da Boss only from R7000 / 2 hours Contact us for date and times Available 7 days a week BOOK HERE SCHOOL BOOKINGS R60 Per student Minimum 6 pax Book EASILY online Guided or music Qualified crew Call for group bookings BOOK HERE SEA SAFARI R550 Only available from January to May Minimum 4 pax Book online easy 12 seater boats Qualified crew Call for group bookings BOOK HERE PRIVATE CHARTERS R2000 Per hour Maximum 11 pax Book EASILY online On small boats only Qualified crew Call for group bookings BOOK HERE Whale Watching Scene. Why Choose Us for Your Durban Adventure?, how marvelous it would be to embark on a whale watching boat excursion in the enchanting waters of the Indian Ocean! Here are some essential aspects to consider for this incredible journey:Experience the breathtaking beauty of Durban's waters with Isle of Capri Cruises! Our Whale and Dolphin Watching Durban cruises invite you to explore the ocean's majestic creatures, take in the stunning views, and enjoy a memorable day filled with fun and adventure. Join us for an unforgettable journey of discovery! From MAY to OCTOBER every year The wave height for whale watching cruises must not exceed 1.5 meters. CHECK THE WEATHER HERE!! All product Whale Watching OUR BOAT RIDES DA BOSS Party Boat Sea Cruises & Harbour Cruises - Experience the Party Boat, a luxurious catamaran yacht designed for your comfort! - Perfect for birthdays, celebrations, and special events. Spacious & Comfortable - Accommodates up to 47 passengers, including children, babies, and catering staff. - Features a large lounge for relaxation. - Offers both indoor and covered spaces for added comfort. Bring Your Own Drinks - Enjoy your favorite beverages with no corkage fee. Exclusive Boat Hire in Durban - Ideal for parties, weddings, and private functions. - Create unforgettable moments on the water! BOOK HERE African Princess B Ferry Boat Boat Rides in the Port - Enjoy a scenic Harbour Cruise, offering a fascinating and informative tour. - Experience exciting Sea Cruises aboard the African Princess B. Updated Weekday Timeslots - Flexible scheduling for a more convenient experience. Educational & Engaging - A perfect outdoor learning experience. - Ideal for groups of up to 11 passengers. Expert Crew - Skilled and qualified crew ensure a safe and enjoyable trip. Cruise Options - Choose between a cruise boat experience or a boat cruise adventure. BOOK HERE BAFANA and AFRICAN QUEEN Whale Watching Boat The Ultimate Whale & Dolphin Viewing Experience - The best way to see whales and dolphins up close is from a boat. - By law, boats cannot approach within 300m of a whale unless they have a permit from the Department of Marine and Coastal Management. Responsible Whale Watching - Permit holders are members of the South African Boat-Based Whale Watching Association (SABBWWA). - They must adhere to a strict code of conduct and complete specialized training. - Isle of Capri Cruises operates boat-based whale watching with a permit in Durban. The Incredible Humpback Whale Migration - Humpback whales migrate from Antarctica between May and November. - They travel up to 5,000 km along South Africa’s east coast to breed and give birth in the warm waters of Mozambique and Madagascar. - This is one of the longest migrations of any mammal on Earth. BOOK HERE African Princess Ferry Boat Boat Rides in the Port - Enjoy a scenic Harbour Cruise with an informative tour. - Set sail on Sea Cruises aboard the African Princess. Updated Weekday Timeslots - New schedule changes for added convenience. Educational & Exciting - A fun outdoor learning experience. - Accommodates up to 11 passengers. Expert Crew - Skilled and qualified crew ensure safety and comfort. Cruising Options - Choose between a cruise boat experience or a oat cruise adventure. BOOK HERE OUR BOAT RIDES BAFANA AND AFRICAN QUEEN Whale Watching The Ultimate Whale & Dolphin Viewing Experience - The best way to see whales and dolphins up close is from a boat. - By law, boats cannot approach within 300m of a whale unless they have a permit from the Department of Marine and Coastal Management. Responsible Whale Watching - Permit holders are members of the South African Boat-Based Whale Watching Association (SABBWWA). - They must adhere to a strict code of conduct and complete specialized training. - Isle of Capri Cruises operates boat-based whale watching with a permit in Durban. The Incredible Humpback Whale Migration - Humpback whales migrate from Antarctica between May and November. - They travel up to 5,000 km along South Africa’s east coast to breed and give birth in the warm waters of Mozambique and Madagascar. - This is one of the longest migrations of any mammal on Earth. BOOK HERE DA BOSS Weekend Sea Cruise Weekend Cruises - Available on Saturday and Sunday for a perfect ocean adventure. Updated Weekday Time Slots - Enjoy more flexible cruise options with new weekday schedules. Best Way to View Durban’s Beachfront - Experience the stunning Durban coastline from the water. Certified Whale & Dolphin Watching - Isle of Capri Cruises is a permit holder for Whale and Dolphin Watching. Weather-Dependent Routes - Weather conditions will determine how far we go beyond the harbour. BOOK HERE African Princess B Weekday Sea Cruise Weekday Sea Cruises - Operating Monday to Friday for an unforgettable experience. Updated Weekday Time Slots - Enjoy more flexible scheduling with new time slots. Best Way to View Durban’s Beachfront - Take in stunning views of the Durban coastline from the water. Certified Whale & Dolphin Watching - Isle of Capri Cruises is a permit holder for Whale and Dolphin Watching. Weather-Dependent Routes - Weather conditions determine how far we go beyond the harbour. - The skipper's decision is final for safety and comfort.. BOOK HERE Daily Harbour cruise Daily Harbour Cruise Daily Cruises from 10 AM to 4 PM - Set sail for an unforgettable experience on the water! Something for Everyone - Whale watching, a relaxing Durban boat cruise, or an exciting ocean safari – the choice is yours! Guided by Experts - Our knowledgeable guides provide fascinating insights into local marine wildlife. Customizable Cruise Packages - Select from a variety of options to match your adventure style. Breathtaking Views - Sit back, relax, and soak in the stunning ocean scenery. Book in Advance! - Secure your spot early to avoid disappointment! BOOK HERE Contacts Send message Contacts Isle of Capri Cruises Phone Cell +27 061 435 8202 (WA) Tel +27 031 305 3099 Fax +27 086 655 6990 (Fax) Email info@isleofcapri.co.za Omtrent ons Dienste Kontak ons PAIA Work",
+      "visibleWordCount": 1575
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 4155947,
+      "jsBytes": 827845,
+      "cssBytes": 638235,
+      "imgBytes": 2520839,
+      "fontBytes": 115424,
+      "htmlBytes": 48101,
+      "mediaBytes": 0,
+      "requestCount": 74,
+      "largestJs": "4d/places.js (99 KB)",
+      "heaviest": [
+        {
+          "url": "https://isleofcapri.co.za/assets/images/img-7718-2000x1499.jpeg",
+          "kind": "img",
+          "bytes": 423378
+        },
+        {
+          "url": "https://isleofcapri.co.za/assets/images/collage2025-1280x1280.jpg",
+          "kind": "img",
+          "bytes": 351495
+        },
+        {
+          "url": "https://isleofcapri.co.za/assets/images/dsc-9587-2000x1333.jpeg",
+          "kind": "img",
+          "bytes": 313249
+        },
+        {
+          "url": "https://isleofcapri.co.za/assets/images/dsc-9584-2000x1333.jpg",
+          "kind": "img",
+          "bytes": 226221
+        },
+        {
+          "url": "https://isleofcapri.co.za/assets/images/coordi-1936x1296.jpg",
+          "kind": "img",
+          "bytes": 189420
+        },
+        {
+          "url": "https://isleofcapri.co.za/assets/images/ocean5-1600x900.jpg",
+          "kind": "img",
+          "bytes": 166618
+        },
+        {
+          "url": "https://isleofcapri.co.za/assets/bootstrap/css/bootstrap.min.css",
+          "kind": "css",
+          "bytes": 160409
+        },
+        {
+          "url": "https://isleofcapri.co.za/assets/images/bafana-web-2025-837x628.jpg",
+          "kind": "img",
+          "bytes": 149242
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": true,
+      "inputsWithoutLabel": 3,
+      "linksWithoutText": 2,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#232323",
+          "weight": 707
+        },
+        {
+          "hex": "#fa0707",
+          "weight": 499
+        },
+        {
+          "hex": "#ffe885",
+          "weight": 295
+        },
+        {
+          "hex": "#6592e6",
+          "weight": 30
+        },
+        {
+          "hex": "#bed3f9",
+          "weight": 14
+        },
+        {
+          "hex": "#ff6666",
+          "weight": 14
+        },
+        {
+          "hex": "#ffe161",
+          "weight": 12
+        },
+        {
+          "hex": "#e74c3c",
+          "weight": 7
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#007bff",
+          "why": "css --primary"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button bg"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button border"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button bg"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button border"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button bg"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button border"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button bg"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button border"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button bg"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button border"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button bg"
+        },
+        {
+          "hex": "#fa0707",
+          "why": "button border"
+        },
+        {
+          "hex": "#ffe885",
+          "why": "header bg"
+        },
+        {
+          "hex": "#232323",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"IBM Plex Sans\", sans-serif",
+        "\"IBM Plex Sans\"",
+        "Roboto, sans-serif"
+      ],
+      "logoUrl": "https://isleofcapri.co.za/assets/images/ioc-logo-75x75-2-121x121.jpg",
+      "wordmark": "ISLE OF CAPRI CRUISES"
+    },
+    "rawHtmlBytes": 45956,
+    "_rendered": true
+  }
+}

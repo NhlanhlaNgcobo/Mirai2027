@@ -1,0 +1,507 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:05:22.935Z",
+  "url": "bikebeandurban.com",
+  "slug": "bike-and-bean-on-point",
+  "business": {
+    "name": "Bike & Bean On Point",
+    "location": "Durban CBD",
+    "sector": "Cafe and bicycle hire",
+    "website": "https://bikebeandurban.com/",
+    "linkedin": "",
+    "phone": "082 065 7096",
+    "phoneRejected": "",
+    "email": "viki@bikebeandurban.com",
+    "whatsapp": "",
+    "contactName": "Viki Ferreira",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\bike-and-bean-on-point\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\bike-and-bean-on-point\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 3857,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\bike-and-bean-on-point\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\bike-and-bean-on-point\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 7437,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "bikebeandurban.com",
+    "fetchedAt": "2026-12-10T16:04:52.130Z",
+    "http": {
+      "finalUrl": "https://bikebeandurban.com/",
+      "origin": "https://bikebeandurban.com",
+      "status": 200,
+      "ttfbMs": 992,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "31903",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 16:04:35 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://bikebeandurban.com/wp-json/>; rel=\"https://api.w.org/\", <https://bikebeandurban.com/wp-json/wp/v2/pages/292>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://bikebeandurban.com/>; rel=shortlink",
+        "retry-after": "5",
+        "server": "Apache",
+        "upgrade": "h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "bikebeandurban.com",
+      "validFrom": "Oct 14 09:04:38 2026 GMT",
+      "validTo": "Jan 12 09:04:37 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 33,
+      "altNames": [
+        "bikebeandurban.com",
+        "imap.bikebeandurban.com",
+        "mail.bikebeandurban.com",
+        "smtp.bikebeandurban.com",
+        "www.bikebeandurban.com"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Home - Bike and Bean",
+      "description": "",
+      "canonical": "https://bikebeandurban.com/",
+      "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "viewport": "width=device-width, initial-scale=1.0, minimum-scale=1.0",
+      "lang": "en-US",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "https://bikebeandurban.com/wp-content/uploads/2022/09/BB.png",
+      "ogTitle": "Home - Bike and Bean"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [
+        "On Point",
+        "Forest Café",
+        "Durban’s ‘coffee culture’ has been taken to another level",
+        "by the Bike & Bean group,",
+        "Social Responsibility",
+        "Our Partners",
+        "Enviromental Impact",
+        "Pop Ups"
+      ],
+      "h4": [
+        "High Quality Coffee",
+        "100% Pure Ceylon",
+        "Modern Coffee Makers",
+        "Coffee on the go",
+        "Grade 1 Coffee Beans",
+        "Fresh Baked Goods"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 17,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 49,
+      "uniquePaths": 14,
+      "paths": [
+        "/",
+        "/about",
+        "/our-team",
+        "/bike-bean-on-point-waterfront",
+        "/forest-cafe",
+        "/contact",
+        "/2017/06/10/social-responsibility",
+        "/category/social",
+        "/2017/06/10/our-partners",
+        "/category/partners",
+        "/2017/06/10/environmental-impact",
+        "/category/environment",
+        "/2025/04/22/pop-ups",
+        "/category/pop-ups"
+      ],
+      "estimatedPageCount": 14,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Durban’s ‘coffee culture’ has been taken to another level",
+      "foldParts": [
+        "Durban’s ‘coffee culture’ has been taken to another level"
+      ],
+      "valuePropAboveFold": false,
+      "foldWords": 9,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "small businesses"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Facebook",
+          "href": "https://www.facebook.com/BikeandBeanDurban/"
+        },
+        {
+          "text": "CONTACTwrite us",
+          "href": "https://bikebeandurban.com/contact/"
+        },
+        {
+          "text": "CONTACTwrite us",
+          "href": "https://bikebeandurban.com/contact/"
+        },
+        {
+          "text": "Facebook",
+          "href": "https://www.facebook.com/BikeandBeanDurban/"
+        },
+        {
+          "text": "Contact",
+          "href": "https://bikebeandurban.com/contact/"
+        }
+      ],
+      "primaryCtaText": "Facebook",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 2,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:viki@bikebeandurban.com"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "/#wpcf7-f808-o1",
+          "method": "post",
+          "fields": [
+            {
+              "name": "your-name",
+              "type": "text",
+              "placeholder": "Your Name (*)",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "your-email",
+              "type": "email",
+              "placeholder": "Your Email (*)",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "your-message",
+              "type": "textarea",
+              "placeholder": "Your Message",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://bikebeandurban.com/#wpcf7-f808-o1"
+        }
+      ]
+    },
+    "text": {
+      "body": " FacebookInstagramTikTokHOMEtake a coffee ABOUT USWho we are TEAMMeet us ON POINTOn The Dock... FOREST CAFEMonkeys roam... CONTACTwrite us HOMEtake a coffee ABOUT USWho we are TEAMMeet us ON POINTOn The Dock... FOREST CAFEMonkeys roam... CONTACTwrite us FacebookInstagramTikTok© Copyright 2026 Slide Slide 2 Durban’s ‘coffee culture’ has been taken to another level Chill out with a coffee together with a delicious snack or meal Forest Cafe where monkeys roam free On Point 1 Mahatma Gandhi Road, Durban_ More details Let's check it Forest CaféUmhlanga Boardwalk_ More details Let's check it Durban’s ‘coffee culture’ has been taken to another level by the Bike & Bean group,so named because pre-Covid, a bike hire service was also on offer. Chill out with a coffee together with a delicious snack or meal at ourON POINT WATERFRONT and FOREST CAFÉ Each of the four shops offers an eccentric, vibrant destination for Durban residents and visitors to the City, to meet and mingle over the perfectly brewed cup of coffee, fresh baked goods or a simple, delicious meal. While coffee is at the centre of what we do, the community is at our heart. Starting with our own Staff, renowned for their service and customer-centric attitude, to the communities/ small businesses and suppliers with whom we work. Our environmentally-sensitive practices make our entire operation sustainable, an aspect we are incredibly proud of. High Quality CoffeePick Up The Best Product 100% Pure CeylonThe Single Origin Tea Modern Coffee Makers Comfortable And Faster Coffee on the go All-year-round outdoor lifestyle Grade 1 Coffee BeansNo Primary Defects, 0-3 Full Defects Fresh Baked GoodsSimple delicious meals Social ResponsibilitySocialOur PartnersPartnersEnviromental ImpactEnvironmentPop UpsPop Ups Office Information082 065 7096Viki Ferreiraviki@bikebeandurban.com#BikeandBeanDurban#bikeandbean_durban#bikeandbnNavigationAbout us Our Team Enviromental Impact Our Partners Social Responsibility Pop Ups Contact On Point Waterfront1 Mahatma Gandhi Road, Durban , 4025Mon to Fri05:30 to 17:00Saturday 05:30 to 19:00Sunday05:30 to 17:00Public Holidays05:30 to 19:00Forest Café Umhlanga Boardwalk Summer05:30 to 18:00Winter06:00 to 17:00Copyright 2026 Bike and Bean Durban ©. All Rights Reserved. Send Message ",
+      "wordCount": 328,
+      "visible": " HOME take a coffee ABOUT US Who we are TEAM Meet us ON POINT On The Dock... FOREST CAFE Monkeys roam... CONTACT write us Durban’s ‘coffee culture’ has been taken to another level On Point 1 Mahatma Gandhi Road, Durban _ More details Let's check it Forest Café Umhlanga Boardwalk _ More details Let's check it Durban’s ‘coffee culture’ has been taken to another level by the Bike & Bean group, so named because pre-Covid, a bike hire service was also on offer. Chill out with a coffee together with a delicious snack or meal at our ON POINT WATERFRONT and FOREST CAFÉ Each of the four shops offers an eccentric, vibrant destination for Durban residents and visitors to the City, to meet and mingle over the perfectly brewed cup of coffee, fresh baked goods or a simple, delicious meal. While coffee is at the centre of what we do, the community is at our heart. Starting with our own Staff, renowned for their service and customer-centric attitude, to the communities/ small businesses and suppliers with whom we work. Our environmentally-sensitive practices make our entire operation sustainable, an aspect we are incredibly proud of. High Quality Coffee Pick Up The Best Product 100% Pure Ceylon The Single Origin Tea Modern Coffee Makers Comfortable And Faster Coffee on the go All-year-round outdoor lifestyle Grade 1 Coffee Beans No Primary Defects, 0-3 Full Defects Fresh Baked Goods Simple delicious meals Social Responsibility Social Our Partners Partners Enviromental Impact Environment Pop Ups Pop Ups Office Information 082 065 7096 Viki Ferreira viki@bikebeandurban.com #BikeandBeanDurban #bikeandbean_durban #bikeandbn Navigation About us Our Team Enviromental Impact Our Partners Social Responsibility Pop Ups Contact On Point Waterfront 1 Mahatma Gandhi Road, Durban , 4025 Mon to Fri 05:30 to 17:00 Saturday 05:30 to 19:00 Sunday 05:30 to 17:00 Public Holidays 05:30 to 19:00 Forest Café Umhlanga Boardwalk Summer 05:30 to 18:00 Winter 06:00 to 17:00 Copyright 2026 Bike and Bean Durban ©. All Rights Reserved. ",
+      "visibleWordCount": 327
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 8530648,
+      "jsBytes": 2554438,
+      "cssBytes": 933513,
+      "imgBytes": 4390884,
+      "fontBytes": 501368,
+      "htmlBytes": 150231,
+      "mediaBytes": 4956340,
+      "requestCount": 139,
+      "largestJs": "js/rs6.min.js (382 KB)",
+      "heaviest": [
+        {
+          "url": "https://bikebeandurban.com/wp-content/uploads/2023/02/VID-20230221-WA0003.mp4",
+          "kind": "media",
+          "bytes": 4956340
+        },
+        {
+          "url": "https://bikebeandurban.com/wp-content/uploads/2022/08/BikeandBean-Slider5.jpg",
+          "kind": "img",
+          "bytes": 1064834
+        },
+        {
+          "url": "https://bikebeandurban.com/wp-content/uploads/2022/08/BikeandBean-Slider3.jpg",
+          "kind": "img",
+          "bytes": 864256
+        },
+        {
+          "url": "https://bikebeandurban.com/wp-content/uploads/2022/08/BikeandBean-Slider4a.jpg",
+          "kind": "img",
+          "bytes": 765499
+        },
+        {
+          "url": "https://bikebeandurban.com/wp-content/uploads/2022/08/BikeandBean_ForestCafe1.jpg",
+          "kind": "img",
+          "bytes": 692887
+        },
+        {
+          "url": "https://bikebeandurban.com/wp-content/plugins/modern-events-calendar/assets/css/frontend.css?ver=7.33.0",
+          "kind": "css",
+          "bytes": 690998
+        },
+        {
+          "url": "https://bikebeandurban.com/wp-content/uploads/2022/08/BikeandBean_On_Point1.jpg",
+          "kind": "img",
+          "bytes": 595031
+        },
+        {
+          "url": "https://bikebeandurban.com/wp-content/plugins/revslider/public/assets/js/rs6.min.js?ver=6.5.25",
+          "kind": "js",
+          "bytes": 391496
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://bikebeandurban.com/",
+              "url": "https://bikebeandurban.com/",
+              "name": "Home - Bike and Bean",
+              "isPartOf": {
+                "@id": "https://bikebeandurban.com/#website"
+              },
+              "about": {
+                "@id": "https://bikebeandurban.com/#organization"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://bikebeandurban.com/#primaryimage"
+              },
+              "image": {
+                "@id": "https://bikebeandurban.com/#primaryimage"
+              },
+              "thumbnailUrl": "https://bikebeandurban.com/wp-content/uploads/2022/09/BB.png",
+              "datePublished": "2017-06-10T08:21:56+00:00",
+              "dateModified": "2025-11-14T06:41:18+00:00",
+              "breadcrumb": {
+                "@id": "https://bikebeandurban.com/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://bikebeandurban.com/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://bikebeandurban.com/#primaryimage",
+              "url": "https://bikebeandurban.com/wp-content/uploads/2022/09/BB.png",
+              "contentUrl": "https://bikebeandurban.com/wp-content/uploads/2022/09/BB.png",
+              "width": 234,
+              "height": 234
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://bikebeandurban.com/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://bikebeandurban.com/#website",
+              "url": "https://bikebeandurban.com/",
+              "name": "Bike and Bean",
+              "description": "Bike and Bean Durban",
+              "publisher": {
+                "@id": "https://bikebeandurban.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://bikebeandurban.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://bikebeandurban.com/#organization",
+              "name": "Bike and Bean",
+              "url": "https://bikebeandurban.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://bikebeandurban.com/#/schema/logo/image/",
+                "url": "https://bikebeandurban.com/wp-content/uploads/2022/09/BB.png",
+                "contentUrl": "https://bikebeandurban.com/wp-content/uploads/2022/09/BB.png",
+                "width": 234,
+                "height": 234,
+                "caption": "Bike and Bean"
+              },
+              "image": {
+                "@id": "https://bikebeandurban.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/BikeandBeanDurban/"
+              ]
+            }
+          ]
+        }
+      ],
+      "types": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 4,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#4a773c",
+          "weight": 122
+        },
+        {
+          "hex": "#d6d6d6",
+          "weight": 19
+        },
+        {
+          "hex": "#ededed",
+          "weight": 18
+        },
+        {
+          "hex": "#151719",
+          "weight": 17
+        },
+        {
+          "hex": "#dbdbdb",
+          "weight": 16
+        },
+        {
+          "hex": "#444444",
+          "weight": 11
+        },
+        {
+          "hex": "#282828",
+          "weight": 8
+        },
+        {
+          "hex": "#aaaaaa",
+          "weight": 6
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#4a773c",
+          "why": "theme-color"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Open Sans\", Tahoma, Arial, Helvetica",
+        "\"Arbutus Slab\"",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "https://bikebeandurban.com/wp-content/uploads/2022/09/BB.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 154810,
+    "_rendered": true
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:08:39.602Z",
+  "url": "saito.co.za",
+  "slug": "saito-sewing-machines",
+  "business": {
+    "name": "Saito Sewing Machines",
+    "location": "Durban CBD",
+    "sector": "Sewing machine importer",
+    "website": "https://saito.co.za/",
+    "linkedin": "",
+    "phone": "0861 746 437",
+    "phoneRejected": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\saito-sewing-machines\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\saito-sewing-machines\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 5534,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\saito-sewing-machines\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\saito-sewing-machines\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 5330,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "saito.co.za",
+    "fetchedAt": "2026-12-10T16:08:20.006Z",
+    "http": {
+      "finalUrl": "https://saito.co.za/",
+      "origin": "https://saito.co.za",
+      "status": 200,
+      "ttfbMs": 335,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "content-length": "96751",
+        "content-security-policy": "default-src 'self'; connect-src *; font-src * data:; frame-src *; img-src * data:; media-src *; object-src *; script-src * 'unsafe-inline' 'unsafe-eval'; style-src * 'unsafe-inline';",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Thu, 10 Dec 2026 16:08:10 GMT",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=*, usb=()",
+        "referrer-policy": "same-origin",
+        "server": "Microsoft-IIS/10.0",
+        "set-cookie": ".Nop.TempData=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; secure; samesite=lax; httponly",
+        "strict-transport-security": "max-age=31536000; includeSubDomains",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-miniprofiler-ids": "[\"268d91be-5b80-4437-ab9e-f2561312ba1d\"]",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "Microsoft-IIS/10.0",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "DigiCert Inc",
+      "subject": "www.saito.co.za",
+      "validFrom": "Nov  2 00:00:00 2026 GMT",
+      "validTo": "May 19 23:59:59 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 160,
+      "altNames": [
+        "www.saito.co.za",
+        "saito.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Saito Sewing Machines | Saito Sewing Machines",
+      "description": "Saito Sewing Machines",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en",
+      "generator": "nopCommerce"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "SAITO 9 PATTERN MACHINE SA1809",
+        "SAITO 32 PATTERN MACHINE SA1832",
+        "SAITO STRAIGHT STITCH, 550W E/S",
+        "SAITO SINGLE HEAD 15 NEEDLE EMBROIDERY MACHINE",
+        "DRESS FORM W 30-37 B 40-46 M151",
+        "SAITO DOMESTIC MACHINES",
+        "SAITO INDUSTRIAL MACHINES",
+        "RICOMA EMBROIDERY MACHINES",
+        "SCHMETZ DOMESTIC NEEDLES",
+        "Custom Collections"
+      ],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 56,
+      "missingAlt": 5,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 180,
+      "uniquePaths": 68,
+      "paths": [
+        "/",
+        "/register",
+        "/login",
+        "/wishlist",
+        "/cart",
+        "/SAITO_DOMESTIC_MACHINES",
+        "/SAITO_INDUSTRIAL_MACHINES",
+        "/SAITO_OILS",
+        "/AMF_INDUSTRIAL_NEEDLES",
+        "/SCHMETZ_DOMESTIC_NEEDLES",
+        "/RICOMA_EMBROIDERY_MACHINES_1",
+        "/haberdashery",
+        "/GEARS",
+        "/CUTTING_MACHINES",
+        "/SAITO_INDUSTRIAL_MACHINES_1",
+        "/FEED_DOGS",
+        "/LOOPERS",
+        "/SCREWS",
+        "/CAPACITORS",
+        "/TENSIONS",
+        "/NEEDLE_PLATES",
+        "/SPOOL_PIN",
+        "/NEEDLE_CLAMPS",
+        "/SPRINGS",
+        "/BULBS",
+        "/motors_-_domestic_industrial",
+        "/PRESSER_FOOTS",
+        "/KNIVES",
+        "/RUBBER_RING",
+        "/NEEDLE_BAR_AND_CRANKS",
+        "/PRESSER_BAR_LIFTERS",
+        "/INDUSTRIAL_FOLDERS",
+        "/SLIDE_PLATES_1",
+        "/BOBBIN_WINDER",
+        "/FOOT_CONTROL_AND_LEADS",
+        "/STITCH_AND_PATTERN_DIAL",
+        "/INDUSTRIAL_BINDERS",
+        "/BELTS",
+        "/THREADS",
+        "/RICOMA_EMBROIDERY_MACHINES"
+      ],
+      "estimatedPageCount": 68,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Search · 1 · 2 · 3 · 4 · 5 · FEATURED PRODUCTS",
+      "foldParts": [
+        "Search",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "FEATURED PRODUCTS"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 14,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "industrial"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Search",
+          "href": ""
+        },
+        {
+          "text": "Contact Us",
+          "href": "/contactus"
+        },
+        {
+          "text": "Contact Us",
+          "href": "/contactus"
+        },
+        {
+          "text": "Add to cart",
+          "href": ""
+        },
+        {
+          "text": "Add to compare list",
+          "href": ""
+        },
+        {
+          "text": "Add to wishlist",
+          "href": ""
+        },
+        {
+          "text": "Add to cart",
+          "href": ""
+        },
+        {
+          "text": "Add to compare list",
+          "href": ""
+        },
+        {
+          "text": "Add to wishlist",
+          "href": ""
+        },
+        {
+          "text": "Add to compare list",
+          "href": ""
+        },
+        {
+          "text": "Add to cart",
+          "href": ""
+        },
+        {
+          "text": "Add to compare list",
+          "href": ""
+        },
+        {
+          "text": "Add to wishlist",
+          "href": ""
+        },
+        {
+          "text": "Add to cart",
+          "href": ""
+        },
+        {
+          "text": "Add to compare list",
+          "href": ""
+        },
+        {
+          "text": "Add to wishlist",
+          "href": ""
+        },
+        {
+          "text": "Send",
+          "href": ""
+        },
+        {
+          "text": "Contact us",
+          "href": "/contactus"
+        },
+        {
+          "text": "Orders",
+          "href": "/order/history"
+        }
+      ],
+      "primaryCtaText": "Search",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "/search",
+          "method": "get",
+          "fields": [
+            {
+              "name": "q",
+              "type": "text",
+              "placeholder": "Search store",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://saito.co.za/search"
+        }
+      ]
+    },
+    "text": {
+      "body": " Search Menu Search Personal menu Register Log in Wishlist (0) Shopping cart (0) Wishlist (0) Shopping cart (0) (0) You have no items in your shopping cart. Close Home Page Products SAITO DOMESTIC MACHINES SAITO INDUSTRIAL MACHINES SAITO OILS AMF INDUSTRIAL NEEDLES SCHMETZ DOMESTIC NEEDLES RICOMA EMBROIDERY MACHINES Haberdashery GEARS CUTTING MACHINES SAITO INDUSTRIAL MACHINES FEED DOGS LOOPERS SCREWS CAPACITORS TENSIONS NEEDLE PLATES SPOOL PIN NEEDLE CLAMPS SPRINGS BULBS MOTORS - DOMESTIC & INDUSTRIAL PRESSER FOOTS KNIVES RUBBER RING NEEDLE BAR AND CRANKS PRESSER BAR LIFTERS INDUSTRIAL FOLDERS SLIDE PLATES BOBBIN WINDER FOOT CONTROL AND LEADS STITCH AND PATTERN DIAL INDUSTRIAL BINDERS BELTS THREADS RICOMA EMBROIDERY MACHINES IRONING SEWING KITS DRESS FORMS BOBBINS AND BOBBIN CASES HOOKS, HOOK & BASE GENERAL GENERAL My Account Blog Contact Us Menu Home Page Products Close Back SAITO DOMESTIC MACHINES SAITO INDUSTRIAL MACHINES SAITO OILS AMF INDUSTRIAL NEEDLES SCHMETZ DOMESTIC NEEDLES RICOMA EMBROIDERY MACHINES Haberdashery GEARS CUTTING MACHINES Close Back SAITO INDUSTRIAL MACHINES FEED DOGS LOOPERS SCREWS CAPACITORS TENSIONS NEEDLE PLATES SPOOL PIN NEEDLE CLAMPS SPRINGS BULBS MOTORS - DOMESTIC & INDUSTRIAL PRESSER FOOTS KNIVES RUBBER RING NEEDLE BAR AND CRANKS PRESSER BAR LIFTERS INDUSTRIAL FOLDERS SLIDE PLATES BOBBIN WINDER FOOT CONTROL AND LEADS STITCH AND PATTERN DIAL INDUSTRIAL BINDERS BELTS THREADS Close Back RICOMA EMBROIDERY MACHINES IRONING SEWING KITS DRESS FORMS BOBBINS AND BOBBIN CASES HOOKS, HOOK & BASE Close Back GENERAL GENERAL My Account Blog Contact Us 12345 Featured Products SAITO 9 PATTERN MACHINE SA1809 SAITO 9 PATTERN MACHINE SA1809 R 3299.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist SAITO 32 PATTERN MACHINE SA1832 SAITO 32 PATTERN MACHINE SA1832 R 5000.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist SAITO STRAIGHT STITCH, 550W E/S SAITO STRAIGHT STITCH, 550W E/S R 6999.00 incl VAT Quick View Add to compare list SAITO SINGLE HEAD 15 NEEDLE EMBROIDERY MACHINE SAITO SINGLE HEAD 15 NEEDLE EMBROIDERY MACHINE R 89500.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist DRESS FORM W 30-37 B 40-46 M151 DRESS FORM W 30-37 B 40-46 M151 R 3360.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist Featured Categories SAITO DOMESTIC MACHINES SAITO INDUSTRIAL MACHINES RICOMA EMBROIDERY MACHINES SCHMETZ DOMESTIC NEEDLES Saito Domestic Machines SAITO DOMESTIC MACHINES Saito Domestic Machines SAITO 9 PATTERN MACHINE SA1809 SAITO 9 PATTERN MACHINE SA1809 R 3299.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist SAITO 32 PATTERN MACHINE SA1832 SAITO 32 PATTERN MACHINE SA1832 R 5000.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist Loading... Saito Industrial Machines SAITO INDUSTRIAL MACHINES Saito Industrial Machines SAITO STRAIGHT STITCH, 550W E/S SAITO STRAIGHT STITCH, 550W E/S R 6999.00 incl VAT Quick View Add to compare list SAITO STRAIGHT AND ZIG ZAG SEWING MACHINE SAITO STRAIGHT AND ZIG ZAG SEWING MACHINE R 8250.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist SAITO 4 THREAD OVERLOCKER SA747 WITH LED LIGHT SAITO 4 THREAD OVERLOCKER SA747 WITH LED LIGHT R 9500.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist SAITO HIGH SPEED OVERLOCK 5 THREAD SA757 SAITO HIGH SPEED OVERLOCK 5 THREAD SA757 R 9850.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist Loading... Saito Oils SAITO OILS Saito Oils HABERDASHERY SAITO ALL PURPOSE OIL 100cc SAITO ALL PURPOSE OIL 100cc R 35.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist SAITO 1 LT INDUSTRIAL OIL SAITO 1 LT INDUSTRIAL OIL R 100.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist Loading... Custom Collections Featured Newest Bestsellers Featured Newest Bestsellers SAITO 9 PATTERN MACHINE SA1809 SAITO 9 PATTERN MACHINE SA1809 R 3299.00 incl VAT Add to cart Quick View Add to compare list Add to wishlist SAITO STRAIGHT STITCH, 550W E/S SAITO STRAIGHT STITCH, 550W E/S R 6999.00 incl VAT Quick View Add to compare list Loading... Latest From Blog Motors for Sewing Machines, Pros and Cons of Each type Thursday, 5 January 2023 Here is a table summarizing the different types of motors available for sewing machines, along with their pros and cons:... Read More Sewing Machines - Tips to consider when making a purchase Thursday, 5 January 2023 Sewing machines are a fantastic tool for anyone who enjoys sewing, whether you are a beginner or an experienced seamstre... Read More View All Blog Posts Your browser does not support the video tag. Newsletter Send Subscribe Unsubscribe Wait... Information Sitemap Shipping & returns Privacy notice Terms and Conditions and Disclaimer About us Contact us My account Customer info Addresses Orders Shopping cart Wishlist Customer service Search Blog Recently viewed products Compare products list New products Follow us Saito Head Office, 31 Florence Nzama (Prince Alfred) Street, Durban, 4001, KwaZulu-Natal, South Africa 0861 746 437 JHGGS Copyright © 2026 Ramsi. All rights reserved. Powered by Comalytics Filters Sort display ",
+      "wordCount": 845,
+      "visible": " Search Personal menu REGISTER LOG IN Wishlist (0) Shopping cart (0) You have no items in your shopping cart. HOME PAGE PRODUCTS SAITO DOMESTIC MACHINES SAITO INDUSTRIAL MACHINES SAITO OILS AMF INDUSTRIAL NEEDLES SCHMETZ DOMESTIC NEEDLES RICOMA EMBROIDERY MACHINES HABERDASHERY GEARS CUTTING MACHINES SAITO INDUSTRIAL MACHINES FEED DOGS LOOPERS SCREWS CAPACITORS TENSIONS NEEDLE PLATES SPOOL PIN NEEDLE CLAMPS SPRINGS BULBS MOTORS - DOMESTIC & INDUSTRIAL PRESSER FOOTS KNIVES RUBBER RING NEEDLE BAR AND CRANKS PRESSER BAR LIFTERS INDUSTRIAL FOLDERS SLIDE PLATES BOBBIN WINDER FOOT CONTROL AND LEADS STITCH AND PATTERN DIAL INDUSTRIAL BINDERS BELTS THREADS RICOMA EMBROIDERY MACHINES IRONING SEWING KITS DRESS FORMS BOBBINS AND BOBBIN CASES HOOKS, HOOK & BASE GENERAL GENERAL MY ACCOUNT BLOG CONTACT US 12345 FEATURED PRODUCTS SAITO 9 PATTERN MACHINE SA1809 R 3299.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST SAITO 32 PATTERN MACHINE SA1832 R 5000.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST SAITO STRAIGHT STITCH, 550W E/S R 6999.00 incl VAT Quick View ADD TO COMPARE LIST SAITO SINGLE HEAD 15 NEEDLE EMBROIDERY MACHINE R 89500.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST DRESS FORM W 30-37 B 40-46 M151 R 3360.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST FEATURED CATEGORIES SAITO DOMESTIC MACHINES SAITO INDUSTRIAL MACHINES RICOMA EMBROIDERY MACHINES SCHMETZ DOMESTIC NEEDLES SAITO DOMESTIC MACHINES SAITO DOMESTIC MACHINES SAITO 9 PATTERN MACHINE SA1809 R 3299.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST SAITO 32 PATTERN MACHINE SA1832 R 5000.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST SAITO INDUSTRIAL MACHINES SAITO INDUSTRIAL MACHINES SAITO STRAIGHT STITCH, 550W E/S R 6999.00 incl VAT Quick View ADD TO COMPARE LIST SAITO STRAIGHT AND ZIG ZAG SEWING MACHINE R 8250.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST SAITO 4 THREAD OVERLOCKER SA747 WITH LED LIGHT R 9500.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST SAITO HIGH SPEED OVERLOCK 5 THREAD SA757 R 9850.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST SAITO OILS SAITO OILS HABERDASHERY SAITO ALL PURPOSE OIL 100cc R 35.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST SAITO 1 LT INDUSTRIAL OIL R 100.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST CUSTOM COLLECTIONS FEATURED NEWEST BESTSELLERS SAITO 9 PATTERN MACHINE SA1809 R 3299.00 incl VAT Add to cart Quick View ADD TO COMPARE LIST ADD TO WISHLIST SAITO STRAIGHT STITCH, 550W E/S R 6999.00 incl VAT Quick View ADD TO COMPARE LIST LATEST FROM BLOG MOTORS FOR SEWING MACHINES, PROS AND CONS OF EACH TYPE Thursday, 5 January 2023 Here is a table summarizing the different types of motors available for sewing machines, along with their pros and cons: ... READ MORE View All Blog Posts NEWSLETTER Send INFORMATION Sitemap Shipping & returns Privacy notice Terms and Conditions and Disclaimer About us Contact us MY ACCOUNT Customer info Addresses Orders Shopping cart Wishlist CUSTOMER SERVICE Search Blog Recently viewed products Compare products list New products FOLLOW US Saito Head Office, 31 Florence Nzama (Prince Alfred) Street, Durban, 4001, KwaZulu-Natal, South Africa 0861 746 437 JHGGS Copyright © 2026 Ramsi. All rights reserved. Powered by Comalytics",
+      "visibleWordCount": 578
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": false,
+      "gtm": true,
+      "metaPixel": true,
+      "linkedinInsight": false,
+      "googleAds": true,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 11869215,
+      "jsBytes": 1659302,
+      "cssBytes": 396037,
+      "imgBytes": 9629078,
+      "fontBytes": 68684,
+      "htmlBytes": 116114,
+      "mediaBytes": 11791408,
+      "requestCount": 103,
+      "largestJs": "config/543212074654755 (509 KB)",
+      "heaviest": [
+        {
+          "url": "https://saito.co.za/videos/saito_vid.mp4",
+          "kind": "media",
+          "bytes": 11791408
+        },
+        {
+          "url": "https://saito.co.za/videos/banner.png",
+          "kind": "img",
+          "bytes": 5625416
+        },
+        {
+          "url": "https://saito.co.za/images/thumbs/0013792_BANNER%202.png",
+          "kind": "img",
+          "bytes": 1095421
+        },
+        {
+          "url": "https://saito.co.za/images/thumbs/0013800_BANNER%203.png",
+          "kind": "img",
+          "bytes": 970465
+        },
+        {
+          "url": "https://saito.co.za/images/thumbs/0013790_BANNER%201.png",
+          "kind": "img",
+          "bytes": 885117
+        },
+        {
+          "url": "https://saito.co.za/images/thumbs/0013796_BANNER%204.png",
+          "kind": "img",
+          "bytes": 833571
+        },
+        {
+          "url": "https://connect.facebook.net/signals/config/543212074654755?v=2.9.445&r=stable&domain=saito.co.za&hme=cbe7cb90d14413a5ea42d5ead2d4fe3200a23595a0c28682455313c8c8b9fe96&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoABBIA",
+          "kind": "js",
+          "bytes": 520967
+        },
+        {
+          "url": "https://saito.co.za/lib_npm/jquery-ui-dist/jquery-ui.min.js",
+          "kind": "js",
+          "bytes": 253681
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 4,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#ee1f28",
+          "weight": 505
+        },
+        {
+          "hex": "#444444",
+          "weight": 134
+        },
+        {
+          "hex": "#888888",
+          "weight": 66
+        },
+        {
+          "hex": "#aaaaaa",
+          "weight": 21
+        },
+        {
+          "hex": "#da251c",
+          "weight": 20
+        },
+        {
+          "hex": "#cccccc",
+          "weight": 15
+        },
+        {
+          "hex": "#eeeeee",
+          "weight": 14
+        },
+        {
+          "hex": "#666666",
+          "weight": 14
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ffffff",
+          "why": "theme-color"
+        },
+        {
+          "hex": "#ee1f28",
+          "why": "button bg"
+        }
+      ],
+      "fonts": [
+        "\"Open Sans\"",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "https://saito.co.za/images/thumbs/0000237_Saito%20Logo.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 96751,
+    "_rendered": true
+  }
+}

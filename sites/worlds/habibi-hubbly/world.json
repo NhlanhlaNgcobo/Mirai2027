@@ -1,0 +1,16 @@
+{
+  "images": [
+    { "name": "smoke", "src": "https://www.habibihubbly.co.za/images/qpthwro.jpg", "width": 1400 },
+    { "name": "tongs", "src": "https://www.habibihubbly.co.za/images/shisha-smoking.jpg", "width": 1200 },
+    { "name": "p-rotator", "src": "https://www.habibihubbly.co.za/images/rotator-hookah-35.jpg", "width": 188 },
+    { "name": "p-held", "src": "https://www.habibihubbly.co.za/images/h_held.jpg", "width": 185 },
+    { "name": "p-tall", "src": "https://www.habibihubbly.co.za/images/l1.jpg", "width": 154 },
+    { "name": "t-apple", "src": "https://www.habibihubbly.co.za/images/r2_50g_pack_two_apple_copy_1.png", "width": 200 },
+    { "name": "c-fakher", "src": "https://www.habibihubbly.co.za/images/coal-al-fakher-quick-light-box-33mm-l.jpg", "width": 197 },
+    { "name": "c-instant", "src": "https://www.habibihubbly.co.za/images/hookahinstantlite.jpg", "width": 232 },
+    { "name": "c-coconut", "src": "https://www.habibihubbly.co.za/images/amaren_blue_mix_coconut_coal_cubes__75569143678273112801280.jpg", "width": 248 },
+    { "name": "a-clay", "src": "https://www.habibihubbly.co.za/images/claytop.jpg", "width": 250 },
+    { "name": "a-hose", "src": "https://www.habibihubbly.co.za/images/hose.jpg", "width": 250 },
+    { "name": "a-bottle", "src": "https://www.habibihubbly.co.za/images/egyptbott.jpg", "width": 250 }
+  ]
+}

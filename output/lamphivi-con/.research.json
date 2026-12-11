@@ -1,0 +1,432 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:09:24.819Z",
+  "url": "lamphivico.co.za",
+  "slug": "lamphivi-con",
+  "business": {
+    "name": "Lamphivi Con",
+    "location": "Durban CBD",
+    "sector": "Building maintenance",
+    "website": "https://lamphivico.co.za/",
+    "linkedin": "",
+    "phone": "066 357 9413",
+    "phoneRejected": "",
+    "email": "info@lamphivico.co.za",
+    "whatsapp": "",
+    "contactName": "Achina Busisiwe Vicente",
+    "contactRole": "Director",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\lamphivi-con\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\lamphivi-con\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 8884,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\lamphivi-con\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\lamphivi-con\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 13861,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "lamphivico.co.za",
+    "fetchedAt": "2026-12-10T16:08:59.048Z",
+    "http": {
+      "finalUrl": "https://lamphivico.co.za/",
+      "origin": "https://lamphivico.co.za",
+      "status": 200,
+      "ttfbMs": 751,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+        "connection": "Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "9279",
+        "content-security-policy": "upgrade-insecure-requests;",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 16:08:40 GMT",
+        "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "keep-alive": "timeout=2, max=100",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "PHPSESSID=m0aeerc4teaspkp51fi1mqfn31; path=/",
+        "vary": "Accept-Encoding",
+        "x-frame-options": "SAMEORIGIN",
+        "x-powered-by": "PHP/5.6.25"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "lamphivico.co.za",
+      "validFrom": "Nov 17 14:38:48 2026 GMT",
+      "validTo": "Feb 15 14:38:47 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 67,
+      "altNames": [
+        "lamphivico.co.za",
+        "www.lamphivico.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Lamphivi Con",
+      "description": "",
+      "canonical": "http://",
+      "robotsMeta": "index.follow,noodp,noydir",
+      "viewport": "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Welcome toLamphivi Con",
+        "Welcome toLamphivi Con",
+        "Welcome toLamphivi Con",
+        "Welcome toLamphivi Con",
+        "Our Services",
+        "Request a quote"
+      ],
+      "h2": [
+        "Our Values",
+        "Gallery",
+        "Contact Us"
+      ],
+      "h3": [
+        "Who we are",
+        "Accountability",
+        "Innovation",
+        "Integrity",
+        "Transparency",
+        "Customer focused approach",
+        "Roofing",
+        "Ceiling and Partitioning",
+        "Painting",
+        "Tiling",
+        "Electrical works",
+        "Plumbing",
+        "Carpentry",
+        "General Repairs",
+        "Our Director"
+      ],
+      "h4": [
+        "Our Mission"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 6,
+      "missingAlt": 0,
+      "genericAlt": 6,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 18,
+      "uniquePaths": 0,
+      "paths": [],
+      "estimatedPageCount": 1,
+      "isSinglePage": true
+    },
+    "clarity": {
+      "aboveFoldText": "Welcome to Lamphivi Con · Building Contractors and Maintenance Services · GO DOWN",
+      "foldParts": [
+        "Welcome to Lamphivi Con",
+        "Building Contractors and Maintenance Services",
+        "GO DOWN"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 13,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "construction",
+        "insurance",
+        "electrical",
+        "plumbing"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 2
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact",
+          "href": "#contact"
+        },
+        {
+          "text": "Get Quote",
+          "href": "#quote"
+        },
+        {
+          "text": "go down",
+          "href": "#about"
+        },
+        {
+          "text": "go down",
+          "href": "#about"
+        },
+        {
+          "text": "go down",
+          "href": "#about"
+        },
+        {
+          "text": "go down",
+          "href": "#about"
+        },
+        {
+          "text": "Contact Us",
+          "href": "#contact"
+        },
+        {
+          "text": "send",
+          "href": ""
+        }
+      ],
+      "primaryCtaText": "Contact",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "send.php",
+          "method": "post",
+          "fields": [
+            {
+              "name": "name",
+              "type": "text",
+              "placeholder": "NAME",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "EMAIL",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "message",
+              "type": "textarea",
+              "placeholder": "Message",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://lamphivico.co.za/send.php"
+        }
+      ]
+    },
+    "text": {
+      "body": " Home Who we areOur Mission ServicesDirector ContactGet Quote Previous Welcome toLamphivi Con Building Contractors and Maintenance Services go down Welcome toLamphivi Con Building Contractors and Maintenance Services go down Welcome toLamphivi Con Building Contractors and Maintenance Services go down Welcome toLamphivi Con Building Contractors and Maintenance Services go down Next1234 Who we are Lamphivi Con was established in 2018 and only commenced operations late 2019, after seeing a gap in women lead construction companies in the insurance-based industry. Today the company operates as a complete professional construction services company using its collective skills and understanding of the markets to develop a unique value proposition to its broad spectrum of clients.The company is a Level 1 BBBEE contractor and is in the process of being registered with CIDB as a Level GB and NHBRC. Our Mission Providing quality service that far exceeds the expectation of our clients by ensuring that projects are completed to our client's specifications. We pride ourselves in quality workmanship, and our unique combination of both Insurance and Construction expertise. Our Values Accountability Innovation Integrity Transparency Customer focused approach We specialize in serving both domestic and commercial buildings. Our Services Roofing Ceiling and Partitioning Painting Tiling Electrical works Plumbing Carpentry General Repairs Get in touch with us Contact Us Our Director Achina Busisiwe Vicente is currently pursuing her LLB degree through UNISA. For the past of 5 years, she served as an Executive Director at JBC Roof Cover (Pty) Ltd where during her time there, she has grown to understand the inner workings of the different Insurance companies, systems and protocols. Achina handled accounts from the following insurance companies on a daily basis: Standard Bank; Absa; Nedbank; Old Mutual to name only a few.Her indepth understanding of the different Insurance Policies from the above named institutions has provided Achina with an edge and unique advantage in the industry. Achina was also involved in establishing the Roofing Academy at JBC Roof Cover (PTY) Ltd. The said Academy provides training to building contractors and trade individuals in how to correctly construct, repair, and maintain different roof types according to SANS building regulations. The establishment of the Roofing Academy further provided Achina with immense experience and a niche to run her construction company and provide excellent and quality service to both insurance companies, personal and commercial clientele, and the industry at large. The combination of Achina’s Law Degree studies, extensive knowledge in insurance policies, systems, and claims procedures, and experience as an Executive Director at JBC Roof Cover coupled with establishing the Roofing Academy truly positions her company as a uniquely empowered company to best service and insurance company and their clientele. Gallery Contact Us ADDRESS 56 Bertha Mkhize StreetDurban, 4001Kwazulu Natal South Africa CALL066 357 9413EMAILinfo@lamphivico.co.za TRADING HOURS Mon - Fri : 8am - 5pm Request a quote Let us help you with your building project send This page can't load Google Maps correctly.Do you own this website?OK COPYRIGHT © 2021 Powered by TREND ",
+      "wordCount": 494,
+      "visible": "Home Who We Are Our Mission Services Director Contact Get Quote Previous Welcome to Lamphivi Con Building Contractors and Maintenance Services GO DOWN Welcome to Lamphivi Con Building Contractors and Maintenance Services GO DOWN Welcome to Lamphivi Con Building Contractors and Maintenance Services GO DOWN Welcome to Lamphivi Con Building Contractors and Maintenance Services GO DOWN Next 1 2 3 4 Who we are Lamphivi Con was established in 2018 and only commenced operations late 2019, after seeing a gap in women lead construction companies in the insurance-based industry. Today the company operates as a complete professional construction services company using its collective skills and understanding of the markets to develop a unique value proposition to its broad spectrum of clients. The company is a Level 1 BBBEE contractor and is in the process of being registered with CIDB as a Level GB and NHBRC. Our Mission Providing quality service that far exceeds the expectation of our clients by ensuring that projects are completed to our client's specifications. We pride ourselves in quality workmanship, and our unique combination of both Insurance and Construction expertise. Our Values Accountability Innovation Integrity Transparency Customer focused approach We specialize in serving both domestic and commercial buildings. Our Services Roofing Ceiling and Partitioning Painting Tiling Electrical works Plumbing Carpentry General Repairs Get in touch with us CONTACT US Our Director Achina Busisiwe Vicente is currently pursuing her LLB degree through UNISA. For the past of 5 years, she served as an Executive Director at JBC Roof Cover (Pty) Ltd where during her time there, she has grown to understand the inner workings of the different Insurance companies, systems and protocols. Achina handled accounts from the following insurance companies on a daily basis: Standard Bank; Absa; Nedbank; Old Mutual to name only a few. Her indepth understanding of the different Insurance Policies from the above named institutions has provided Achina with an edge and unique advantage in the industry. Achina was also involved in establishing the Roofing Academy at JBC Roof Cover (PTY) Ltd. The said Academy provides training to building contractors and trade individuals in how to correctly construct, repair, and maintain different roof types according to SANS building regulations. The establishment of the Roofing Academy further provided Achina with immense experience and a niche to run her construction company and provide excellent and quality service to both insurance companies, personal and commercial clientele, and the industry at large. The combination of Achina’s Law Degree studies, extensive knowledge in insurance policies, systems, and claims procedures, and experience as an Executive Director at JBC Roof Cover coupled with establishing the Roofing Academy truly positions her company as a uniquely empowered company to best service and insurance company and their clientele. Gallery Contact Us ADDRESS 56 Bertha Mkhize Street Durban, 4001 Kwazulu Natal South Africa CALL 066 357 9413 EMAIL info@lamphivico.co.za TRADING HOURS Mon - Fri : 8am - 5pm Request a quote Let us help you with your building project SEND This page can't load Google Maps correctly. Do you own this website? OK COPYRIGHT © 2021 POWERED BY TREND",
+      "visibleWordCount": 514
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": true,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 4305838,
+      "jsBytes": 756287,
+      "cssBytes": 246993,
+      "imgBytes": 2994857,
+      "fontBytes": 289571,
+      "htmlBytes": 9279,
+      "mediaBytes": 0,
+      "requestCount": 68,
+      "largestJs": "gtag/js (162 KB)",
+      "heaviest": [
+        {
+          "url": "https://tello.co.za/lamphivi/1454/img/user_uploads/1610038232-pexels-saviesa-home-2089698.jpg",
+          "kind": "img",
+          "bytes": 343523
+        },
+        {
+          "url": "https://tello.co.za/lamphivi/1454/img/user_uploads/1610035653-slider1-demo31.jpg",
+          "kind": "img",
+          "bytes": 269461
+        },
+        {
+          "url": "https://tello.co.za/lamphivi/1454/img/user_uploads/1610118141-logo-new.jpg",
+          "kind": "img",
+          "bytes": 248718
+        },
+        {
+          "url": "https://tello.co.za/lamphivi/1454/img/user_uploads/1617884247-IMG_20210116_092744-web.jpg",
+          "kind": "img",
+          "bytes": 203048
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1453614512568-c4024d13c247?crop=entropy&fit=crop&fm=jpg&h=675&ixjsv=2.1.0&ixlib=rb-0.3.5&q=80&w=1375",
+          "kind": "img",
+          "bytes": 202345
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=ABeeZee|Andika|Arvo:400,700|Belgrano|Cantarell:400,700|Crimson+Text:400,700|Esteban|Fanwood+Text|Fauna+One|Gentium+Basic:400,700|Happy+Monkey|Herr+Von+Muellerhoff|Josefin+Sans:400,700|Karla:400,700|Lato:300,400,700|Life+Savers|Limelight|Maven+Pro:400,700,900|Megrim|Merriweather+Sans:300,400,700,800|Merriweather:400,700,900|Monda:400,700|Montserrat:100,200,300,400,700|Muli:300,400,600,700,900|Neuton:300,400,800|Nobile:400,700|Old+Standard+TT:400,700|Oleo+Script:400,700|Oleo+Script+Swash+Caps:400,700|Open+Sans+Condensed:300,700|Open+Sans:400,700,800|Oswald:300,400,700|Ovo|PT+Sans:400,700|Pacifico|Parisienne|Pathway+Gothic+One|Playfair+Display:400,900|Questrial|Raleway:300,400,600,900|Roboto:300,400,700,900|Sniglet|Roboto+Condensed:400,300,700|Titillium+Web:400,300,700,900|Dosis:400,300,700,800|Poppins:400,300,700|PT+Sans:400,700|Droid+Sans:400,700|Lora:400,700|Libre+Baskerville:400,700|Ubuntu:400,300,700|Source+Sans+Pro:400,700,900,300|Cabin:400,700|Hind:400,600,700|Just+Another+Hand|Permanent+Marker|Quattrocento:400,700|Quattrocento+Sans:400,700|Unica+One|Vollkorn:400,700|Special+Elite:400",
+          "kind": "css",
+          "bytes": 196633
+        },
+        {
+          "url": "https://tello.co.za/lamphivi/1454/img/user_uploads/1610035643-content_24.jpg",
+          "kind": "img",
+          "bytes": 176826
+        },
+        {
+          "url": "https://tello.co.za/lamphivi/1454/img/user_uploads/1610035345slider-2.jpg",
+          "kind": "img",
+          "bytes": 174076
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 3,
+      "linksWithoutText": 1,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#333333",
+          "weight": 172
+        },
+        {
+          "hex": "#25c7ce",
+          "weight": 82
+        },
+        {
+          "hex": "#161616",
+          "weight": 55
+        },
+        {
+          "hex": "#4a4a4a",
+          "weight": 29
+        },
+        {
+          "hex": "#828080",
+          "weight": 25
+        },
+        {
+          "hex": "#909090",
+          "weight": 9
+        },
+        {
+          "hex": "#e5e3df",
+          "weight": 9
+        },
+        {
+          "hex": "#1a73e8",
+          "weight": 6
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#25c7ce",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "button border"
+        },
+        {
+          "hex": "#1c1d1d",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "header bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Karla, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "\"Open Sans\"",
+        "Roboto, Arial, sans-serif"
+      ],
+      "logoUrl": "https://tello.co.za/lamphivi/1454/img/user_uploads/1610118141-logo-new.jpg",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 48120,
+    "_rendered": true
+  }
+}

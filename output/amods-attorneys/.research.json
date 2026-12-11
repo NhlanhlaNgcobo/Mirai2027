@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:41:48.056Z",
+  "url": "amodsattorneys.co.za",
+  "slug": "amods-attorneys",
+  "business": {
+    "name": "Amods Attorneys",
+    "location": "Durban CBD",
+    "sector": "Attorneys",
+    "website": "https://amodsattorneys.co.za/",
+    "linkedin": "",
+    "phone": "031 307 7861/2",
+    "phoneRejected": "",
+    "email": "enquiries@amodsattorneys.co.za",
+    "whatsapp": "",
+    "contactName": "Ahmed Rashid Amod",
+    "contactRole": "founder (established the practice in 1988)",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\amods-attorneys\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\amods-attorneys\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 822,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\amods-attorneys\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\amods-attorneys\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 822,
+      "docWidth": 1200,
+      "innerWidth": 1200
+    }
+  },
+  "signals": {
+    "input": "amodsattorneys.co.za",
+    "fetchedAt": "2026-12-10T13:41:31.085Z",
+    "http": {
+      "finalUrl": "https://amodsattorneys.co.za/",
+      "origin": "https://amodsattorneys.co.za",
+      "status": 200,
+      "ttfbMs": 179,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "date": "Thu, 10 Dec 2026 13:41:17 GMT",
+        "last-modified": "Wed, 02 May 2012 12:54:35 GMT",
+        "server": "BitNinja-WafPro",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      },
+      "server": "BitNinja-WafPro",
+      "lastModified": "Wed, 02 May 2012 12:54:35 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "amodsattorneys.co.za",
+      "validFrom": "Nov 14 18:18:40 2026 GMT",
+      "validTo": "Feb 12 18:18:39 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 64,
+      "altNames": [
+        "*.amodsattorneys.co.za",
+        "amodsattorneys.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Home",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 8,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 4,
+      "uniquePaths": 4,
+      "paths": [
+        "/index.html",
+        "/page2.html",
+        "/page3.html",
+        "/page4.html"
+      ],
+      "estimatedPageCount": 4,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Our People · Contact Us · Copyright 2012 | Amods’ Attorney’s · Amod’s Attorneys · Comprehensive practice excellence · Committed to the industries and markets we serve · Altogether different",
+      "foldParts": [
+        "Our People",
+        "Contact Us",
+        "Copyright 2012 | Amods’ Attorney’s",
+        "Amod’s Attorneys",
+        "Comprehensive practice excellence",
+        "Committed to the industries and markets we serve",
+        "Altogether different"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 30,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "legal"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Home",
+          "href": "index.html"
+        },
+        {
+          "text": "Services",
+          "href": "page2.html"
+        },
+        {
+          "text": "Our People",
+          "href": "page3.html"
+        },
+        {
+          "text": "Contact Us",
+          "href": "page4.html"
+        }
+      ],
+      "primaryCtaText": "Home",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Home Services Our People Contact Us Copyright 2012 | Amods’ Attorney’s Amod’s Attorneys, a Durban based legal practise, was established in 1988 by Ahmed Rashid Amod (B.Proc). Over the years the practise has not only grown in experience but has expanded to encompass more staff and a branch office. As such Amod’s Attorneys is capable of dealing with a variety of legal matters in an efficient and professional manner. Comprehensive practice excellence We combine sector specialism with legal excellence to provide the most commercially valuable solutions to our clients' needs. By focussing on our key sectors, our teams consist of genuine specialists. Many of our partners receive independent commendation as leaders in their area and we are proud of our reputation for excellence. Committed to the industries and markets we serve Our whole-hearted commitment to our core sectors enables us to get under the skin of our clients' businesses, providing unique perspectives grounded in real experience. We use our unrivalled knowledge and expertise to unravel complexity and steer clients through the diverse commercial challenges they face. Altogether different While we operate at the very highest level of our profession and are respected for our expertise, we have also created a friendly, open and dynamic environment in which our attorneys enjoy working and can realise their own personal ambitions. We deeply value our employees’ initiative and contributions and we want them to fulfill their ambitions: they are the future of the firm. ",
+      "wordCount": 241,
+      "visible": "Home Services Our People Contact Us Copyright 2012 | Amods’ Attorney’s Amod’s Attorneys, a Durban based legal practise, was established in 1988 by Ahmed Rashid Amod (B.Proc). Over the years the practise has not only grown in experience but has expanded to encompass more staff and a branch office. As such Amod’s Attorneys is capable of dealing with a variety of legal matters in an efficient and professional manner. Comprehensive practice excellence We combine sector specialism with legal excellence to provide the most commercially valuable solutions to our clients' needs. By focussing on our key sectors, our teams consist of genuine specialists. Many of our partners receive independent commendation as leaders in their area and we are proud of our reputation for excellence. Committed to the industries and markets we serve Our whole-hearted commitment to our core sectors enables us to get under the skin of our clients' businesses, providing unique perspectives grounded in real experience. We use our unrivalled knowledge and expertise to unravel complexity and steer clients through the diverse commercial challenges they face. Altogether different While we operate at the very highest level of our profession and are respected for our expertise, we have also created a friendly, open and dynamic environment in which our attorneys enjoy working and can realise their own personal ambitions. We deeply value our employees’ initiative and contributions and we want them to fulfill their ambitions: they are the future of the firm. ",
+      "visibleWordCount": 241
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 1202856,
+      "jsBytes": 346,
+      "cssBytes": 526,
+      "imgBytes": 1199596,
+      "fontBytes": 0,
+      "htmlBytes": 2388,
+      "mediaBytes": 0,
+      "requestCount": 12,
+      "largestJs": "wpscripts/jspngfix.js (0 KB)",
+      "heaviest": [
+        {
+          "url": "https://amodsattorneys.co.za/wpimages/wpfb0449f9_06.png",
+          "kind": "img",
+          "bytes": 1102757
+        },
+        {
+          "url": "https://amodsattorneys.co.za/wpimages/wpb58e1345_06.png",
+          "kind": "img",
+          "bytes": 39841
+        },
+        {
+          "url": "https://amodsattorneys.co.za/wpimages/wpdf06505a_05_06.jpg",
+          "kind": "img",
+          "bytes": 20863
+        },
+        {
+          "url": "https://amodsattorneys.co.za/wpimages/wpb5b733a4_05_06.jpg",
+          "kind": "img",
+          "bytes": 18573
+        },
+        {
+          "url": "https://amodsattorneys.co.za/wpimages/wp89572517_05_06.jpg",
+          "kind": "img",
+          "bytes": 10875
+        },
+        {
+          "url": "https://amodsattorneys.co.za/wpimages/wpeedff132_06.png",
+          "kind": "img",
+          "bytes": 2871
+        },
+        {
+          "url": "https://amodsattorneys.co.za/wpimages/wp1057112c_06.png",
+          "kind": "img",
+          "bytes": 2854
+        },
+        {
+          "url": "https://amodsattorneys.co.za/",
+          "kind": "html",
+          "bytes": 2388
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#393939",
+          "weight": 4
+        },
+        {
+          "hex": "#b3b3b3",
+          "weight": 1
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "\"Times New Roman\"",
+        "Eurostile, sans-serif",
+        "Arial, sans-serif"
+      ],
+      "logoUrl": "",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 7360,
+    "_rendered": true
+  }
+}

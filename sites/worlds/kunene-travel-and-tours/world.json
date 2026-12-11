@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "name": "pier",
+      "src": "https://www.kunenetravelandtours.co.za/wp-content/uploads/2026/10/Durban-img-1.jpg",
+      "width": 640
+    },
+    {
+      "name": "muhle",
+      "src": "https://www.kunenetravelandtours.co.za/wp-content/uploads/2026/10/tours-banner-image-6-scaled.jpeg",
+      "width": 640
+    },
+    {
+      "name": "gandhi",
+      "src": "https://www.kunenetravelandtours.co.za/wp-content/uploads/2026/09/Mahatma-Gandhi.jpeg",
+      "width": 566
+    },
+    {
+      "name": "stadium",
+      "src": "https://www.kunenetravelandtours.co.za/wp-content/uploads/2026/09/SouthAfrica-gallery-4.jpg",
+      "width": 800
+    },
+    {
+      "name": "dance",
+      "src": "https://www.kunenetravelandtours.co.za/wp-content/uploads/2026/09/heaton-cottage.jpg",
+      "width": 900
+    },
+    {
+      "name": "berg",
+      "src": "https://www.kunenetravelandtours.co.za/wp-content/uploads/2026/10/Drakensberg-1.jpg",
+      "width": 800
+    }
+  ]
+}

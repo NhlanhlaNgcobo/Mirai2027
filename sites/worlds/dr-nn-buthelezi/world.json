@@ -1,0 +1,7 @@
+{
+  "images": [
+    { "name": "review", "src": "https://drnnbuthelezi.co.za/wp-content/uploads/2022/03/photo_2022-03-08_21-59-05.jpg", "width": 760, "crop": { "bottom": 0.12 } },
+    { "name": "tower", "src": "https://drnnbuthelezi.co.za/wp-content/uploads/2022/03/photo_2022-03-08_17-34-28.jpg", "width": 768 },
+    { "name": "reception", "src": "https://drnnbuthelezi.co.za/wp-content/uploads/2022/02/photo_2022-02-20_20-33-06.jpg", "width": 760 }
+  ]
+}

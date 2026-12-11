@@ -1,0 +1,430 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T15:56:43.291Z",
+  "url": "durbandental.co.za",
+  "slug": "dr-levan-sagathavan-dentist",
+  "business": {
+    "name": "Dr Levan Sagathavan Dentist",
+    "location": "Durban CBD",
+    "sector": "Dentist",
+    "website": "https://durbandental.co.za/",
+    "linkedin": "",
+    "phone": "031 304 6688",
+    "phoneRejected": "",
+    "email": "dr.levan@yahoo.com",
+    "whatsapp": "",
+    "contactName": "Dr Levan Sagathavan",
+    "contactRole": "Dentist",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\dr-levan-sagathavan-dentist\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\dr-levan-sagathavan-dentist\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 3526,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\dr-levan-sagathavan-dentist\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\dr-levan-sagathavan-dentist\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 5435,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "durbandental.co.za",
+    "fetchedAt": "2026-12-10T15:56:23.536Z",
+    "http": {
+      "finalUrl": "https://durbandental.co.za/",
+      "origin": "https://durbandental.co.za",
+      "status": 200,
+      "ttfbMs": 100,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "5457",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 15:56:15 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "server": "Apache",
+        "upgrade": "h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "durbandental.co.za",
+      "validFrom": "Nov 30 03:59:20 2026 GMT",
+      "validTo": "Feb 28 03:59:19 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 80,
+      "altNames": [
+        "durbandental.co.za",
+        "imap.durbandental.co.za",
+        "mail.durbandental.co.za",
+        "smtp.durbandental.co.za",
+        "www.durbandental.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Dentist Durban | Dr Levan Sagathavan",
+      "description": "Dentist in Bellair, Durban. Dr Levan Sagathavan has over 15 years of experience. We provide comprehensive treatment planning and use restorative and cosmetic dentistry to achieve your optimal dental health. We pride ourselves in providing the best care you need to keep your smile healthy.",
+      "canonical": "https://www.durbandental.co.za/",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Welcome",
+        "Dental Practice",
+        "Dental Services"
+      ],
+      "h2": [],
+      "h3": [
+        "Oral Hygiene",
+        "Root Canal",
+        "Bridges & Crowns",
+        "Dentures",
+        "Dental Veneers",
+        "Mouth Guards",
+        "Wakesleigh Medical Centre",
+        "Hillary Dental",
+        "Durdoc Medical Centre"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 13,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 72,
+      "uniquePaths": 21,
+      "paths": [
+        "/index.php",
+        "/dr-levan-sagathavan-dentist.php",
+        "/luxmi-registered-dental-assistant.php",
+        "/zinhle-practice-receptionist.php",
+        "/oral-hygiene.php",
+        "/root-canal-treatment.php",
+        "/bridges-and-crowns.php",
+        "/complete-or-partial-dentures.php",
+        "/veneers.php",
+        "/implants.php",
+        "/mouth-guards.php",
+        "/teeth-whitening.php",
+        "/orthodontics.php",
+        "/clear-aligners.php",
+        "/smile-design.php",
+        "/same-day-crowns.php",
+        "/gallery-before-and-after-photos.php",
+        "/faq.php",
+        "/testimonials.php",
+        "/contact-dentist-dr-levan-sagathavan.php",
+        "/sitemap.php"
+      ],
+      "estimatedPageCount": 21,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "We use cookies to improve your browsing experience. By using our website, you agree to the terms of our Cookie Policy and our Terms & Conditions. · Accept Decline · Welcome · We are a dental practice dedicated to restore and enhance the natural beauty of your smile using conservative and cosmetic procedures that result in a beautiful, long lasting smile. Our aim is to make your dental experience p",
+      "foldParts": [
+        "We use cookies to improve your browsing experience. By using our website, you agree to the terms of our Cookie Policy and our Terms & Conditions.",
+        "Accept Decline",
+        "Welcome",
+        "We are a dental practice dedicated to restore and enhance the natural beauty of your smile using conservative and cosmetic procedures that result in a beautiful, long lasting smile. Our aim is to make your dental experience painless and pleasant."
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 70,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "dental",
+        "medical"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Accept",
+          "href": ""
+        },
+        {
+          "text": "Decline",
+          "href": ""
+        },
+        {
+          "text": "CONTACT",
+          "href": "contact-dentist-dr-levan-sagathavan.php"
+        },
+        {
+          "text": "CONTACT",
+          "href": "contact-dentist-dr-levan-sagathavan.php"
+        },
+        {
+          "text": "Read More",
+          "href": "dr-levan-sagathavan-dentist.php"
+        },
+        {
+          "text": "Read More...",
+          "href": "oral-hygiene.php"
+        },
+        {
+          "text": "Read More...",
+          "href": "root-canal-treatment.php"
+        },
+        {
+          "text": "Read More...",
+          "href": "bridges-and-crowns.php"
+        },
+        {
+          "text": "Read More...",
+          "href": "complete-or-partial-dentures.php"
+        },
+        {
+          "text": "Read More...",
+          "href": "veneers.php"
+        },
+        {
+          "text": "Read More...",
+          "href": "mouth-guards.php"
+        },
+        {
+          "text": "Request for access to records form",
+          "href": "docs/request-for-access-to-record-form.pdf"
+        }
+      ],
+      "primaryCtaText": "Accept",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:dr.levan@yahoo.com",
+        "mailto:dr.levan@yahoo.com",
+        "mailto:dr.levan@yahoo.com"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": "MENU HOME PRACTICE ► Dr Sagathavan Luxmi Zinhle SERVICES ► Oral Hygiene Root Canal Crowns & Bridges Dentures Dental Veneers Dental Implants Mouth Guards Teeth Whitening Orthodontics Clear Aligners Smile Design Same Day Crowns GALLERY FAQ TESTIMONIALS CONTACT We use cookies to improve your browsing experience. By using our website, you agree to the terms of our Cookie Policy and our Terms & Conditions. Accept Decline HOME PRACTICE Dr Sagathavan Luxmi Zinhle SERVICES Oral Hygiene Root Canal Crowns & Bridges Dentures Dental Veneers Dental Implants Mouth Guards Teeth Whitening Orthodontics Clear Aligners Smile Design Same Day Crowns GALLERY FAQ TESTIMONIALS CONTACT Welcome We are a dental practice dedicated to restore and enhance the natural beauty of your smile using conservative and cosmetic procedures that result in a beautiful, long lasting smile. Our aim is to make your dental experience painless and pleasant. PrevNext Dental Practice Over 15 years of experience, together with a friendly staff and environment we will offer you solutions to your dental problems. A standard of personalised dental care enables us to provide the quality dental service our patients deserve. We provide comprehensive treatment planning and use restorative and cosmetic dentistry to achieve your optimal dental health. As a practice we are true believers that preventive care and education are key to optimal dental health. Not only are we focused on the beauty of your smile but also concerned about your health We pride ourselves in providing the best care you need to keep your smile healthy. To give the best possible service and result, we are committed to continual education and learning. Read More Dental Services Oral Hygiene Read More... Root Canal Read More... Bridges & Crowns Read More... Dentures Read More... Dental Veneers Read More... Mouth Guards Read More... Wakesleigh Medical Centre Address: Wakesleigh Medical Centre, 251 Wakesleigh Road, Bellair, Durban Tel: 031 465 4020 Email: dr.levan@yahoo.com Hillary Dental Address: Hillary Dental, Hillary Shopping Centre, 120 Stella Road, Durban Tel: 031 465 4020 Email: dr.levan@yahoo.com Durdoc Medical Centre Address:1118 Durdoc Hospital, 460 Anton Lembede Street, Durban Tel: 031 304 6688 Email: dr.levan@yahoo.com Forms Request for access to records form Outcome of request and of fees payable form Privacy Policy | Website Disclaimer | Cookie Policy | Website Terms & Conditions | POPIA Manual | PAIA Manual © 2026 Dr Levan Sagathevan, Dentist. | Website designed & hosted by Personalised Promotions in association with SA Medical Specialists. Sitemap. ",
+      "wordCount": 402,
+      "visible": "We use cookies to improve your browsing experience. By using our website, you agree to the terms of our Cookie Policy and our Terms & Conditions. Accept Decline HOME PRACTICE SERVICES GALLERY FAQ TESTIMONIALS CONTACT Welcome We are a dental practice dedicated to restore and enhance the natural beauty of your smile using conservative and cosmetic procedures that result in a beautiful, long lasting smile. Our aim is to make your dental experience painless and pleasant. Prev Next Dental Practice Over 15 years of experience, together with a friendly staff and environment we will offer you solutions to your dental problems. A standard of personalised dental care enables us to provide the quality dental service our patients deserve. We provide comprehensive treatment planning and use restorative and cosmetic dentistry to achieve your optimal dental health. As a practice we are true believers that preventive care and education are key to optimal dental health. Not only are we focused on the beauty of your smile but also concerned about your health We pride ourselves in providing the best care you need to keep your smile healthy. To give the best possible service and result, we are committed to continual education and learning. Read More Dental Services Oral Hygiene Read More... Root Canal Read More... Bridges & Crowns Read More... Dentures Read More... Dental Veneers Read More... Mouth Guards Read More... Wakesleigh Medical Centre Address: Wakesleigh Medical Centre, 251 Wakesleigh Road, Bellair, Durban Tel: 031 465 4020 Email: dr.levan@yahoo.com Hillary Dental Address: Hillary Dental, Hillary Shopping Centre, 120 Stella Road, Durban Tel: 031 465 4020 Email: dr.levan@yahoo.com Durdoc Medical Centre Address:1118 Durdoc Hospital, 460 Anton Lembede Street, Durban Tel: 031 304 6688 Email: dr.levan@yahoo.com Forms Request for access to records form Outcome of request and of fees payable form Privacy Policy | Website Disclaimer | Cookie Policy | Website Terms & Conditions | POPIA Manual | PAIA Manual © 2026 Dr Levan Sagathevan, Dentist. | Website designed & hosted by Personalised Promotions in association with SA Medical Specialists. Sitemap.",
+      "visibleWordCount": 337
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": false,
+      "gtm": true,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 1594181,
+      "jsBytes": 1057498,
+      "cssBytes": 119806,
+      "imgBytes": 359196,
+      "fontBytes": 43136,
+      "htmlBytes": 9534,
+      "mediaBytes": 0,
+      "requestCount": 58,
+      "largestJs": "gtag/js (180 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-8XWZWQMKFY&cx=c&gtm=4e6c81",
+          "kind": "js",
+          "bytes": 184275
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtm.js?id=GTM-T3RSZVG",
+          "kind": "js",
+          "bytes": 123489
+        },
+        {
+          "url": "https://durbandental.co.za/js/jquery.datetimepicker.full.js",
+          "kind": "js",
+          "bytes": 109995
+        },
+        {
+          "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/4d/places.js",
+          "kind": "js",
+          "bytes": 101820
+        },
+        {
+          "url": "https://durbandental.co.za/js/jquery-1.10.2.min.js",
+          "kind": "js",
+          "bytes": 93107
+        },
+        {
+          "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/4d/main.js",
+          "kind": "js",
+          "bytes": 87355
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=en",
+          "kind": "css",
+          "bytes": 86825
+        },
+        {
+          "url": "https://maps.gstatic.com/maps-api-v3/embed/js/67/4d/init_embed.js",
+          "kind": "js",
+          "bytes": 75840
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "http://schema.org",
+          "@type": "WebSite",
+          "url": "https://www.durbandental.co.za",
+          "name": "Dr Levan Sagathavan",
+          "description": "Dentist in Durban South and Durban Central"
+        }
+      ],
+      "types": [
+        "WebSite"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#11405e",
+          "weight": 148
+        },
+        {
+          "hex": "#2199e8",
+          "weight": 62
+        },
+        {
+          "hex": "#222222",
+          "weight": 48
+        },
+        {
+          "hex": "#2a7cae",
+          "weight": 45
+        },
+        {
+          "hex": "#414042",
+          "weight": 12
+        },
+        {
+          "hex": "#1c5c85",
+          "weight": 12
+        },
+        {
+          "hex": "#d7e5f2",
+          "weight": 1
+        },
+        {
+          "hex": "#e3e3e3",
+          "weight": 1
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ffffff",
+          "why": "theme-color"
+        },
+        {
+          "hex": "#11405e",
+          "why": "button bg"
+        },
+        {
+          "hex": "#e3e3e3",
+          "why": "button bg"
+        },
+        {
+          "hex": "#11405e",
+          "why": "button bg"
+        },
+        {
+          "hex": "#2a7cae",
+          "why": "button bg"
+        },
+        {
+          "hex": "#2a7cae",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "header bg"
+        },
+        {
+          "hex": "#11405e",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+        "\"Century Gothic\", sans-serif",
+        "sans-serif"
+      ],
+      "logoUrl": "",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 20254,
+    "_rendered": true
+  }
+}

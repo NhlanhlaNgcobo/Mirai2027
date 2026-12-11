@@ -1,0 +1,709 @@
+{
+  "generatedAt": "2026-09-17T15:27:31.149Z",
+  "business": {
+    "name": "Lord Prawn Umhlanga",
+    "location": "Umhlanga",
+    "sector": "Restaurant — seafood",
+    "website": "https://lordprawnumhlanga.co.za/",
+    "linkedin": "",
+    "phone": "031 561 1133",
+    "email": "lordprawnumh@gmail.com",
+    "whatsapp": "",
+    "contactName": "John Chemaly",
+    "contactRole": "Owner",
+    "contactRoute": "lordprawnumh@gmail.com · 031 561 1133 — owner-operator, ask for John"
+  },
+  "conversionScore": 51,
+  "healthScore": 54,
+  "grade": {
+    "letter": "D",
+    "label": "Losing most enquiries"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 18,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 10,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 8,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 7,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 8,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "form-present",
+      "severity": "critical",
+      "effort": "standard",
+      "title": "No enquiry form on the site",
+      "evidence": "No <form> element in page source",
+      "effect": "Visitors have no structured way to enquire",
+      "points": 3
+    },
+    {
+      "id": "value-prop",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No value proposition visible before scrolling",
+      "evidence": "First screen contains no descriptive copy",
+      "effect": "Visitors bounce before understanding the offer",
+      "points": 4
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "title-good",
+      "severity": "high",
+      "effort": "quick",
+      "title": "Page title is missing, too short or not keyword-bearing",
+      "evidence": "<title>Lord Prawn Umhlanga</title> (19 chars)",
+      "effect": "Poor Google listing; no reason to click",
+      "points": 2
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "No <meta name=\"description\">",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "og-tags",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No social preview (Open Graph) tags",
+      "evidence": "No og: meta tags",
+      "effect": "Blank preview when shared on WhatsApp / LinkedIn",
+      "points": 2
+    },
+    {
+      "id": "audience-named",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page never names who the service is for",
+      "evidence": "No industry, sector or customer type named on the page",
+      "effect": "Copy reads as generic; no self-identification by the buyer",
+      "points": 3
+    },
+    {
+      "id": "services-visible",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Services hidden behind click-to-open panels",
+      "evidence": "3 accordion/tab panels hide the service copy",
+      "effect": "A visitor has to work to discover what you sell",
+      "points": 3
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "page-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page weight is too heavy for mobile data",
+      "evidence": "7654 KB total transfer",
+      "effect": "Slow on mobile data; hurts Core Web Vitals and rankings",
+      "points": 3
+    },
+    {
+      "id": "js-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Excessive JavaScript for visual effects",
+      "evidence": "755 KB JavaScript (10% of page weight) - BnqMGSY_YP4cCmbNINHpJPkd/recaptcha__en.js (347 KB)",
+      "effect": "Blocks rendering; main thread busy before content appears",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "ttfb",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Slow server response",
+      "evidence": "TTFB 1022 ms",
+      "effect": "Every page load starts late",
+      "points": 2
+    },
+    {
+      "id": "zoom-enabled",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "Pinch-zoom disabled on mobile",
+      "evidence": "viewport meta: user-scalable=no",
+      "effect": "Accessibility failure flagged by Google",
+      "points": 1
+    },
+    {
+      "id": "awards",
+      "severity": "low",
+      "effort": "quick",
+      "title": "Awards and credentials not shown",
+      "evidence": "No award, certification or accreditation on the page",
+      "effect": "Earned credibility left on the table",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    }
+  ],
+  "wins": [
+    {
+      "id": "phone-visible",
+      "title": "Clickable phone number published",
+      "evidence": "tel:0315611133"
+    },
+    {
+      "id": "email-visible",
+      "title": "Email address published",
+      "evidence": "mailto:lordprawnumh@gmail.com"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"Contact Us\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Oct 23 13:32:56 2026 GMT (39 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "301 -> https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: width=device-width, initial-scale=1, maximum-scal…"
+    },
+    {
+      "id": "h1-present",
+      "title": "Page has a proper H1 heading",
+      "evidence": "<h1>Click here to leave a review</h1>"
+    },
+    {
+      "id": "h1-descriptive",
+      "title": "Headline states what the business does",
+      "evidence": "Hero text: \"Click here to leave a review\""
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "9 page(s) detected"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"Contact Us\" above the fold"
+    },
+    {
+      "id": "sitemap",
+      "title": "sitemap.xml published for search engines",
+      "evidence": "/sitemap.xml -> HTTP 200"
+    },
+    {
+      "id": "case-studies",
+      "title": "Portfolio or case studies published",
+      "evidence": "6 case study / portfolio item(s)"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "9 distinct pages linked"
+    },
+    {
+      "id": "image-health",
+      "title": "Images load correctly and carry descriptive alt text",
+      "evidence": "33 images, all with descriptive alt text"
+    },
+    {
+      "id": "robots",
+      "title": "robots.txt published",
+      "evidence": "/robots.txt -> HTTP 200"
+    },
+    {
+      "id": "canonical",
+      "title": "Canonical tag set",
+      "evidence": "canonical -> https://lordprawnumhlanga.co.za/"
+    },
+    {
+      "id": "client-logos",
+      "title": "Client logos displayed as trust signals",
+      "evidence": "18 client logo images"
+    },
+    {
+      "id": "about-team",
+      "title": "About / team information present",
+      "evidence": "About/team content present"
+    }
+  ],
+  "quickWins": [
+    "analytics",
+    "title-good",
+    "meta-description",
+    "og-tags"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.91,
+    "packageTotal": 4149,
+    "customTotal": 12092,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Menu",
+      "Book a table",
+      "Gallery",
+      "About / Our story",
+      "Find us",
+      "Come Indulge",
+      "Million Dollar Platter For 2",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "lordprawnumhlanga.co.za",
+    "fetchedAt": "2026-09-14T13:56:57.302Z",
+    "http": {
+      "finalUrl": "https://lordprawnumhlanga.co.za/",
+      "origin": "https://lordprawnumhlanga.co.za",
+      "status": 200,
+      "ttfbMs": 1022,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "17921",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 13:56:45 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://lordprawnumhlanga.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://lordprawnumhlanga.co.za/wp-json/wp/v2/pages/9>; rel=\"alternate\"; type=\"application/json\", <https://lordprawnumhlanga.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "lordprawnumhlanga.co.za",
+      "validFrom": "Jul 25 13:32:57 2026 GMT",
+      "validTo": "Oct 23 13:32:56 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 39,
+      "altNames": [
+        "imap.lordprawnumhlanga.co.za",
+        "lordprawnumhlanga.co.za",
+        "mail.lordprawnumhlanga.co.za",
+        "smtp.lordprawnumhlanga.co.za",
+        "www.lordprawnumhlanga.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Lord Prawn Umhlanga",
+      "description": "",
+      "canonical": "https://lordprawnumhlanga.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1, maximum-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 6.5.10"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Click here to leave a review",
+        "Click here to leave a review",
+        "Welcome To Lord Prawn",
+        "Welcome To Lord Prawn",
+        "Our Menu",
+        "Daily Specials",
+        "Set Menu",
+        "Lunch Menu",
+        "Our Menu",
+        "Visit Us",
+        "Contact Us"
+      ],
+      "h2": [
+        "Come Indulge",
+        "Million Dollar Platter For 2",
+        "Langoustine’s",
+        "We Deliver",
+        "Come Indulge",
+        "We Deliver"
+      ],
+      "h3": [],
+      "h4": [
+        "Natural Oysters"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 33,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 75,
+      "uniquePaths": 9,
+      "paths": [
+        "/",
+        "/contact-us",
+        "/daily-specials",
+        "/our-menu",
+        "/set-menus",
+        "/lunch-menu",
+        "/gallery",
+        "/about-us",
+        "/privacy-policy"
+      ],
+      "estimatedPageCount": 9,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": true,
+      "accordionCount": 3
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://lordprawnumhlanga.co.za/contact-us/"
+        },
+        {
+          "text": "contact us",
+          "href": "https://lordprawnumhlanga.co.za/contact-us/"
+        },
+        {
+          "text": "view our menu",
+          "href": "https://lordprawnumhlanga.co.za/wp-content/uploads/2023/07/6009-Lord-Prawn-Menu-Wine-List-JUL-23-_2_.pdf"
+        },
+        {
+          "text": "contact us",
+          "href": "/contact-us"
+        },
+        {
+          "text": "learn more",
+          "href": "/about-us"
+        },
+        {
+          "text": "learn more",
+          "href": "/about-us"
+        },
+        {
+          "text": "view our menu",
+          "href": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/12/Lord-Prawn-menu-Dec-2025.pdf"
+        },
+        {
+          "text": "view our specials",
+          "href": "/daily-specials"
+        },
+        {
+          "text": "VIEW SET MENU",
+          "href": "/set-menus"
+        },
+        {
+          "text": "view lunch menus",
+          "href": "https://lordprawnumhlanga.co.za/lunch-menu/"
+        },
+        {
+          "text": "download our menu",
+          "href": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/12/Lord-Prawn-menu-Dec-2025.pdf"
+        },
+        {
+          "text": "get directions",
+          "href": "https://www.google.com/maps/place/Lord+Prawn+Fish+%26+Grill/@-29.726106,31.086551,15z/data=!4m5!3m4!1s0x0:0x64ea12299b5819c9!8m2!3d-29.726106!4d31.086551"
+        },
+        {
+          "text": "get in touch",
+          "href": "/contact-us"
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://lordprawnumhlanga.co.za/contact-us/"
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 18,
+      "awards": 0,
+      "caseStudies": 6,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:0315611133",
+        "tel:0315611133",
+        "tel:0315847777",
+        "tel:0315847777"
+      ],
+      "mailtoLinks": [
+        "mailto:lordprawnumh@gmail.com",
+        "mailto:lordprawnumh@gmail.com"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Skip to content Bookings & Queries - 031 561 1133 Bookings & Queries - 031 561 1133 Home Contact Us Specials Our Menu Set Menus Lunch Menu Gallery About Us Come Indulge We serve delicious, creative seafood in an environment that exemplifies quality and convenience. contact us Natural Oysters Million Dollar Platter For 2 Langoustine’s 1KG Queen Prawns Click here to leave a review We Deliver Click On One Of The Below Come Indulge We serve delicious, creative seafood in an environment that exemplifies quality and convenienc view our menu contact us Click here to leave a review We Deliver Click On One Of The Below LORD PRAWN Recommended onRestaurant Guru 2019 Welcome To Lord Prawn Lord Prawn has been a family run business for 49 years, along with an amazing new management and team of loyal and conscientious staff members, some of which have been at Lord Prawn since the start. At Lord Prawn we strive to constantly serve the best quality of food at a reasonable price, but with a genuine want to please our customers with great service and in turn build strong customer relationships and add to our Prawn family! We invite you to come experience the LORD PRAWN way… learn more LORD PRAWN Recommended onRestaurant Guru 2019 Welcome To Lord Prawn Lord Prawn has been a family run business for 49 years, along with an amazing new management and team of loyal and conscientious staff members, some of which have been at Lord Prawn since the start. At Lord Prawn we strive to constantly serve the best quality of food at a reasonable price, but with a genuine want to please our customers with great service and in turn build strong customer relationships and add to our Prawn family! We invite you to come experience the LORD PRAWN way… learn more Our Menu Find your favourite meal at Lord Prawn. view our menu Daily Specials Our Daily Specials are sure to fill you up. view our specials Set Menu Enjoy our Starters, Main Course and Desserts. VIEW SET MENU Lunch Menu 12pm to 3pm excluding Public holidays. Lunch menu not available between 16 December to 10 January. view lunch menus Our Menu We have many delicious options on offers. download our menu Visit Us Visit Lord Prawn today! get directions Contact Us For more information, bookings or enquiries. get in touch Copyright 2026 © Lord Prawn Umhlanga | Powered By Carver Media*photos used are just for illustration purposes**We reserve the right that the correct prices will be instore* Privacy Policy Home Contact Us Specials Our Menu Set Menus Lunch Menu Gallery About Us ",
+      "wordCount": 438,
+      "visible": "Skip to content BOOKINGS & QUERIES - 031 561 1133 HOME CONTACT US SPECIALS OUR MENU GALLERY ABOUT US Come Indulge We serve delicious, creative seafood in an environment that exemplifies quality and convenience. CONTACT US Natural Oysters Million Dollar Platter For 2 Langoustine’s 1KG Queen Prawns Click here to leave a review We Deliver Click On One Of The Below LORD PRAWN RECOMMENDED ON Restaurant Guru 2019 Welcome To Lord Prawn Lord Prawn has been a family run business for 49 years, along with an amazing new management and team of loyal and conscientious staff members, some of which have been at Lord Prawn since the start. At Lord Prawn we strive to constantly serve the best quality of food at a reasonable price, but with a genuine want to please our customers with great service and in turn build strong customer relationships and add to our Prawn family! We invite you to come experience the LORD PRAWN way… LEARN MORE Our Menu Find your favourite meal at Lord Prawn. VIEW OUR MENU Daily Specials Our Daily Specials are sure to fill you up. VIEW OUR SPECIALS Set Menu Enjoy our Starters, Main Course and Desserts. VIEW SET MENU Lunch Menu 12pm to 3pm excluding Public holidays. Lunch menu not available between 16 December to 10 January. VIEW LUNCH MENUS Our Menu We have many delicious options on offers. DOWNLOAD OUR MENU Visit Us Visit Lord Prawn today! GET DIRECTIONS Contact Us For more information, bookings or enquiries. GET IN TOUCH Copyright 2026 © Lord Prawn Umhlanga | Powered By Carver Media *photos used are just for illustration purposes* *We reserve the right that the correct prices will be instore* Privacy Policy",
+      "visibleWordCount": 283
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 7837311,
+      "jsBytes": 773257,
+      "cssBytes": 199028,
+      "imgBytes": 6707109,
+      "fontBytes": 82272,
+      "htmlBytes": 72854,
+      "mediaBytes": 0,
+      "requestCount": 85,
+      "largestJs": "BnqMGSY_YP4cCmbNINHpJPkd/recaptcha__en.js (347 KB)",
+      "heaviest": [
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2023/06/Picsart_23-05-07_09-20-57-442-1-1536x1067.png",
+          "kind": "img",
+          "bytes": 1325201
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/12/RestaurantGuru_Certificate1.png",
+          "kind": "img",
+          "bytes": 853419
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2022/11/fried-shrimps-with-herbs-close-up-view-scaled.jpg",
+          "kind": "img",
+          "bytes": 785762
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2023/06/Picsart_23-05-07_09-20-57-442-1-1024x711.png",
+          "kind": "img",
+          "bytes": 726521
+        },
+        {
+          "url": "https://www.gstatic.com/recaptcha/releases/BnqMGSY_YP4cCmbNINHpJPkd/recaptcha__en.js",
+          "kind": "js",
+          "bytes": 354940
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/02/lord-prawn-banner.jpg",
+          "kind": "img",
+          "bytes": 305269
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2019/04/banner-1.jpg",
+          "kind": "img",
+          "bytes": 304948
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2024/07/banner3.jpg",
+          "kind": "img",
+          "bytes": 281541
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 25,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#B71C1C",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#ED1C24",
+          "weight": 99,
+          "source": "supplied"
+        },
+        {
+          "hex": "#f21c24",
+          "weight": 11,
+          "source": "logo",
+          "support": 6
+        },
+        {
+          "hex": "#1d3d55",
+          "weight": 15,
+          "source": "page",
+          "support": 1
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#dd3333",
+          "why": "button border"
+        },
+        {
+          "hex": "#dd3333",
+          "why": "button bg"
+        },
+        {
+          "hex": "#dd3333",
+          "why": "button bg"
+        },
+        {
+          "hex": "#dd3333",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Lato, sans-serif",
+        "sans-serif",
+        "Akrobat-Bold, \"Helvetica Neue\", Arial, sans-serif"
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "Lord Prawn Umhlanga",
+      "tokens": {
+        "primary": "#B71C1C",
+        "accent": "#ED1C24",
+        "background": "#FAF8F2",
+        "surface": "#FFFFFF",
+        "text": "#1D3D55",
+        "muted": "#59564F",
+        "border": "#817C72"
+      },
+      "logoOrigin": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/04/Lord-Prawn-NEW-logo_Option-3-1024x723.png",
+      "logoMono": false,
+      "darkest": "#666666",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 114363,
+    "_rendered": true
+  }
+}

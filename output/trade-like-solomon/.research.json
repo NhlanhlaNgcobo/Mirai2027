@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:52:30.529Z",
+  "url": "tradelikesolomon.com",
+  "slug": "trade-like-solomon",
+  "business": {
+    "name": "Trade Like Solomon",
+    "location": "Durban CBD",
+    "sector": "Freight forwarding / relocations",
+    "website": "https://tradelikesolomon.com/",
+    "linkedin": "",
+    "phone": "031 880 1420",
+    "phoneRejected": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\trade-like-solomon\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\trade-like-solomon\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 5289,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\trade-like-solomon\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\trade-like-solomon\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 8315,
+      "docWidth": 555,
+      "innerWidth": 555
+    }
+  },
+  "signals": {
+    "input": "tradelikesolomon.com",
+    "fetchedAt": "2026-12-10T13:52:00.535Z",
+    "http": {
+      "finalUrl": "https://tradelikesolomon.com/",
+      "origin": "https://tradelikesolomon.com",
+      "status": 200,
+      "ttfbMs": 1394,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "max-age=3600, public",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a67cb95beace9c03-DUR",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:51:24 GMT",
+        "last-modified": "Thu, 10 Dec 2026 13:51:24 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "pragma": "public",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=whENlO9%2BjKkRljWOk0aKsHRMdZeZjk9FKv46GDg%2FobQ3El7Fa%2Fwiz9KIM03r33mgszj8itKDnF7By%2BZJlDvBFag3oWHjuoWXhCc30J%2FOQIYiDcAaVVsLZtQXtww%2FCbZgMZeigZyo1g%3D%3D\"}]}",
+        "server": "cloudflare",
+        "speculation-rules": "\"/cdn-cgi/speculation\"",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      },
+      "server": "cloudflare",
+      "lastModified": "Thu, 10 Dec 2026 13:51:24 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Google Trust Services",
+      "subject": "tradelikesolomon.com",
+      "validFrom": "Nov  1 13:06:48 2026 GMT",
+      "validTo": "Jan 30 14:05:26 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 51,
+      "altNames": [
+        "tradelikesolomon.com",
+        "*.tradelikesolomon.com"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Trade Like Solomon",
+      "description": "",
+      "canonical": "https://tradelikesolomon.com/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+      "lang": "zxx",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "We are Trade Like Solomon",
+        "Home2Home Relocations International",
+        "Freight Forwarding",
+        "Courier Services"
+      ],
+      "h2": [
+        "TradeLikeSolomon.com is a new online platform.",
+        "Let's Checkout Our Recent Projects and Works",
+        "We offer these services.",
+        "Common Frequently Asked Questions",
+        "Team Members",
+        "What Our Clients Have to Say"
+      ],
+      "h3": [
+        "Home2Home Relocations International",
+        "Freight Forwarding",
+        "Courier",
+        "Get Your Quote",
+        "Port Shipping",
+        "Cargo Air Shipping",
+        "Road Transport",
+        "Ocean Cargo",
+        "Ocean Cargo",
+        "Ocean Cargo",
+        "Home2Home Relocations International",
+        "Freight Forwarding",
+        "Courier",
+        "Request a Call Back"
+      ],
+      "h4": [
+        "Alica Bendor",
+        "Jason Morcal",
+        "Taylor Mark",
+        "Kirstin Janine Damster",
+        "Climate Chikwanda",
+        "Allan Solomon",
+        "Denise van der Merwe",
+        "Toni Burton",
+        "Darryl Bestall"
+      ],
+      "h5": [
+        "About Our Company",
+        "Project Gallery",
+        "Our Services",
+        "See Some Important FAQs",
+        "Q: What does Loxicat industrial do?",
+        "Q: How much cost for industrial service?",
+        "Q: How does the industrial process work?",
+        "Our Dream",
+        "Testimonials",
+        "Our Services",
+        "Useful Links"
+      ]
+    },
+    "panelTitles": [
+      "Port Shipping",
+      "Cargo Air Shipping",
+      "Road Transport",
+      "Ocean Cargo",
+      "Our Services",
+      "Q: What does Loxicat industrial do?",
+      "Q: How much cost for industrial service?",
+      "Q: How does the industrial process work?",
+      "Alica Bendor",
+      "Jason Morcal",
+      "Taylor Mark"
+    ],
+    "images": {
+      "total": 23,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": [
+        "https://tradelikesolomon.com/wp-content/themes/logistek/assets/img/side-panel/1.jpg",
+        "https://tradelikesolomon.com/wp-content/themes/logistek/assets/img/side-panel/2.jpg",
+        "https://tradelikesolomon.com/wp-content/themes/logistek/assets/img/side-panel/3.jpg",
+        "https://tradelikesolomon.com/wp-content/themes/logistek/assets/img/side-panel/4.jpg",
+        "https://tradelikesolomon.com/wp-content/themes/logistek/assets/img/side-panel/5.jpg",
+        "https://tradelikesolomon.com/wp-content/themes/logistek/assets/img/side-panel/6.jpg"
+      ]
+    },
+    "pages": {
+      "internalLinks": 80,
+      "uniquePaths": 17,
+      "paths": [
+        "/cdn-cgi/l/email-protection",
+        "/",
+        "/service/home2home-relocations-international",
+        "/service/freight-forwarding",
+        "/service/courier",
+        "/contact-us",
+        "/get-quote",
+        "/project/port-shipping",
+        "/project/cargo-air-shipping",
+        "/project/road-transport",
+        "/project/ocean-cargo-3",
+        "/project/ocean-cargo-2",
+        "/project/ocean-cargo",
+        "/team/alica-bendor",
+        "/team/jason-morcal",
+        "/team/taylor-mark",
+        "/about"
+      ],
+      "estimatedPageCount": 17,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "freight",
+        "insurance",
+        "logistics",
+        "transport",
+        "industrial"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 11
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://tradelikesolomon.com/contact-us/"
+        },
+        {
+          "text": "Get a Quote",
+          "href": "/get-quote"
+        },
+        {
+          "text": "Get a Quote",
+          "href": "/get-quote"
+        },
+        {
+          "text": "Get a Quote",
+          "href": "/get-quote"
+        },
+        {
+          "text": "Get a Quote",
+          "href": "/get-quote"
+        },
+        {
+          "text": "Get Your Quote",
+          "href": "/get-quote"
+        },
+        {
+          "text": "Read More",
+          "href": "/get-quote"
+        },
+        {
+          "text": "Get Your Quote Now",
+          "href": "/get-quote"
+        },
+        {
+          "text": "Contact",
+          "href": "https://tradelikesolomon.com/contact-us/"
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 14,
+      "placeholderTestimonials": [
+        "FAQs Common Frequently Asked Questions Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat earum laborio"
+      ],
+      "clientLogos": 2,
+      "awards": 0,
+      "caseStudies": 41,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://tradelikesolomon.com/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search...",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 0,
+          "actionUrl": "https://tradelikesolomon.com/"
+        },
+        {
+          "action": "/#wpcf7-f130-p84-o1",
+          "method": "post",
+          "fields": [
+            {
+              "name": "your-name",
+              "type": "text",
+              "placeholder": "Name",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "your-phone",
+              "type": "text",
+              "placeholder": "Phone",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "your-email",
+              "type": "email",
+              "placeholder": "Email",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "your-categories",
+              "type": "select",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://tradelikesolomon.com/#wpcf7-f130-p84-o1"
+        }
+      ]
+    },
+    "text": {
+      "body": " bookings@tradelikesolomon.com Home Home2Home Relocations Freight Forwarding Courier Contact Us Freight Forwarding Obtaining Space And Equipment When Others Can’t, Securing Low Rates Based On Volume-Based Shipping Get a Quote Courier Services Small Parcel Service Nationally / Internationally Door-To-Door Service Get a Quote We are Trade Like Solomon TradeLikeSolomon.com is a new online platform that makes it easy to get air and ocean freight quotes, book and track your shipments online Get a Quote Home2Home Relocations International Door-To-Door Service, Customs Formalities, All-Risks Insurance , Shipping Crates Delivered To Your Door Get a Quote Freight Forwarding Obtaining Space And Equipment When Others Can’t, Securing Low Rates Based On Volume-Based Shipping Get a Quote Courier Services Small Parcel Service Nationally / Internationally Door-To-Door Service Get a Quote We are Trade Like Solomon TradeLikeSolomon.com is a new online platform that makes it easy to get air and ocean freight quotes, book and track your shipments online Get a Quote Home2Home Relocations International Door-To-Door Service, Customs Formalities, All-Risks Insurance , Shipping Crates Delivered To Your Door Get a Quote Home2Home Relocations International Freight Forwarding Courier Get Your Quote About Our Company TradeLikeSolomon.com is a new online platform. We make it easy to get air and ocean freight quotes, book and track your shipments online. With our global network of logistics experts and industry-leading technology, we ensure that your goods arrive safely and reliably every time. TradeLikeSolomon.com offers air, ocean, road freight forwarding, warehousing, distribution, and specialised services in over 100 countries worldwide. GET INSTANT ONLINE FREIGHT QUOTES DO-IT-YOURSELF SHIPPING FROM INITIAL QUOTE TO FINAL DELIVERY COMPLETE YOUR SHIPPING INSTRUCTIONS ONLINE SIMPLE QUOTES OR COMPLICATED ORDERS – NO PROBLEM! Read More Project Gallery Let's Checkout Our Recent Projects and Works Shipping Port Shipping Cargo Cargo Air Shipping Transport Road Transport Cargo Ocean Cargo Cargo Ocean Cargo Cargo Ocean Cargo Our Services We offer these services. TradeLikeSolomon.com offers professional freight services around the world. Home2Home Relocations International Door-To-Door Service, Customs Formalities, All-Risks Insurance, Shipping Crates Delivered To Your Door Read More Freight Forwarding Obtaining Space And Equipment When Others Can’t, Securing Low Rates Based On Volume-Based Shipping Read More Courier Small Parcel Service Nationally / Internationally, Door-To-Door Service, Customs Formalities Read More See Some Important FAQs Common Frequently Asked Questions Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat earum laboriosam reiciendis numquam error impedit quod, obcaecati ullam. Q: What does Loxicat industrial do? A: Leverage agile frameworks to provide a robust synopsis for high level overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition. Organically grow the holistic world view of disruptive innovation via workplace diversity and empowerment. Q: How much cost for industrial service? A: Leverage agile frameworks to provide a robust synopsis for high level overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition. Organically grow the holistic world view of disruptive innovation via workplace diversity and empowerment. Q: How does the industrial process work? A: Leverage agile frameworks to provide a robust synopsis for high level overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition. Organically grow the holistic world view of disruptive innovation via workplace diversity and empowerment. Request a Call Back Lorem ipsum dolor sit amet, consectetur adipisicing Fuga magnam maxime ea adipisci iusto. Air FreightRail CargoShipping CargoWarehousingOcean FreightRoad Freight Alternative:WPA Our Dream Team Members Meet our team that makes the impossible happen. Alica Bendor Engineer Jason Morcal Engineer Taylor Mark Engineer Testimonials What Our Clients Have to Say Denise van der Merwe I’ve recently had the privilege of making use of Trade Like Solomon. I’ve never had so much ease while my belongings were moved from place to place! I unexpectedly needed to leave China at the beginning of 2019 and was unable to ship certain items to South Africa, probably because of a translation problem and a translator who was unwilling to properly indicate what it is I required. This led to me having to leave a box behind with some friends who were willing to keep it for me. After settling in a new country I finally had time to find someone who could ship my last box and it was Trade like Solomon! Without a hassle I send a message and got a call back almost immediately so that they could figure out my situation and they arranged everything! From the pick up at my friends house in China, to the duty papers in South Africa and then lastly home delivery of my box! They kept me up to date as the processes progressed and also let me know if something unexpectedly changed or had to be updated! This constant contact and communication gave me peace of mind when nothing else did and I’m so very grateful that the whole experience was so positive after having gone through so much stress before finding them! Toni Burton Tradelikesolomon.com dealt with our freight consignment to Brisbane, Australia professionally and efficiently. All paperwork was done speedily and the goods arrived in good order. Darryl Bestall I am writing to thank everyone for their assistance with the packing and shipping of my mothers furniture. Everything arrived superbly packed and in one piece. Julian,Christian I am extremely grateful for the care taken in packing the furniture and for your amazing help with the shippers. I would be very happy to recommend your company to anyone wishing to ship furniture overseas. Kirstin Janine Damster We had Trade Like Solomon manage every step of our import of our personal belongings from collection of our goods until they arrived at our door. My work colleague told us that goods were ready for collection. We ran out of bags and boxes so the last bit ended going up in a vacuum sealed bag. We had constant feedback and images and we were received regular updates. Our goods were neatly packed into a wooden crate and sealed. You guys have done a phenomenal job in returning our goods back to us securely and efficiently to South Africa. Thank you Climate Chikwanda We have recently used Tradelikesolomon to import my cargo from China down to SA. These guys are amazing, they made the whole process so easy and swift. No hustle. I like updates part of their work. They kept me updated of every stage of my cargo till we receive it. I would recommend these guys to anyone who want a reliable and efficient agents. Allan Solomon Container arrived on time, we unloaded in 5 hours 20 min, just short of the 6 hours I thought we would take. Everything inside all perfect. Thank you very much for your outstanding service during this whole process. It has been a pleasure dealing with you and I look forward to ordering the container to the UK for the airplane later this year. Denise van der Merwe I’ve recently had the privilege of making use of Trade Like Solomon. I’ve never had so much ease while my belongings were moved from place to place! I unexpectedly needed to leave China at the beginning of 2019 and was unable to ship certain items to South Africa, probably because of a translation problem and a translator who was unwilling to properly indicate what it is I required. This led to me having to leave a box behind with some friends who were willing to keep it for me. After settling in a new country I finally had time to find someone who could ship my last box and it was Trade like Solomon! Without a hassle I send a message and got a call back almost immediately so that they could figure out my situation and they arranged everything! From the pick up at my friends house in China, to the duty papers in South Africa and then lastly home delivery of my box! They kept me up to date as the processes progressed and also let me know if something unexpectedly changed or had to be updated! This constant contact and communication gave me peace of mind when nothing else did and I’m so very grateful that the whole experience was so positive after having gone through so much stress before finding them! Toni Burton Tradelikesolomon.com dealt with our freight consignment to Brisbane, Australia professionally and efficiently. All paperwork was done speedily and the goods arrived in good order. Darryl Bestall I am writing to thank everyone for their assistance with the packing and shipping of my mothers furniture. Everything arrived superbly packed and in one piece. Julian,Christian I am extremely grateful for the care taken in packing the furniture and for your amazing help with the shippers. I would be very happy to recommend your company to anyone wishing to ship furniture overseas. Kirstin Janine Damster We had Trade Like Solomon manage every step of our import of our personal belongings from collection of our goods until they arrived at our door. My work colleague told us that goods were ready for collection. We ran out of bags and boxes so the last bit ended going up in a vacuum sealed bag. We had constant feedback and images and we were received regular updates. Our goods were neatly packed into a wooden crate and sealed. You guys have done a phenomenal job in returning our goods back to us securely and efficiently to South Africa. Thank you Climate Chikwanda We have recently used Tradelikesolomon to import my cargo from China down to SA. These guys are amazing, they made the whole process so easy and swift. No hustle. I like updates part of their work. They kept me updated of every stage of my cargo till we receive it. I would recommend these guys to anyone who want a reliable and efficient agents. Allan Solomon Container arrived on time, we unloaded in 5 hours 20 min, just short of the 6 hours I thought we would take. Everything inside all perfect. Thank you very much for your outstanding service during this whole process. It has been a pleasure dealing with you and I look forward to ordering the container to the UK for the airplane later this year. TradeLikeSolomon.com is a new online platform that makes it easy to get air and ocean freight quotes, book and track your shipments online. Follow Us: Our Services Home2Home Relocations International Freight Forwarding Courier Useful Links Home About Get Your Quote Now Contact ",
+      "wordCount": 1737,
+      "visible": " bookings@tradelikesolomon.com Home Home2Home Relocations Freight Forwarding Courier Contact Us Freight Forwarding Obtaining Space And Equipment When Others Can’t, Securing Low Rates Based On Volume-Based Shipping GET A QUOTE Courier Services Small Parcel Service Nationally / Internationally Door-To-Door Service GET A QUOTE We are Trade Like Solomon TradeLikeSolomon.com is a new online platform that makes it easy to get air and ocean freight quotes, book and track your shipments online GET A QUOTE Home2Home Relocations International Door-To-Door Service, Customs Formalities, All-Risks Insurance , Shipping Crates Delivered To Your Door GET A QUOTE Freight Forwarding Obtaining Space And Equipment When Others Can’t, Securing Low Rates Based On Volume-Based Shipping GET A QUOTE Courier Services Small Parcel Service Nationally / Internationally Door-To-Door Service GET A QUOTE We are Trade Like Solomon TradeLikeSolomon.com is a new online platform that makes it easy to get air and ocean freight quotes, book and track your shipments online GET A QUOTE Home2Home Relocations International Door-To-Door Service, Customs Formalities, All-Risks Insurance , Shipping Crates Delivered To Your Door GET A QUOTE Home2Home Relocations International Freight Forwarding Courier Get Your Quote About Our Company TRADELIKESOLOMON.COM IS A NEW ONLINE PLATFORM. We make it easy to get air and ocean freight quotes, book and track your shipments online. With our global network of logistics experts and industry-leading technology, we ensure that your goods arrive safely and reliably every time. TradeLikeSolomon.com offers air, ocean, road freight forwarding, warehousing, distribution, and specialised services in over 100 countries worldwide. GET INSTANT ONLINE FREIGHT QUOTES DO-IT-YOURSELF SHIPPING FROM INITIAL QUOTE TO FINAL DELIVERY COMPLETE YOUR SHIPPING INSTRUCTIONS ONLINE SIMPLE QUOTES OR COMPLICATED ORDERS – NO PROBLEM! READ MORE Our Services We offer these services. TradeLikeSolomon.com offers professional freight services around the world. Home2Home Relocations International Door-To-Door Service, Customs Formalities, All-Risks Insurance, Shipping Crates Delivered To Your Door READ MORE Freight Forwarding Obtaining Space And Equipment When Others Can’t, Securing Low Rates Based On Volume-Based Shipping READ MORE Courier Small Parcel Service Nationally / Internationally, Door-To-Door Service, Customs Formalities READ MORE Testimonials What Our Clients Have to Say Denise van der Merwe I’ve recently had the privilege of making use of Trade Like Solomon. I’ve never had so much ease while my belongings were moved from place to place! I unexpectedly needed to leave China at the beginning of 2019 and was unable to ship certain items to South Africa, probably because of a translation problem and a translator who was unwilling to properly indicate what it is I required. This led to me having to leave a box behind with some friends who were willing to keep it for me. After settling in a new country I finally had time to find someone who could ship my last box and it was Trade like Solomon! Without a hassle I send a message and got a call back almost immediately so that they could figure out my situation and they arranged everything! From the pick up at my friends house in China, to the duty papers in South Africa and then lastly home delivery of my box! They kept me up to date as the processes progressed and also let me know if something unexpectedly changed or had to be updated! This constant contact and communication gave me peace of mind when nothing else did and I’m so very grateful that the whole experience was so positive after having gone through so much stress before finding them! Toni Burton Tradelikesolomon.com dealt with our freight consignment to Brisbane, Australia professionally and efficiently. All paperwork was done speedily and the goods arrived in good order. Darryl Bestall I am writing to thank everyone for their assistance with the packing and shipping of my mothers furniture. Everything arrived superbly packed and in one piece. Julian,Christian I am extremely grateful for the care taken in packing the furniture and for your amazing help with the shippers. I would be very happy to recommend your company to anyone wishing to ship furniture overseas. Kirstin Janine Damster We had Trade Like Solomon manage every step of our import of our personal belongings from collection of our goods until they arrived at our door. My work colleague told us that goods were ready for collection. We ran out of bags and boxes so the last bit ended going up in a vacuum sealed bag. We had constant feedback and images and we were received regular updates. Our goods were neatly packed into a wooden crate and sealed. You guys have done a phenomenal job in returning our goods back to us securely and efficiently to South Africa. Thank you Climate Chikwanda We have recently used Tradelikesolomon to import my cargo from China down to SA. These guys are amazing, they made the whole process so easy and swift. No hustle. I like updates part of their work. They kept me updated of every stage of my cargo till we receive it. I would recommend these guys to anyone who want a reliable and efficient agents. Allan Solomon Container arrived on time, we unloaded in 5 hours 20 min, just short of the 6 hours I thought we would take. Everything inside all perfect. Thank you very much for your outstanding service during this whole process. It has been a pleasure dealing with you and I look forward to ordering the container to the UK for the airplane later this year. Denise van der Merwe I’ve recently had the privilege of making use of Trade Like Solomon. I’ve never had so much ease while my belongings were moved from place to place! I unexpectedly needed to leave China at the beginning of 2019 and was unable to ship certain items to South Africa, probably because of a translation problem and a translator who was unwilling to properly indicate what it is I required. This led to me having to leave a box behind with some friends who were willing to keep it for me. After settling in a new country I finally had time to find someone who could ship my last box and it was Trade like Solomon! Without a hassle I send a message and got a call back almost immediately so that they could figure out my situation and they arranged everything! From the pick up at my friends house in China, to the duty papers in South Africa and then lastly home delivery of my box! They kept me up to date as the processes progressed and also let me know if something unexpectedly changed or had to be updated! This constant contact and communication gave me peace of mind when nothing else did and I’m so very grateful that the whole experience was so positive after having gone through so much stress before finding them! Toni Burton Tradelikesolomon.com dealt with our freight consignment to Brisbane, Australia professionally and efficiently. All paperwork was done speedily and the goods arrived in good order. Darryl Bestall I am writing to thank everyone for their assistance with the packing and shipping of my mothers furniture. Everything arrived superbly packed and in one piece. Julian,Christian I am extremely grateful for the care taken in packing the furniture and for your amazing help with the shippers. I would be very happy to recommend your company to anyone wishing to ship furniture overseas. Kirstin Janine Damster We had Trade Like Solomon manage every step of our import of our personal belongings from collection of our goods until they arrived at our door. My work colleague told us that goods were ready for collection. We ran out of bags and boxes so the last bit ended going up in a vacuum sealed bag. We had constant feedback and images and we were received regular updates. Our goods were neatly packed into a wooden crate and sealed. You guys have done a phenomenal job in returning our goods back to us securely and efficiently to South Africa. Thank you Climate Chikwanda We have recently used Tradelikesolomon to import my cargo from China down to SA. These guys are amazing, they made the whole process so easy and swift. No hustle. I like updates part of their work. They kept me updated of every stage of my cargo till we receive it. I would recommend these guys to anyone who want a reliable and efficient agents. Allan Solomon Container arrived on time, we unloaded in 5 hours 20 min, just short of the 6 hours I thought we would take. Everything inside all perfect. Thank you very much for your outstanding service during this whole process. It has been a pleasure dealing with you and I look forward to ordering the container to the UK for the airplane later this year. TradeLikeSolomon.com is a new online platform that makes it easy to get air and ocean freight quotes, book and track your shipments online. Follow Us: Our Services Home2Home Relocations International Freight Forwarding Courier Useful Links Home About Get Your Quote Now Contact",
+      "visibleWordCount": 1495
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 7063172,
+      "jsBytes": 1095418,
+      "cssBytes": 979533,
+      "imgBytes": 4226291,
+      "fontBytes": 508564,
+      "htmlBytes": 252433,
+      "mediaBytes": 0,
+      "requestCount": 133,
+      "largestJs": "js/jquery.themepunch.tools.min.js (96 KB)",
+      "heaviest": [
+        {
+          "url": "https://tradelikesolomon.com/wp-content/uploads/2023/09/1ght-copy.jpg",
+          "kind": "img",
+          "bytes": 1066071
+        },
+        {
+          "url": "https://tradelikesolomon.com/wp-content/uploads/2023/09/1vanishing-freight-docks-2021-08-26-16-37-56-utc-copy.jpg",
+          "kind": "img",
+          "bytes": 825958
+        },
+        {
+          "url": "https://tradelikesolomon.com/wp-content/uploads/2023/09/1pexels-pixabay-262353-1-copy.jpg",
+          "kind": "img",
+          "bytes": 774528
+        },
+        {
+          "url": "https://tradelikesolomon.com/wp-content/uploads/2023/09/1courier-check-the-packages-list-2022-11-11-18-28-52-utc.jpg",
+          "kind": "img",
+          "bytes": 631630
+        },
+        {
+          "url": "https://tradelikesolomon.com/wp-content/uploads/2023/09/1ab3.jpg",
+          "kind": "img",
+          "bytes": 220118
+        },
+        {
+          "url": "https://tradelikesolomon.com/wp-content/themes/logistek/assets/fonts/webexicon/fonts/webexicon.ttf?aeef8j",
+          "kind": "font",
+          "bytes": 218068
+        },
+        {
+          "url": "https://tradelikesolomon.com/wp-content/themes/logistek/assets/css/bootstrap.min.css?ver=1755114011",
+          "kind": "css",
+          "bytes": 140936
+        },
+        {
+          "url": "https://tradelikesolomon.com/wp-content/themes/logistek/assets/css/style.css?ver=1755114011",
+          "kind": "css",
+          "bytes": 120124
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 5,
+      "linksWithoutText": 44,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#333333",
+          "weight": 634
+        },
+        {
+          "hex": "#ff4800",
+          "weight": 598
+        },
+        {
+          "hex": "#049ad3",
+          "weight": 136
+        },
+        {
+          "hex": "#03324d",
+          "weight": 71
+        },
+        {
+          "hex": "#0c2239",
+          "weight": 59
+        },
+        {
+          "hex": "#f3f1f2",
+          "weight": 12
+        },
+        {
+          "hex": "#182323",
+          "weight": 9
+        },
+        {
+          "hex": "#303743",
+          "weight": 5
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#007bff",
+          "why": "css --primary"
+        },
+        {
+          "hex": "#ff4800",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ff4800",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ff4800",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ff4800",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ff4800",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ff4800",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ff4800",
+          "why": "button bg"
+        }
+      ],
+      "fonts": [
+        "Poppins, sans-serif",
+        "sans-serif",
+        "Rajdhani, sans-serif"
+      ],
+      "logoUrl": "https://tradelikesolomon.com/wp-content/uploads/2023/08/Asset-1.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 104236,
+    "_rendered": true
+  }
+}

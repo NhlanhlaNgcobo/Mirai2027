@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:41:17.183Z",
+  "url": "vuyokelaattorneysinc.co.za",
+  "slug": "vuyo-kela-attorneys-inc",
+  "business": {
+    "name": "Vuyo Kela Attorneys Inc",
+    "location": "Durban CBD",
+    "sector": "Attorneys",
+    "website": "https://vuyokelaattorneysinc.co.za/",
+    "linkedin": "",
+    "phone": "031 301 5188",
+    "phoneRejected": "",
+    "email": "admin@vuyokelaattorneysinc.co.za",
+    "whatsapp": "",
+    "contactName": "Vuyokazi Kela",
+    "contactRole": "founder director",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\vuyo-kela-attorneys-inc\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\vuyo-kela-attorneys-inc\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 1839,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\vuyo-kela-attorneys-inc\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\vuyo-kela-attorneys-inc\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 1839,
+      "docWidth": 1101,
+      "innerWidth": 1101
+    }
+  },
+  "signals": {
+    "input": "vuyokelaattorneysinc.co.za",
+    "fetchedAt": "2026-12-10T13:40:40.889Z",
+    "http": {
+      "finalUrl": "https://vuyokelaattorneysinc.co.za/",
+      "origin": "https://vuyokelaattorneysinc.co.za",
+      "status": 200,
+      "ttfbMs": 708,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "2755",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:40:28 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "retry-after": "5",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "vuyokelaattorneysinc.co.za",
+      "validFrom": "Nov 29 13:41:39 2026 GMT",
+      "validTo": "Feb 27 13:41:38 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 79,
+      "altNames": [
+        "imap.vuyokelaattorneysinc.co.za",
+        "mail.vuyokelaattorneysinc.co.za",
+        "smtp.vuyokelaattorneysinc.co.za",
+        "vuyokelaattorneysinc.co.za",
+        "www.vuyokelaattorneysinc.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "VUYO KELA ATTORNEYS Inc.",
+      "description": "VUYO KELA ATTORNEYS is a law firm, which has depth of skill and expertise to provide quality service to its valued clients. The founder director, Ms. Vuyokazi Kela has more than eight (10) years of experience in the legal profession.",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [
+        "Welcome!",
+        "Our Mission",
+        "SERVICES OFFERED"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 9,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 4,
+      "uniquePaths": 3,
+      "paths": [
+        "/index.php",
+        "/gallery.php",
+        "/contacts.php"
+      ],
+      "estimatedPageCount": 3,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "WELCOME! · SERVICES OFFERED",
+      "foldParts": [
+        "WELCOME!",
+        "SERVICES OFFERED"
+      ],
+      "valuePropAboveFold": false,
+      "foldWords": 4,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "legal",
+        "property"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CONTACTS",
+          "href": "contacts.php"
+        }
+      ],
+      "primaryCtaText": "CONTACTS",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " HOME Gallery CONTACTS Welcome! VUYO KELA ATTORNEYS is a law firm, which has depth of skill and expertise to provide quality service to its valued clients. The founder director, Ms. Vuyokazi Kela has more than eight (10) years of experience in the legal profession. Our Mission To provide legal protection to our clients at all times; To achieve profitable work and effective resolution of legal problem with an emphasis on effective commercial, corporate, legislation drafting, litigation, collections, wills and matrimonial matters. To render high quality service to our valued clients on their Property Registrations and Transfers matters, thereby adding value to our clients business. SERVICES OFFERED VUYO KELA ATTORNEYS offers legal services in the following areas of law: • Civil Litigation (High Court and Magistrate’s court); • Mediators on rural farms on behalf of the department of Rural Development & Land Affairs; • Litigation – especially but not limited to Land Restitution matters; • Policy and legislation drafting; • Commercial and Corporate, such as Debt Collection, Rescission of Judgments, etc; • Conveyancers:-Property Registrations and Transfers; • Bank - Bond Fore-closures; • Town Planning and Development; • Drawing up and vetting of Contracts; • Land Audit; • Land Expropriation. Property Law – Conveyancing Drafting of Purchase & Sale Agreements; Property Registrations; Land Audit & Expropriation; Property Transfers, in respect of both Seller and Purchaser; Facilitating Mediation in respect of Land Reform and Restitution; Town Planning and Development planning litigation. Commercial Litigation Debt recovery, i.e. monies due to clients and also to recover monies from employees or individuals who defrauded the client by failing to pay their debts; Rescission of Judgments; High Court and Magistrate’s Court litigation; Representing the client in Tribunals and Presiding in Tribunals; Insolvency related matters. Corporate Law Services Drafting of contracts; including joint venture agreements, sales of business etc; Establishing and registration of entities including companies, co-operatives, community trusts, close corporations and others; Perusing and vetting of contracts in order to ensure that the client is not prejudiced through such contracts. Policy and Legislation Taking instructions on the area concerned in order to understand the nature of the mischief sought or to be corrected by policy or legislation; Consultation with all the relevant stakeholders in order to create the draft policy or legislation for initial approval before consultation and public participation; Engaging the communities and other stakeholders in consultations; Collation of various submissions into an amended draft, depending on its legislation or policy. Civil Litigation Taking instructions to sue or defend, interdicts, lodging applications or opposing interdicts or applications; Briefing counsel or preparing notices of appearance; Drawing up Pleas and Opposing papers; Litigating in the Magistrate and High courts. Copyright © 2015 by www.sawebs.co.za | All Rights Reserved ",
+      "wordCount": 450,
+      "visible": "HOME GALLERY CONTACTS WELCOME! VUYO KELA ATTORNEYS is a law firm, which has depth of skill and expertise to provide quality service to its valued clients. The founder director, Ms. Vuyokazi Kela has more than eight (10) years of experience in the legal profession. OUR MISSION To provide legal protection to our clients at all times; To achieve profitable work and effective resolution of legal problem with an emphasis on effective commercial, corporate, legislation drafting, litigation, collections, wills and matrimonial matters. To render high quality service to our valued clients on their Property Registrations and Transfers matters, thereby adding value to our clients business. SERVICES OFFERED VUYO KELA ATTORNEYS offers legal services in the following areas of law: • Civil Litigation (High Court and Magistrate’s court); • Mediators on rural farms on behalf of the department of Rural Development & Land Affairs; • Litigation – especially but not limited to Land Restitution matters; • Policy and legislation drafting; • Commercial and Corporate, such as Debt Collection, Rescission of Judgments, etc; • Conveyancers:-Property Registrations and Transfers; • Bank - Bond Fore-closures; • Town Planning and Development; • Drawing up and vetting of Contracts; • Land Audit; • Land Expropriation. PROPERTY LAW – CONVEYANCING Drafting of Purchase & Sale Agreements; Property Registrations; Land Audit & Expropriation; Property Transfers, in respect of both Seller and Purchaser; Facilitating Mediation in respect of Land Reform and Restitution; Town Planning and Development planning litigation. COMMERCIAL LITIGATION Debt recovery, i.e. monies due to clients and also to recover monies from employees or individuals who defrauded the client by failing to pay their debts; Rescission of Judgments; High Court and Magistrate’s Court litigation; Representing the client in Tribunals and Presiding in Tribunals; Insolvency related matters. CORPORATE LAW SERVICES Drafting of contracts; including joint venture agreements, sales of business etc; Establishing and registration of entities including companies, co-operatives, community trusts, close corporations and others; Perusing and vetting of contracts in order to ensure that the client is not prejudiced through such contracts. POLICY AND LEGISLATION Taking instructions on the area concerned in order to understand the nature of the mischief sought or to be corrected by policy or legislation; Consultation with all the relevant stakeholders in order to create the draft policy or legislation for initial approval before consultation and public participation; Engaging the communities and other stakeholders in consultations; Collation of various submissions into an amended draft, depending on its legislation or policy. CIVIL LITIGATION Taking instructions to sue or defend, interdicts, lodging applications or opposing interdicts or applications; Briefing counsel or preparing notices of appearance; Drawing up Pleas and Opposing papers; Litigating in the Magistrate and High courts. Copyright © 2015 by www.sawebs.co.za | All Rights Reserved",
+      "visibleWordCount": 450
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 551686,
+      "jsBytes": 149538,
+      "cssBytes": 5075,
+      "imgBytes": 394318,
+      "fontBytes": 0,
+      "htmlBytes": 2755,
+      "mediaBytes": 0,
+      "requestCount": 23,
+      "largestJs": "js/jquery.js (90 KB)",
+      "heaviest": [
+        {
+          "url": "https://vuyokelaattorneysinc.co.za/images/head.jpg",
+          "kind": "img",
+          "bytes": 105431
+        },
+        {
+          "url": "https://vuyokelaattorneysinc.co.za/js/jquery.js",
+          "kind": "js",
+          "bytes": 92633
+        },
+        {
+          "url": "https://vuyokelaattorneysinc.co.za/images/slide.jpg",
+          "kind": "img",
+          "bytes": 92036
+        },
+        {
+          "url": "https://vuyokelaattorneysinc.co.za/images/slide2.jpg",
+          "kind": "img",
+          "bytes": 70638
+        },
+        {
+          "url": "https://vuyokelaattorneysinc.co.za/images/slide1.jpg",
+          "kind": "img",
+          "bytes": 68933
+        },
+        {
+          "url": "https://vuyokelaattorneysinc.co.za/js/tms-0.4.1.js",
+          "kind": "js",
+          "bytes": 36701
+        },
+        {
+          "url": "https://vuyokelaattorneysinc.co.za/images/logo.jpg",
+          "kind": "img",
+          "bytes": 11533
+        },
+        {
+          "url": "https://vuyokelaattorneysinc.co.za/images/page1_img8.jpg",
+          "kind": "img",
+          "bytes": 11121
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 3,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#6d6d6d",
+          "weight": 137
+        },
+        {
+          "hex": "#548dd4",
+          "weight": 30
+        },
+        {
+          "hex": "#e1e2e3",
+          "weight": 21
+        },
+        {
+          "hex": "#c7c8cb",
+          "weight": 10
+        },
+        {
+          "hex": "#1b1a1a",
+          "weight": 8
+        },
+        {
+          "hex": "#f2f2f2",
+          "weight": 8
+        },
+        {
+          "hex": "#598ede",
+          "weight": 6
+        },
+        {
+          "hex": "#cacaca",
+          "weight": 2
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#c7c8cb",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Arial, Helvetica, sans-serif",
+        "\"Times New Roman\"",
+        "Georgia, \"Times New Roman\", Times, serif"
+      ],
+      "logoUrl": "https://vuyokelaattorneysinc.co.za/images/logo.jpg",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 9424,
+    "_rendered": true
+  }
+}

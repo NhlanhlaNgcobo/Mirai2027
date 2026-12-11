@@ -1,0 +1,93 @@
+[
+  {
+    "business_folder": "marco-s-italian-umhlanga",
+    "file": "logo.png",
+    "source": "output\\marco-s-italian-umhlanga\\images\\logo.png",
+    "sha256": "9f310cc3ead624160bde42b5fc2e93fccbc4e5d4e66f010decad09e1fd8e746a",
+    "bytes": 23381,
+    "reencoded": false
+  },
+  {
+    "business_folder": "grimaldi-s-umhlanga",
+    "file": "logo.png",
+    "source": "output\\grimaldi-s-umhlanga\\images\\logo.png",
+    "sha256": "d533c490e1478b6030c549ceab98ef27ef080faf66b389bf36740d971b1fddff",
+    "bytes": 19491,
+    "reencoded": false
+  },
+  {
+    "business_folder": "steak-and-ale",
+    "file": "logo.png",
+    "source": "output\\steak-and-ale\\images\\logo.png",
+    "sha256": "f57139defc43d6eb6760584b33c3044996f2c34288a50e0c0566012040946f72",
+    "bytes": 10383,
+    "reencoded": false
+  },
+  {
+    "business_folder": "swaadisht-foods-royale",
+    "file": "logo.png",
+    "source": "https://swaadishtfoods.co.za/wp-content/uploads/2022/02/cropped-Lohgo-1-1-213x73.png",
+    "sha256": "c078b1d522e4561e7a041a7fdd136be612f7bf0a7eb65619909373a4b3dc55bc",
+    "bytes": 12825,
+    "reencoded": false
+  },
+  {
+    "business_folder": "lord-prawn-umhlanga",
+    "file": "logo.png",
+    "source": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/04/Lord-Prawn-NEW-logo_Option-3-1024x723.png",
+    "sha256": "8cef8bf419ac583f892f53052b76e60012d498781388a48f3aa46482bb8984a9",
+    "bytes": 243316,
+    "reencoded": false
+  },
+  {
+    "business_folder": "the-village-table",
+    "file": "logo.png",
+    "source": "https://villagetable.co.za/wp-content/uploads/2016/12/logo-1.png",
+    "sha256": "4c39be360a83891088c9bc77f2d0b2a366dc0c7fc8fec5e0700d85e6ba4a063d",
+    "bytes": 305408,
+    "reencoded": false
+  },
+  {
+    "business_folder": "signature-umhlanga",
+    "file": "logo.png",
+    "source": "https://static.wixstatic.com/media/c45903_2c20657cb0014d76a981709b090a3b26~mv2.png",
+    "sha256": "71234ce880c2773b122dbf8c16c72c2bdbf90d89c71dfa081e31f78f54afc7af",
+    "bytes": 25172,
+    "reencoded": false
+  },
+  {
+    "business_folder": "the-chefs-table",
+    "file": "logo.png",
+    "source": "https://images.squarespace-cdn.com/content/v1/5a7052b729f187e04951ca47/1517311555268-NDUG12YYI54DGYOG7T8J/Logo_white+web-02.png?format=original",
+    "sha256": "3151c6c08a328600942faba6a007824b46c6b512adf76074d8abe7b8e6f435ef",
+    "bytes": 17499,
+    "reencoded": false
+  },
+  {
+    "business_folder": "mundo-vida",
+    "file": "logo.png",
+    "source": "https://www.rockpool.co.za/wp-content/uploads/2025/10/rockpool-logo-NB-4.png",
+    "sha256": "4e7700a404e1bae75cb2bbb19ebd05d8a3353a595a3892a8ee50fe19713b3e5d",
+    "bytes": 15899,
+    "reencoded": false,
+    "note": "Historical Rockpool identity, formerly Mundo Vida per https://www.rockpool.co.za/our-story/. Homepage https://www.rockpool.co.za/ announces another restaurant takeover from 1 July 2026; current operator and branding unconfirmed as of 14 September 2026."
+  },
+  {
+    "business_folder": "crane-and-feathers",
+    "file": "logo.jpg",
+    "source": "https://www.oceansmallumhlanga.co.za/wp-content/uploads/2023/08/2303_CraneFeathers_Logo-4_black.jpg",
+    "sha256": "40f9c05f5287876b20e66691522ca29dbb749bf3545eb8dad298e6e466e598db",
+    "bytes": 29123,
+    "reencoded": false,
+    "note": "Original JPG from the official mall tenant page; PNG/SVG original not located. Preserved without conversion."
+  },
+  {
+    "business_folder": "little-havana",
+    "file": "logo.webp",
+    "source": "https://austinmediacompany.com/assets/little-havana-DzhjWQuL.webp",
+    "sha256": "8f40e61eb537d51a8d066e6dc59e87ed35f5137f3cc6d3a245333c68ea23be24",
+    "bytes": 19290,
+    "reencoded": false,
+    "note": "Original WebP from the design studio client portfolio; PNG/SVG original not located. Preserved without conversion."
+  }
+]

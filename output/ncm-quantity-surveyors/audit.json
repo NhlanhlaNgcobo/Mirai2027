@@ -1,0 +1,765 @@
+{
+  "generatedAt": "2026-09-17T15:29:56.416Z",
+  "business": {
+    "name": "NCM Quantity Surveyors",
+    "location": "Durban Central",
+    "sector": "Quantity surveying & project management",
+    "website": "https://ncmqs.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "admin@ncmqs.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No principal named publicly. Suite 702C Corporate Place, Dorothy Nyembe St."
+  },
+  "conversionScore": 52,
+  "healthScore": 42,
+  "grade": {
+    "letter": "D",
+    "label": "Losing most enquiries"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 13,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 16,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 11,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 3,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 9,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "form-delivers",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "Contact form posts to a missing or unverifiable endpoint",
+      "evidence": "reservations-enquiry.php -> HTTP 500",
+      "effect": "Every submission is lost - zero leads from the website",
+      "points": 6
+    },
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "No tel: link in page code",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "viewport",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No mobile viewport meta tag",
+      "evidence": "No <meta name=\"viewport\">",
+      "effect": "Desktop layout shrunk on phones - unusable",
+      "points": 2
+    },
+    {
+      "id": "h1-descriptive",
+      "severity": "high",
+      "effort": "quick",
+      "title": "Headline does not say what the business does",
+      "evidence": "Hero text: \"WELCOME TO NCM QUANTITY SURVEYORS\"",
+      "effect": "A prospect cannot tell in five seconds whether they are in the right place",
+      "points": 4
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "title-good",
+      "severity": "high",
+      "effort": "quick",
+      "title": "Page title is missing, too short or not keyword-bearing",
+      "evidence": "<title>NCM Quantity Suveyors</title> (21 chars)",
+      "effect": "Poor Google listing; no reason to click",
+      "points": 2
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "No <meta name=\"description\">",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "og-tags",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No social preview (Open Graph) tags",
+      "evidence": "No og: meta tags",
+      "effect": "Blank preview when shared on WhatsApp / LinkedIn",
+      "points": 2
+    },
+    {
+      "id": "sitemap",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No sitemap.xml",
+      "evidence": "/sitemap.xml -> HTTP 404",
+      "effect": "Google has no map of the site",
+      "points": 2
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "page-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page weight is too heavy for mobile data",
+      "evidence": "2443 KB total transfer",
+      "effect": "Slow on mobile data; hurts Core Web Vitals and rankings",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "image-health",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "Images lack alt text or are broken",
+      "evidence": "16 of 16 images have missing or generic alt text",
+      "effect": "Accessibility and image search visibility",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "robots",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No robots.txt",
+      "evidence": "/robots.txt -> HTTP 404",
+      "effect": "No crawl guidance for search engines",
+      "points": 1
+    },
+    {
+      "id": "canonical",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No canonical tag",
+      "evidence": "No <link rel=\"canonical\">",
+      "effect": "Duplicate-content risk across www/non-www and query strings",
+      "points": 1
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    }
+  ],
+  "wins": [
+    {
+      "id": "form-present",
+      "title": "Enquiry form present on the page",
+      "evidence": "2 <form> element(s) found"
+    },
+    {
+      "id": "email-visible",
+      "title": "Email address published",
+      "evidence": "mailto:admin@ncmqs.co.za"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"CONTACT US\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Oct 25 15:40:18 2026 GMT (41 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "Served over https"
+    },
+    {
+      "id": "h1-present",
+      "title": "Page has a proper H1 heading",
+      "evidence": "<h1>WELCOME TO NCM QUANTITY SURVEYORS</h1>"
+    },
+    {
+      "id": "value-prop",
+      "title": "Value proposition visible in the first screen",
+      "evidence": "First screen reads: \"OUR PORTFOLIO · ABOUT US · HOMEPAGE · Prev Next 12345678 · WELCOME TO NCM QUANTITY SURVEY…\""
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "7 page(s) detected"
+    },
+    {
+      "id": "form-friction",
+      "title": "Enquiry form is short and asks nothing invasive",
+      "evidence": "9 fields, none invasive"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"CONTACT US\" above the fold"
+    },
+    {
+      "id": "audience-named",
+      "title": "Page names the industries and customers served",
+      "evidence": "Audience/sector terms present: industrial, architects, architecture"
+    },
+    {
+      "id": "services-visible",
+      "title": "Services readable without clicking to open panels",
+      "evidence": "Service copy is visible without interaction"
+    },
+    {
+      "id": "case-studies",
+      "title": "Portfolio or case studies published",
+      "evidence": "1 case study / portfolio item(s)"
+    },
+    {
+      "id": "js-weight",
+      "title": "JavaScript payload is under control",
+      "evidence": "328 KB JavaScript (13% of page weight) - scripts/jquery-1.7.1.min.js (92 KB)"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "7 distinct pages linked"
+    },
+    {
+      "id": "ttfb",
+      "title": "Fast server response",
+      "evidence": "TTFB 59 ms"
+    },
+    {
+      "id": "zoom-enabled",
+      "title": "Pinch-zoom permitted on mobile",
+      "evidence": "Zoom permitted"
+    },
+    {
+      "id": "client-logos",
+      "title": "Client logos displayed as trust signals",
+      "evidence": "1 client logo images"
+    },
+    {
+      "id": "awards",
+      "title": "Awards and credentials shown",
+      "evidence": "1 award/accreditation mention(s)"
+    },
+    {
+      "id": "about-team",
+      "title": "About / team information present",
+      "evidence": "About/team content present"
+    }
+  ],
+  "quickWins": [
+    "form-delivers",
+    "analytics",
+    "phone-visible",
+    "viewport",
+    "h1-descriptive",
+    "title-good",
+    "meta-description",
+    "og-tags",
+    "sitemap"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.91,
+    "packageTotal": 4149,
+    "customTotal": 12092,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Services",
+      "Our people",
+      "Fees & how we work",
+      "Insights / Articles",
+      "Book a consultation",
+      "FOLLOW US",
+      "SITE MAP",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "ncmqs.co.za",
+    "fetchedAt": "2026-09-14T15:29:02.882Z",
+    "http": {
+      "finalUrl": "https://ncmqs.co.za/",
+      "origin": "https://ncmqs.co.za",
+      "status": 200,
+      "ttfbMs": 59,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 15:28:55 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "webdisk.ncmqs.co.za",
+      "validFrom": "Jul 27 15:40:19 2026 GMT",
+      "validTo": "Oct 25 15:40:18 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 41,
+      "altNames": [
+        "cpanel.ncmqs.co.za",
+        "cpcalendars.ncmqs.co.za",
+        "cpcontacts.ncmqs.co.za",
+        "mail.ncmqs.co.za",
+        "ncmqs.co.za",
+        "ncmqs.co.za.154-0-168-137.cpanel.site",
+        "webdisk.ncmqs.co.za",
+        "webmail.ncmqs.co.za",
+        "www.ncmqs.co.za",
+        "www.ncmqs.co.za.154-0-168-137.cpanel.site"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "NCM Quantity Suveyors",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "WELCOME TO NCM QUANTITY SURVEYORS"
+      ],
+      "h2": [],
+      "h3": [
+        "FOLLOW US",
+        "SITE MAP",
+        "WHERE TO FIND US",
+        "NEWSLETTER"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 16,
+      "missingAlt": 16,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 18,
+      "uniquePaths": 7,
+      "paths": [
+        "/contact-us.php",
+        "/portfolio.php",
+        "/about.php",
+        "/index.php",
+        "/services.php",
+        "/privacy-policy.php",
+        "/links.php"
+      ],
+      "estimatedPageCount": 7,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "OUR PORTFOLIO · ABOUT US · HOMEPAGE · Prev Next 12345678 · WELCOME TO NCM QUANTITY SURVEYORS · Your partner in professional Quantity Surveying and Project Management · BEE STATUS · OUR SERVICES",
+      "foldParts": [
+        "OUR PORTFOLIO",
+        "ABOUT US",
+        "HOMEPAGE",
+        "Prev Next 12345678",
+        "WELCOME TO NCM QUANTITY SURVEYORS",
+        "Your partner in professional Quantity Surveying and Project Management",
+        "BEE STATUS",
+        "OUR SERVICES"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 33,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "industrial",
+        "architects",
+        "architecture"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CONTACT US",
+          "href": "contact-us.php"
+        },
+        {
+          "text": "Contact Us",
+          "href": "contact-us.php"
+        }
+      ],
+      "primaryCtaText": "CONTACT US",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 1,
+      "caseStudies": 1,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:admin@ncmqs.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "reservations-enquiry.php",
+          "method": "post",
+          "fields": [
+            {
+              "name": "snamer",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "surnamer",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "cellr",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "emailr",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "website",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "arrival",
+              "type": "date",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "hours",
+              "type": "select",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "minutes",
+              "type": "select",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "meeting",
+              "type": "select",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 500,
+          "actionUrl": "https://ncmqs.co.za/reservations-enquiry.php"
+        },
+        {
+          "action": "email-mailing-list.php",
+          "method": "post",
+          "fields": [
+            {
+              "name": "mlname",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "mlemail",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            },
+            {
+              "name": "",
+              "type": "image",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 500,
+          "actionUrl": "https://ncmqs.co.za/email-mailing-list.php"
+        }
+      ]
+    },
+    "text": {
+      "body": " � Time: Hours 1 2 3 4 5 6 7 8 9 10 11 12 Minutes 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 * Meeting Discussion Commercial Residential Industrial Tourism /Leisure Healthcare Education Sports & Recreation Facilities Submit CONTACT US OUR PORTFOLIO ABOUT US HOMEPAGE PrevNext12345678 WELCOME TO NCM QUANTITY SURVEYORS Your partner in professional Quantity Surveying and Project Management OUR PORTFOLIO BEE STATUS OUR SERVICES Commercial Residential Industrial Tourism /Leisure View our Portfolio and partner with us today to make your projects asuccess. We are ready to assist you. We are BEE Compliant and fully accredited to handle any size project nationwide. Call us today. Healthcare Education Sports & Recreation Facilities ABOUT NCM QUANTITY SURVEYORS NCM Quantity Surveyors is a multi-disciplinary built environment specialist practice. Our professionalism & operations are guided by the rules of the South African Council for Quantity Surveyors Profession. As a company, we are committed to accurate and timeous service delivery to our clients. We value the collaborative efforts of teamwork and engage each project with the mindset that excellence is of the highest priority. Our team of professionals have worked on numerous projects together, therefore it enables us to work within a smooth transition of getting each project managed methodically and without delays. �What our clients are saying� A great team effort help us to meet our deadlines : Tunde Ojo-Aromokudu (Enanela Architects) They uphold a high level of professionalism : Lumen Govendor (Achitechno) They always provide prompt responses : Sbusiso Bophela (BP Projects) High level of commitment : Nzuzo Mthembu (Nzuzo Architecture � NzuzoM Architecture & Project Management) FOLLOW US NCM Quantity Suveyors All Rights Reserved. Copyright � 2015. Powered by Khutaza Designs SITE MAP Home About Us Our Portfolio Contact Us Privacy Policy Links WHERE TO FIND US Suite 702C Corporate Place Dorothy Nyembe Street Durban, Kwazulu Natal Tel: 031 301 1134 Fax: 086 566 3732 Cell: 079 504 9088 Email: admin@ncmqs.co.za NEWSLETTER Keep Updated ",
+      "wordCount": 376,
+      "visible": " CONTACT US OUR PORTFOLIO ABOUT US HOMEPAGE Prev Next 12345678 WELCOME TO NCM QUANTITY SURVEYORS Your partner in professional Quantity Surveying and Project Management OUR PORTFOLIO BEE STATUS OUR SERVICES Commercial Residential Industrial Tourism /Leisure View our Portfolio and partner with us today to make your projects a success. We are ready to assist you. We are BEE Compliant and fully accredited to handle any size project nationwide. Call us today. Healthcare Education Sports & Recreation Facilities ABOUT NCM QUANTITY SURVEYORS NCM Quantity Surveyors is a multi-disciplinary built environment specialist practice. Our professionalism & operations are guided by the rules of the South African Council for Quantity Surveyors Profession. As a company, we are committed to accurate and timeous service delivery to our clients. We value the collaborative efforts of teamwork and engage each project with the mindset that excellence is of the highest priority. Our team of professionals have worked on numerous projects together, therefore it enables us to work within a smooth transition of getting each project managed methodically and without delays. �What our clients are saying� A great team effort help us to meet our deadlines : Tunde Ojo-Aromokudu (Enanela Architects) FOLLOW US NCM Quantity Suveyors All Rights Reserved. Copyright � 2015. Powered by Khutaza Designs SITE MAP Home About Us Our Portfolio Contact Us Privacy Policy Links WHERE TO FIND US Suite 702C Corporate Place Dorothy Nyembe Street Durban, Kwazulu Natal Tel: 031 301 1134 Fax: 086 566 3732 Cell: 079 504 9088 Email: admin@ncmqs.co.za NEWSLETTER Keep Updated ",
+      "visibleWordCount": 252
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 2501578,
+      "jsBytes": 335783,
+      "cssBytes": 30694,
+      "imgBytes": 2075394,
+      "fontBytes": 38216,
+      "htmlBytes": 21491,
+      "mediaBytes": 0,
+      "requestCount": 44,
+      "largestJs": "scripts/jquery-1.7.1.min.js (92 KB)",
+      "heaviest": [
+        {
+          "url": "https://ncmqs.co.za/assets/img/slider/slider01.jpg",
+          "kind": "img",
+          "bytes": 251213
+        },
+        {
+          "url": "https://ncmqs.co.za/assets/img/slider/slider08.jpg",
+          "kind": "img",
+          "bytes": 249918
+        },
+        {
+          "url": "https://ncmqs.co.za/assets/img/slider/slider03.jpg",
+          "kind": "img",
+          "bytes": 233551
+        },
+        {
+          "url": "https://ncmqs.co.za/assets/img/slider/slider06.jpg",
+          "kind": "img",
+          "bytes": 233164
+        },
+        {
+          "url": "https://ncmqs.co.za/assets/img/slider/slider07.jpg",
+          "kind": "img",
+          "bytes": 232591
+        },
+        {
+          "url": "https://ncmqs.co.za/assets/img/slider/slider05.jpg",
+          "kind": "img",
+          "bytes": 221107
+        },
+        {
+          "url": "https://ncmqs.co.za/assets/img/slider/slider04.jpg",
+          "kind": "img",
+          "bytes": 215189
+        },
+        {
+          "url": "https://ncmqs.co.za/assets/img/slider/slider02.jpg",
+          "kind": "img",
+          "bytes": 196440
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 12,
+      "linksWithoutText": 8,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#2A3757",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#5F6981",
+          "weight": 99,
+          "source": "supplied"
+        },
+        {
+          "hex": "#293857",
+          "weight": 3,
+          "source": "page",
+          "support": 2
+        },
+        {
+          "hex": "#176168",
+          "weight": 2,
+          "source": "page",
+          "support": 2
+        },
+        {
+          "hex": "#dda229",
+          "weight": 15,
+          "source": "page",
+          "support": 1
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "open_sansregular",
+        "Arial",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "NCM Quantity Surveyors",
+      "tokens": {
+        "primary": "#2A3757",
+        "accent": "#5F6981",
+        "background": "#F8F7F5",
+        "surface": "#FFFFFF",
+        "text": "#1E1E1E",
+        "muted": "#5C5C5C",
+        "border": "#7E7E7E"
+      },
+      "logoOrigin": "https://ncmqs.co.za/assets/img/layout/logo.png",
+      "logoMono": true,
+      "darkest": "",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 21501,
+    "_rendered": true
+  }
+}

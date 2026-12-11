@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:14:17.347Z",
+  "url": "cardinalproperties.co.za",
+  "slug": "cardinal-properties",
+  "business": {
+    "name": "Cardinal Properties",
+    "location": "Durban CBD",
+    "sector": "Property management",
+    "website": "https://cardinalproperties.co.za/",
+    "linkedin": "",
+    "phone": "031 492 5030",
+    "phoneRejected": "",
+    "email": "info@cardinalproperties.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\cardinal-properties\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\cardinal-properties\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 952,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\cardinal-properties\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\cardinal-properties\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 972,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "cardinalproperties.co.za",
+    "fetchedAt": "2026-12-10T16:13:59.221Z",
+    "http": {
+      "finalUrl": "https://cardinalproperties.co.za/",
+      "origin": "https://cardinalproperties.co.za",
+      "status": 200,
+      "ttfbMs": 1050,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "26871",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 16:13:40 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://cardinalproperties.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://cardinalproperties.co.za/wp-json/wp/v2/pages/8>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://cardinalproperties.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "upgrade": "h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "cardinalproperties.co.za",
+      "validFrom": "Nov 29 20:11:43 2026 GMT",
+      "validTo": "Feb 27 20:11:42 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 79,
+      "altNames": [
+        "cardinalproperties.co.za",
+        "www.cardinalproperties.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Home - Cardinal Properties",
+      "description": "With over a decade of experience in developing, managing and investing in properties across Southern Africa, Cardinal Properties",
+      "canonical": "https://cardinalproperties.co.za/",
+      "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.1.5"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "https://cardinalproperties.co.za/wp-content/uploads/2020/09/OO1706-CARDINAL-PROPERTIES-WEBSITE-DEVELOPMENT-HOME-7-LOGO.jpg",
+      "ogTitle": "Home - Cardinal Properties"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [
+      "Skip to content",
+      "Home",
+      "About Us",
+      "Property Search",
+      "Samora House",
+      "Richmond Forum",
+      "Contact Us",
+      "Admin",
+      "CONTACT US",
+      "ABOUT",
+      "PROPERTY SEARCH",
+      "FIND YOUR IDEAL PROPERTY TODAY!",
+      "ABOUT US",
+      "Beetle Inc",
+      "Page load link",
+      "Go to Top"
+    ],
+    "images": {
+      "total": 1,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 28,
+      "uniquePaths": 7,
+      "paths": [
+        "/",
+        "/about-us",
+        "/property-search",
+        "/property-search/samora-house",
+        "/property-search/richmond-forum",
+        "/contact-us",
+        "/author/admin"
+      ],
+      "estimatedPageCount": 7,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "real estate",
+        "property",
+        "tenants"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://cardinalproperties.co.za/contact-us/"
+        },
+        {
+          "text": "CONTACT US",
+          "href": "http://cardinalproperties.co.za/contact-us/"
+        },
+        {
+          "text": "CONTACT US",
+          "href": "http://cardinalproperties.co.za/contact-us/"
+        },
+        {
+          "text": "FIND YOUR IDEAL PROPERTY TODAY!",
+          "href": "http://cardinalproperties.co.za/property-search/"
+        },
+        {
+          "text": "CONTACT US",
+          "href": "https://cardinalproperties.co.za/contact-us/"
+        },
+        {
+          "text": "CONTACT US",
+          "href": "https://cardinalproperties.co.za/contact-us/"
+        },
+        {
+          "text": "FIND YOUR IDEAL PROPERTY TODAY!",
+          "href": "http://cardinalproperties.co.za/property-search/"
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://cardinalproperties.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "search",
+              "placeholder": "Search...",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://cardinalproperties.co.za/"
+        }
+      ]
+    },
+    "text": {
+      "body": " Skip to content Search for: HomeAbout UsProperty SearchSamora HouseRichmond ForumContact Us HomeAbout UsProperty SearchSamora HouseRichmond ForumContact Us HomeAdmin2023-05-10T12:41:06+00:00 ABOUTPROPERTY SEARCHCONTACT USCLIENT FOCUSED REAL ESTATE SOLUTIONS ABOUTPROPERTY SEARCHCONTACT USCLIENT FOCUSED REAL ESTATE SOLUTIONS With over a decade of experience in developing, managing and investing in properties across Southern Africa, Cardinal Properties is your partner in property investment and asset management. As an established property company, we invest in and lease high-quality properties in high growth areas that improve and enhance our tenants’ business. FIND YOUR IDEAL PROPERTY TODAY! REAL ESTATE SOLUTION CLIENT FOCUSED PROPERTY SEARCH ABOUT US CONTACT US REAL ESTATE SOLUTIONS CLIENT FOCUSED PROPERTY SEARCH ABOUT US CONTACT US With over a decade of experience in developing, managing and investing in properties across Southern Africa, Cardinal Properties is your partner in property investment and asset management. As an established property company, we invest in and lease high-quality properties in high growth areas that improve and enhance our tenants’ business. FIND YOUR IDEAL PROPERTY TODAY! Cardinal Properties | Designed by Beetle Inc Page load link Go to Top BESbswy",
+      "wordCount": 178,
+      "visible": "Skip to content Home About Us Property Search Contact Us ABOUT PROPERTY SEARCH CONTACT US CLIENT FOCUSED REAL ESTATE SOLUTIONS ABOUT PROPERTY SEARCH CONTACT US CLIENT FOCUSED REAL ESTATE SOLUTIONS With over a decade of experience in developing, managing and investing in properties across Southern Africa, Cardinal Properties is your partner in property investment and asset management. As an established property company, we invest in and lease high-quality properties in high growth areas that improve and enhance our tenants’ business. FIND YOUR IDEAL PROPERTY TODAY! Cardinal Properties | Designed by Beetle Inc Go to Top BESbswy",
+      "visibleWordCount": 96
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 5002100,
+      "jsBytes": 1845993,
+      "cssBytes": 1190460,
+      "imgBytes": 1828323,
+      "fontBytes": 110452,
+      "htmlBytes": 26872,
+      "mediaBytes": 0,
+      "requestCount": 26,
+      "largestJs": "fusion-scripts/aa09fd253a502fb4d22fba02967b4c39.min.js (918 KB)",
+      "heaviest": [
+        {
+          "url": "https://cardinalproperties.co.za/wp-content/uploads/fusion-styles/bd7d129a785d73a125d3ae68f1062c29.min.css?ver=3.10.1",
+          "kind": "css",
+          "bytes": 1179778
+        },
+        {
+          "url": "https://cardinalproperties.co.za/wp-content/uploads/2020/09/OO1706-CARDINAL-PROPERTIES-WEBSITE-DEVELOPMENT-HOME-7-DESKTOP-BANNER.jpg",
+          "kind": "img",
+          "bytes": 994086
+        },
+        {
+          "url": "https://cardinalproperties.co.za/wp-content/uploads/fusion-scripts/aa09fd253a502fb4d22fba02967b4c39.min.js?ver=3.10.1",
+          "kind": "js",
+          "bytes": 940490
+        },
+        {
+          "url": "https://cardinalproperties.co.za/wp-content/uploads/2020/10/OO1706-CARDINAL-PROPERTIES-WEBSITE-DEVELOPMENT-HOME-8-12.jpg",
+          "kind": "img",
+          "bytes": 786243
+        },
+        {
+          "url": "https://cardinalproperties.co.za/wp-content/plugins/revslider/public/js/sr7.js?ver=6.8.2",
+          "kind": "js",
+          "bytes": 343623
+        },
+        {
+          "url": "https://cardinalproperties.co.za/wp-content/plugins/revslider/public/js/libs/tptools.js?ver=6.8.2",
+          "kind": "js",
+          "bytes": 209124
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-J50LHZYK77",
+          "kind": "js",
+          "bytes": 168163
+        },
+        {
+          "url": "https://cardinalproperties.co.za/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "kind": "js",
+          "bytes": 87553
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://cardinalproperties.co.za/",
+              "url": "https://cardinalproperties.co.za/",
+              "name": "Home - Cardinal Properties",
+              "isPartOf": {
+                "@id": "https://cardinalproperties.co.za/#website"
+              },
+              "datePublished": "2020-09-17T20:32:27+00:00",
+              "dateModified": "2023-05-10T12:41:06+00:00",
+              "description": "With over a decade of experience in developing, managing and investing in properties across Southern Africa, Cardinal Properties",
+              "breadcrumb": {
+                "@id": "https://cardinalproperties.co.za/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://cardinalproperties.co.za/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://cardinalproperties.co.za/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://cardinalproperties.co.za/#website",
+              "url": "https://cardinalproperties.co.za/",
+              "name": "Cardinal Properties",
+              "description": "Property Investments and Management",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://cardinalproperties.co.za/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 8,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#747474",
+          "weight": 212
+        },
+        {
+          "hex": "#333333",
+          "weight": 49
+        },
+        {
+          "hex": "#d7d6d6",
+          "weight": 16
+        },
+        {
+          "hex": "#30a5e8",
+          "weight": 9
+        },
+        {
+          "hex": "#007cba",
+          "weight": 8
+        },
+        {
+          "hex": "#474747",
+          "weight": 6
+        },
+        {
+          "hex": "#282a2b",
+          "weight": 3
+        },
+        {
+          "hex": "#dadada",
+          "weight": 2
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#333333",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Barlow Condensed\"",
+        "\"Times New Roman\"",
+        "\"PT Sans\""
+      ],
+      "logoUrl": "https://cardinalproperties.co.za/wp-content/uploads/2020/09/OO1706-CARDINAL-PROPERTIES-WEBSITE-DEVELOPMENT-HOME-7-LOGO.jpg",
+      "wordmark": "Home About Us Property Search Contact Us"
+    },
+    "rawHtmlBytes": 179690,
+    "_rendered": true
+  }
+}

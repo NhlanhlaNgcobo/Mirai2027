@@ -1,0 +1,11 @@
+{
+  "images": [
+    { "name": "showroom", "src": "https://saito.co.za/videos/banner.png", "width": 1600 },
+    { "name": "tech", "src": "https://saito.co.za/videos/banner.png", "width": 640, "crop": { "left": 0.56, "right": 0.06, "top": 0.22, "bottom": 0.06 } },
+    { "name": "domestic", "src": "https://www.saito.co.za/images/thumbs/0004224_saito-32-pattern-machine-sa1832_600.jpeg", "width": 360, "crop": { "left": 0.04, "right": 0.04, "top": 0.02, "bottom": 0.1 } },
+    { "name": "industrial", "src": "https://www.saito.co.za/images/thumbs/0004242_saito-straight-stitch-550w-es_360.jpeg", "width": 340, "crop": { "left": 0.02, "right": 0.02, "top": 0.06, "bottom": 0.1 } },
+    { "name": "embroidery", "src": "https://www.saito.co.za/images/thumbs/0154584_saito-single-head-15-needle-embroidery-machine_360.jpeg", "width": 239, "crop": { "top": 0.0, "bottom": 0.06 } },
+    { "name": "needles", "src": "https://www.saito.co.za/images/thumbs/0004787_schmetz-domestic-needles_390.jpeg", "width": 320, "crop": { "left": 0.08, "right": 0.08, "top": 0.12, "bottom": 0.12 } },
+    { "name": "form", "src": "https://www.saito.co.za/images/thumbs/0007323_360.jpeg", "width": 216, "crop": { "left": 0.24, "right": 0.16, "top": 0.02, "bottom": 0 } }
+  ]
+}

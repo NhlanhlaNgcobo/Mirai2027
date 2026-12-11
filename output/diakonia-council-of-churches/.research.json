@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:11:15.508Z",
+  "url": "diakonia.org.za",
+  "slug": "diakonia-council-of-churches",
+  "business": {
+    "name": "Diakonia Council of Churches",
+    "location": "Durban CBD",
+    "sector": "NGO",
+    "website": "https://www.diakonia.org.za/",
+    "linkedin": "",
+    "phone": "031 310 3500",
+    "phoneRejected": "",
+    "email": "the.director@diakonia.org.za",
+    "whatsapp": "",
+    "contactName": "Nomabelu Mvambo-Dandala",
+    "contactRole": "Executive Director",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\diakonia-council-of-churches\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\diakonia-council-of-churches\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 86649,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\diakonia-council-of-churches\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\diakonia-council-of-churches\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 108349,
+      "docWidth": 420,
+      "innerWidth": 420
+    }
+  },
+  "signals": {
+    "input": "diakonia.org.za",
+    "fetchedAt": "2026-12-10T16:09:43.006Z",
+    "http": {
+      "finalUrl": "https://www.diakonia.org.za/",
+      "origin": "https://www.diakonia.org.za",
+      "status": 200,
+      "ttfbMs": 421,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 16:09:24 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://www.diakonia.org.za/wp-json/>; rel=\"https://api.w.org/\"",
+        "retry-after": "5",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "upgrade": "h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "diakonia.org.za",
+      "validFrom": "Oct 17 20:03:15 2026 GMT",
+      "validTo": "Jan 15 20:03:14 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 36,
+      "altNames": [
+        "diakonia.org.za",
+        "www.diakonia.org.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Diakonia Council of Churches",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.1.5"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Blog",
+        "Celebrate Diakonia’s 40th Anniversary: Commemoration Gala Dinner",
+        "Greyville Convention Centre: Friday 25 November"
+      ],
+      "h2": [
+        "Diakonia concerned over eThekwini Affairs",
+        "Breaking through the Backlash: Allan Boesak on Homophobia and the church",
+        "Blessed are the Peacemakers GFS 2019",
+        "Farewell to Paddy Kearney",
+        "SOCIAL JUSTICE WORK CONTINUES AT DIAKONIA",
+        "DIAKONIA DISTANCES COUNCIL OF CHURCHES FROM NICSA VIGIL",
+        "Flash Back Friday: Diakonia’s GFS making SABC news",
+        "Diakonia hosts urgent Xenophobia meeting, interfaith prayer",
+        "DIAKONIA CONDEMNS VIOLENT MOSQUE ATTACK",
+        "Do not Fear, Stand Firm GFS 2018",
+        "CONCERNING THE DEVELOPMENTS IN THE LEADERSHIP TRANSITION",
+        "Standing firm at Lent",
+        "16 Days of Activism Campaign: Unite to end Abuse and Violence",
+        "CONVERSATIONS@DIAKONIA SOUTH AFRICA’S SOCIO-POLITICAL CLIMATE: PROSPECTS FOR THE FUTURE – LUKHONA MNGUNI",
+        "DIAKONIA LECTURE AND AWARD PRESENTATION",
+        "CONVERSATIONS @ DIAKONIA: THE SOUTH AFRICA WE PRAY FOR – REVD DR FRANK CHIKANE",
+        "SAY NO TO ABUSE NOT JUST ON WOMEN’S DAY AND MONTH BUT ALWAYS",
+        "DIAKONIA GENDER AWARENESS DAY",
+        "A Call to the eThekwini Municipality: Do Not Buy Casspirs",
+        "Diakonia concerned about eThekwini’s Social Cohesion Conference",
+        "Diakonia unites politicians and people of faith at Good Friday Service",
+        "CALL TO PRAY FOR SA IN SILENT PROTEST AT DIAKONIA’S GOOD FRIDAY SERVICE",
+        "Good Friday Service 2017 theme: Whom shall I send?",
+        "DIAKONIA STATEMENT IN RESPONSE TO US TRAVEL BAN",
+        "“PRINCE OF LIGHT: RENEW LOVE AND PEACE”",
+        "SOCIAL JUSTICE FLAME RE-IGNITED AT DIAKONIA’S 40TH ANNIVERSARY CELEBRATIONS",
+        "Celebrate Diakonia’s 40th Anniversary",
+        "DIAKONIA STATEMENT ON OUTCOME OF STATE CAPTURE REPORT INTERDICT",
+        "KEEPING THE SOCIAL JUSTICE FLAME ALIVE!",
+        "DIAKONIA AWARD FOR MADONSELA",
+        "‘CHURCH VITAL FOR PEACEFUL, FREE AND FAIR ELECTIONS’ – MASHININI",
+        "WHO IS MY NEIGHBOUR?",
+        "QUEST FOR PEACEFUL, FREE AND FAIR LOCAL GOVERNMENT ELECTIONS",
+        "Bruised but healed through the cross",
+        "Ubuntu in SA a myth – Oakley-Smith",
+        "Good Friday Service – Commemorative Plaque at old prison wall",
+        "DIAKONIA AWARD FOR BISHOP VORSTER",
+        "CREATING A SOCIALLY COHESIVE SOCIETY",
+        "“RELIGION NOT OPIUM OF THE PEOPLE” – VERRYN",
+        "Diakonia Council of Churches"
+      ],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 37,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 132,
+      "uniquePaths": 46,
+      "paths": [
+        "/",
+        "/news-events",
+        "/diakonia-community",
+        "/diakonia-centre",
+        "/documents",
+        "/gallery",
+        "/contacts-us",
+        "/diakonia-concerned-over-ethekwini-affairs",
+        "/breaking-through-the-backlash-allan-boesak-on-homophobia-and-the-church",
+        "/blessed-are-the-peacemakers-gfs-2019",
+        "/farewell-to-paddy-kearney",
+        "/statement-social-justice-work-continues-at-diakonia",
+        "/diakonia-distances-council-of-churches-from-nicsa-vigil",
+        "/flash-back-friday-diakonias-gfs-making-sabc-news",
+        "/diakonia-hosts-urgent-xenophobia-meeting-interfaith-prayer",
+        "/diakonia-condemns-violent-mosque-attack",
+        "/not-fear-stand-firm-gfs-2018",
+        "/press-statement-concerning-developments-leadership-transition",
+        "/standing-firm-lent",
+        "/16-days-activism-campaign-unite-end-abuse-violence",
+        "/conversations-diakonia-lukhona-mnguni",
+        "/diakonia-lecture-award-presentation",
+        "/conversations-diakonia-south-africa",
+        "/womens-day-month",
+        "/diakonia-gender-awareness-day",
+        "/ethekwini-municipality",
+        "/ethekwini-social-cohesion-conference",
+        "/diakonia-unites-good-friday-service",
+        "/sa-silent-protest-diakonias-good-friday-service",
+        "/good-friday-service-2017",
+        "/diakonia-statement-response-us-travel-ban2",
+        "/prince-light-renew-love-peace",
+        "/diakonia-40th-anniversary-celebrations",
+        "/celebrate-diakonias-40th-anniversary",
+        "/diakonia-statement-outcome-state-capture-report-interdict",
+        "/social-justice-flame-alive",
+        "/diakonia-award-madonsela",
+        "/church-vital-peaceful-free-fair-elections-mashinini",
+        "/who-is-my-neighbour",
+        "/local-government-elections"
+      ],
+      "estimatedPageCount": 46,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Diakonia concerned over eThekwini Affairs · Diakonia Council of Churches is deeply concerned by the current state of affairs at the eThekwini Municipality, which will adversely affect service delivery in the greater Durban areas.",
+      "foldParts": [
+        "Diakonia concerned over eThekwini Affairs",
+        "Diakonia Council of Churches is deeply concerned by the current state of affairs at the eThekwini Municipality, which will adversely affect service delivery in the greater Durban areas."
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 34,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "legal",
+        "transport",
+        "financial",
+        "security",
+        "industrial",
+        "school",
+        "enterprises",
+        "energy",
+        "university",
+        "enterprise",
+        "mining"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://www.diakonia.org.za/contacts-us/"
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 13,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 1,
+      "caseStudies": 1,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:+27313103500"
+      ],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Skip to content Diakonia Council of Churches News u0026#038; EventsCommunityDiakonia CentreDocumentsGalleryContact Us Blog Diakonia concerned over eThekwini Affairs Diakonia Council of Churches is deeply concerned by the current state of affairs at the eThekwini Municipality, which will adversely affect service delivery in the greater Durban areas. Last week’s resignation, then withdrawal of Cllr Zandile Gumede’s resignation as eThekwini Mayor together with the postponement of the swearing in ceremony of Mayor-elect Mr Mxolisi Kaunda has left us as citizens, reeling. As people of faith in the province we look forward to an end to the confusion and appeal to the powers that be to fast track their deliberations as the confusion over the leadership in the municipality has affected eThekwini people for far too long. As a civil society organisation, our call is for the leadership in the province and country to ensure full Council meetings continue soon so high level service delivery decisions can be made without any further delay. As the governing party meets to deal with this crisis today, we hope and pray that an amicable resolution will be reached that will be in the best interest of the eThekwini people. It is a new season and we pray for God’s guidance so we as a province will see a new beginning of hope, healing and growth which we so desperately need for our province and the municipality in particular. Nomabelu Mvambo-Dandala Executive Director Diakonia Council of Churches Monday, 2 September 2019 September 3, 2019 Breaking through the Backlash: Allan Boesak on Homophobia and the church DIAKONIA Council of Churches recently partnered with The Other Foundation, the Durban Lesbian and Gay Centre for the Breaking Through the Backlash: Transformative encounters between LGBTI people and the churches in Africa, conference in Durban. Diakonia hosted a public discussion with renowned anti-apartheid leader, theologian and author, Prof Allan Boesak, where the topic was explored further. The issue has been a challenge to the church since the Religion Convening, “Homophobia and Churches in Africa: A Dialogue,” which brought more than 100 theological scholars, researchers, practicing pastors and Christian social justice activists, LGBTI Christians, LGBTI activists and their organisations together. Since then, small and remarkable shifts have begun and Diakonia partnered with the organisations to look at the issue through the lens of it being a social justice issue. “We hope to have more internal conversations within our churches to re-look at policies that exclude, and about the human rights violations against the LGBTI community and confront ourselves as the church about these and other issues related to gender based violence which we are passionate against. All people regardless of gender or sexual orientation are made in God’s image and we need to look at them with respect and dignity,” said Diakonia Executive Director Nomabelu Mvambo-Dandala. The keynote speaker Prof Boesak began his address speaking about when he was the convenor of a task team and presenter of a report at the Uniting Reformed Church in Southern Africa’s 2008 synod. The report considered the church’s stand on the question of sexual orientation and nonconformity. “It was one of those utterly shattering, fundamentally life-changing experiences. After a hostile, and theologically disturbingly crude, debate, the synod rejected the report. It was an experience that had left me shaken and disoriented: how could the same church that took such a strong stand against apartheid and racial oppression, gave such inspired and courageous leadership from its understanding of the Bible and the radical Reformed tradition; that had, in the middle of the state of emergency of the 1980s with its unprecedented oppression, its desperate violence and nameless fear given birth to the Belhar Confession that spoke of reconciliation, justice, unity and the Lordship of Jesus Christ, now display such blatant hatred and hypocrisy, deny so vehemently for God’s LGBTQI children the solidarity we craved for ourselves in our struggle for racial justice, bow down so easily at the altar of prejudice and bigotry?” Close to 200 participants attended the successful public event at Diakonia Centre, and the rest of the religion convening, including secular and church-based LGBTI activists and their parents and organisations, theologians and other researchers/scholars, church-based media groups, and institutional church leadership who are challenging faith-based homophobia and transphobia – from local congregations to the highest levels of leadership. July 2, 2019 Blessed are the Peacemakers GFS 2019 Diakonia Council of Churches, whose legacy of working towards a just society for more than four decades, once again calls people of faith to our annual ecumenical Good Friday service at dawn on Friday 19 April. The event which is a highlight of Durban’s Easter weekend activities begins at dawn at the Durban Exhibition Centre (DEC) before processing – in silence – through the streets of the city, to the Durban City Hall. The well-established tradition of the ecumenical Good Friday Service has become not only the flagship of Diakonia but also a major event in the Durban calendar, attended by thousands of people who gather together at the most auspicious time for Christians, to commemorate the crucifixion of Jesus and his death on Calvary. Each year, the service highlights a particular aspect of national suffering or injustice. At this crucial time in our country’s history, the service this year will focus on the theme Blessed are the Peacemakers. “We will be reflecting on whether we as people of faith are truly instruments of peace. How we can use our faith to bring peace to our homes, our communities, our country and the world? Our country is going through a turbulent period especially with the upcoming general elections we pray for peace and need to ask ourselves if we are doing what God wants us to do in our land,” says Nomabelu Mvambo-Dandala: Executive Director of Diakonia Council of Churches. The sermon will be delivered by Revd Thato Tsautse. Revd Thato represents the Anglican Church and has recently relocated from the Diocese of Natal to the Diocese of Pretoria where she serves as the assistant priest at St Francis Waterkloof. She became one of the first girl-servers in the early 1980’s at St Barnabas Anglican Church and later served as youth leader before serving in many structures of the church. “Jesus Christ was a social activist so we as the church and people of faith must address issues affecting our society,” GFS preacher Revd Thato Tsautse. She responded to her calling in 2008 started her Fellowship of Vocation (FOV) in 2009 and was ordained into Priesthood in 2015. Revd Thato has a very impressive background in the business and legal arena specialising in corporate shipping. In 2011, Tsautse was the first female to be appointed as President in the history of the Durban Chamber of Commerce and Industry. Her passion for social justice has made her a close and long-standing friend of Diakonia. Meditative singing will start at 5.15am in the Durban Exhibition Centre, where-after the first part of the service will take place at 5.45am. The congregation will proceed through the streets of Durban in silent public witness. The service will conclude at approximately 8.15am at the Durban City Hall with the flowering of the Cross as a show of commitment by all present to act for a just society and take up God’s call. Limited parking and street parking is available at the DEC with additional off street parking around the City Hall. Transport back to the DEC from the City Hall will be arranged for the elderly and the infirm. Entry to the Good Friday service is free and all are welcome, with a collection being taken up during the service to support the burgeoning costs of this event. All are welcome to participate in this significant, multi-lingual Christian Easter service. For more info, contact the Diakonia Council of Churches on 031 310 3500 or visit www.diakonia.org.za. Diakonia needs volunteers to participate in the smooth running of the service. Please contact their offices if you can help. March 28, 2019 Farewell to Paddy Kearney Diakonia invites our friends to the various events to mourn and say a fond farewell to Paddy Kearney, the pioneer and former leader of our organisation founded by the late Archbishop Denis Hurley. We are deeply shocked and saddened by the sudden passing of Paddy who has epitomised grace, humility and “Diakonia” which means “service to people” in Greek. Paddy spent nearly 30 years heading the work of Diakonia Council of Churches in bringing Christians of various denominations together in partnership for social justice. There are a number of ways to celebrate Paddy’s life this week: Thursday, 29 November: A civic memorial service hosted the Premier of KZN Province and the Mayor of eThekwini at 4pm at Durban City Hall. Friday, 30 November: Sit, Watch and Pray by the coffin from 4pm to 9pm Diakonia Centre (20 Diakonia Avenue). Saturday, 1 December : Requiem Mass and Commendation celebrated by Cardinal Wilfrid Napier OFM at 2pm at Emmanuel Cathedral. We encourage members of the clergy to come vested for both memorial events at City Hall and Diakonia Centre. Please sign Condolence Books with tributes, they are available at our Diakonia offices, Denis Hurley Centre and City Hall. November 29, 2018 SOCIAL JUSTICE WORK CONTINUES AT DIAKONIA Diakonia Council of Churches, which for more than four decades has worked towards a just society, will continue their important programme work after the organisation emerged from a recent hard-hitting financial crisis. As a consequence of some of our key overseas funding sources changing their funding priorities, the organisation was at risk of closing its doors earlier this year. A heartfelt appeal to the public, Friends of Diakonia and our partners for much needed prayers and a financial injection resulted in a combination of funding from a few partners that has come through to keep our organisation’s doors open. The financial crisis has undeniably affected our staff and operations with a difficult restructuring process, and our social justice work in the future will be scaled down until we completely overcome the crisis. We acknowledge and truly are grateful to the public, member churches and our friends from all corners South Africa and the globe for your prayers and support in all forms to the Diakonia family. While we have weathered this heavy storm, we are working on alternate means of earning income to sustain our much-needed social justice work. We are appreciative of the on going support from our friends who are integral to help us continue serving the eThekwini community. Diakonia doesn’t exist apart from you our broad Diakonia Family who share our ethos and we look forward to continue working together in pursuit of social justice for all. Contact Ms Nomabelu Mvambo-Dandala for further information to support the organisation in any way on 031 310 3500 or email: the.director@diakonia.org.za Ends Revd Musa Zondi Chairperson, Diakonia Council of Churches Ms Nomabelu Mvambo-Dandala Executive Director, Diakonia Council of Churches 4 September 2018 September 22, 2018 DIAKONIA DISTANCES COUNCIL OF CHURCHES FROM NICSA VIGIL Diakonia Council of Churches wishes to distance itself and its member churches from the night vigil and march organised by National Interfaith Council of South Africa’s (NICSA) this week. As the Council of Churches, we stand firm for peace, hope, truth and justice; especially in light of the very heavy political discourse currently occurring in our country and province. We find it extremely inappropriate as the church to lobby for politicians especially when churches are made up of people from diverse political affiliations. We find it important to clarify that the night vigil and march arranged by the group of KZN church leaders is not supported by Diakonia Council of Churches and in essence the mainline churches. We have faith in our country’s Justice System to adequately handle the matter and we pray for a just and peaceful outcome to this matter. We appeal to the churches to continue to pray for peace and justice and an end to politically motivated and taxi related violence, car hijackings and the wave of criminality which has become common in our province. Nomabelu Mvambo Dandala, Executive Director, Diakonia Council of Churches. 6 June 2018 June 7, 2018 Flash Back Friday: Diakonia’s GFS making SABC news Incase you missed it, click on the video clip below of Diakonia’s Good Friday Service making the news: https://youtu.be/Zx1cveoDM5o Our organisation is still in urgent need of funds to continue our social justice work. And we would appreciate your assistance in making this possible. May 25, 2018 Diakonia hosts urgent Xenophobia meeting, interfaith prayer Diakonia Council of Churches hosted an urgent interfaith meeting to address the recent xenophobic threat against the INK (Inanda, KwaMashu and surrounding areas) community north of Durban. Church leaders and concerned members of KZN’s interfaith community held the meeting last week to follow up on a threatening letter which was addressed to the Somalian and Ethiopian foreign national businesses in the area. Foreign national representative expressed fear of a repeat of the last wave of xenophobic attacks in the province as the threat started in a very similar way in 2015. The interfaith community listened and pledged to look at peaceful steps to assist the foreign national community who were in crisis. The meeting ended in an interfaith prayer for peace and justice. May 22, 2018 DIAKONIA CONDEMNS VIOLENT MOSQUE ATTACK Diakonia Council of Churches expresses deep concern about the brutal attack at a mosque in Ottawa near Verulam on Thursday. We lend our voice to the condemnation of the senseless violence and murder of one of the victims and implore the law enforcement agencies, together with community and religious leaders to offer full support to the Muslim community affected. We are shocked by the terrible attack, which disregarded the sanctity of a place of worship. As an ecumenical organisation, which has long worked with the interfaith community for justice and peace, we share the pain of loss and pray full and speedy recovery for the two injured men. To the bereaved family we offer heartfelt condolences on this devastating loss. We are gravely concerned at the prospect of further escalation of violence. We therefore call for: * Use of full force of the law to clamp down on the attack and murder and bring the perpetrators to justice. * Community dialogue between religious leaders, community leaders, local businesses to help the Muslim community to get through this difficult period. Nomabelu Mvambo-Dandala, Executive Director, Diakonia Council of Churches 11 May 2018 May 17, 2018 Do not Fear, Stand Firm GFS 2018 Diakonia Council of Churches, which for more than four decades has worked towards a just society, presents its annual ecumenical Good Friday service at dawn on Friday 30 March starting at the Durban Exhibition Centre (DEC) before processing – in silence – through the streets of the city, to the Durban City Hall. The well-established tradition of the ecumenical Good Friday Service has become not only the flagship of Diakonia but also a major event in the Durban calendar, attended by thousands of people who gather together at the most auspicious time for Christians, to commemorate the crucifixion of Jesus and his death on Calvary. Each year, the service highlights a particular aspect of national suffering or injustice. The service this year will focus on the theme Do Not Fear, Stand Firm. “This Good Friday we will be reflecting on an internal journey to see if we are ready for God’s vision for us as individuals. We need to stand firm, even if it means standing alone – standing in truth, in hope, in justice and in faith. The world, and (at times) our country, may seem like it is in turmoil with rampant prejudice, corruption, crime and financial strife and while most of us feel we should rather look away and focus on ourselves, families and work stresses, we must ask ourselves if we are doing what God wants us to do in our land,” says Nomabelu Mvambo-Dandala: Executive Director of Diakonia Council of Churches. The sermon will be delivered by Revd Thulani Ndlazi – the Synod Secretary of the United Congregational Church of Southern Africa (UCCSA), a position he has held since 2013. Prior to moving to Johannesburg to take up this role, he was based in Durban 2011 – 2012 as Moderator of the UCCSA, for the KwaZulu-Natal region. Durban people will remember him as the programme manager of the Church Land Programme based in Pietermaritzburg from 2004, in which he spearheaded and coordinated the first ecumenical Land Matters Project (focusing on land and human rights) in KwaZulu-Natal. He also co-facilitated research based Bible Study production process that also led to a formation of rural social movement called Rural Network. From 1995 – 1998 he studied at UDW reading for a Bachelor of Art in Theology (Honours) specialising in Systematic Theology and Ethics. As a post grad he studied in the Lancaster Theological Seminary in Canada from 1999 to 2002. Meditative singing will start at 5.15am, where after the first part of the service will take place at 6.00am. The congregation will proceed through the streets of Durban in silent public witness. The service will conclude at approximately 8.15am at the City Hall with the flowering of the Cross – as an act of commitment by all present to act for a just society and take up God’s call. Limited parking and street parking is available at the DEC with additional off street parking around the City Hall. Transport back to the DEC from the City Hall will be arranged for the elderly and the infirm. Entry to the Good Friday service is free, with a collection being taken up during the service to support the burgeoning costs of this event. All are welcome to participate in this significant, multi-lingual Christian Easter event. For more info, contact the Diakonia Council of Churches on 031 310 3500 or visit www.diakonia.org.za. March 8, 2018 CONCERNING THE DEVELOPMENTS IN THE LEADERSHIP TRANSITION Diakonia Council of Churches welcomes the resolution of the apparent impasse at the helm of government with the unfolding drama of the events on 14 February 2018. As a body we have remained silent on the growing voice calling for the removal of President Zuma over the past year, because we believed that this was a matter for the ANC to address, and take to Parliament if necessary. That has now happened. We have been concerned, along with the rest of South Africa, at the apparent lack of definitive leadership as it became clear that there was a contestation over the matter within the ANC. This was a concern as it began to look as though the new leadership of the ANC, and by default the country, was weakened by the deep divisions within the party which have been evident to us all for a long time. We are relieved that this period is over, and that the newly elected leadership of the ANC, under the President, will now be able to turn their attention to project South Africa, and provide stability and direction for the country as a whole. We have noted, with gratitude, the rapid follow through on a commitment to address the scourge of corruption and the resultant plunder of our nation’s resources. We are hopeful that this continues to be high on the agenda, and that the pace of the action does not falter. We are realistic enough to not be seduced into believing that all is now well with our country, and that our problems are behind us. The tentacles of corruption run deep, and reach back to the apartheid era, and so will not be resolved by som",
+      "wordCount": 24867,
+      "visible": "Skip to content Diakonia Council of Churches News u0026#038; Events Community Diakonia Centre Documents Gallery Contact Us Blog Diakonia concerned over eThekwini Affairs Diakonia Council of Churches is deeply concerned by the current state of affairs at the eThekwini Municipality, which will adversely affect service delivery in the greater Durban areas. Last week’s resignation, then withdrawal of Cllr Zandile Gumede’s resignation as eThekwini Mayor together with the postponement of the swearing in ceremony of Mayor-elect Mr Mxolisi Kaunda has left us as citizens, reeling. As people of faith in the province we look forward to an end to the confusion and appeal to the powers that be to fast track their deliberations as the confusion over the leadership in the municipality has affected eThekwini people for far too long. As a civil society organisation, our call is for the leadership in the province and country to ensure full Council meetings continue soon so high level service delivery decisions can be made without any further delay. As the governing party meets to deal with this crisis today, we hope and pray that an amicable resolution will be reached that will be in the best interest of the eThekwini people. It is a new season and we pray for God’s guidance so we as a province will see a new beginning of hope, healing and growth which we so desperately need for our province and the municipality in particular. Nomabelu Mvambo-Dandala Executive Director Diakonia Council of Churches Monday, 2 September 2019 September 3, 2019 Breaking through the Backlash: Allan Boesak on Homophobia and the church DIAKONIA Council of Churches recently partnered with The Other Foundation, the Durban Lesbian and Gay Centre for the Breaking Through the Backlash: Transformative encounters between LGBTI people and the churches in Africa, conference in Durban. Diakonia hosted a public discussion with renowned anti-apartheid leader, theologian and author, Prof Allan Boesak, where the topic was explored further. The issue has been a challenge to the church since the Religion Convening, “Homophobia and Churches in Africa: A Dialogue,” which brought more than 100 theological scholars, researchers, practicing pastors and Christian social justice activists, LGBTI Christians, LGBTI activists and their organisations together. Since then, small and remarkable shifts have begun and Diakonia partnered with the organisations to look at the issue through the lens of it being a social justice issue. “We hope to have more internal conversations within our churches to re-look at policies that exclude, and about the human rights violations against the LGBTI community and confront ourselves as the church about these and other issues related to gender based violence which we are passionate against. All people regardless of gender or sexual orientation are made in God’s image and we need to look at them with respect and dignity,” said Diakonia Executive Director Nomabelu Mvambo-Dandala. The keynote speaker Prof Boesak began his address speaking about when he was the convenor of a task team and presenter of a report at the Uniting Reformed Church in Southern Africa’s 2008 synod. The report considered the church’s stand on the question of sexual orientation and nonconformity. “It was one of those utterly shattering, fundamentally life-changing experiences. After a hostile, and theologically disturbingly crude, debate, the synod rejected the report. It was an experience that had left me shaken and disoriented: how could the same church that took such a strong stand against apartheid and racial oppression, gave such inspired and courageous leadership from its understanding of the Bible and the radical Reformed tradition; that had, in the middle of the state of emergency of the 1980s with its unprecedented oppression, its desperate violence and nameless fear given birth to the Belhar Confession that spoke of reconciliation, justice, unity and the Lordship of Jesus Christ, now display such blatant hatred and hypocrisy, deny so vehemently for God’s LGBTQI children the solidarity we craved for ourselves in our struggle for racial justice, bow down so easily at the altar of prejudice and bigotry?” Close to 200 participants attended the successful public event at Diakonia Centre, and the rest of the religion convening, including secular and church-based LGBTI activists and their parents and organisations, theologians and other researchers/scholars, church-based media groups, and institutional church leadership who are challenging faith-based homophobia and transphobia – from local congregations to the highest levels of leadership. July 2, 2019 Blessed are the Peacemakers GFS 2019 Diakonia Council of Churches, whose legacy of working towards a just society for more than four decades, once again calls people of faith to our annual ecumenical Good Friday service at dawn on Friday 19 April. The event which is a highlight of Durban’s Easter weekend activities begins at dawn at the Durban Exhibition Centre (DEC) before processing – in silence – through the streets of the city, to the Durban City Hall. The well-established tradition of the ecumenical Good Friday Service has become not only the flagship of Diakonia but also a major event in the Durban calendar, attended by thousands of people who gather together at the most auspicious time for Christians, to commemorate the crucifixion of Jesus and his death on Calvary. Each year, the service highlights a particular aspect of national suffering or injustice. At this crucial time in our country’s history, the service this year will focus on the theme Blessed are the Peacemakers. “We will be reflecting on whether we as people of faith are truly instruments of peace. How we can use our faith to bring peace to our homes, our communities, our country and the world? Our country is going through a turbulent period especially with the upcoming general elections we pray for peace and need to ask ourselves if we are doing what God wants us to do in our land,” says Nomabelu Mvambo-Dandala: Executive Director of Diakonia Council of Churches. The sermon will be delivered by Revd Thato Tsautse. Revd Thato represents the Anglican Church and has recently relocated from the Diocese of Natal to the Diocese of Pretoria where she serves as the assistant priest at St Francis Waterkloof. She became one of the first girl-servers in the early 1980’s at St Barnabas Anglican Church and later served as youth leader before serving in many structures of the church. “Jesus Christ was a social activist so we as the church and people of faith must address issues affecting our society,” GFS preacher Revd Thato Tsautse. She responded to her calling in 2008 started her Fellowship of Vocation (FOV) in 2009 and was ordained into Priesthood in 2015. Revd Thato has a very impressive background in the business and legal arena specialising in corporate shipping. In 2011, Tsautse was the first female to be appointed as President in the history of the Durban Chamber of Commerce and Industry. Her passion for social justice has made her a close and long-standing friend of Diakonia. Meditative singing will start at 5.15am in the Durban Exhibition Centre, where-after the first part of the service will take place at 5.45am. The congregation will proceed through the streets of Durban in silent public witness. The service will conclude at approximately 8.15am at the Durban City Hall with the flowering of the Cross as a show of commitment by all present to act for a just society and take up God’s call. Limited parking and street parking is available at the DEC with additional off street parking around the City Hall. Transport back to the DEC from the City Hall will be arranged for the elderly and the infirm. Entry to the Good Friday service is free and all are welcome, with a collection being taken up during the service to support the burgeoning costs of this event. All are welcome to participate in this significant, multi-lingual Christian Easter service. For more info, contact the Diakonia Council of Churches on 031 310 3500 or visit www.diakonia.org.za. Diakonia needs volunteers to participate in the smooth running of the service. Please contact their offices if you can help. March 28, 2019 Farewell to Paddy Kearney Diakonia invites our friends to the various events to mourn and say a fond farewell to Paddy Kearney, the pioneer and former leader of our organisation founded by the late Archbishop Denis Hurley. We are deeply shocked and saddened by the sudden passing of Paddy who has epitomised grace, humility and “Diakonia” which means “service to people” in Greek. Paddy spent nearly 30 years heading the work of Diakonia Council of Churches in bringing Christians of various denominations together in partnership for social justice. There are a number of ways to celebrate Paddy’s life this week: Thursday, 29 November: A civic memorial service hosted the Premier of KZN Province and the Mayor of eThekwini at 4pm at Durban City Hall. Friday, 30 November: Sit, Watch and Pray by the coffin from 4pm to 9pm Diakonia Centre (20 Diakonia Avenue). Saturday, 1 December : Requiem Mass and Commendation celebrated by Cardinal Wilfrid Napier OFM at 2pm at Emmanuel Cathedral. We encourage members of the clergy to come vested for both memorial events at City Hall and Diakonia Centre. Please sign Condolence Books with tributes, they are available at our Diakonia offices, Denis Hurley Centre and City Hall. November 29, 2018 SOCIAL JUSTICE WORK CONTINUES AT DIAKONIA Diakonia Council of Churches, which for more than four decades has worked towards a just society, will continue their important programme work after the organisation emerged from a recent hard-hitting financial crisis. As a consequence of some of our key overseas funding sources changing their funding priorities, the organisation was at risk of closing its doors earlier this year. A heartfelt appeal to the public, Friends of Diakonia and our partners for much needed prayers and a financial injection resulted in a combination of funding from a few partners that has come through to keep our organisation’s doors open. The financial crisis has undeniably affected our staff and operations with a difficult restructuring process, and our social justice work in the future will be scaled down until we completely overcome the crisis. We acknowledge and truly are grateful to the public, member churches and our friends from all corners South Africa and the globe for your prayers and support in all forms to the Diakonia family. While we have weathered this heavy storm, we are working on alternate means of earning income to sustain our much-needed social justice work. We are appreciative of the on going support from our friends who are integral to help us continue serving the eThekwini community. Diakonia doesn’t exist apart from you our broad Diakonia Family who share our ethos and we look forward to continue working together in pursuit of social justice for all. Contact Ms Nomabelu Mvambo-Dandala for further information to support the organisation in any way on 031 310 3500 or email: the.director@diakonia.org.za Ends Revd Musa Zondi Chairperson, Diakonia Council of Churches Ms Nomabelu Mvambo-Dandala Executive Director, Diakonia Council of Churches 4 September 2018 September 22, 2018 DIAKONIA DISTANCES COUNCIL OF CHURCHES FROM NICSA VIGIL Diakonia Council of Churches wishes to distance itself and its member churches from the night vigil and march organised by National Interfaith Council of South Africa’s (NICSA) this week. As the Council of Churches, we stand firm for peace, hope, truth and justice; especially in light of the very heavy political discourse currently occurring in our country and province. We find it extremely inappropriate as the church to lobby for politicians especially when churches are made up of people from diverse political affiliations. We find it important to clarify that the night vigil and march arranged by the group of KZN church leaders is not supported by Diakonia Council of Churches and in essence the mainline churches. We have faith in our country’s Justice System to adequately handle the matter and we pray for a just and peaceful outcome to this matter. We appeal to the churches to continue to pray for peace and justice and an end to politically motivated and taxi related violence, car hijackings and the wave of criminality which has become common in our province. Nomabelu Mvambo Dandala, Executive Director, Diakonia Council of Churches. 6 June 2018 June 7, 2018 Flash Back Friday: Diakonia’s GFS making SABC news Incase you missed it, click on the video clip below of Diakonia’s Good Friday Service making the news: https://youtu.be/Zx1cveoDM5o Our organisation is still in urgent need of funds to continue our social justice work. And we would appreciate your assistance in making this possible. May 25, 2018 Diakonia hosts urgent Xenophobia meeting, interfaith prayer Diakonia Council of Churches hosted an urgent interfaith meeting to address the recent xenophobic threat against the INK (Inanda, KwaMashu and surrounding areas) community north of Durban. Church leaders and concerned members of KZN’s interfaith community held the meeting last week to follow up on a threatening letter which was addressed to the Somalian and Ethiopian foreign national businesses in the area. Foreign national representative expressed fear of a repeat of the last wave of xenophobic attacks in the province as the threat started in a very similar way in 2015. The interfaith community listened and pledged to look at peaceful steps to assist the foreign national community who were in crisis. The meeting ended in an interfaith prayer for peace and justice. May 22, 2018 DIAKONIA CONDEMNS VIOLENT MOSQUE ATTACK Diakonia Council of Churches expresses deep concern about the brutal attack at a mosque in Ottawa near Verulam on Thursday. We lend our voice to the condemnation of the senseless violence and murder of one of the victims and implore the law enforcement agencies, together with community and religious leaders to offer full support to the Muslim community affected. We are shocked by the terrible attack, which disregarded the sanctity of a place of worship. As an ecumenical organisation, which has long worked with the interfaith community for justice and peace, we share the pain of loss and pray full and speedy recovery for the two injured men. To the bereaved family we offer heartfelt condolences on this devastating loss. We are gravely concerned at the prospect of further escalation of violence. We therefore call for: * Use of full force of the law to clamp down on the attack and murder and bring the perpetrators to justice. * Community dialogue between religious leaders, community leaders, local businesses to help the Muslim community to get through this difficult period. Nomabelu Mvambo-Dandala, Executive Director, Diakonia Council of Churches 11 May 2018 May 17, 2018 Do not Fear, Stand Firm GFS 2018 Diakonia Council of Churches, which for more than four decades has worked towards a just society, presents its annual ecumenical Good Friday service at dawn on Friday 30 March starting at the Durban Exhibition Centre (DEC) before processing – in silence – through the streets of the city, to the Durban City Hall. The well-established tradition of the ecumenical Good Friday Service has become not only the flagship of Diakonia but also a major event in the Durban calendar, attended by thousands of people who gather together at the most auspicious time for Christians, to commemorate the crucifixion of Jesus and his death on Calvary. Each year, the service highlights a particular aspect of national suffering or injustice. The service this year will focus on the theme Do Not Fear, Stand Firm. “This Good Friday we will be reflecting on an internal journey to see if we are ready for God’s vision for us as individuals. We need to stand firm, even if it means standing alone – standing in truth, in hope, in justice and in faith. The world, and (at times) our country, may seem like it is in turmoil with rampant prejudice, corruption, crime and financial strife and while most of us feel we should rather look away and focus on ourselves, families and work stresses, we must ask ourselves if we are doing what God wants us to do in our land,” says Nomabelu Mvambo-Dandala: Executive Director of Diakonia Council of Churches. The sermon will be delivered by Revd Thulani Ndlazi – the Synod Secretary of the United Congregational Church of Southern Africa (UCCSA), a position he has held since 2013. Prior to moving to Johannesburg to take up this role, he was based in Durban 2011 – 2012 as Moderator of the UCCSA, for the KwaZulu-Natal region. Durban people will remember him as the programme manager of the Church Land Programme based in Pietermaritzburg from 2004, in which he spearheaded and coordinated the first ecumenical Land Matters Project (focusing on land and human rights) in KwaZulu-Natal. He also co-facilitated research based Bible Study production process that also led to a formation of rural social movement called Rural Network. From 1995 – 1998 he studied at UDW reading for a Bachelor of Art in Theology (Honours) specialising in Systematic Theology and Ethics. As a post grad he studied in the Lancaster Theological Seminary in Canada from 1999 to 2002. Meditative singing will start at 5.15am, where after the first part of the service will take place at 6.00am. The congregation will proceed through the streets of Durban in silent public witness. The service will conclude at approximately 8.15am at the City Hall with the flowering of the Cross – as an act of commitment by all present to act for a just society and take up God’s call. Limited parking and street parking is available at the DEC with additional off street parking around the City Hall. Transport back to the DEC from the City Hall will be arranged for the elderly and the infirm. Entry to the Good Friday service is free, with a collection being taken up during the service to support the burgeoning costs of this event. All are welcome to participate in this significant, multi-lingual Christian Easter event. For more info, contact the Diakonia Council of Churches on 031 310 3500 or visit www.diakonia.org.za. March 8, 2018 CONCERNING THE DEVELOPMENTS IN THE LEADERSHIP TRANSITION Diakonia Council of Churches welcomes the resolution of the apparent impasse at the helm of government with the unfolding drama of the events on 14 February 2018. As a body we have remained silent on the growing voice calling for the removal of President Zuma over the past year, because we believed that this was a matter for the ANC to address, and take to Parliament if necessary. That has now happened. We have been concerned, along with the rest of South Africa, at the apparent lack of definitive leadership as it became clear that there was a contestation over the matter within the ANC. This was a concern as it began to look as though the new leadership of the ANC, and by default the country, was weakened by the deep divisions within the party which have been evident to us all for a long time. We are relieved that this period is over, and that the newly elected leadership of the ANC, under the President, will now be able to turn their attention to project South Africa, and provide stability and direction for the country as a whole. We have noted, with gratitude, the rapid follow through on a commitment to address the scourge of corruption and the resultant plunder of our nation’s resources. We are hopeful that this continues to be high on the agenda, and that the pace of the action does not falter. We are realistic enough to not be seduced into believing that all is now well with our country, and that our problems are behind us. The tentacles of corruption run deep, and reach back to the apartheid era, and so will not be resolved by",
+      "visibleWordCount": 24881
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 654426,
+      "jsBytes": 68633,
+      "cssBytes": 2561,
+      "imgBytes": 250516,
+      "fontBytes": 53600,
+      "htmlBytes": 279116,
+      "mediaBytes": 0,
+      "requestCount": 18,
+      "largestJs": "interactivity/index.min.js (42 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.diakonia.org.za/",
+          "kind": "html",
+          "bytes": 279116
+        },
+        {
+          "url": "https://www.diakonia.org.za/wp-content/uploads/2017/09/DIAKONIA-AWARD-CORAL-res-1-1024x797.jpg",
+          "kind": "img",
+          "bytes": 111522
+        },
+        {
+          "url": "https://www.diakonia.org.za/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2",
+          "kind": "font",
+          "bytes": 53600
+        },
+        {
+          "url": "https://www.diakonia.org.za/wp-content/uploads/2017/08/Ms-Nomabelu-Mvambo-Dandala-Executive-Director-of-Diakonia-Council-of-Churches-with-staff-members-supporting-the-Thursdays-in-Black-Campaign-200x150.jpeg",
+          "kind": "img",
+          "bytes": 52132
+        },
+        {
+          "url": "https://www.diakonia.org.za/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9",
+          "kind": "js",
+          "bytes": 42848
+        },
+        {
+          "url": "https://www.diakonia.org.za/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5",
+          "kind": "js",
+          "bytes": 22752
+        },
+        {
+          "url": "https://www.diakonia.org.za/wp-content/uploads/2017/07/Logo-298x300.jpeg",
+          "kind": "img",
+          "bytes": 13238
+        },
+        {
+          "url": "https://www.diakonia.org.za/wp-content/uploads/2018/02/LENT-GFS-PIC-300x168.jpg",
+          "kind": "img",
+          "bytes": 12564
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 1,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#111111",
+          "weight": 995
+        },
+        {
+          "hex": "#686868",
+          "weight": 117
+        },
+        {
+          "hex": "#202020",
+          "weight": 8
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#111111",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Manrope, sans-serif",
+        "\"Times New Roman\"",
+        "Calibri, \"sans-serif\""
+      ],
+      "logoUrl": "https://www.diakonia.org.za/wp-content/uploads/2017/07/Logo-298x300.jpeg",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 279116,
+    "_rendered": true
+  }
+}

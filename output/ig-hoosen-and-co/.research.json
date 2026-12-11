@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:45:42.991Z",
+  "url": "ighoosen.com",
+  "slug": "ig-hoosen-and-co",
+  "business": {
+    "name": "IG Hoosen & Co",
+    "location": "Durban CBD",
+    "sector": "Hardware, plumbing, electrical, haberdashery, sports (est. 1935)",
+    "website": "https://ighoosen.com/",
+    "linkedin": "",
+    "phone": "031 334 2500",
+    "phoneRejected": "",
+    "email": "info@ighoosen.com",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\ig-hoosen-and-co\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\ig-hoosen-and-co\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 5431,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\ig-hoosen-and-co\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\ig-hoosen-and-co\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 7641,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "ighoosen.com",
+    "fetchedAt": "2026-12-10T13:45:21.881Z",
+    "http": {
+      "finalUrl": "https://ighoosen.com/",
+      "origin": "https://ighoosen.com",
+      "status": 200,
+      "ttfbMs": 321,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:45:08 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://ighoosen.com/wp-json/>; rel=\"https://api.w.org/\", <https://ighoosen.com/wp-json/wp/v2/pages/47>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://ighoosen.com/>; rel=shortlink",
+        "referrer-policy": "no-referrer-when-downgrade",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "cpanel.ighoosen.com",
+      "validFrom": "Oct 31 22:34:27 2026 GMT",
+      "validTo": "Jan 29 22:34:26 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 50,
+      "altNames": [
+        "cpanel.ighoosen.com",
+        "cpcalendars.ighoosen.com",
+        "cpcontacts.ighoosen.com",
+        "ighoosen.com",
+        "mail.ighoosen.com",
+        "webdisk.ighoosen.com",
+        "webmail.ighoosen.com",
+        "www.ighoosen.com"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "IG Hoosen",
+      "description": "",
+      "canonical": "https://ighoosen.com/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "Our Brands",
+        "A Family Legacy of Quality",
+        "Popular Products",
+        "Testimonials",
+        "Contact"
+      ],
+      "h3": [
+        "Hanzalah Kadwa",
+        "Siya Mthethwa",
+        "Ismail Salajee",
+        "Abdullah Badat",
+        "Email Us",
+        "Call Us",
+        "IG Hoosen."
+      ],
+      "h4": [
+        "Fast Service",
+        "Latest Products",
+        "Expert Support",
+        "Legal",
+        "Our Services",
+        "Join Our Newsletter"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 24,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 100,
+      "uniquePaths": 46,
+      "paths": [
+        "/",
+        "/about-us",
+        "/contact-us",
+        "/get-a-quote",
+        "/promotions",
+        "/catalogues",
+        "/catalogues/adhesives-3-2",
+        "/catalogues/animals",
+        "/catalogues/brentwood",
+        "/catalogues/beads",
+        "/baby-products",
+        "/catalogues/building-tools",
+        "/catalogues/campweld",
+        "/catalogues/clothing",
+        "/cycle-spares",
+        "/catalogues/fishing",
+        "/catalogues/haberdashery",
+        "/hammer",
+        "/catalogues/ingco-products",
+        "/catalogues/kanga",
+        "/catalogues/kitchen-household",
+        "/catalogues/knives",
+        "/catalogues/lasher",
+        "/catalogues/locks",
+        "/catalogues/mitco-products",
+        "/catalogues/pliers-cutters",
+        "/catalogues/plumbing",
+        "/catalogues/quality-fasteners",
+        "/catalogues/saw-cutters",
+        "/catalogues/school-project-kits",
+        "/catalogues/scissors",
+        "/catalogues/screw-drivers",
+        "/catalogues/security",
+        "/catalogues/spanner-sockets",
+        "/catalogues/sports",
+        "/catalogues/spray-paint",
+        "/catalogues/stationery",
+        "/catalogues/tool-king",
+        "/catalogues/torches-lanterns",
+        "/catalogues/whistles"
+      ],
+      "estimatedPageCount": 46,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "agriculture",
+        "security",
+        "school",
+        "plumbing",
+        "retail",
+        "electrical",
+        "legal"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 9
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://ighoosen.com/contact-us/"
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://ighoosen.com/get-a-quote/"
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://ighoosen.com/get-a-quote/"
+        },
+        {
+          "text": "Learn Our Story",
+          "href": "#"
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://ighoosen.com/get-a-quote/"
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 10,
+      "placeholderTestimonials": [],
+      "clientLogos": 24,
+      "awards": 0,
+      "caseStudies": 22,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "",
+          "method": "post",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " HomeAbout UsContact UsGet a QuotePromotionsProduct Catalogue Catalogue AdhesivesAnimalsBrentwoodBeadsBaby ProductsBuilding & ToolsCampweldClothingCycle SparesFishingHaberdasheryHammerIngco ProductsKangaKitchen & HouseholdKnivesLasherLocksMitco ProductsPliers & CuttersPlumbingQuality FastenersSaw & CuttersSchool Project KitsScissorsScrew DriversSecuritySpanner & SocketsSportsSpray PaintStationeryTool KingTorches & LanternsWhistlesHammerGardening and Agriculture Home Adhesives Animals Brentwood Beads Baby Products Building Tools Campweld Clothing Cycle Spares Fishing Haberdashery Hammer Ingco Products Kitchen & Household Knives Lasher Mitco Products Security Pliers & Cutters School Project Kits Quality Fasteners Plumbing Saw Cutters Scissors Spanners & Sockets Sports Spray Paint Tool King Torches & Lanterns Whistles Get a Quote Our Brands Established 1935 A Family Legacy of Quality IG Hoosen & Co. started as a small grocery store and evolved into a multi-division wholesale leader, built on strong family values and customer trust. Learn Our Story Fast Service Efficient processing for retail and wholesale orders. Latest Products We constantly update our inventory with global trends. Expert Support Our team offers professional guidance for every purchase. Popular Products Testimonials Hanzalah Kadwa Great selection of hardware, homeware, etc. Competitive pricing for retail and wholesale and always have stock. Only problem is parking, otherwise everything is perfect. Siya Mthethwa Good company general deal they supplied most Muslim business. Any can buy from them. They are professional good Ismail Salajee It's like Alladins cave. It's so difficult to choose the items you want because the variety is so big. Abdullah Badat This is THE place to purchase all your DIY household, electrical, plumbing, sporting, pets accessories, fishing equipment, bicycle accessories & repair stuff, under one roof at wholesale prices directly to the public. Contact Email Us info@ighoosen.com Call Us 031 334 2500 IG Hoosen. 140 Denis Hurley Street Durban Central, Durban, 4001 Switchboard: 031 334 2500 Accounts: 031 334 2509/11 Hardware Sales: 031 334 05/15/48 Plumbing/Electrical: 031 334 2539 Haby/Traditional goods/Knives: 031 334 2517/30 Sports: 031 334 2516/20/21 Legal Customer privacy policy Terms and conditions Trademarks Our Services About Us Get a Quote Promotions Catalogue Join Our Newsletter ©2026 IG Hoosen And Company - All Rights Reserved ",
+      "wordCount": 329,
+      "visible": "Home About Us Contact Us Get a Quote Promotions Product Catalogue Get a Quote OUR BRANDS ESTABLISHED 1935 A Family Legacy of Quality IG Hoosen & Co. started as a small grocery store and evolved into a multi-division wholesale leader, built on strong family values and customer trust. Learn Our Story Fast Service Efficient processing for retail and wholesale orders. Latest Products We constantly update our inventory with global trends. Expert Support Our team offers professional guidance for every purchase. POPULAR PRODUCTS TESTIMONIALS Hanzalah Kadwa Great selection of hardware, homeware, etc. Competitive pricing for retail and wholesale and always have stock. Only problem is parking, otherwise everything is perfect. Siya Mthethwa Good company general deal they supplied most Muslim business. Any can buy from them. They are professional good Ismail Salajee It's like Alladins cave. It's so difficult to choose the items you want because the variety is so big. Abdullah Badat This is THE place to purchase all your DIY household, electrical, plumbing, sporting, pets accessories, fishing equipment, bicycle accessories & repair stuff, under one roof at wholesale prices directly to the public. CONTACT Email Us info@ighoosen.com Call Us 031 334 2500 IG Hoosen. 140 Denis Hurley Street Durban Central, Durban, 4001 Switchboard: 031 334 2500 Accounts: 031 334 2509/11 Hardware Sales: 031 334 05/15/48 Plumbing/Electrical: 031 334 2539 Haby/Traditional goods/Knives: 031 334 2517/30 Sports: 031 334 2516/20/21 Legal Customer privacy policy Terms and conditions Trademarks Our Services About Us Get a Quote Promotions Catalogue Join Our Newsletter ©2026 IG Hoosen And Company - All Rights Reserved",
+      "visibleWordCount": 258
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 8942216,
+      "jsBytes": 1009371,
+      "cssBytes": 859547,
+      "imgBytes": 6718556,
+      "fontBytes": 276648,
+      "htmlBytes": 70764,
+      "mediaBytes": 0,
+      "requestCount": 75,
+      "largestJs": "swiper/swiper-bundle.min.js (140 KB)",
+      "heaviest": [
+        {
+          "url": "https://ighoosen.com/wp-content/uploads/2023/08/electrical2.jpg",
+          "kind": "img",
+          "bytes": 800351
+        },
+        {
+          "url": "https://ighoosen.com/wp-content/uploads/2023/08/plumbing2.jpg",
+          "kind": "img",
+          "bytes": 785469
+        },
+        {
+          "url": "https://ighoosen.com/wp-content/uploads/2023/08/brentchem.jpg",
+          "kind": "img",
+          "bytes": 744656
+        },
+        {
+          "url": "https://ighoosen.com/wp-content/uploads/2023/08/sports.jpg",
+          "kind": "img",
+          "bytes": 726530
+        },
+        {
+          "url": "https://ighoosen.com/wp-content/uploads/2023/08/brentwood-slider.jpg",
+          "kind": "img",
+          "bytes": 688485
+        },
+        {
+          "url": "https://ighoosen.com/wp-content/uploads/2023/08/sewing.jpg",
+          "kind": "img",
+          "bytes": 658973
+        },
+        {
+          "url": "https://ighoosen.com/wp-content/themes/ighoosen/assets/img/portfolio/catalog/building.jpg",
+          "kind": "img",
+          "bytes": 455258
+        },
+        {
+          "url": "https://ighoosen.com/wp-content/themes/ighoosen/assets/img/portfolio/catalog/elec.jpg",
+          "kind": "img",
+          "bytes": 455240
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 45,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#212529",
+          "weight": 141
+        },
+        {
+          "hex": "#063269",
+          "weight": 126
+        },
+        {
+          "hex": "#666666",
+          "weight": 100
+        },
+        {
+          "hex": "#111111",
+          "weight": 66
+        },
+        {
+          "hex": "#ffc107",
+          "weight": 25
+        },
+        {
+          "hex": "#424242",
+          "weight": 14
+        },
+        {
+          "hex": "#fceaea",
+          "weight": 10
+        },
+        {
+          "hex": "#555555",
+          "weight": 8
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#063269",
+          "why": "button bg"
+        },
+        {
+          "hex": "#063269",
+          "why": "button border"
+        },
+        {
+          "hex": "#063269",
+          "why": "button bg"
+        },
+        {
+          "hex": "#063269",
+          "why": "button border"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "header bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Poppins, sans-serif",
+        "Raleway, sans-serif",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "https://ighoosen.com/wp-content/uploads/2023/09/Ighoosen-logo-revised-1.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 69745,
+    "_rendered": true
+  }
+}

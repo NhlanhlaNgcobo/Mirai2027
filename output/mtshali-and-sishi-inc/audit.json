@@ -1,0 +1,768 @@
+{
+  "generatedAt": "2026-09-17T15:29:39.725Z",
+  "business": {
+    "name": "Mtshali & Sishi Inc",
+    "location": "Durban Central",
+    "sector": "Attorneys - litigation, family law and conveyancing",
+    "website": "https://mtshalisishi.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "info@mtshalisishi.co.za",
+    "whatsapp": "",
+    "contactName": "Makaziwe Mtshali",
+    "contactRole": "Director (LLB UKZN, admitted attorney)",
+    "contactRoute": "Co-directors Makaziwe Mtshali and Lungisile Thulile Sishi. 100% black women-owned, est. 2022.",
+    "phoneRejected": "8 800 123 45 67"
+  },
+  "conversionScore": 47,
+  "healthScore": 47,
+  "grade": {
+    "letter": "D",
+    "label": "Losing most enquiries"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 13,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 16,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 4,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 6,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 8,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "form-delivers",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "Contact form posts to a missing or unverifiable endpoint",
+      "evidence": "Form has no action attribute and no JS submit handler detected",
+      "effect": "Every submission is lost - zero leads from the website",
+      "points": 6
+    },
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "tel:8 800 123 45 67",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "value-prop",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No value proposition visible before scrolling",
+      "evidence": "First screen contains no descriptive copy",
+      "effect": "Visitors bounce before understanding the offer",
+      "points": 4
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "No <meta name=\"description\">",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "og-tags",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No social preview (Open Graph) tags",
+      "evidence": "No og: meta tags",
+      "effect": "Blank preview when shared on WhatsApp / LinkedIn",
+      "points": 2
+    },
+    {
+      "id": "sitemap",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No sitemap.xml",
+      "evidence": "/sitemap.xml -> HTTP 404",
+      "effect": "Google has no map of the site",
+      "points": 2
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "page-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page weight is too heavy for mobile data",
+      "evidence": "1920 KB total transfer",
+      "effect": "Slow on mobile data; hurts Core Web Vitals and rankings",
+      "points": 3
+    },
+    {
+      "id": "case-studies",
+      "severity": "medium",
+      "effort": "project",
+      "title": "No portfolio, case studies or examples of work",
+      "evidence": "No work, portfolio or case-study section",
+      "effect": "The work is the sales pitch - and it is absent",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "image-health",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "Images lack alt text or are broken",
+      "evidence": "1 of 6 images have missing or generic alt text",
+      "effect": "Accessibility and image search visibility",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "ttfb",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Slow server response",
+      "evidence": "TTFB 1369 ms",
+      "effect": "Every page load starts late",
+      "points": 2
+    },
+    {
+      "id": "robots",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No robots.txt",
+      "evidence": "/robots.txt -> HTTP 404",
+      "effect": "No crawl guidance for search engines",
+      "points": 1
+    },
+    {
+      "id": "zoom-enabled",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "Pinch-zoom disabled on mobile",
+      "evidence": "viewport meta: user-scalable=no",
+      "effect": "Accessibility failure flagged by Google",
+      "points": 1
+    },
+    {
+      "id": "awards",
+      "severity": "low",
+      "effort": "quick",
+      "title": "Awards and credentials not shown",
+      "evidence": "No award, certification or accreditation on the page",
+      "effect": "Earned credibility left on the table",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    }
+  ],
+  "wins": [
+    {
+      "id": "form-present",
+      "title": "Enquiry form present on the page",
+      "evidence": "2 <form> element(s) found"
+    },
+    {
+      "id": "email-visible",
+      "title": "Email address published",
+      "evidence": "mailto:info@mtshalisishi.co.za"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"CALL US: 031 301 1316\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Dec  7 13:06:35 2026 GMT (84 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "Served over https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: width=device-width, initial-scale=1, maximum-scal…"
+    },
+    {
+      "id": "h1-present",
+      "title": "Page has a proper H1 heading",
+      "evidence": "<h1>About Our Firm</h1>"
+    },
+    {
+      "id": "h1-descriptive",
+      "title": "Headline states what the business does",
+      "evidence": "Hero text: \"About Our Firm\""
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "3 page(s) detected"
+    },
+    {
+      "id": "form-friction",
+      "title": "Enquiry form is short and asks nothing invasive",
+      "evidence": "1 fields, none invasive"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"CALL US: 031 301 1316\" above the fold"
+    },
+    {
+      "id": "title-good",
+      "title": "Page title is well-formed and keyword-bearing",
+      "evidence": "<title>Mtshali & Sishi Inc. – Attorneys in Durban | Abameli</title> (52 chars)"
+    },
+    {
+      "id": "audience-named",
+      "title": "Page names the industries and customers served",
+      "evidence": "Audience/sector terms present: legal, university, property"
+    },
+    {
+      "id": "services-visible",
+      "title": "Services readable without clicking to open panels",
+      "evidence": "Service copy is visible without interaction"
+    },
+    {
+      "id": "js-weight",
+      "title": "JavaScript payload is under control",
+      "evidence": "608 KB JavaScript (32% of page weight) - js/rs6.min.js (377 KB)"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "3 distinct pages linked"
+    },
+    {
+      "id": "canonical",
+      "title": "Canonical tag set",
+      "evidence": "canonical -> https://mtshalisishi.co.za/"
+    },
+    {
+      "id": "client-logos",
+      "title": "Client logos displayed as trust signals",
+      "evidence": "3 client logo images"
+    },
+    {
+      "id": "about-team",
+      "title": "About / team information present",
+      "evidence": "About/team content present"
+    }
+  ],
+  "quickWins": [
+    "form-delivers",
+    "analytics",
+    "phone-visible",
+    "meta-description",
+    "og-tags",
+    "sitemap"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 3.17,
+    "packageTotal": 4149,
+    "customTotal": 13142,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Practice areas",
+      "Our people",
+      "Fees & how we work",
+      "Insights / Articles",
+      "Book a consultation",
+      "Civil Litigation",
+      "Family Law",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "mtshalisishi.co.za",
+    "fetchedAt": "2026-09-14T15:28:38.245Z",
+    "http": {
+      "finalUrl": "https://mtshalisishi.co.za/",
+      "origin": "https://mtshalisishi.co.za",
+      "status": 200,
+      "ttfbMs": 1369,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "19611",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 15:28:22 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://mtshalisishi.co.za/index.php?rest_route=/>; rel=\"https://api.w.org/\", <https://mtshalisishi.co.za/index.php?rest_route=/wp/v2/pages/240>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://mtshalisishi.co.za/>; rel=shortlink",
+        "referrer-policy": "no-referrer-when-downgrade",
+        "retry-after": "5",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "mtshalisishi.co.za",
+      "validFrom": "Sep  8 13:06:36 2026 GMT",
+      "validTo": "Dec  7 13:06:35 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 84,
+      "altNames": [
+        "imap.mtshalisishi.co.za",
+        "mail.mtshalisishi.co.za",
+        "mtshalisishi.co.za",
+        "smtp.mtshalisishi.co.za",
+        "www.mtshalisishi.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Mtshali & Sishi Inc. – Attorneys in Durban | Abameli",
+      "description": "",
+      "canonical": "https://mtshalisishi.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1, maximum-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.1"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "About Our Firm",
+        "Our Mission & Vision",
+        "What We Do",
+        "Correspondent Services"
+      ],
+      "h2": [],
+      "h3": [
+        "Contact Information",
+        "Useful Links",
+        "Newsletter"
+      ],
+      "h4": [
+        "Civil Litigation",
+        "Family Law",
+        "Administration of deceased Estates and Trusts:",
+        "Employment and Labour Law",
+        "Corporate and Commercial Law",
+        "Personal Injury Matters"
+      ],
+      "h5": []
+    },
+    "panelTitles": [
+      "Civil Litigation",
+      "Family Law",
+      "Administration of deceased Estates and Trusts:",
+      "Employment and Labour Law",
+      "Corporate and Commercial Law",
+      "Personal Injury Matters"
+    ],
+    "images": {
+      "total": 6,
+      "missingAlt": 0,
+      "genericAlt": 1,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 58,
+      "uniquePaths": 3,
+      "paths": [
+        "/",
+        "/about-the-company",
+        "/our-services"
+      ],
+      "estimatedPageCount": 3,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "legal",
+        "university",
+        "property",
+        "insurance",
+        "medical"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CALL US: 031 301 1316",
+          "href": "tel:8%20800%20123%2045%2067"
+        },
+        {
+          "text": "Contacts",
+          "href": "https://mtshalisishi.co.za/?page_id=164"
+        },
+        {
+          "text": "Contacts",
+          "href": "https://mtshalisishi.co.za/?page_id=164"
+        },
+        {
+          "text": "More about Us",
+          "href": "/about-the-company/"
+        },
+        {
+          "text": "More about Us",
+          "href": "/about-the-company/"
+        },
+        {
+          "text": "More about Us",
+          "href": "/about-the-company/"
+        },
+        {
+          "text": "more about us",
+          "href": "https://mtshalisishi.co.za/?page_id=935"
+        },
+        {
+          "text": "more about us",
+          "href": "https://mtshalisishi.co.za/?page_id=935"
+        },
+        {
+          "text": "Learn more",
+          "href": "https://mtshalisishi.co.za/?cpt_services=civil-litigation-2"
+        },
+        {
+          "text": "Learn more",
+          "href": "https://mtshalisishi.co.za/?cpt_services=family-law"
+        },
+        {
+          "text": "Learn more",
+          "href": "https://mtshalisishi.co.za/?cpt_services=administration-of-deceased-estates-and-trusts"
+        },
+        {
+          "text": "Learn more",
+          "href": "https://mtshalisishi.co.za/?cpt_services=employment-and-labour-law"
+        },
+        {
+          "text": "Learn more",
+          "href": "https://mtshalisishi.co.za/?cpt_services=corporate-and-commercial-law"
+        },
+        {
+          "text": "Learn more",
+          "href": "https://mtshalisishi.co.za/?cpt_services=personal-injury-matters"
+        },
+        {
+          "text": "more services",
+          "href": "/our-services/"
+        },
+        {
+          "text": "Contacts",
+          "href": "https://mtshalisishi.co.za/?page_id=164"
+        }
+      ],
+      "primaryCtaText": "CALL US: 031 301 1316",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 3,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:8%20800%20123%2045%2067"
+      ],
+      "mailtoLinks": [
+        "mailto:info@mtshalisishi.co.za",
+        "mailto:info@mtshalisishi.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://mtshalisishi.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://mtshalisishi.co.za/"
+        },
+        {
+          "action": "",
+          "method": "post",
+          "fields": [
+            {
+              "name": "EMAIL",
+              "type": "email",
+              "placeholder": "Your Email",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "_mc4wp_honeypot",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": " CALL US: 031 301 1316info@mtshalisishi.co.zaSuite 201A Doone House, 379 Anton Lembede Street, Durban Central, Durban 4001HomeAbout UsServicesContacts HomeAbout UsServicesContacts Welcome To Mtshali & Sishi Inc. Attorneys We offer professional legal services that you can trust. Our clients' needs are our main concern. More about Us Welcome To Mtshali & Sishi Inc. Attorneys We offer professional legal services that you can trust. Our clients' needs are our main concern. More about Us Welcome To Mtshali & Sishi Inc. Attorneys We offer professional legal services that you can trust. Our clients' needs are our main concern. More about Us About Our FirmWe provide legal services in multiple spheres including Civil Litigation, Family Law, Administration of deceased Estates and Trusts, Personal Injury Matters, Corporate and Commercial Law, Employment and Labour Law. Mtshali and Sishi Inc. is a 100% black women-owned law firm established in 2022. The Directors of the firm are Makaziwe Mtshali and Lungisile Thulile Sishi who both obtained their LLB degrees at the University of KwaZulu-Natal and are admitted Attorneys of the High Court of South Africa. more about us Our Mission & VisionOur main objective is to utilise our combined experience and skills to provide quality and affordable legal services. We aim to facilitate access to justice and optimum legal assistance to a broad demographic. more about usWhat We DoWe guarantee exceptional professionalism as a firm that maintains integrity, reliability and confidentiality in all that we do. Civil Litigation Legal Service Debt Collection, Debt Review and Administration Orders, Eviction and rental recovery, Property disputes, Motor vehicle collisions and insurance claims, Unlawful arrest claims Learn more Family Law Legal Service Divorce, Maintenance claims, Parental rights including care and contact of minor children, Ante-Nuptial Contracts, Domestic Violence matters Learn more Administration of deceased Estates and Trusts: Legal Service Drafting of Wills, Winding-up of deceased estates, Establishment and administration of Trusts Learn more Employment and Labour Law Legal Service Drafting of employment contracts and employee policies and procedures, Representation in the CCMA, Dismissals and other workplace disputes, Drafting of legal opinions in respect of labour legislation, Investigation of employee misconduct in the workplace Learn more Corporate and Commercial Law Legal Service Formation of Companies, Partnerships, Non-Governmental Organisations and Non-Profit Organisations, Drafting of Memoranda of Incorporation and Partnership Agreements, Drafting of commercial contracts, Advice and opinions on commercial contracts Learn more Personal Injury Matters Legal Service Road Accident Fund claims, Medical Negligence claims, Metrorail or train accident claims, A road accident claim only relates to bodily injuries, not a claim for damage to a motor vehicle or other assets. Learn more more servicesCorrespondent ServicesWe offer correspondent attorney services for the following jurisdictions: Durban High Court Durban Regional Court Durban Magistrate’s Court Master’s Office – Durban At Mtshali and Sishi Inc., our clients’ needs are our main concern. We pride ourselves in ensuring that we maintain excellent communication with our clients which entails approachability and timeous updates. Contact InformationSuite 201A Doone House, 379 Anton Lembede Street, Durban Central, Durban, 4001.info@mtshalisishi.co.za031 301 1316Useful LinksHome About Us Services Contacts Newsletter Leave this field empty if you're human: Get latest updates and news. Mtshali & Sishi Inc. © 2026 All rights reserved. Terms of use and Privacy Policy ",
+      "wordCount": 530,
+      "visible": "CALL US: 031 301 1316 info@mtshalisishi.co.za Suite 201A Doone House, 379 Anton Lembede Street, Durban Central, Durban 4001 HOME ABOUT US SERVICES CONTACTS HOME ABOUT US SERVICES CONTACTS Welcome To Mtshali & Sishi Inc. Attorneys We offer professional legal services that you can trust. Our clients' needs are our main concern. MORE ABOUT US About Our Firm We provide legal services in multiple spheres including Civil Litigation, Family Law, Administration of deceased Estates and Trusts, Personal Injury Matters, Corporate and Commercial Law, Employment and Labour Law. Mtshali and Sishi Inc. is a 100% black women-owned law firm established in 2022. The Directors of the firm are Makaziwe Mtshali and Lungisile Thulile Sishi who both obtained their LLB degrees at the University of KwaZulu-Natal and are admitted Attorneys of the High Court of South Africa. MORE ABOUT US Our Mission & Vision Our main objective is to utilise our combined experience and skills to provide quality and affordable legal services. We aim to facilitate access to justice and optimum legal assistance to a broad demographic. MORE ABOUT US What We Do We guarantee exceptional professionalism as a firm that maintains integrity, reliability and confidentiality in all that we do. Civil Litigation Legal Service Debt Collection, Debt Review and Administration Orders, Eviction and rental recovery, Property disputes, Motor vehicle collisions and insurance claims, Unlawful arrest claims LEARN MORE Family Law Legal Service Divorce, Maintenance claims, Parental rights including care and contact of minor children, Ante-Nuptial Contracts, Domestic Violence matters LEARN MORE Administration of deceased Estates and Trusts: Legal Service Drafting of Wills, Winding-up of deceased estates, Establishment and administration of Trusts LEARN MORE Employment and Labour Law Legal Service Drafting of employment contracts and employee policies and procedures, Representation in the CCMA, Dismissals and other workplace disputes, Drafting of legal opinions in respect of labour legislation, Investigation of employee misconduct in the workplace LEARN MORE Corporate and Commercial Law Legal Service Formation of Companies, Partnerships, Non-Governmental Organisations and Non-Profit Organisations, Drafting of Memoranda of Incorporation and Partnership Agreements, Drafting of commercial contracts, Advice and opinions on commercial contracts LEARN MORE Personal Injury Matters Legal Service Road Accident Fund claims, Medical Negligence claims, Metrorail or train accident claims, A road accident claim only relates to bodily injuries, not a claim for damage to a motor vehicle or other assets. LEARN MORE MORE SERVICES Correspondent Services We offer correspondent attorney services for the following jurisdictions: Durban High Court Durban Regional Court Durban Magistrate’s Court Master’s Office – Durban At Mtshali and Sishi Inc., our clients’ needs are our main concern. We pride ourselves in ensuring that we maintain excellent communication with our clients which entails approachability and timeous updates. Contact Information Suite 201A Doone House, 379 Anton Lembede Street, Durban Central, Durban, 4001. info@mtshalisishi.co.za 031 301 1316 Useful Links Home About Us Services Contacts Newsletter Get latest updates and news. Mtshali & Sishi Inc. © 2026 All rights reserved. Terms of use and Privacy Policy",
+      "visibleWordCount": 491
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 1965918,
+      "jsBytes": 623026,
+      "cssBytes": 781520,
+      "imgBytes": 390272,
+      "fontBytes": 151187,
+      "htmlBytes": 19913,
+      "mediaBytes": 0,
+      "requestCount": 62,
+      "largestJs": "js/rs6.min.js (377 KB)",
+      "heaviest": [
+        {
+          "url": "https://mtshalisishi.co.za/wp-content/plugins/revslider/public/assets/js/rs6.min.js?ver=6.5.16",
+          "kind": "js",
+          "bytes": 386347
+        },
+        {
+          "url": "https://mtshalisishi.co.za/wp-content/themes/legal-stone/css/fontello/css/fontello-embedded.css?ver=7.1",
+          "kind": "css",
+          "bytes": 303289
+        },
+        {
+          "url": "https://mtshalisishi.co.za/wp-content/plugins/trx_addons/css/font-icons/css/trx_addons_icons-embedded.css?ver=7.1",
+          "kind": "css",
+          "bytes": 192257
+        },
+        {
+          "url": "https://mtshalisishi.co.za/wp-content/uploads/2022/03/about1.jpg?id=867",
+          "kind": "img",
+          "bytes": 94415
+        },
+        {
+          "url": "https://mtshalisishi.co.za/wp-content/uploads/2022/03/about2.jpg",
+          "kind": "img",
+          "bytes": 82300
+        },
+        {
+          "url": "https://mtshalisishi.co.za/wp-content/uploads/2022/03/mtshalisishi-slide5.jpg",
+          "kind": "img",
+          "bytes": 65749
+        },
+        {
+          "url": "https://mtshalisishi.co.za/wp-content/uploads/2022/03/mtshalisishi-slide3.jpg",
+          "kind": "img",
+          "bytes": 57945
+        },
+        {
+          "url": "https://mtshalisishi.co.za/wp-content/plugins/revslider/public/assets/js/rbtools.min.js?ver=6.5.16",
+          "kind": "js",
+          "bytes": 48780
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 2,
+      "linksWithoutText": 19,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#6C136D",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#914E92",
+          "weight": 99,
+          "source": "supplied"
+        },
+        {
+          "hex": "#590e5a",
+          "why": "button bg",
+          "source": "deliberate:button bg",
+          "weight": 1000,
+          "support": 10
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#6c136d",
+          "why": "button bg"
+        },
+        {
+          "hex": "#590e5a",
+          "why": "button bg"
+        },
+        {
+          "hex": "#a51ea8",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Open Sans\", sans-serif",
+        "\"Crimson Text\", serif",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "Mtshali & Sishi Inc.",
+      "tokens": {
+        "primary": "#6C136D",
+        "accent": "#914E92",
+        "background": "#F8F7F5",
+        "surface": "#FFFFFF",
+        "text": "#1E1E1E",
+        "muted": "#5C5C5C",
+        "border": "#7E7E7E"
+      },
+      "logoOrigin": "https://mtshalisishi.co.za/wp-content/uploads/2017/04/mtshali-and-sishi-logo-new.png",
+      "logoMono": false,
+      "darkest": "",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 90370,
+    "_rendered": true
+  }
+}

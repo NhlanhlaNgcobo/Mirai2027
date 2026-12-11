@@ -1,0 +1,211 @@
+/* Thekwini City College: the building's lobby directory.
+   A grooved felt board in the college blue, white push-in letters set to the groove pitch,
+   a brushed-aluminium frame with an engraved plate, on the pale lobby wall.
+   The logo's ribbon red is the notice pinned to the board and the enquiry action.
+   One family, Overpass (a signage grotesk), does all the work: there are no photos of the college. */
+
+#site {
+  --felt: #2063bf;           /* brand blue: white letters 5.8:1 */
+  --felt-deep: #174a96;
+  --letter-2: #e3ecf9;       /* secondary letters on felt: 4.9:1 */
+  --alu: #c3c9d0;
+  --alu-hi: #e4e8ec;
+  --alu-lo: #9aa2ab;
+  --wall: #eef0f2;
+  --ink: #111a2b;
+  --ink-2: #45506a;
+  --rule: #c9ced6;
+  --red: #d4111b;            /* the logo's ribbon: white text 5.1:1 */
+  --red-deep: #ad0d15;
+  --g: 18px;                 /* groove pitch */
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  background: var(--wall);
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 "Overpass", system-ui, sans-serif;
+}
+:where(#site) :is(h1, h2, h3) { font-weight: 800; line-height: 1.05; letter-spacing: -.015em; margin: 0; text-wrap: balance; }
+:where(#site) p { margin: 0; text-wrap: pretty; }
+:where(#site) a { color: inherit; text-underline-offset: .18em; }
+:where(#site) :is(ul, dl, dd) { margin: 0; padding: 0; list-style: none; }
+:where(#site) svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2.2; flex: none; }
+:where(#site) svg.fill { fill: currentColor; stroke: none; }
+#site ::selection { background: var(--felt); color: #fff; }
+#site :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.wrap { width: min(1240px, 100% - 2.5rem); margin-inline: auto; }
+
+/* ---- buttons ------------------------------------------------------------ */
+.b { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 52px; padding: .7rem 1.2rem; border-radius: 4px; border: 2px solid transparent;
+  font: 700 1.02rem/1.1 "Overpass", sans-serif; text-decoration: none; cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease); }
+.b-blue { background: var(--felt); color: #fff; }
+.b-blue:hover { background: var(--felt-deep); }
+.b-red { background: var(--red); color: #fff; }
+.b-red:hover { background: var(--red-deep); }
+.b-white { background: #fff; color: var(--red-deep); }
+.b-white:hover { background: var(--wall); }
+.b-line { background: #fff; color: var(--ink); border-color: var(--ink); }
+.b-line:hover { background: var(--wall); }
+.b-ink-line { background: transparent; color: var(--ink); border-color: var(--ink); }
+.b-ink-line:hover { background: #fff; }
+.acts { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+/* ---- header ------------------------------------------------------------- */
+.top { background: #fff; border-bottom: 1px solid var(--rule); }
+.top-in { display: flex; align-items: center; gap: 2rem; min-height: 84px; }
+.brand { margin-right: auto; line-height: 0; }
+.brand img { height: 58px; width: auto; }
+.top nav { display: flex; gap: 1.7rem; }
+.top nav a { text-decoration: none; font-weight: 700; padding-block: .35rem; border-bottom: 2px solid transparent; }
+.top nav a:hover { border-color: var(--red); }
+.top-call { text-decoration: none; font-weight: 800; color: #fff; background: var(--felt); padding: .75rem 1rem; border-radius: 4px; }
+.top-call:hover { background: var(--felt-deep); }
+
+/* ---- the letterboard ---------------------------------------------------- */
+.frame { background: linear-gradient(180deg, var(--alu-hi), var(--alu) 40%, var(--alu-lo)); padding: 10px; border-radius: 6px; box-shadow: 0 18px 30px -22px rgba(17, 26, 43, .55); }
+.plate { font-weight: 700; font-size: .95rem; letter-spacing: .02em; color: #2b3446; padding: .35rem .6rem .5rem; text-shadow: 0 1px 0 rgba(255,255,255,.6); }
+.board { position: relative; background-color: var(--felt); color: #fff; border-radius: 0; padding: calc(var(--g) * 2) calc(var(--g) * 2) calc(var(--g) * 2);
+  background-image: repeating-linear-gradient(to bottom, transparent 0 calc(var(--g) - 2px), rgba(5, 20, 50, .2) calc(var(--g) - 2px) calc(var(--g) - 1px), rgba(255,255,255,.05) calc(var(--g) - 1px) var(--g));
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, .35); }
+
+.floor { display: flex; align-items: center; gap: .9rem; font-weight: 700; font-size: 1.3rem; line-height: calc(var(--g) * 2); }
+.floor b { display: inline-grid; place-items: center; width: calc(var(--g) * 2); height: calc(var(--g) * 2); background: #fff; color: var(--felt); border-radius: 3px; font-weight: 900; font-size: 1.5rem; text-shadow: none; }
+.board h1 { font-size: clamp(2.3rem, 4.6vw, 4.25rem); line-height: calc(var(--g) * 4); margin-top: calc(var(--g) * 2); max-width: 18ch; font-weight: 900; letter-spacing: -.02em; }
+.board-lede { margin-top: calc(var(--g) * 1); font-size: 1.2rem; line-height: calc(var(--g) * 2); color: var(--letter-2); max-width: 50ch; }
+.notice { display: inline-block; margin-top: calc(var(--g) * 2); background: var(--red); color: #fff; font-weight: 800; font-size: 1.15rem; line-height: calc(var(--g) * 2); padding: 0 .9rem; border-radius: 2px; transform: rotate(-1.2deg); text-shadow: none; }
+
+/* ---- first viewport ----------------------------------------------------- */
+.lobby { padding: clamp(1.8rem, 3.4vw, 3rem) 0 clamp(3rem, 5vw, 4.5rem); }
+.lobby-in { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 1.5rem; align-items: stretch; }
+.lobby .frame { display: flex; flex-direction: column; }
+.lobby .board { flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
+.lobby .notice { margin-top: calc(var(--g) * 2); }
+.tenants { margin-top: auto; width: 100%; border-top: 2px solid rgba(255,255,255,.7); padding-top: calc(var(--g) - 2px); }
+.tenants li { display: flex; justify-content: space-between; gap: 1rem; font-size: 1.2rem; line-height: calc(var(--g) * 2); font-weight: 700; }
+.tenants a { text-decoration: none; }
+.tenants a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.tenants span { color: var(--letter-2); font-weight: 600; }
+.lobby .board-lede { margin-bottom: calc(var(--g) * 2); }
+.desk { display: grid; gap: 1rem; align-content: start; }
+.desk-acts { display: grid; gap: .6rem; }
+.enq { background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: 1.4rem; display: grid; gap: .8rem; }
+.enq h2 { font-size: 1.85rem; }
+.enq-lead { color: var(--ink-2); font-size: .97rem; line-height: 1.5; }
+.enq label { display: grid; gap: .3rem; font-weight: 700; font-size: .94rem; }
+.enq input, .enq select { font: inherit; font-weight: 400; color: var(--ink); background: #fff; border: 1.5px solid #aab2bf; border-radius: 4px; min-height: 48px; padding: .5rem .75rem; width: 100%; }
+.enq input:focus, .enq select:focus { border-color: var(--felt); outline: 3px solid rgba(32, 99, 191, .3); outline-offset: 0; }
+.enq .b { width: 100%; margin-top: .2rem; }
+.enq-note { font-size: .88rem; color: var(--ink-2); }
+.enq.flash { animation: enqflash 1.4s var(--ease) 1; }
+@keyframes enqflash { 0% { outline: 0 solid var(--red); } 25% { outline: 5px solid var(--red); outline-offset: 4px; } 100% { outline: 5px solid transparent; outline-offset: 14px; } }
+
+/* ---- the ways in: ruled rows -------------------------------------------- */
+.ways { padding: clamp(3rem, 6vw, 5rem) 0 clamp(3rem, 6vw, 4.5rem); background: #fff; }
+.ways h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); }
+.ways-lead { margin-top: .7rem; color: var(--ink-2); font-size: 1.1rem; max-width: 60ch; }
+.ways-list { margin-top: 2rem; border-top: 3px solid var(--ink); }
+.ways-list > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: .4rem 2rem; padding: 1.15rem 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.ways-list dt { font-weight: 800; font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.2; color: var(--felt-deep); }
+.ways-list dd { font-size: 1.08rem; max-width: 62ch; }
+
+/* ---- the course directory ----------------------------------------------- */
+.directory { padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.board-wide { padding: calc(var(--g) * 3) calc(var(--g) * 3) calc(var(--g) * 3); }
+.board-wide h2 { font-size: clamp(2rem, 4vw, 3.4rem); line-height: calc(var(--g) * 4); font-weight: 900; }
+.board-wide .board-lede { margin-top: 0; max-width: 64ch; }
+.groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 calc(var(--g) * 3); margin-top: calc(var(--g) * 3); }
+.modes { margin-top: calc(var(--g) * 3); font-size: 1.05rem; line-height: calc(var(--g) * 1.5); color: var(--letter-2); max-width: 32ch; }
+.group h3 { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; font-size: 1.45rem; line-height: calc(var(--g) * 2); padding-bottom: 0; border-bottom: 2px solid rgba(255,255,255,.7); margin-bottom: var(--g); }
+.group h3 span { font-weight: 700; color: var(--letter-2); }
+.group li { font-size: 1.12rem; line-height: calc(var(--g) * 2); font-weight: 600; display: flex; justify-content: space-between; gap: 1rem; }
+.group li b { display: inline-grid; place-items: center; min-width: calc(var(--g) * 1.6); height: calc(var(--g) * 1.6); align-self: center; border: 2px solid rgba(255,255,255,.85); border-radius: 3px; font-weight: 800; font-size: 1rem; text-shadow: none; }
+.pick { margin-top: var(--g); min-height: calc(var(--g) * 2.6); padding: 0 1rem; background: #fff; color: var(--felt-deep); border: 0; border-radius: 3px; font: 800 1rem/1 "Overpass", sans-serif; cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease); }
+.pick:hover { background: var(--red); color: #fff; }
+.pick:focus-visible { outline-color: #fff !important; }
+
+/* ---- registered and accredited ------------------------------------------ */
+.reg { padding: clamp(3.5rem, 6vw, 5rem) 0; background: #fff; }
+.reg-in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2rem 4rem; align-items: start; }
+.reg h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); max-width: 16ch; }
+.reg-text { display: grid; gap: 1rem; font-size: 1.08rem; max-width: 56ch; }
+.reg-text h2 { margin-bottom: .4rem; }
+.accred { border-top: 3px solid var(--ink); }
+.accred > div { padding: 1rem 0; border-bottom: 1px solid var(--rule); display: grid; gap: .15rem; }
+.accred dt { font-weight: 800; font-size: 1.25rem; line-height: 1.25; }
+.accred dd { color: var(--ink-2); }
+
+/* ---- 2027 applications --------------------------------------------------- */
+.apply { background: var(--red); color: #fff; padding: clamp(3rem, 6vw, 4.5rem) 0; }
+.apply-in { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 1rem 3rem; align-items: end; }
+.apply h2 { font-size: clamp(2.3rem, 5vw, 4.4rem); grid-row: 1 / 3; max-width: 13ch; font-weight: 900; }
+.apply p { font-size: 1.2rem; max-width: 36ch; }
+.apply .b-line { background: transparent; color: #fff; border-color: #fff; }
+.apply .b-line:hover { background: rgba(255,255,255,.12); }
+.apply :focus-visible { outline-color: #fff !important; }
+
+/* ---- the 6th floor ------------------------------------------------------ */
+.visit { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+.visit-in { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 2rem 4rem; align-items: start; }
+.lift { aspect-ratio: 3 / 4; background: linear-gradient(160deg, #3a4150, #1c212b); border: 10px solid var(--alu); border-radius: 8px; display: grid; place-items: center; align-content: center; gap: .4rem; padding: 1.2rem; color: #ffb43a; box-shadow: 0 18px 30px -22px rgba(17, 26, 43, .6); }
+.lift-n { font: 900 clamp(6rem, 14vw, 11rem)/1 "Overpass", sans-serif; font-variant-numeric: tabular-nums; letter-spacing: -.04em; text-shadow: 0 0 1px rgba(255, 180, 58, .5); }
+.lift-w { font-weight: 700; font-size: 1.1rem; color: #e9edf2; }
+.visit h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); }
+.visit-text > p { margin-top: .8rem; font-size: 1.1rem; color: var(--ink-2); max-width: 58ch; }
+.facts { margin: 1.8rem 0; border-top: 3px solid var(--ink); }
+.facts > div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1.5rem; padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+.facts dt { font-weight: 800; }
+.facts dd { overflow-wrap: anywhere; }
+.visit .map iframe { flex-basis: 100%; width: 100%; height: 340px; border: 0; border-radius: 6px; }
+
+/* ---- footer + phone dock ------------------------------------------------ */
+.foot { background: var(--ink); color: rgba(255,255,255,.82); padding: 2.3rem 0; }
+.foot-in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 3rem; }
+.foot strong { color: #fff; }
+.dock { grid-template-columns: 1fr 1.15fr 1.1fr; gap: 6px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); background: var(--ink); }
+.dock a { display: grid; place-items: center; min-height: 48px; border-radius: 4px; font: 800 1rem/1 "Overpass", sans-serif; text-decoration: none; color: #fff; background: rgba(255,255,255,.12); }
+#site .dock a.dock-apply { background: var(--red); }
+
+/* ---- smaller screens ---------------------------------------------------- */
+@media (max-width: 1080px) {
+  .groups { grid-template-columns: 1fr 1fr; }
+  .lobby-in { grid-template-columns: 1fr; }
+  .desk { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); align-items: start; }
+  .reg-in { grid-template-columns: 1fr; }
+}
+@media (max-width: 860px) {
+  #site { --g: 15px; }
+  .top nav { display: none; }
+  .top-in { min-height: 68px; gap: 1rem; }
+  .brand img { height: 44px; }
+  .desk { grid-template-columns: 1fr; }
+  .groups { grid-template-columns: 1fr; }
+  .modes { margin-top: calc(var(--g) * 2); }
+  .groups .group + .group { margin-top: calc(var(--g) * 3); }
+  .apply-in { grid-template-columns: 1fr; }
+  .apply h2 { grid-row: auto; }
+  .visit-in { grid-template-columns: 1fr; }
+  .lift { aspect-ratio: auto; grid-auto-flow: column; justify-content: start; gap: 1rem; padding: .6rem 1.2rem; }
+  .lift-n { font-size: 4.5rem; }
+  .ways-list > div { grid-template-columns: 1fr; }
+  .foot { padding-bottom: 6rem; }
+}
+@media (max-width: 560px) {
+  #site { --g: 14px; }
+  .tenants { display: none; }
+  .top-call { padding: .65rem .75rem; font-size: .95rem; }
+  .brand img { height: 38px; }
+  .frame { padding: 7px; border-radius: 5px; }
+  .plate { font-size: .82rem; padding: .2rem .4rem .4rem; }
+  .board { padding: calc(var(--g) * 1.5) calc(var(--g) * 1.2) calc(var(--g) * 2); }
+  .floor { font-size: 1.05rem; }
+  .board h1 { font-size: 2.15rem; line-height: calc(var(--g) * 3); margin-top: var(--g); }
+  .board-lede { font-size: 1.02rem; line-height: calc(var(--g) * 2); }
+  .notice { font-size: 1rem; margin-top: calc(var(--g) * 1.5); }
+  .board-wide h2 { font-size: 1.9rem; line-height: calc(var(--g) * 3); }
+  .group li { font-size: 1.05rem; }
+  .group h3 { font-size: 1.2rem; }
+  .facts > div { grid-template-columns: 1fr; gap: 0; }
+  .acts .b { flex: 1 1 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .enq.flash { animation: none; }
+  #site * { transition: none !important; }
+}

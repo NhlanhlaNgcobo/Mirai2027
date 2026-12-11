@@ -1,0 +1,397 @@
+[
+  {
+    "id": 0,
+    "business": "Crane & Feathers",
+    "slug": "crane-and-feathers",
+    "file": "hero-fusion-dining.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Crane & Feathers, Fusion dining. Art direction: Warm refined contemporary styling, charcoal ceramic, muted warm neutrals. Scene: Contemporary fusion dining spread: beautifully seared fish with ginger citrus glaze, colourful seasonal vegetables and a small bowl of fragrant rice. Wide hero with quiet negative space for webpage heading.",
+    "status": "complete"
+  },
+  {
+    "id": 1,
+    "business": "Crane & Feathers",
+    "slug": "crane-and-feathers",
+    "file": "seared-fish.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Crane & Feathers, Fusion dining. Art direction: Warm refined contemporary styling, charcoal ceramic, muted warm neutrals. Scene: Close detail of seared fish, delicate ginger citrus sauce, charred greens on dark ceramic.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-3b5c85bc-d9a9-4538-aba7-fad6d90e20fa.png"
+  },
+  {
+    "id": 2,
+    "business": "Crane & Feathers",
+    "slug": "crane-and-feathers",
+    "file": "seasonal-small-plates.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Crane & Feathers, Fusion dining. Art direction: Warm refined contemporary styling, charcoal ceramic, muted warm neutrals. Scene: Overhead composition of three refined fusion vegetable small plates with crisp textures and vivid fresh herbs.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-59d614e0-885e-49e3-93e0-551ca65535c9.png"
+  },
+  {
+    "id": 3,
+    "business": "Crane & Feathers",
+    "slug": "crane-and-feathers",
+    "file": "dining-detail.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Crane & Feathers, Fusion dining. Art direction: Warm refined contemporary styling, charcoal ceramic, muted warm neutrals. Scene: Intimate cropped table setting with charcoal plates, delicate glassware, linen, and a single warm candle, shallow focus; no room architecture.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-f17ffb7f-5043-441e-88ae-035f14d767e8.png"
+  },
+  {
+    "id": 4,
+    "business": "Mundo Vida",
+    "slug": "mundo-vida",
+    "file": "hero-coastal-dining.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Mundo Vida, Contemporary beachfront dining. Art direction: Airy coastal natural light, sand linen, pale ceramics, sea-blue accents. Scene: Elegant grilled fish and colourful seasonal salad on a sunlit beachfront-inspired table, abstract blue sea bokeh beyond, quiet space for heading.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-2ab69125-877b-459e-b6eb-df1a0996f5a9.png"
+  },
+  {
+    "id": 5,
+    "business": "Mundo Vida",
+    "slug": "mundo-vida",
+    "file": "grilled-linefish.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Mundo Vida, Contemporary beachfront dining. Art direction: Airy coastal natural light, sand linen, pale ceramics, sea-blue accents. Scene: Close-up grilled white fish fillet with lemon, olive oil and fresh herbs on pale ceramic.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-4ee1d2b4-f891-4a58-af36-e7b197386d99.png"
+  },
+  {
+    "id": 6,
+    "business": "Mundo Vida",
+    "slug": "mundo-vida",
+    "file": "coastal-salad.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Mundo Vida, Contemporary beachfront dining. Art direction: Airy coastal natural light, sand linen, pale ceramics, sea-blue accents. Scene: Overhead vibrant contemporary seasonal salad with leafy greens, citrus and roasted vegetables on sand linen.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-ed6fffb2-d3af-4908-9a69-4b84531c056d.png"
+  },
+  {
+    "id": 7,
+    "business": "Mundo Vida",
+    "slug": "mundo-vida",
+    "file": "coastal-table.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Mundo Vida, Contemporary beachfront dining. Art direction: Airy coastal natural light, sand linen, pale ceramics, sea-blue accents. Scene: Cropped sunlit table vignette with clear water glasses, linen and ceramic sharing plates, softly blurred blue coastal backdrop; no identifiable venue.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-08e13a24-bc02-4a4f-90d6-813356c22829.png"
+  },
+  {
+    "id": 8,
+    "business": "Steak & Ale",
+    "slug": "steak-ale",
+    "file": "hero-steak-and-ale.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Steak & Ale, Steakhouse. Art direction: Rich dark timber, charcoal, warm amber light, relaxed steakhouse character. Scene: Generous grilled steak, golden chips and unbranded glass of amber ale on a dark timber table. Wide hero with quiet space for heading.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-e50ccc8c-cdc9-49e8-84bf-244de6a3201f.png"
+  },
+  {
+    "id": 9,
+    "business": "Steak & Ale",
+    "slug": "steak-ale",
+    "file": "grilled-ribeye.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Steak & Ale, Steakhouse. Art direction: Rich dark timber, charcoal, warm amber light, relaxed steakhouse character. Scene: Close detail of juicy sliced grilled ribeye, realistic seared crust, rosemary and flaky salt.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-892cc6f4-6b53-4b60-a6ec-1e60a2c70414.png"
+  },
+  {
+    "id": 10,
+    "business": "Steak & Ale",
+    "slug": "steak-ale",
+    "file": "steakhouse-sides.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Steak & Ale, Steakhouse. Art direction: Rich dark timber, charcoal, warm amber light, relaxed steakhouse character. Scene: Top-down arrangement of golden thick-cut chips, grilled mushrooms and a small pepper sauce jug beside steak knife.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-936d46ab-de0a-46ac-8bcd-9a60094ed7fe.png"
+  },
+  {
+    "id": 11,
+    "business": "Steak & Ale",
+    "slug": "steak-ale",
+    "file": "ale-table-detail.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Steak & Ale, Steakhouse. Art direction: Rich dark timber, charcoal, warm amber light, relaxed steakhouse character. Scene: Unbranded amber ale glass with realistic foam and condensation beside folded linen and cutlery on dark wood, warm bokeh.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-f1d0d1ac-772a-4d5f-9e93-928a40ac08f5.png"
+  },
+  {
+    "id": 12,
+    "business": "Swaadisht Foods Royale",
+    "slug": "swaadisht-foods-royale",
+    "file": "hero-indian-feast.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Swaadisht Foods Royale, Indian restaurant. Art direction: Rich spice colours, warm copper, dark wood, inviting abundant Indian food styling. Scene: Indian curry feast with copper bowls of rich curry, basmati rice and blistered naan, tastefully abundant, quiet space for heading.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-f32041bd-7956-41fe-a127-491d5ff01f96.png"
+  },
+  {
+    "id": 13,
+    "business": "Swaadisht Foods Royale",
+    "slug": "swaadisht-foods-royale",
+    "file": "curry-and-naan.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Swaadisht Foods Royale, Indian restaurant. Art direction: Rich spice colours, warm copper, dark wood, inviting abundant Indian food styling. Scene: Close-up rich tomato-based chicken curry garnished with coriander, naan beside it, authentic appetizing textures.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-849b9a5c-444b-45b3-b1a2-6fd72f20b5f5.png"
+  },
+  {
+    "id": 14,
+    "business": "Swaadisht Foods Royale",
+    "slug": "swaadisht-foods-royale",
+    "file": "biryani.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Swaadisht Foods Royale, Indian restaurant. Art direction: Rich spice colours, warm copper, dark wood, inviting abundant Indian food styling. Scene: Fragrant layered basmati chicken biryani with caramelized onions and fresh herbs, small raita bowl.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-7ecf20f7-6d71-4dcf-8aaa-79662b5acc76.png"
+  },
+  {
+    "id": 15,
+    "business": "Swaadisht Foods Royale",
+    "slug": "swaadisht-foods-royale",
+    "file": "indian-spices.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Swaadisht Foods Royale, Indian restaurant. Art direction: Rich spice colours, warm copper, dark wood, inviting abundant Indian food styling. Scene: Top-down still life of cumin, cardamom, turmeric, dried chillies, coriander and mortar on dark wood, refined culinary process image.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-ebb75c56-9752-476a-bcaf-3803c9dc3128.png"
+  },
+  {
+    "id": 16,
+    "business": "Signature Umhlanga",
+    "slug": "signature-umhlanga",
+    "file": "hero-fine-dining.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Signature Umhlanga, Fine dining. Art direction: Elegant charcoal, warm champagne light, polished premium dining. Scene: Refined contemporary fine-dining plate of seared beef medallion, smooth puree and seasonal vegetables, elegant stemware softly blurred, quiet heading space.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-73cc2d16-e7d6-4ceb-8174-fb78653db60e.png"
+  },
+  {
+    "id": 17,
+    "business": "Signature Umhlanga",
+    "slug": "signature-umhlanga",
+    "file": "plated-fish.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Signature Umhlanga, Fine dining. Art direction: Elegant charcoal, warm champagne light, polished premium dining. Scene: Sculptural but realistic fine-dining white fish with delicate sauce and seasonal vegetables on a large porcelain plate.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-c62eccaa-e185-4a91-a3ab-af1871dd9c7b.png"
+  },
+  {
+    "id": 18,
+    "business": "Signature Umhlanga",
+    "slug": "signature-umhlanga",
+    "file": "dessert.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Signature Umhlanga, Fine dining. Art direction: Elegant charcoal, warm champagne light, polished premium dining. Scene: Elegant dark chocolate dessert with delicate chocolate shard, berries and restrained sauce, close editorial composition.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-21182513-4f2d-41c4-a550-32633ca43ff9.png"
+  },
+  {
+    "id": 19,
+    "business": "Signature Umhlanga",
+    "slug": "signature-umhlanga",
+    "file": "evening-table.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Signature Umhlanga, Fine dining. Art direction: Elegant charcoal, warm champagne light, polished premium dining. Scene: Cropped formal evening table with crystal stemware, immaculate linen and softly glowing candle; intimate detail, no identifiable room.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-6c13592c-931b-4bf8-ae30-8b7b7f127a56.png"
+  },
+  {
+    "id": 20,
+    "business": "Lord Prawn Umhlanga",
+    "slug": "lord-prawn-umhlanga",
+    "file": "hero-seafood.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Lord Prawn Umhlanga, Seafood restaurant. Art direction: Coastal seafood warmth, natural wood, blue and white details. Scene: Abundant grilled prawns and calamari seafood platter with lemon wedges on a welcoming coastal table; quiet heading space.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-3e13c350-b83f-4f62-a3a7-f51a952eb559.png"
+  },
+  {
+    "id": 21,
+    "business": "Lord Prawn Umhlanga",
+    "slug": "lord-prawn-umhlanga",
+    "file": "grilled-prawns.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Lord Prawn Umhlanga, Seafood restaurant. Art direction: Coastal seafood warmth, natural wood, blue and white details. Scene: Close-up shell-on grilled prawns with glossy garlic herb butter and lemon, anatomically realistic seafood.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-a1d3d51c-c5c8-4dd7-9a62-110803bd495e.png"
+  },
+  {
+    "id": 22,
+    "business": "Lord Prawn Umhlanga",
+    "slug": "lord-prawn-umhlanga",
+    "file": "fish-and-chips.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Lord Prawn Umhlanga, Seafood restaurant. Art direction: Coastal seafood warmth, natural wood, blue and white details. Scene: Golden battered fish, chips, tartar sauce and lemon on a white plate, natural appetizing textures.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-fe9720b4-fad4-41af-ab83-fad11eb73a64.png"
+  },
+  {
+    "id": 23,
+    "business": "Lord Prawn Umhlanga",
+    "slug": "lord-prawn-umhlanga",
+    "file": "seafood-sharing.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Lord Prawn Umhlanga, Seafood restaurant. Art direction: Coastal seafood warmth, natural wood, blue and white details. Scene: Top-down seafood sharing table with prawns, mussels, small sauces and lemon on blue-white linen, friendly generous styling.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-f29c014a-b13a-4a26-838e-57e5367debff.png"
+  },
+  {
+    "id": 24,
+    "business": "Grimaldi's Umhlanga",
+    "slug": "grimaldi-s-umhlanga",
+    "file": "hero-amalfi-table.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Grimaldi's Umhlanga, Italian / Amalfi restaurant. Art direction: Amalfi-inspired light, lemon yellow, sea blue accents, bright Italian styling. Scene: Sunlit Italian table with fresh seafood linguine, a simple tomato salad and lemons, blue-white ceramics, quiet heading space.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-f33393d1-ef1e-4ec1-b8d4-92574fa12a9c.png"
+  },
+  {
+    "id": 25,
+    "business": "Grimaldi's Umhlanga",
+    "slug": "grimaldi-s-umhlanga",
+    "file": "seafood-linguine.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Grimaldi's Umhlanga, Italian / Amalfi restaurant. Art direction: Amalfi-inspired light, lemon yellow, sea blue accents, bright Italian styling. Scene: Close detail of linguine with prawns and mussels, tomatoes and parsley, restrained olive oil gloss.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-626825dd-2dea-474b-979c-26e0769d1b63.png"
+  },
+  {
+    "id": 26,
+    "business": "Grimaldi's Umhlanga",
+    "slug": "grimaldi-s-umhlanga",
+    "file": "italian-antipasti.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Grimaldi's Umhlanga, Italian / Amalfi restaurant. Art direction: Amalfi-inspired light, lemon yellow, sea blue accents, bright Italian styling. Scene: Overhead antipasti with burrata, ripe tomatoes, basil and rustic bread, lemons at edge, sunny Mediterranean mood.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-0635550d-5325-4df0-af91-0ec1fce3306c.png"
+  },
+  {
+    "id": 27,
+    "business": "Grimaldi's Umhlanga",
+    "slug": "grimaldi-s-umhlanga",
+    "file": "italian-dessert.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Grimaldi's Umhlanga, Italian / Amalfi restaurant. Art direction: Amalfi-inspired light, lemon yellow, sea blue accents, bright Italian styling. Scene: Beautiful tiramisu portion dusted with cocoa on pale plate beside a small espresso, softly lit coastal Italian styling.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-0565864e-261b-4ab7-baa7-53f8bbd02d23.png"
+  },
+  {
+    "id": 28,
+    "business": "The Chefs' Table",
+    "slug": "the-chefs-table",
+    "file": "hero-seasonal-dining.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: The Chefs' Table, Fine dining. Art direction: Contemporary restrained editorial, charcoal, warm earth tones, soft natural light. Scene: Chef-led seasonal fine-dining composition of carefully plated fish with roasted vegetables and delicate sauce, calm warm stone backdrop, quiet heading space.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-abd10d81-0806-4dfe-9ead-230042de7441.png"
+  },
+  {
+    "id": 29,
+    "business": "The Chefs' Table",
+    "slug": "the-chefs-table",
+    "file": "seasonal-vegetables.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: The Chefs' Table, Fine dining. Art direction: Contemporary restrained editorial, charcoal, warm earth tones, soft natural light. Scene: Vegetable-led fine-dining plate with roasted roots, fresh greens, elegant puree and precise restrained garnishes.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-a58fb7dc-e3f4-4eb0-91b8-14bde5fcc013.png"
+  },
+  {
+    "id": 30,
+    "business": "The Chefs' Table",
+    "slug": "the-chefs-table",
+    "file": "plating-craft.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: The Chefs' Table, Fine dining. Art direction: Contemporary restrained editorial, charcoal, warm earth tones, soft natural light. Scene: Close crop of anonymous chef's single hand using culinary tweezers to finish a refined plated dish at a clean professional pass, accurate hand anatomy.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-aad076ee-4bad-4918-a72a-4edeb379d08f.png"
+  },
+  {
+    "id": 31,
+    "business": "The Chefs' Table",
+    "slug": "the-chefs-table",
+    "file": "fine-dessert.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: The Chefs' Table, Fine dining. Art direction: Contemporary restrained editorial, charcoal, warm earth tones, soft natural light. Scene: Refined plated seasonal fruit dessert with a quenelle, delicate crisp and restrained sauce on matte ceramic.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-fda3fd1e-95aa-4835-b4f5-c1720cc237ee.png"
+  },
+  {
+    "id": 32,
+    "business": "The Village Table",
+    "slug": "the-village-table",
+    "file": "hero-sharing-table.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: The Village Table, Afro-Portuguese / Mediterranean. Art direction: Warm convivial Mediterranean styling, terracotta, olive green, sunlit wood. Scene: Generous Afro-Portuguese and Mediterranean sharing spread with peri-peri grilled chicken, charred vegetables, olives and rustic bread, quiet heading space.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-ff2938c8-145f-49a7-95b8-ddf66a1d5745.png"
+  },
+  {
+    "id": 33,
+    "business": "The Village Table",
+    "slug": "the-village-table",
+    "file": "peri-peri-chicken.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: The Village Table, Afro-Portuguese / Mediterranean. Art direction: Warm convivial Mediterranean styling, terracotta, olive green, sunlit wood. Scene: Close-up golden grilled peri-peri chicken with realistic char and red chilli glaze, lemon and herbs.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-cca8be09-3442-465c-9c71-d5504c7be1c1.png"
+  },
+  {
+    "id": 34,
+    "business": "The Village Table",
+    "slug": "the-village-table",
+    "file": "mediterranean-mezze.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: The Village Table, Afro-Portuguese / Mediterranean. Art direction: Warm convivial Mediterranean styling, terracotta, olive green, sunlit wood. Scene: Overhead welcoming Mediterranean sharing plate with hummus, olives, grilled vegetables and flatbread on terracotta tableware.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-2c8fa40d-b240-4eaa-8cf0-e387d2a647cc.png"
+  },
+  {
+    "id": 35,
+    "business": "The Village Table",
+    "slug": "the-village-table",
+    "file": "prawns-and-bread.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: The Village Table, Afro-Portuguese / Mediterranean. Art direction: Warm convivial Mediterranean styling, terracotta, olive green, sunlit wood. Scene: Garlic chilli prawns in rustic shallow serving dish with lemon and crusty bread, warm convivial table detail.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-1d44c353-f5e0-4fdf-b8ad-e05ed32bb144.png"
+  },
+  {
+    "id": 36,
+    "business": "Marco's Italian Umhlanga",
+    "slug": "marco-s-italian-umhlanga",
+    "file": "hero-wood-fired-pizza.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Marco's Italian Umhlanga, Italian / wood-fired pizza. Art direction: Rustic welcoming Italian, warm oven glow, tomato red, basil green, timber. Scene: Fresh wood-fired margherita pizza with blistered crust, melted mozzarella, tomato and basil, warm oven glow softly out of focus, quiet heading space.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-6de847ab-c75a-488e-bf94-e240049b1937.png"
+  },
+  {
+    "id": 37,
+    "business": "Marco's Italian Umhlanga",
+    "slug": "marco-s-italian-umhlanga",
+    "file": "pizza-detail.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Marco's Italian Umhlanga, Italian / wood-fired pizza. Art direction: Rustic welcoming Italian, warm oven glow, tomato red, basil green, timber. Scene: Close-up blistered airy wood-fired pizza crust and melted mozzarella with fresh basil, realistic textures.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-56d37acc-16d0-4e31-b35e-dd017f32f5be.png"
+  },
+  {
+    "id": 38,
+    "business": "Marco's Italian Umhlanga",
+    "slug": "marco-s-italian-umhlanga",
+    "file": "italian-pasta.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Marco's Italian Umhlanga, Italian / wood-fired pizza. Art direction: Rustic welcoming Italian, warm oven glow, tomato red, basil green, timber. Scene: Rustic bowl of tagliatelle with slow-cooked tomato meat ragu and grated parmesan, warm natural light.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-944cee8f-14ee-4754-9472-54088a5299b7.png"
+  },
+  {
+    "id": 39,
+    "business": "Marco's Italian Umhlanga",
+    "slug": "marco-s-italian-umhlanga",
+    "file": "pizza-craft.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Marco's Italian Umhlanga, Italian / wood-fired pizza. Art direction: Rustic welcoming Italian, warm oven glow, tomato red, basil green, timber. Scene: Close crop of anonymous flour-dusted hands stretching pizza dough on a floured wooden bench, flour, tomatoes and basil nearby, accurate anatomy.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-8977425f-9074-45a0-9a89-eb2b9247e014.png"
+  },
+  {
+    "id": 40,
+    "business": "Little Havana",
+    "slug": "little-havana",
+    "file": "hero-dry-aged-steak.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Little Havana, Steakhouse & seafood. Art direction: Restrained deep charcoal, brick red, warm copper, rich timber. Scene: Thick grilled dry-aged steak sliced to show juicy centre with charred vegetables on dark plate, quiet heading space, premium meat-forward editorial.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-6c414c9a-9ca2-491b-b33b-e8f8b3f5cced.png"
+  },
+  {
+    "id": 41,
+    "business": "Little Havana",
+    "slug": "little-havana",
+    "file": "butchery-cuts.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Little Havana, Steakhouse & seafood. Art direction: Restrained deep charcoal, brick red, warm copper, rich timber. Scene: Carefully arranged raw dry-aged beef cuts on clean butcher board with rosemary and professional knife laid safely flat, beautiful marbling, no gore.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-20f03f28-eec5-455e-8e97-10f1034b3c48.png"
+  },
+  {
+    "id": 42,
+    "business": "Little Havana",
+    "slug": "little-havana",
+    "file": "fresh-linefish.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Little Havana, Steakhouse & seafood. Art direction: Restrained deep charcoal, brick red, warm copper, rich timber. Scene: Simply grilled white line fish with lemon and seasonal vegetables on ceramic, warm refined steakhouse styling.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-0ec104cc-2959-4197-82b2-fe1ed7c7c21d.png"
+  },
+  {
+    "id": 43,
+    "business": "Little Havana",
+    "slug": "little-havana",
+    "file": "private-dining-detail.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE standalone premium restaurant website image, landscape 3:2. Editorial food photography with believable culinary texture, restrained professional styling, natural shadows, excellent appetizing detail. No text, lettering, logos, watermark, collage, frames, UI, or recognizable people. This is cuisine-inspired conceptual imagery, not documentation of an actual dish or venue. Business context: Little Havana, Steakhouse & seafood. Art direction: Restrained deep charcoal, brick red, warm copper, rich timber. Scene: Intimate cropped dinner table with red wine in plain glass, warm candle, brick-red linen and charcoal plate, no identifiable architecture.",
+    "status": "complete",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a09f85-5130-7690-bbeb-d61949ee659e\\exec-c1bb97f7-4dc8-430a-9172-3c9b0431b926.png"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "images": [
+    { "name": "team", "src": "https://refugeesocialservices.co.za/wp-content/uploads/2019/04/Banner-Staff02.jpg", "width": 1199 },
+    { "name": "class", "src": "https://refugeesocialservices.co.za/wp-content/uploads/2019/03/english-class-lesson01.jpg", "width": 900 },
+    { "name": "certs", "src": "https://refugeesocialservices.co.za/wp-content/uploads/2019/03/Join-Us-1.jpg", "width": 900 },
+    { "name": "party", "src": "https://refugeesocialservices.co.za/wp-content/uploads/2019/04/RSS-opening01.jpg", "width": 900 }
+  ]
+}

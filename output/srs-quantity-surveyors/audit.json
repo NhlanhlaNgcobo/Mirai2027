@@ -1,0 +1,716 @@
+{
+  "generatedAt": "2026-09-17T15:31:05.745Z",
+  "business": {
+    "name": "SRS Quantity Surveyors",
+    "location": "Durban",
+    "sector": "Quantity surveying & cost management",
+    "website": "https://srsqs.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No principal named publicly. 14+ years in KZN per their site."
+  },
+  "conversionScore": 59,
+  "healthScore": 74,
+  "grade": {
+    "letter": "C",
+    "label": "Underperforming"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 16,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 16,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 7,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 7,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 13,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "No tel: link in page code",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "email-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No email address published",
+      "evidence": "No mailto: link in page code",
+      "effect": "No alternative way to enquire if the form fails",
+      "points": 3
+    },
+    {
+      "id": "h1-descriptive",
+      "severity": "high",
+      "effort": "quick",
+      "title": "Headline does not say what the business does",
+      "evidence": "Hero text: \"Welcome to SRSQS\"",
+      "effect": "A prospect cannot tell in five seconds whether they are in the right place",
+      "points": 4
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "og-tags",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No social preview (Open Graph) tags",
+      "evidence": "No og: meta tags",
+      "effect": "Blank preview when shared on WhatsApp / LinkedIn",
+      "points": 2
+    },
+    {
+      "id": "sitemap",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No sitemap.xml",
+      "evidence": "/sitemap.xml -> HTTP 404",
+      "effect": "Google has no map of the site",
+      "points": 2
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "page-weight",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page weight is too heavy for mobile data",
+      "evidence": "6684 KB total transfer",
+      "effect": "Slow on mobile data; hurts Core Web Vitals and rankings",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "robots",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No robots.txt",
+      "evidence": "/robots.txt -> HTTP 404",
+      "effect": "No crawl guidance for search engines",
+      "points": 1
+    },
+    {
+      "id": "canonical",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No canonical tag",
+      "evidence": "No <link rel=\"canonical\">",
+      "effect": "Duplicate-content risk across www/non-www and query strings",
+      "points": 1
+    },
+    {
+      "id": "awards",
+      "severity": "low",
+      "effort": "quick",
+      "title": "Awards and credentials not shown",
+      "evidence": "No award, certification or accreditation on the page",
+      "effect": "Earned credibility left on the table",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    },
+    {
+      "id": "about-team",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No About or team information",
+      "evidence": "No about or team section",
+      "effect": "Buyers cannot see who they would be working with",
+      "points": 1
+    }
+  ],
+  "wins": [
+    {
+      "id": "form-delivers",
+      "title": "Contact form posts to a live, working endpoint",
+      "evidence": "javascript:throw new Error('React form unexpectedly submitted.')"
+    },
+    {
+      "id": "form-present",
+      "title": "Enquiry form present on the page",
+      "evidence": "1 <form> element(s) found"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"Enquire nowarrow_forward\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Nov  5 21:56:06 2026 GMT (52 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "301 -> https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: width=device-width, initial-scale=1"
+    },
+    {
+      "id": "h1-present",
+      "title": "Page has a proper H1 heading",
+      "evidence": "<h1>Welcome to SRSQS</h1>"
+    },
+    {
+      "id": "value-prop",
+      "title": "Value proposition visible in the first screen",
+      "evidence": "First screen reads: \"HOME PROJECTS + SERVICES + ABOUT INSIGHTS CAREERS ENQUIRE NOW arrow_forward\""
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "13 page(s) detected"
+    },
+    {
+      "id": "form-friction",
+      "title": "Enquiry form is short and asks nothing invasive",
+      "evidence": "4 fields, none invasive"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"Enquire nowarrow_forward\" above the fold"
+    },
+    {
+      "id": "title-good",
+      "title": "Page title is well-formed and keyword-bearing",
+      "evidence": "<title>SRSQS - Quantity Surveying & Cost Management</title> (44 chars)"
+    },
+    {
+      "id": "meta-description",
+      "title": "Meta description written and correctly sized",
+      "evidence": "meta description (119 chars)"
+    },
+    {
+      "id": "audience-named",
+      "title": "Page names the industries and customers served",
+      "evidence": "Audience/sector terms present: construction, engineering, architect"
+    },
+    {
+      "id": "services-visible",
+      "title": "Services readable without clicking to open panels",
+      "evidence": "Service copy is visible without interaction"
+    },
+    {
+      "id": "case-studies",
+      "title": "Portfolio or case studies published",
+      "evidence": "17 case study / portfolio item(s)"
+    },
+    {
+      "id": "js-weight",
+      "title": "JavaScript payload is under control",
+      "evidence": "452 KB JavaScript (7% of page weight) - 4d/main.js (83 KB)"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "13 distinct pages linked"
+    },
+    {
+      "id": "ttfb",
+      "title": "Fast server response",
+      "evidence": "TTFB 137 ms"
+    },
+    {
+      "id": "image-health",
+      "title": "Images load correctly and carry descriptive alt text",
+      "evidence": "44 images, all with descriptive alt text"
+    },
+    {
+      "id": "zoom-enabled",
+      "title": "Pinch-zoom permitted on mobile",
+      "evidence": "Zoom permitted"
+    },
+    {
+      "id": "client-logos",
+      "title": "Client logos displayed as trust signals",
+      "evidence": "1 client logo images"
+    }
+  ],
+  "quickWins": [
+    "analytics",
+    "phone-visible",
+    "email-visible",
+    "h1-descriptive",
+    "og-tags",
+    "sitemap"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 3.02,
+    "packageTotal": 3999,
+    "customTotal": 12092,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Services",
+      "Our people",
+      "Fees & how we work",
+      "Insights / Articles",
+      "Book a consultation",
+      "Welcome to SRSQS",
+      "Trusted by industry leaders",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "srsqs.co.za",
+    "fetchedAt": "2026-09-14T15:31:04.892Z",
+    "http": {
+      "finalUrl": "https://srsqs.co.za/",
+      "origin": "https://srsqs.co.za",
+      "status": 200,
+      "ttfbMs": 137,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "259985",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Sep 2026 15:30:49 GMT",
+        "etag": "W/\"6b4dcc869749d4d86588966c556df532\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "transfer-encoding": "chunked",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "cpt1::xfv7r-1789399849102-fe10f4afcedb"
+      },
+      "server": "Vercel",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "srsqs.co.za",
+      "validFrom": "Aug  7 21:56:07 2026 GMT",
+      "validTo": "Nov  5 21:56:06 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 52,
+      "altNames": [
+        "srsqs.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "SRSQS - Quantity Surveying & Cost Management",
+      "description": "SRSQS: The space between precision and profitability. Professional Quantity Surveying and Construction Cost Management.",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Welcome to SRSQS"
+      ],
+      "h2": [
+        "Welcome to SRSQS",
+        "What We Do",
+        "The multi-disciplinary partner ensuring your project's success",
+        "Ready to start your next landmark project?"
+      ],
+      "h3": [
+        "Trusted by industry leaders",
+        "Quantity Surveying",
+        "Architecture",
+        "Civil and Structural Engineering",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Project Management",
+        "Occupational Health & Safety"
+      ],
+      "h4": [
+        "Navigation",
+        "Pretoria Office",
+        "Polokwane Office"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 44,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 25,
+      "uniquePaths": 13,
+      "paths": [
+        "/",
+        "/projects",
+        "/services",
+        "/about",
+        "/insights",
+        "/careers",
+        "/services/quantity-surveying",
+        "/services/architecture",
+        "/services/civil-structural-engineering",
+        "/services/electrical-engineering",
+        "/services/mechanical-engineering",
+        "/services/project-management",
+        "/services/occupational-health-safety"
+      ],
+      "estimatedPageCount": 13,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "HOME PROJECTS + SERVICES + ABOUT INSIGHTS CAREERS ENQUIRE NOW arrow_forward",
+      "foldParts": [
+        "HOME PROJECTS + SERVICES + ABOUT INSIGHTS CAREERS ENQUIRE NOW arrow_forward"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 11,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "construction",
+        "engineering",
+        "architect",
+        "financial",
+        "architecturewe",
+        "architectural",
+        "homeowners",
+        "electrical",
+        "manufacturing",
+        "mining"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Enquire nowarrow_forward",
+          "href": ""
+        },
+        {
+          "text": "Send Enquiryarrow_right_alt",
+          "href": ""
+        },
+        {
+          "text": "Contact",
+          "href": "/#contact"
+        }
+      ],
+      "primaryCtaText": "Enquire nowarrow_forward",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 0,
+      "caseStudies": 17,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "javascript:throw new Error('React form unexpectedly submitted.')",
+          "method": "get",
+          "fields": [
+            {
+              "name": "fullName",
+              "type": "text",
+              "placeholder": "Enter your full name",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "name@company.com",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "service",
+              "type": "select",
+              "placeholder": "",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "message",
+              "type": "textarea",
+              "placeholder": "Tell us more about your project goals and how we can support you...",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": "HomeProjects+Services+AboutInsightsCareersEnquire nowarrow_forwardmenuWelcome to SRSQS Your professional partner in construction cost management and contractual excellence, dedicated to the success of every project.Trusted by industry leadersWelcome to SRSQSA unique merging of different qualities of engineering disciplines and expertise is brought together at SRSQS Quantity Surveyors, enabling us to deliver world class solutions to our customers across the broad spectrum of activities.The group’s strength is sustained by highly Professional qualified team and associates who operate with the full weight of the group’s resources, services and products behind them through our offices in Centurion and Polokwane.Being in acquisition of 100% BEE ownership and management ensures that we are fully committed to maintaining our valued reputation to develop into a “fit for purpose strategy” by providing high precision multi-disciplinary full house engineering services.We offer our clients a full turnkey consulting solution, accurate costing, and expert advice. Our management team, professional engineers and architect have high quality construction experience with the right knowledge and skills.ServicesWhat We DoOur primary focus is management of engineering and construction cost. From recommending strategies to determining budgets and approving payments we have proven techniques for ensuring accuracy, consistency and transparency.Quantity SurveyingOur quantity surveying services are provided by cost and financial specialists in the construction industry. Our expertise is diverse, encompassing: • Determining project feasibility • Preparing documentation for competitive tendering • Negotiating contracts and managing tenders • Exercising rigorous financial control to ensure cash flow and profitability • Overseeing subcontractors and suppliers • Finalizing all financial aspects upon project completion We pride ourselves on being exceptionally organized and methodical in every project we undertake.ArchitectureWe provides a full range of architectural and associated services which are particularly concerned with the on-going development concept and new building technologies design systems that optimize economic sustainable built solutions, Quality management tailor made for each client’s brief and delivery concept requirements and provide technical professional services to the clientele with intentions of human upliftment and development within the built environment.Civil and Structural EngineeringIn the field of civil and structural engineering, we offer expert design and analysis services. Our capabilities range from designing individual structural elements to ensuring the structural design and integrity of entire building systems. Our professional engineering discipline encompasses the design, construction, and maintenance of the physical and naturally built environment, including roads, bridges, canals, dams, and buildings. We serve both the public sector, from municipal to national governments, and the private sector, ranging from individual homeowners to international corporations.Electrical EngineeringWe offer professional electrical engineering services across a wide range of industries with flexible, adaptable expertise. Our approach focuses on safe, compliant, and efficient electrical solutions delivered in coordination with multidisciplinary design teams. We support clients from early project planning through to implementation, ensuring that electrical systems are aligned with regulatory requirements, project objectives, and industry best practice.Mechanical EngineeringIn this discipline, we apply the principles of engineering, physics, and materials science for the design, analysis, manufacturing, and maintenance of mechanical systems. It is the branch of engineering that involves the design, production, and operation of machinery.Project ManagementDelivery without compromise. We coordinate multidisciplinary teams and manage timelines.Occupational Health & SafetyOur Occupational Health & Safety (OHS) services prioritize the safety, health, and welfare of everyone engaged in work. We aim to foster a safe work environment and minimize risks for all parties involved. We specialize in: • Mining (Open Cast, Shaft Sinking, Underground) • Refineries & Process Plants • Infrastructure & Commercial Buildings • Earthworks & Civil Works • Structural Steel, Electrical & Instrumentation WorksThe multi-disciplinary partner ensuring your project's successIn an industry where complexity is the norm, we provide the integrated expertise you need to build with confidence. From architectural concept to engineering execution and final account, we are your project guardians.play_arrow0:000:00play_arrowvolume_upSRSQS PresentationReady to start your next landmark project?Partner with our multi-disciplinary team of experts to deliver excellence. Request a consultation today.Full NameEmail AddressInterested ServiceSelect a service categoryQuantity SurveyingArchitectureCivil and Structural EngineeringElectrical EngineeringMechanical EngineeringProject ManagementOccupational Health & Safetyexpand_moreYour MessageSend Enquiryarrow_right_altThe practice prides itself of being in acquisition 100% BEE ownership and management. Our aim is to develop into a \"fit for purpose\" by providing high precision quantity surveying and engineering.NavigationHomeServicesProjectsAboutCareersContactPretoria Office22 Karee Street Irene,Southdowns Office Park, Block D, Suite 12-14Tel: 012 665 2632Polokwane Office100 Marshall Street,Polokwane CentralTel: 015 291 1005© 2026 SRSQS. All Rights Reserved.Privacy PolicyTerms & Conditions",
+      "wordCount": 713,
+      "visible": "HOME PROJECTS + SERVICES + ABOUT INSIGHTS CAREERS ENQUIRE NOW arrow_forward WELCOME TO SRSQS Your professional partner in construction cost management and contractual excellence, dedicated to the success of every project. TRUSTED BY INDUSTRY LEADERS Welcome to SRSQS A unique merging of different qualities of engineering disciplines and expertise is brought together at SRSQS Quantity Surveyors, enabling us to deliver world class solutions to our customers across the broad spectrum of activities. The group’s strength is sustained by highly Professional qualified team and associates who operate with the full weight of the group’s resources, services and products behind them through our offices in Centurion and Polokwane. Being in acquisition of 100% BEE ownership and management ensures that we are fully committed to maintaining our valued reputation to develop into a “fit for purpose strategy” by providing high precision multi-disciplinary full house engineering services. We offer our clients a full turnkey consulting solution, accurate costing, and expert advice. Our management team, professional engineers and architect have high quality construction experience with the right knowledge and skills. SERVICES What We Do Our primary focus is management of engineering and construction cost. From recommending strategies to determining budgets and approving payments we have proven techniques for ensuring accuracy, consistency and transparency. Quantity Surveying Our quantity surveying services are provided by cost and financial specialists in the construction industry. Our expertise is diverse, encompassing: • Determining project feasibility • Preparing documentation for competitive tendering • Negotiating contracts and managing tenders • Exercising rigorous financial control to ensure cash flow and profitability • Overseeing subcontractors and suppliers • Finalizing all financial aspects upon project completion We pride ourselves on being exceptionally organized and methodical in every project we undertake. Architecture We provides a full range of architectural and associated services which are particularly concerned with the on-going development concept and new building technologies design systems that optimize economic sustainable built solutions, Quality management tailor made for each client’s brief and delivery concept requirements and provide technical professional services to the clientele with intentions of human upliftment and development within the built environment. Civil and Structural Engineering In the field of civil and structural engineering, we offer expert design and analysis services. Our capabilities range from designing individual structural elements to ensuring the structural design and integrity of entire building systems. Our professional engineering discipline encompasses the design, construction, and maintenance of the physical and naturally built environment, including roads, bridges, canals, dams, and buildings. We serve both the public sector, from municipal to national governments, and the private sector, ranging from individual homeowners to international corporations. Electrical Engineering We offer professional electrical engineering services across a wide range of industries with flexible, adaptable expertise. Our approach focuses on safe, compliant, and efficient electrical solutions delivered in coordination with multidisciplinary design teams. We support clients from early project planning through to implementation, ensuring that electrical systems are aligned with regulatory requirements, project objectives, and industry best practice. Mechanical Engineering In this discipline, we apply the principles of engineering, physics, and materials science for the design, analysis, manufacturing, and maintenance of mechanical systems. It is the branch of engineering that involves the design, production, and operation of machinery. Project Management Delivery without compromise. We coordinate multidisciplinary teams and manage timelines. Occupational Health & Safety Our Occupational Health & Safety (OHS) services prioritize the safety, health, and welfare of everyone engaged in work. We aim to foster a safe work environment and minimize risks for all parties involved. We specialize in: • Mining (Open Cast, Shaft Sinking, Underground) • Refineries & Process Plants • Infrastructure & Commercial Buildings • Earthworks & Civil Works • Structural Steel, Electrical & Instrumentation Works The multi-disciplinary partner ensuring your project's success In an industry where complexity is the norm, we provide the integrated expertise you need to build with confidence. From architectural concept to engineering execution and final account, we are your project guardians. play_arrow 0:00 0:00 play_arrow volume_up SRSQS PRESENTATION READY TO START YOUR NEXT LANDMARK PROJECT? Partner with our multi-disciplinary team of experts to deliver excellence. Request a consultation today. FULL NAME EMAIL ADDRESS INTERESTED SERVICE Select a service category Quantity Surveying Architecture Civil and Structural Engineering Electrical Engineering Mechanical Engineering Project Management Occupational Health & Safety expand_more YOUR MESSAGE SEND ENQUIRY arrow_right_alt The practice prides itself of being in acquisition 100% BEE ownership and management. Our aim is to develop into a \"fit for purpose\" by providing high precision quantity surveying and engineering. Navigation Home Services Projects About Careers Contact Pretoria Office 22 Karee Street Irene, Southdowns Office Park, Block D, Suite 12-14 Tel: 012 665 2632 Polokwane Office 100 Marshall Street, Polokwane Central Tel: 015 291 1005 © 2026 SRSQS. All Rights Reserved. Privacy Policy Terms & Conditions",
+      "visibleWordCount": 790
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 6843925,
+      "jsBytes": 462602,
+      "cssBytes": 13716,
+      "imgBytes": 5003972,
+      "fontBytes": 1204928,
+      "htmlBytes": 54699,
+      "mediaBytes": 0,
+      "requestCount": 88,
+      "largestJs": "4d/main.js (83 KB)",
+      "heaviest": [
+        {
+          "url": "https://srsqs.co.za/about-hero.webp",
+          "kind": "img",
+          "bytes": 1572896
+        },
+        {
+          "url": "https://srsqs.co.za/projects-hero.webp",
+          "kind": "img",
+          "bytes": 1431742
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/materialsymbolsoutlined/v371/kJEPBvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzBwG-RpA6RzaxHMPdY40KH8nGzv3fzfVJO1Q.woff2",
+          "kind": "font",
+          "bytes": 1131920
+        },
+        {
+          "url": "https://srsqs.co.za/services/mechanical.webp",
+          "kind": "img",
+          "bytes": 214898
+        },
+        {
+          "url": "https://srsqs.co.za/services/architecture.webp",
+          "kind": "img",
+          "bytes": 214888
+        },
+        {
+          "url": "https://srsqs.co.za/services/project-management.webp",
+          "kind": "img",
+          "bytes": 212478
+        },
+        {
+          "url": "https://srsqs.co.za/projects/heidelberg.webp",
+          "kind": "img",
+          "bytes": 212288
+        },
+        {
+          "url": "https://srsqs.co.za/services/civil-structural.webp",
+          "kind": "img",
+          "bytes": 161730
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=utf-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 6,
+      "linksWithoutText": 3,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#D83A00",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#FF7440",
+          "weight": 99,
+          "source": "supplied"
+        },
+        {
+          "hex": "#ff4500",
+          "why": "css --color-primary",
+          "source": "deliberate:css --color-primary",
+          "weight": 1000,
+          "support": 5
+        },
+        {
+          "hex": "#f41a38",
+          "weight": 24,
+          "source": "logo",
+          "support": 3
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ff4500",
+          "why": "css --color-primary"
+        },
+        {
+          "hex": "#ff4500",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ff4500",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1f2937",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "\"Material Symbols Outlined\""
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "SRS Quantity Surveyors",
+      "tokens": {
+        "primary": "#D83A00",
+        "accent": "#FF7440",
+        "background": "#F8F7F5",
+        "surface": "#FFFFFF",
+        "text": "#1E1E1E",
+        "muted": "#5C5C5C",
+        "border": "#7E7E7E"
+      },
+      "logoOrigin": "https://srsqs.co.za/logo-white.png",
+      "logoMono": false,
+      "darkest": "#242424",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 52641,
+    "_rendered": true
+  }
+}

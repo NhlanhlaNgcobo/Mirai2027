@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:42:10.905Z",
+  "url": "vamanagement.co.za",
+  "slug": "vengadesan-and-associates",
+  "business": {
+    "name": "Vengadesan & Associates",
+    "location": "Durban CBD",
+    "sector": "Business services (sector not stated on site; probably management/accounting)",
+    "website": "https://vamanagement.co.za/",
+    "linkedin": "",
+    "phone": "0313062549",
+    "phoneRejected": "",
+    "email": "admin4@vamanagement.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\vengadesan-and-associates\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\vengadesan-and-associates\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 1466,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\vengadesan-and-associates\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\vengadesan-and-associates\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 859,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "vamanagement.co.za",
+    "fetchedAt": "2026-12-10T13:41:55.117Z",
+    "http": {
+      "finalUrl": "https://vamanagement.co.za/",
+      "origin": "https://vamanagement.co.za",
+      "status": 200,
+      "ttfbMs": 100,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Upgrade, Keep-Alive",
+        "content-length": "4308",
+        "content-type": "text/html",
+        "date": "Thu, 10 Dec 2026 13:41:47 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Mon, 18 Oct 2021 06:08:57 GMT",
+        "server": "Apache",
+        "upgrade": "h2,h2c"
+      },
+      "server": "Apache",
+      "lastModified": "Mon, 18 Oct 2021 06:08:57 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "*.vamanagement.co.za",
+      "validFrom": "Dec  6 03:02:17 2026 GMT",
+      "validTo": "Mar  6 03:02:16 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 86,
+      "altNames": [
+        "*.vamanagement.co.za",
+        "vamanagement.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Vengadesan & Associates",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Vengadesan & Associates"
+      ],
+      "h2": [
+        "Welcome to",
+        "Contact Vengadesan & Associates"
+      ],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 1,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 1,
+      "uniquePaths": 0,
+      "paths": [],
+      "estimatedPageCount": 1,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Vengadesan & Associates · 703 Nedbank House 30 Ingcuce (Albert) Street Durban 4001 | 0313062549",
+      "foldParts": [
+        "Vengadesan & Associates",
+        "703 Nedbank House 30 Ingcuce (Albert) Street Durban 4001 | 0313062549"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 15,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [],
+      "primaryCtaText": "",
+      "ctaAboveFold": false
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:admin4%40vamanagement.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Vengadesan & Associates 703 Nedbank House 30 Ingcuce (Albert) Street Durban 4001 | 0313062549 Welcome to Vengadesan & Associates Contact Vengadesan & Associates Address: 703 Nedbank House 30 Ingcuce (Albert) Street Durban 4001 Phone: 0313062549 Email: admin4@vamanagement.co.za Copyright © Vengadesan & Associates 2021 ",
+      "wordCount": 43,
+      "visible": "Vengadesan & Associates 703 Nedbank House 30 Ingcuce (Albert) Street Durban 4001 | 0313062549 Welcome to Vengadesan & Associates Contact Vengadesan & Associates Address: 703 Nedbank House 30 Ingcuce (Albert) Street Durban 4001 Phone: 0313062549 Email: admin4@vamanagement.co.za Copyright © Vengadesan & Associates 2021",
+      "visibleWordCount": 43
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 2054011,
+      "jsBytes": 132705,
+      "cssBytes": 213129,
+      "imgBytes": 1634989,
+      "fontBytes": 68880,
+      "htmlBytes": 4308,
+      "mediaBytes": 0,
+      "requestCount": 12,
+      "largestJs": "js/jquery.js (94 KB)",
+      "heaviest": [
+        {
+          "url": "https://vamanagement.co.za/img/office.jpg",
+          "kind": "img",
+          "bytes": 1528235
+        },
+        {
+          "url": "https://vamanagement.co.za/css/bootstrap.min.css",
+          "kind": "css",
+          "bytes": 121260
+        },
+        {
+          "url": "https://vamanagement.co.za/img/bg.jpg",
+          "kind": "img",
+          "bytes": 106754
+        },
+        {
+          "url": "https://vamanagement.co.za/js/jquery.js",
+          "kind": "js",
+          "bytes": 95811
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800",
+          "kind": "css",
+          "bytes": 57895
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+          "kind": "font",
+          "bytes": 48320
+        },
+        {
+          "url": "https://vamanagement.co.za/js/bootstrap.min.js",
+          "kind": "js",
+          "bytes": 36894
+        },
+        {
+          "url": "https://vamanagement.co.za/font-awesome/css/font-awesome.min.css",
+          "kind": "css",
+          "bytes": 26711
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "http://schema.org",
+          "@type": "Organization",
+          "name": "Vengadesan & Associates",
+          "url": "//vamanagement.co.za",
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "0313062549",
+              "contactType": "customer service"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "Organization",
+        "ContactPoint"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#333333",
+          "weight": 23
+        },
+        {
+          "hex": "#337ab7",
+          "weight": 3
+        },
+        {
+          "hex": "#808080",
+          "weight": 2
+        },
+        {
+          "hex": "#777777",
+          "weight": 1
+        },
+        {
+          "hex": "#999999",
+          "weight": 1
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#337ab7",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Open Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "sans-serif",
+        "\"Josefin Slab\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      ],
+      "logoUrl": "",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 4308,
+    "_rendered": true
+  }
+}

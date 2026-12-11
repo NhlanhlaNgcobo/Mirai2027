@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:50:13.622Z",
+  "url": "gamulaattorneys.co.za",
+  "slug": "gamula-attorneys",
+  "business": {
+    "name": "Gamula Attorneys",
+    "location": "Durban CBD",
+    "sector": "Attorneys",
+    "website": "https://www.gamulaattorneys.co.za/",
+    "linkedin": "",
+    "phone": "031 302 0275 / 064 538 7263",
+    "phoneRejected": "",
+    "email": "info@gamulaattorneys.co.za",
+    "whatsapp": "",
+    "contactName": "Sithembiso Lawrence Mathenjwa",
+    "contactRole": "Director (founder)",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\gamula-attorneys\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\gamula-attorneys\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 4367,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\gamula-attorneys\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\gamula-attorneys\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 6702,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "gamulaattorneys.co.za",
+    "fetchedAt": "2026-12-10T13:49:55.906Z",
+    "http": {
+      "finalUrl": "https://www.gamulaattorneys.co.za/",
+      "origin": "https://www.gamulaattorneys.co.za",
+      "status": 200,
+      "ttfbMs": 622,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "38838",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:49:45 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://www.gamulaattorneys.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://www.gamulaattorneys.co.za/wp-json/wp/v2/pages/1085>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.gamulaattorneys.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding",
+        "x-pingback": "https://www.gamulaattorneys.co.za/xmlrpc.php"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "gamulaattorneys.co.za",
+      "validFrom": "Nov 21 20:02:55 2026 GMT",
+      "validTo": "Feb 19 20:02:54 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 71,
+      "altNames": [
+        "gamulaattorneys.co.za",
+        "imap.gamulaattorneys.co.za",
+        "mail.gamulaattorneys.co.za",
+        "smtp.gamulaattorneys.co.za",
+        "www.gamulaattorneys.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Gamula Attorneys – Attorneys | Lawyers | Durban Lawyers",
+      "description": "",
+      "canonical": "https://www.gamulaattorneys.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "Attorneys | Lawyers | Durban Lawyers",
+        "ABOUT GAMULA ATTORNEYS",
+        "031 302 0275",
+        "info@gamulaattorneys.co.za",
+        "MAGISTERIAL DISTRICTS COVERED BY THE FIRM:",
+        "Durban and surrounding areas",
+        "LAW SERVICES",
+        "COMMUNICATION INFRASTRUCTURE",
+        "The firm has made the following facilities available to ensure that communication is maintained at the highest level:",
+        "Docex and P O Box/Private Bag",
+        "Internet and email services",
+        "Courier Services",
+        "IF YOU WOULD LIKE TO MAKE AN APPOINTMENT",
+        "REQUEST QUOTE",
+        "INVESTIGATION",
+        "CASE FIGHT"
+      ],
+      "h3": [
+        "Toggle menu",
+        "Contact Gamula Attorneys. We promise we can help you! 031 302 0275",
+        "QUICK LINKS",
+        "PRACTICE AREAS",
+        "Get in touch"
+      ],
+      "h4": [
+        "Executive Summary",
+        "064 538 7263",
+        "We offer a Broad Range",
+        "CONVEYANCING",
+        "LABOUR MATTERS",
+        "COMMERCIAL LITIGATION",
+        "ADMINISTRATION OF DECEASED ESTATES",
+        "CRIMINAL MATTERS",
+        "CIVIL LITIGATION",
+        "CORPORATE LAW & CONTRACT MANAGEMENT",
+        "Send Us your Request",
+        "We will investigate about your case",
+        "We will fight your case in court"
+      ],
+      "h5": []
+    },
+    "panelTitles": [
+      "CONVEYANCING",
+      "View Practice Detail",
+      "LABOUR MATTERS",
+      "COMMERCIAL LITIGATION",
+      "ADMINISTRATION OF DECEASED ESTATES",
+      "CRIMINAL MATTERS",
+      "CIVIL LITIGATION",
+      "CORPORATE LAW & CONTRACT MANAGEMENT"
+    ],
+    "images": {
+      "total": 14,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 64,
+      "uniquePaths": 8,
+      "paths": [
+        "/",
+        "/three-column-practice-area",
+        "/about-us",
+        "/contact",
+        "/feed",
+        "/practice-area/administration-of-deceased-estates",
+        "/practice-area/commercial-litigation",
+        "/practice-area/conveyancing"
+      ],
+      "estimatedPageCount": 8,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "legal"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 1
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://www.gamulaattorneys.co.za/contact/"
+        },
+        {
+          "text": "VIEW MORE DETAILS",
+          "href": "https://www.gamulaattorneys.co.za/three-column-practice-area/"
+        },
+        {
+          "text": "VIEW MORE DETAILS",
+          "href": "https://www.gamulaattorneys.co.za/three-column-practice-area/"
+        },
+        {
+          "text": "REQUEST QUOTE",
+          "href": "#"
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://www.gamulaattorneys.co.za/contact/"
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 0,
+      "caseStudies": 22,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:info@gamulaattorneys.co.za",
+        "mailto:info@gamulaattorneys.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://www.gamulaattorneys.co.za",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "WRITE SEARCH WORD...",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://www.gamulaattorneys.co.za/"
+        }
+      ]
+    },
+    "text": {
+      "body": " Call us: 031 302 0275/064 538 7263Email us: info@gamulaattorneys.co.za Attorneys | Lawyers | Durban Lawyers Toggle menu Skip to content Home Practice Areas Executive Summary Meet Our Director Contact Us WELCOME TO GAMULA ATTORNEYS The Law is the Public Conscience GAMULA Attorneys strive to be the principal providers of focused Legal services within the province of KwaZulu-Natal. VIEW MORE DETAILS WELCOME TO GAMULA ATTORNEYS The Law is the Public Conscience GAMULA Attorneys strive to be the principal providers of focused Legal services within the province of KwaZulu-Natal. VIEW MORE DETAILS Executive SummaryABOUT GAMULA ATTORNEYS GAMULA Attorneys has been formed by the Director of the firm, SITHEMBISO LAWRENCE MATHENJWA on the 31st of July 2019 as a new independent firm with a view to providing clients with excellent legal services at all times. The firm is based in Durban; the provision of professional services is not limited to Durban but extended to other parts of the KwaZulu-Natal Region, such as Richards Bay, Jozini, Vryheid, Pongola, Hlabisa and Pietermaritzburg. The firm is 200 meters to the Durban High Court. 031 302 0275064 538 7263info@gamulaattorneys.co.zaMORE DETAILS MAGISTERIAL DISTRICTS COVERED BY THE FIRM:Durban and surrounding areasEMpangeniRichards BayUlundiVryheidPietermaritzburgEshoweNongomaMtubatubaStangerESikhaleni We offer a Broad RangeLAW SERVICES CONVEYANCING - Transferring of immovable properties - Registration of immovable properties - Drafting of Tittle Deeds - Registration of Bonds and Cancellation thereofView Practice Detail LABOUR MATTERS - Handling of Disciplinary Matters for our clients. - Presiding Over Disciplinary Matters - Conducting Investigations - Prosecuting Over Disciplinary Matters View Practice Detail COMMERCIAL LITIGATION - Evictions - High Court and litigation - Magistrate Court litigation - Contract Management View Practice Detail ADMINISTRATION OF DECEASED ESTATES - Reporting of all deceased Assets to the Master of the High Court - Administration of the deceased estate - Distributing monies to the rightful and legal heirs of the deceased in terms of the Law and wills View Practice Detail CRIMINAL MATTERS - Appearing on behalf of our clients - Defending our clients to ensure that our client’s interest is protected at all costs - Assist our clients to negotiate a fee with Counsel in complex matters View Practice Detail CIVIL LITIGATION - Drafting of summons - Providing advice on Litigation matters - Defending our clients to ensure that the client’s interest is protected at all costs - Assist clients to negotiate a fee with Counsel (Advocates) in complex mattersView Practice Detail CORPORATE LAW & CONTRACT MANAGEMENT - Perusal of contracts and ensuring that our clients are not exposed through such contracts - Provide opinions on all corporate law matters - Opinions on labour related matters - Drafting of legislation, regulations, and policiesView Practice Detail COMMUNICATION INFRASTRUCTUREThe firm has made the following facilities available to ensure that communication is maintained at the highest level:Docex and P O Box/Private BagInternet and email servicesCourier Services IF YOU WOULD LIKE TO MAKE AN APPOINTMENTContact Gamula Attorneys. We promise we can help you! 031 302 0275 READ MORE REQUEST QUOTESend Us your Request INVESTIGATIONWe will investigate about your case CASE FIGHTWe will fight your case in court GAMULA Attorneys strive to be the principal providers of focused Legal services within the province of KwaZulu-Natal. QUICK LINKSHome Practice Areas Executive Summary Meet Our Director Contact Us PRACTICE AREASAdministration of Deceased Estates Civil & Criminal Litigation Commercial Litigation Conveyancing Corporate Law & Labour Matters Get in touch031 302 0275/064 538 7263info@gamulaattorneys.co.zawww.gamulaattorneys.co.za6th Floor, Suite 612, Salmon Grove Chambers, Anton Lembede Street, DurbanMon to Friday - 8am to 4pm Sat- 9:30am to 1pm (By appointment only) Copyright © 2021 Gamula Attorneys. All rights reserved. ",
+      "wordCount": 590,
+      "visible": "Call us: 031 302 0275/064 538 7263Email us: info@gamulaattorneys.co.za Skip to content HOME PRACTICE AREAS EXECUTIVE SUMMARY MEET OUR DIRECTOR CONTACT US WELCOME TO GAMULA ATTORNEYS The Law is the Public Conscience GAMULA Attorneys strive to be the principal providers of focused Legal services within the province of KwaZulu-Natal. Executive Summary ABOUT GAMULA ATTORNEYS GAMULA Attorneys has been formed by the Director of the firm, SITHEMBISO LAWRENCE MATHENJWA on the 31st of July 2019 as a new independent firm with a view to providing clients with excellent legal services at all times. The firm is based in Durban; the provision of professional services is not limited to Durban but extended to other parts of the KwaZulu-Natal Region, such as Richards Bay, Jozini, Vryheid, Pongola, Hlabisa and Pietermaritzburg. The firm is 200 meters to the Durban High Court. 031 302 0275 064 538 7263 info@gamulaattorneys.co.za MORE DETAILS MAGISTERIAL DISTRICTS COVERED BY THE FIRM: Durban and surrounding areas EMpangeni Richards Bay Ulundi Vryheid Pietermaritzburg Eshowe Nongoma Mtubatuba Stanger ESikhaleni We offer a Broad Range LAW SERVICES CONVEYANCING - Transferring of immovable properties - Registration of immovable properties - Drafting of Tittle Deeds - Registration of Bonds and Cancellation thereof VIEW PRACTICE DETAIL LABOUR MATTERS - Handling of Disciplinary Matters for our clients. - Presiding Over Disciplinary Matters - Conducting Investigations - Prosecuting Over Disciplinary Matters VIEW PRACTICE DETAIL COMMERCIAL LITIGATION - Evictions - High Court and litigation - Magistrate Court litigation - Contract Management VIEW PRACTICE DETAIL ADMINISTRATION OF DECEASED ESTATES - Reporting of all deceased Assets to the Master of the High Court - Administration of the deceased estate - Distributing monies to the rightful and legal heirs of the deceased in terms of the Law and wills VIEW PRACTICE DETAIL CRIMINAL MATTERS - Appearing on behalf of our clients - Defending our clients to ensure that our client’s interest is protected at all costs - Assist our clients to negotiate a fee with Counsel in complex matters VIEW PRACTICE DETAIL CIVIL LITIGATION - Drafting of summons - Providing advice on Litigation matters - Defending our clients to ensure that the client’s interest is protected at all costs - Assist clients to negotiate a fee with Counsel (Advocates) in complex matters VIEW PRACTICE DETAIL CORPORATE LAW & CONTRACT MANAGEMENT - Perusal of contracts and ensuring that our clients are not exposed through such contracts - Provide opinions on all corporate law matters - Opinions on labour related matters - Drafting of legislation, regulations, and policies VIEW PRACTICE DETAIL COMMUNICATION INFRASTRUCTURE The firm has made the following facilities available to ensure that communication is maintained at the highest level: Docex and P O Box/Private Bag Internet and email services Courier Services IF YOU WOULD LIKE TO MAKE AN APPOINTMENT Contact Gamula Attorneys. We promise we can help you! 031 302 0275 READ MORE REQUEST QUOTE Send Us your Request INVESTIGATION We will investigate about your case CASE FIGHT We will fight your case in court GAMULA Attorneys strive to be the principal providers of focused Legal services within the province of KwaZulu-Natal. QUICK LINKS Home Practice Areas Executive Summary Meet Our Director Contact Us PRACTICE AREAS Administration of Deceased Estates Civil & Criminal Litigation Commercial Litigation Conveyancing Corporate Law & Labour Matters GET IN TOUCH 031 302 0275/064 538 7263 info@gamulaattorneys.co.za www.gamulaattorneys.co.za 6th Floor, Suite 612, Salmon Grove Chambers, Anton Lembede Street, Durban Mon to Friday - 8am to 4pm Sat- 9:30am to 1pm (By appointment only) Copyright © 2021 Gamula Attorneys. All rights reserved.",
+      "visibleWordCount": 583
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 5738600,
+      "jsBytes": 1063051,
+      "cssBytes": 312491,
+      "imgBytes": 3789121,
+      "fontBytes": 535096,
+      "htmlBytes": 38841,
+      "mediaBytes": 0,
+      "requestCount": 91,
+      "largestJs": "js/rs6.min.js (401 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.gamulaattorneys.co.za/wp-content/uploads/2021/11/f723ef2e-39fa-4817-8235-4e66adca2393.png",
+          "kind": "img",
+          "bytes": 1787379
+        },
+        {
+          "url": "https://www.gamulaattorneys.co.za/wp-content/uploads/2021/11/dfd08115-be59-4e9a-8ea2-1766629f2091.png",
+          "kind": "img",
+          "bytes": 795121
+        },
+        {
+          "url": "https://www.gamulaattorneys.co.za/wp-content/uploads/2021/11/parallax2.png?id=11097",
+          "kind": "img",
+          "bytes": 427712
+        },
+        {
+          "url": "https://www.gamulaattorneys.co.za/wp-content/plugins/revslider/public/assets/js/rs6.min.js?ver=6.6.19",
+          "kind": "js",
+          "bytes": 410361
+        },
+        {
+          "url": "https://www.gamulaattorneys.co.za/wp-content/plugins/revslider/public/assets/js/rbtools.min.js?ver=6.6.19",
+          "kind": "js",
+          "bytes": 165339
+        },
+        {
+          "url": "https://www.gamulaattorneys.co.za/wp-content/themes/digitallaw/images/fwidget-bg.jpg",
+          "kind": "img",
+          "bytes": 99097
+        },
+        {
+          "url": "https://www.gamulaattorneys.co.za/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "kind": "js",
+          "bytes": 87553
+        },
+        {
+          "url": "https://www.gamulaattorneys.co.za/wp-content/plugins/revslider/public/assets/fonts/font-awesome/fonts/fontawesome-webfont.woff2?v=4.7.0",
+          "kind": "font",
+          "bytes": 77160
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 23,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#838383",
+          "weight": 277
+        },
+        {
+          "hex": "#449edd",
+          "weight": 202
+        },
+        {
+          "hex": "#282828",
+          "weight": 49
+        },
+        {
+          "hex": "#cbcbcb",
+          "weight": 37
+        },
+        {
+          "hex": "#181c49",
+          "weight": 28
+        },
+        {
+          "hex": "#2d2d2d",
+          "weight": 28
+        },
+        {
+          "hex": "#101940",
+          "weight": 14
+        },
+        {
+          "hex": "#2c2c2c",
+          "weight": 12
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "Poppins, \"Trebuchet MS\", Helvetica, sans-serif",
+        "sans-serif",
+        "Lora"
+      ],
+      "logoUrl": "https://www.gamulaattorneys.co.za/wp-content/uploads/2021/11/logo-gamula.jpg",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 265517,
+    "_rendered": true
+  }
+}

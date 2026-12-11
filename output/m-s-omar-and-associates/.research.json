@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:51:23.558Z",
+  "url": "msolaw.co.za",
+  "slug": "m-s-omar-and-associates",
+  "business": {
+    "name": "M.S Omar & Associates",
+    "location": "Durban CBD",
+    "sector": "Attorneys",
+    "website": "https://msolaw.co.za/",
+    "linkedin": "",
+    "phone": "(031) 306 3282",
+    "phoneRejected": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\m-s-omar-and-associates\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\m-s-omar-and-associates\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 4379,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\m-s-omar-and-associates\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\m-s-omar-and-associates\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 9344,
+      "docWidth": 443,
+      "innerWidth": 443
+    }
+  },
+  "signals": {
+    "input": "msolaw.co.za",
+    "fetchedAt": "2026-12-10T13:51:03.575Z",
+    "http": {
+      "finalUrl": "https://msolaw.co.za/",
+      "origin": "https://msolaw.co.za",
+      "status": 200,
+      "ttfbMs": 964,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "12687",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Thu, 10 Dec 2026 13:50:52 GMT",
+        "expires": "Wed, 17 Aug 2005 00:00:00 GMT",
+        "keep-alive": "timeout=2, max=100",
+        "last-modified": "Thu, 10 Dec 2026 13:50:53 GMT",
+        "p3p": "CP=\"NOI ADM DEV PSAi COM NAV OUR OTRo STP IND DEM\"",
+        "pragma": "no-cache",
+        "server": "Apache/2",
+        "set-cookie": "16dd112c4511df8f3cf746009ef3fcbe=46e22dc67f061eaa7774b0293aacbba2; path=/; secure; HttpOnly",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/7.4.33"
+      },
+      "server": "Apache/2",
+      "lastModified": "Thu, 10 Dec 2026 13:50:53 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "ftp.msolaw.co.za",
+      "validFrom": "Nov  6 07:03:26 2026 GMT",
+      "validTo": "Feb  4 07:03:25 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 56,
+      "altNames": [
+        "ftp.msolaw.co.za",
+        "mail.msolaw.co.za",
+        "msolaw.co.za",
+        "www.msolaw.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "MS Omar Attorneys - Attorneys and Conveyancers, Shariah & Islamic Finance",
+      "description": "M.S OMAR & ASSOCIATES. Attorneys and Conveyancers based in Durban, Kzn. We specialise in Shariah law, estates, litigation, Islamic Finance, Divorce",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "lang": "en",
+      "generator": "Joomla! - Open Source Content Management"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "Attorneys and Conveyancers",
+        "SUPPORT",
+        "The Zakaatability of Pension ,Provident and Retirement Annuity Funds, including the Question of Purification , in the Context of Voluntary and Compulsory Contributions of an Employee , Deducted at Source.",
+        "The Zakaatablity of Pension, Provident and Retirement Annuity Funds"
+      ],
+      "h3": [
+        "Featured Publications",
+        "Our Publications",
+        "More About Us",
+        "Our Publications",
+        "More Articles ...",
+        "Latest News",
+        "Articles Most Read",
+        "Our Services",
+        "Our Testimonials",
+        "Contact Us"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [
+      "The Islamic Law of Succession",
+      "Islamic law of Divorce",
+      "Selected Essays In Islamic Law",
+      "A Conceptual Framework For Islamic Insurance",
+      "Contemporary Issues",
+      "Family Law",
+      "I'tikaaf",
+      "Islamic Finance",
+      "Islamic Law of Succession",
+      "Zakat",
+      "online",
+      "Contemporary Issues In Islamic Banking & Finance",
+      "Rules of Zakat",
+      "The Rules of Itikaaf",
+      "Difference between Riba and Sale",
+      "MS Omar & Associates: Judgements",
+      "About Us",
+      "Practice Areas",
+      "Corporate & Commercial Law",
+      "Trusts Law",
+      "Estate Planning",
+      "Dispute Resolution",
+      "Labour Law",
+      "Conveyancing",
+      "Litigation"
+    ],
+    "images": {
+      "total": 13,
+      "missingAlt": 0,
+      "genericAlt": 1,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 83,
+      "uniquePaths": 37,
+      "paths": [
+        "/",
+        "/about-us",
+        "/services",
+        "/books",
+        "/2015-06-28-12-00-16",
+        "/2015-06-28-12-31-01",
+        "/sitemap",
+        "/contact-us",
+        "/books/contemporary-issues/arabic-book-fiqhi-discussions-on-contemporary-issues-detail",
+        "/books/islamic-law-of-succession/the-islamic-law-of-succession-detail",
+        "/books/family-law/islamic-law-of-divorce-detail",
+        "/books/zakat/selected-essays-in-islamic-law-detail",
+        "/books/islamic-finance/a-conceptual-framework-for-islamic-insurance-1-detail",
+        "/books/contemporary-issues",
+        "/books/family-law",
+        "/books/itikaaf",
+        "/books/islamic-finance",
+        "/books/islamic-law-of-succession",
+        "/books/zakat",
+        "/index.php/contact-us",
+        "/books/contemporary-issues/contemporary-issues-in-islamic-banking-finance-detail",
+        "/books/zakat/rules-of-zakat-detail",
+        "/books/itikaaf/the-rules-of-itikaaf-detail",
+        "/9-uncategorised/85-the-zakaatability-of-pension-provident-and-retirement-annuity-funds-including-the-question-of-purification-in-the-context-of-voluntary-and-compulsory-contributions-of-an-employee-deducted-at-source",
+        "/9-uncategorised/90-the-zakaatablity-of-pension-provident-and-retirement-annuity-funds",
+        "/9-uncategorised/91-zakah-treatment-of-shareholders-loans",
+        "/9-uncategorised/92-zakah-treatment-of-shares-in-listed-and-unlisted-companies",
+        "/9-uncategorised/93-summary-of-key-differences-between-conventional-and-islamic-banking",
+        "/9-uncategorised/94-fatwa-of-allamah-mufti-taqi-usmani-on-the-permissibility-of-covid-19-vaccinations",
+        "/9-uncategorised/95-on-lifetime-donations-by-parents-to-children-summary-of-shariah-law-perspectives",
+        "/2015-06-28-12-00-16/82-zakah/113-zakah-on-an-incomplete-commercial-development-as-at-the-zakah-valuation-date",
+        "/2015-06-28-12-31-01/9-uncategorised/111-foundational-difference-between-takaful-and-conventional-insurance",
+        "/2015-06-28-12-31-01/9-uncategorised/110-difference-between-riba-and-sale",
+        "/2015-06-28-12-31-01/9-uncategorised/109-permissibility-of-sale-of-goodwill-trademarks-patents-copyrights-and-intellectual-property-in-shariah-law",
+        "/2015-06-28-12-31-01/9-uncategorised/108-the-zakaatablity-of-pension-provident-and-retirement-annuity-funds-2",
+        "/2015-06-28-12-31-01/9-uncategorised/85-the-zakaatability-of-pension-provident-and-retirement-annuity-funds-including-the-question-of-purification-in-the-context-of-voluntary-and-compulsory-contributions-of-an-employee-deducted-at-source",
+        "/2015-06-28-12-31-01/14-sample-data-articles/73-ms-omar-associates-judgements"
+      ],
+      "estimatedPageCount": 37,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "FEATURED PUBLICATIONS · Arabic Book: Fiqhi Discussions On Contemporary Issues · The Islamic Law of Succession · Islamic law of Divorce · Selected Essays In Islamic Law",
+      "foldParts": [
+        "FEATURED PUBLICATIONS",
+        "Arabic Book: Fiqhi Discussions On Contemporary Issues",
+        "The Islamic Law of Succession",
+        "Islamic law of Divorce",
+        "Selected Essays In Islamic Law"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 27,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "insurance",
+        "legal",
+        "school",
+        "property"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Books",
+          "href": "/books"
+        },
+        {
+          "text": "Contact Us",
+          "href": "/contact-us"
+        },
+        {
+          "text": "Books",
+          "href": "/books"
+        },
+        {
+          "text": "Contact Us",
+          "href": "/contact-us"
+        }
+      ],
+      "primaryCtaText": "Books",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 1,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "/books/results,1-20?search=true",
+          "method": "get",
+          "fields": [
+            {
+              "name": "keyword",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://msolaw.co.za/books/results,1-20?search=true"
+        }
+      ]
+    },
+    "text": {
+      "body": " Attorneys and Conveyancers Linkedin HomeAbout UsPractice AreasBooksArticlesIn The NewsSitemapContact Us×HOMEABOUT USPRACTICE AREASBOOKSARTICLESIN THE NEWSSITEMAPCONTACT US Home 01 Featured Publications Arabic Book: Fiqhi Discussions On Contemporary Issues The Islamic Law of Succession Islamic law of Divorce Selected Essays In Islamic Law A Conceptual Framework For Islamic Insurance Previous12Next Our Publications Contemporary Issues Family Law I'tikaaf Islamic Finance Islamic Law of Succession Zakat More About Us MS Omar & Associates is a niche market law firm based in Durban which was established in July 1983 and specializes in all aspects of Corporate and Commercial law, Family Law, Trusts Law, Estate Planning, Litigation, Dispute Resolution, Labour Law, Conveyancing and Shariah law including Islamic Finance. SUPPORT Don’t hesitate to contact M.S Omar & Associates regarding any questions you have or for further information. You can reach us online, or by calling (031) 306 3282 Our Publications Contemporary Issues In Islamic Banking & Finance Rules of Zakat The Rules of Itikaaf Islamic law of Divorce The Islamic Law of Succession Arabic Book: Fiqhi Discussions On Contemporary Issues The Zakaatability of Pension ,Provident and Retirement Annuity Funds, including the Question of Purification , in the Context of Voluntary and Compulsory Contributions of an Employee , Deducted at Source. 1. The purpose of a pension, provident , retirement annuity , preservation or similar fund , registered , in terms of applicable legislation is to provide annuities or lump sum payments for members or former members of the relevant fund upon their reaching their retirement dates , or for the dependants of such persons upon the death of those persons. ( hereafter referred to as \" the fund\" ) 2. A fund is a separate legal or juristic person, with power to exercise its powers and perform its functions , in terms of its rules. The registered rules of the fund inter alia bind the members and the fund, and on any person who claims under the rules. A member of the fund is legally entitled to the payment of a benefit , only in accordance with the rules of the fund. All the underlying moneys and assets of the fund are owned by and vest in the fund, as a separate legal entity. The affairs of the fund are managed by the board of trustees in accordance with the applicable laws and the rules of the fund. 3. Against this very brief background , the critical question arises: How does one treat , for Zakah purposes , the benefit that the employee- member of the fund is legally entitled to, on termination of his or her membership, in accordance with the rules of the fund? How does one characterize such legal right from a Shariah perspective, bearing in mind that the assets of the fund are legally owned by the fund.? 4. Does the answer to the question depend upon whether the employee - member's participation in the fund is compulsory or voluntary ? 5. In the case of compulsory participation, it is normally a binding invariable term of employment , for the member to participate in the fund , which is designated by the employer. On this imposed contractual basis, the monthly employee contribution is deducted from the member's earnings at source, and paid over to the fund. The effect of this is that the employee has not become the owner of the contribution so deducted and transferred to the fund. In the Hanafi school, the employee only becomes the owner of his or her salary, upon receipt or possession thereof. Prior to such possession, the employee only has a valid contractual claim for payment thereof. الأجرة لا تملك بالعقد بل بالتعجيل او بشرطه او بالاستيفاء او بالتمكن يعنى لا يملك الأجرة الا بواحد من هذه الأربعة والمراد انه لا يستحقها المؤجر الا بذالك... لانها لو كانت دينا لا يقال انه ملكه المؤجر قبل قبضه وإذا استحقها المؤجر قبل قبضها فله المطالبة بها....( البحر الراءق ) 6. The excess growth over and above the employee’s compulsory contributions , paid to him or her , is classified in Shariah , as part of services rendered in the past, bearing in mind that he or she has a valid contractual claim to the same, and is therefore treated as halaal, irrespective of the source of accrual. 7. Zakah is accordingly paid on the total amount paid by the relevant Fund to the employee concerned, in the year of receipt, and not for prior , preceding years, in the view of Imam Abu Hanifah ra. However, it is preferable to pay for previous years, in accordance with the view of Imams Abu Yusuf and Muhammad, who state that Zakah is payable on all categories of debts. قال أبو يوسف و محمد : الديون كلها سواء و كلها قوية تجب الزكاة فيها قبل القبض... بداءع الصنايع 8. The aforesaid principles also apply to voluntary at- source deductions: that is, deductions of contributions effected voluntarily by an employee at source, in respect of his own election to subscribe to a voluntary pension, provident and retirement annuity fund. The reason for this, is that the employee’s consent on earnings or funds not yet owned by him, cannot have any Shari’ consequence. 9. However, in the voluntary situation, since there is a degree of tashabbuh ( resemblance), with Riba in the consent , on the part of the employee concerned , to the monthly deduction from his or her remuneration, it is cautious to dispose of the excess growth to charity ( unless ofcourse , the employee concerned has elected that his or her monthly contributions be invested in a Shariah Compliant Fund). 10. The aforegoing only applies to deductions at source, effected by an employee, in the context of a voluntary or compulsory participation in a fund. 11. Once the fund value or proceeds in question, are however transferred by the Fund to any avenue , upon which the the employee concerned has control of disposal, then the funds are deemed to be in his Shari’ possession for all purposes, including the payment of Zakah. In such event, the employee will be responsible to ensure that the proceeds , if transferred to another fund, are invested in Shariah compliant investments. Any impermissible receipts in this situation will have to be purified. 12. This is the gist of the fatwa of Hadhrath Mawlana Mufti Muhammad Shafi Saheb and other luminaries, published under the title , The Zakaatibility Of Provident Fund and the Issue of Interest.” And Allah Knows Best M. S.Omar Durban 2 December 2018 ( I am indebted to my teacher, the distinguished jurist, Mufti Taqi Usmani for his valuable input , particularly in correctly interpreting the fatwa of his Honorable father , Mufti Shafi ra, the former Grand Mufti of Pakistan) The Zakaatablity of Pension, Provident and Retirement Annuity Funds 1. The different situations are summarized below. 2.Where the person is employed in the public or private sector, and membership of a pension or provident fund forms part of the contract of employment, with the monthly contributions being deducted from his or her salary at source: Zakah is only payable, in the year of receipt when the employee receives possession or control of the lump sum benefit. In such event, the net amount so received, after payment of prescribed taxes, will be added to the aggregate value of the Zakaatable assets( gold and silver + cash + stock + sound debts) and Zakah must be payable on the remaining unexpended amount thereof, on the relevant Zakah valuation date, at the end of the year.No Zakah is payable for preceding years. و انما تجب الزكاة فيما يبقى عند نهاية الحول بضمه الى الموجودات الزكوية الاخرى و تزكيته 3. In this situation, the contribution so deducted at source, is not deemed to be owned by the employee, who has, prior to the deduction, only a valid claim thereto. .لا يقال انه ملكه الموءجر قبل قبضها فله المطالبة بها : ) البحرالراءق 4. In the case of a self-employed person, different considerations apply. In this case, if the person voluntarily subscribes to a retirement annuity fund, Zakah is payable each year on the Fund value which must be added to the aggregate value of the Zakaatable assets as at the relevant valuation date. يوم وجوب الزكاة The reason is that this voluntary arrangement is analogous to a low risk fixed deposit, or, bond, for a predetermined period, the interest being impermissible. The fact that the funds are not accessible until the member reaches the age of 55, or otherwise, has no Shari consequence for Zakah purposes, in this context. هذا بمنزلة السندات او ودائع لاجل 5. If the net lump-sum proceeds at maturity, due to a member, upon retirement, are received or controlled by the beneficiary, and are then invested, so as to provide a living annuity, then, in such event, the member must pay Zakah each year on the capital value of the investment. In addition, any unexpended balance remaining on his or her periodic income drawdown will be added to his aggregate Zakaatable assets on his Zakah valuation date, at the end of the year. و يزكى ما يبقى بضمه إلى الموجودات الزكوية الاخرى يوم وجوب الزكاة عند نهاية الحول And Allah Knows Best M S Omar 8 May 2021 More Articles ... Zakah Treatment of Shareholders Loans Zakah Treatment of Shares in Listed and Unlisted Companies Summary of Key Differences Between Conventional and Islamic Banking Fatwa of Allamah Mufti Taqi Usmani حفظه الله on the Permissibility of Covid 19 Vaccinations On Lifetime Donations by Parents to Children: Summary of Shariah Law Perspectives Page 1 of 14 StartPrev12345678910NextEnd Latest News Zakah on an Incomplete Commercial Development, as at the Zakah Valuation Date Foundational Difference between Takaful and Conventional Insurance Difference between Riba and Sale Permissibility of Sale of Goodwill , Trademarks , Patents, Copyrights and Intellectual Property in Shariah Law. The Zakaatablity of Pension, Provident and Retirement Annuity Funds Articles Most Read The Zakaatability of Pension ,Provident and Retirement Annuity Funds, including the Question of Purification , in the Context of Voluntary and Compulsory Contributions of an Employee , Deducted at Source. MS Omar & Associates: Judgements About Us Permissibility of Sale of Goodwill , Trademarks , Patents, Copyrights and Intellectual Property in Shariah Law. Practice Areas Our Services Corporate & Commercial LawFamily LawTrusts Law Estate PlanningDispute Resolution Labour LawConveyancingLitigation Our Testimonials I personally know the honourable Shaykh Mahomed Shoaib Omar for over thirty years. I found him to be an ardent seeker of knowledge, quick of mind & constantly devoted to the study of the books of fiqh & has written himself a number of papers. He has been amongst the foremost participants in drafting the Muslim Personal Law for S.Africa, so that it may be enforced there; and the majority of local Ulama have endorsed this. ~ Mufti Taqi Uthmani Contact Us M.S OMAR & ASSOCIATES Attorneys and ConveyancersSuite 1603, 16th FloorNedbank House30 Ingcuce Street (formerly Albert Street)Durban, South Africa Tel (031) 306 3282 HomeAbout UsPractice AreasBooksArticlesIn The NewsSitemapContact Us © 2018. M.S Omar & Associates. All rights reserved. Website Design by info@refraction.co.za ",
+      "wordCount": 1843,
+      "visible": "Attorneys and Conveyancers Linkedin HOME ABOUT US PRACTICE AREAS BOOKS ARTICLES IN THE NEWS SITEMAP CONTACT US Home 0 1 FEATURED PUBLICATIONS Arabic Book: Fiqhi Discussions On Contemporary Issues The Islamic Law of Succession Islamic law of Divorce Selected Essays In Islamic Law 12 Next OUR PUBLICATIONS Contemporary Issues Family Law I'tikaaf Islamic Finance Islamic Law of Succession Zakat MORE ABOUT US MS Omar & Associates is a niche market law firm based in Durban which was established in July 1983 and specializes in all aspects of Corporate and Commercial law, Family Law, Trusts Law, Estate Planning, Litigation, Dispute Resolution, Labour Law, Conveyancing and Shariah law including Islamic Finance. SUPPORT Don’t hesitate to contact M.S Omar & Associates regarding any questions you have or for further information. You can reach us online, or by calling (031) 306 3282 Our Publications Contemporary Issues In Islamic Banking & Finance Rules of Zakat The Rules of Itikaaf Islamic law of Divorce The Islamic Law of Succession Arabic Book: Fiqhi Discussions On Contemporary Issues The Zakaatability of Pension ,Provident and Retirement Annuity Funds, including the Question of Purification , in the Context of Voluntary and Compulsory Contributions of an Employee , Deducted at Source. 1. The purpose of a pension, provident , retirement annuity , preservation or similar fund , registered , in terms of applicable legislation is to provide annuities or lump sum payments for members or former members of the relevant fund upon their reaching their retirement dates , or for the dependants of such persons upon the death of those persons. ( hereafter referred to as \" the fund\" ) 2. A fund is a separate legal or juristic person, with power to exercise its powers and perform its functions , in terms of its rules. The registered rules of the fund inter alia bind the members and the fund, and on any person who claims under the rules. A member of the fund is legally entitled to the payment of a benefit , only in accordance with the rules of the fund. All the underlying moneys and assets of the fund are owned by and vest in the fund, as a separate legal entity. The affairs of the fund are managed by the board of trustees in accordance with the applicable laws and the rules of the fund. 3. Against this very brief background , the critical question arises: How does one treat , for Zakah purposes , the benefit that the employee- member of the fund is legally entitled to, on termination of his or her membership, in accordance with the rules of the fund? How does one characterize such legal right from a Shariah perspective, bearing in mind that the assets of the fund are legally owned by the fund.? 4. Does the answer to the question depend upon whether the employee - member's participation in the fund is compulsory or voluntary ? 5. In the case of compulsory participation, it is normally a binding invariable term of employment , for the member to participate in the fund , which is designated by the employer. On this imposed contractual basis, the monthly employee contribution is deducted from the member's earnings at source, and paid over to the fund. The effect of this is that the employee has not become the owner of the contribution so deducted and transferred to the fund. In the Hanafi school, the employee only becomes the owner of his or her salary, upon receipt or possession thereof. Prior to such possession, the employee only has a valid contractual claim for payment thereof. الأجرة لا تملك بالعقد بل بالتعجيل او بشرطه او بالاستيفاء او بالتمكن يعنى لا يملك الأجرة الا بواحد من هذه الأربعة والمراد انه لا يستحقها المؤجر الا بذالك... لانها لو كانت دينا لا يقال انه ملكه المؤجر قبل قبضه وإذا استحقها المؤجر قبل قبضها فله المطالبة بها....( البحر الراءق ) 6. The excess growth over and above the employee’s compulsory contributions , paid to him or her , is classified in Shariah , as part of services rendered in the past, bearing in mind that he or she has a valid contractual claim to the same, and is therefore treated as halaal, irrespective of the source of accrual. 7. Zakah is accordingly paid on the total amount paid by the relevant Fund to the employee concerned, in the year of receipt, and not for prior , preceding years, in the view of Imam Abu Hanifah ra. However, it is preferable to pay for previous years, in accordance with the view of Imams Abu Yusuf and Muhammad, who state that Zakah is payable on all categories of debts. قال أبو يوسف و محمد : الديون كلها سواء و كلها قوية تجب الزكاة فيها قبل القبض... بداءع الصنايع 8. The aforesaid principles also apply to voluntary at- source deductions: that is, deductions of contributions effected voluntarily by an employee at source, in respect of his own election to subscribe to a voluntary pension, provident and retirement annuity fund. The reason for this, is that the employee’s consent on earnings or funds not yet owned by him, cannot have any Shari’ consequence. 9. However, in the voluntary situation, since there is a degree of tashabbuh ( resemblance), with Riba in the consent , on the part of the employee concerned , to the monthly deduction from his or her remuneration, it is cautious to dispose of the excess growth to charity ( unless ofcourse , the employee concerned has elected that his or her monthly contributions be invested in a Shariah Compliant Fund). 10. The aforegoing only applies to deductions at source, effected by an employee, in the context of a voluntary or compulsory participation in a fund. 11. Once the fund value or proceeds in question, are however transferred by the Fund to any avenue , upon which the the employee concerned has control of disposal, then the funds are deemed to be in his Shari’ possession for all purposes, including the payment of Zakah. In such event, the employee will be responsible to ensure that the proceeds , if transferred to another fund, are invested in Shariah compliant investments. Any impermissible receipts in this situation will have to be purified. 12. This is the gist of the fatwa of Hadhrath Mawlana Mufti Muhammad Shafi Saheb and other luminaries, published under the title , The Zakaatibility Of Provident Fund and the Issue of Interest.” And Allah Knows Best M. S.Omar Durban 2 December 2018 ( I am indebted to my teacher, the distinguished jurist, Mufti Taqi Usmani for his valuable input , particularly in correctly interpreting the fatwa of his Honorable father , Mufti Shafi ra, the former Grand Mufti of Pakistan) The Zakaatablity of Pension, Provident and Retirement Annuity Funds 1. The different situations are summarized below. 2.Where the person is employed in the public or private sector, and membership of a pension or provident fund forms part of the contract of employment, with the monthly contributions being deducted from his or her salary at source: Zakah is only payable, in the year of receipt when the employee receives possession or control of the lump sum benefit. In such event, the net amount so received, after payment of prescribed taxes, will be added to the aggregate value of the Zakaatable assets( gold and silver + cash + stock + sound debts) and Zakah must be payable on the remaining unexpended amount thereof, on the relevant Zakah valuation date, at the end of the year.No Zakah is payable for preceding years. و انما تجب الزكاة فيما يبقى عند نهاية الحول بضمه الى الموجودات الزكوية الاخرى و تزكيته 3. In this situation, the contribution so deducted at source, is not deemed to be owned by the employee, who has, prior to the deduction, only a valid claim thereto. .لا يقال انه ملكه الموءجر قبل قبضها فله المطالبة بها : ) البحرالراءق 4. In the case of a self-employed person, different considerations apply. In this case, if the person voluntarily subscribes to a retirement annuity fund, Zakah is payable each year on the Fund value which must be added to the aggregate value of the Zakaatable assets as at the relevant valuation date. يوم وجوب الزكاة The reason is that this voluntary arrangement is analogous to a low risk fixed deposit, or, bond, for a predetermined period, the interest being impermissible. The fact that the funds are not accessible until the member reaches the age of 55, or otherwise, has no Shari consequence for Zakah purposes, in this context. هذا بمنزلة السندات او ودائع لاجل 5. If the net lump-sum proceeds at maturity, due to a member, upon retirement, are received or controlled by the beneficiary, and are then invested, so as to provide a living annuity, then, in such event, the member must pay Zakah each year on the capital value of the investment. In addition, any unexpended balance remaining on his or her periodic income drawdown will be added to his aggregate Zakaatable assets on his Zakah valuation date, at the end of the year. و يزكى ما يبقى بضمه إلى الموجودات الزكوية الاخرى يوم وجوب الزكاة عند نهاية الحول And Allah Knows Best M S Omar 8 May 2021 More Articles ... Zakah Treatment of Shareholders Loans Zakah Treatment of Shares in Listed and Unlisted Companies Summary of Key Differences Between Conventional and Islamic Banking Fatwa of Allamah Mufti Taqi Usmani حفظه الله on the Permissibility of Covid 19 Vaccinations On Lifetime Donations by Parents to Children: Summary of Shariah Law Perspectives Page 1 of 14 Start Prev 1 2 3 4 5 6 7 8 9 10 Next End LATEST NEWS Zakah on an Incomplete Commercial Development, as at the Zakah Valuation Date Foundational Difference between Takaful and Conventional Insurance Difference between Riba and Sale Permissibility of Sale of Goodwill , Trademarks , Patents, Copyrights and Intellectual Property in Shariah Law. The Zakaatablity of Pension, Provident and Retirement Annuity Funds ARTICLES MOST READ The Zakaatability of Pension ,Provident and Retirement Annuity Funds, including the Question of Purification , in the Context of Voluntary and Compulsory Contributions of an Employee , Deducted at Source. MS Omar & Associates: Judgements About Us Permissibility of Sale of Goodwill , Trademarks , Patents, Copyrights and Intellectual Property in Shariah Law. Practice Areas OUR SERVICES Corporate & Commercial Law Family Law Trusts Law Estate Planning Dispute Resolution Labour Law Conveyancing Litigation OUR TESTIMONIALS I personally know the honourable Shaykh Mahomed Shoaib Omar for over thirty years. I found him to be an ardent seeker of knowledge, quick of mind & constantly devoted to the study of the books of fiqh & has written himself a number of papers. He has been amongst the foremost participants in drafting the Muslim Personal Law for S.Africa, so that it may be enforced there; and the majority of local Ulama have endorsed this. ~ Mufti Taqi Uthmani CONTACT US M.S OMAR & ASSOCIATES Attorneys and Conveyancers Suite 1603, 16th Floor Nedbank House 30 Ingcuce Street (formerly Albert Street) Durban, South Africa Tel (031) 306 3282 HomeAbout UsPractice AreasBooksArticlesIn The NewsSitemapContact Us © 2018. M.S Omar & Associates. All rights reserved. Website Design by info@refraction.co.za",
+      "visibleWordCount": 1863
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 949912,
+      "jsBytes": 339178,
+      "cssBytes": 116862,
+      "imgBytes": 382649,
+      "fontBytes": 98536,
+      "htmlBytes": 12687,
+      "mediaBytes": 0,
+      "requestCount": 54,
+      "largestJs": "js/mootools-more.js (231 KB)",
+      "heaviest": [
+        {
+          "url": "https://msolaw.co.za/media/system/js/mootools-more.js",
+          "kind": "js",
+          "bytes": 236825
+        },
+        {
+          "url": "https://msolaw.co.za/images/slides/shariah_law_service.jpg",
+          "kind": "img",
+          "bytes": 77157
+        },
+        {
+          "url": "https://msolaw.co.za/images/slides/shariah_law_service.jpg?1796910658739",
+          "kind": "img",
+          "bytes": 77157
+        },
+        {
+          "url": "https://msolaw.co.za/images/slides/MSO-legal_services.jpg",
+          "kind": "img",
+          "bytes": 74802
+        },
+        {
+          "url": "https://msolaw.co.za/images/slides/MSO-legal_services.jpg?1796910658556",
+          "kind": "img",
+          "bytes": 74802
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,700,800,600&subset=latin",
+          "kind": "css",
+          "bytes": 57895
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6F.woff2",
+          "kind": "font",
+          "bytes": 50216
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+          "kind": "font",
+          "bytes": 48320
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 1,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#353535",
+          "weight": 338
+        },
+        {
+          "hex": "#29ac89",
+          "weight": 119
+        },
+        {
+          "hex": "#858585",
+          "weight": 90
+        },
+        {
+          "hex": "#ebebeb",
+          "weight": 25
+        },
+        {
+          "hex": "#555555",
+          "weight": 11
+        },
+        {
+          "hex": "#f1f1f1",
+          "weight": 10
+        },
+        {
+          "hex": "#343434",
+          "weight": 8
+        },
+        {
+          "hex": "#1f807a",
+          "weight": 8
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#29ac89",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Open Sans\", Arial, Helvetica, sans-serif",
+        "\"Times New Roman\"",
+        "\"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      ],
+      "logoUrl": "https://msolaw.co.za/images/logo-law.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 52111,
+    "_rendered": true
+  }
+}

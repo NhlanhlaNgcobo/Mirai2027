@@ -1,0 +1,14 @@
+{
+  "images": [
+    { "name": "w116", "src": "https://www.baysidegroup.co.za/wp-content/uploads/2024/08/116-bay.jpg", "width": 552 },
+    { "name": "w100", "src": "https://www.baysidegroup.co.za/wp-content/uploads/2024/08/Bayside-West-Durban-min-copy.jpg", "width": 900, "crop": { "left": 0.22, "right": 0.18 } },
+    { "name": "w110", "src": "https://www.baysidegroup.co.za/wp-content/uploads/2024/08/110.jpg", "width": 552 },
+    { "name": "w121", "src": "https://www.baysidegroup.co.za/wp-content/uploads/2024/08/121.jpg", "width": 552 },
+    { "name": "w127", "src": "https://www.baysidegroup.co.za/wp-content/uploads/2024/12/room-1.webp", "width": 900 },
+    { "name": "p14", "src": "https://www.baysidegroup.co.za/wp-content/uploads/2024/07/14-monty-naicker.jpg", "width": 900 },
+    { "name": "r97", "src": "https://www.baysidegroup.co.za/wp-content/uploads/2024/08/russell-street.jpg", "width": 552 },
+    { "name": "room116", "src": "https://www.baysidegroup.co.za/wp-content/uploads/2024/07/116-booking-01-copy-min.jpg", "width": 1000 },
+    { "name": "room127", "src": "https://www.baysidegroup.co.za/wp-content/uploads/2024/12/room-3.webp", "width": 1000 },
+    { "name": "wimpy", "src": "https://www.baysidegroup.co.za/wp-content/uploads/2024/11/WIMPYWEST-1.jpg", "width": 1281 }
+  ]
+}

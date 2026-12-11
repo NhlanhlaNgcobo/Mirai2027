@@ -1,0 +1,9 @@
+{
+  "images": [
+    { "name": "belt", "src": "https://abassa.co.za/wp-content/uploads/2024/11/WhatsApp-Image-2023-02-23-at-12.18.39-1-1.jpg", "width": 1000 },
+    { "name": "tape", "src": "https://abassa.co.za/wp-content/uploads/2015/09/1877-VIKING-MEASURING-TAPE-10MT-X-25MM.jpg", "width": 480, "crop": { "left": 0.04, "right": 0.04, "top": 0.05, "bottom": 0.04 } },
+    { "name": "scissors", "src": "https://abassa.co.za/wp-content/uploads/2015/11/2217-SCISSORS-TAILOR-PAFF-TSS-12.jpg", "width": 480, "crop": { "left": 0.06, "right": 0.06, "top": 0.1, "bottom": 0.1 } },
+    { "name": "pliers", "src": "https://abassa.co.za/wp-content/uploads/2017/07/2866-PLIERS-COMBINATION-6.jpg", "width": 480, "crop": { "left": 0.02, "right": 0.02, "top": 0.14, "bottom": 0.14 } },
+    { "name": "gloves", "src": "https://abassa.co.za/wp-content/uploads/2015/09/550-GLOVES-LEATHER-YELLOW.jpg", "width": 480, "crop": { "left": 0.12, "right": 0.12, "top": 0.08, "bottom": 0.08 } }
+  ]
+}

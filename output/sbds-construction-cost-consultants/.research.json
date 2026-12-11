@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T15:28:23.989Z",
+  "url": "sbds.co.za",
+  "slug": "sbds-construction-cost-consultants",
+  "business": {
+    "name": "SBDS Construction Cost Consultants",
+    "location": "Durban",
+    "sector": "Quantity surveying & construction cost consulting",
+    "website": "https://www.sbdsjnb.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No principal named publicly - ask who owns the website."
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\sbds-construction-cost-consultants\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\sbds-construction-cost-consultants\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 1349,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\sbds-construction-cost-consultants\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\sbds-construction-cost-consultants\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 1337,
+      "docWidth": 320,
+      "innerWidth": 320
+    }
+  },
+  "signals": {
+    "input": "sbds.co.za",
+    "fetchedAt": "2026-09-14T15:27:17.563Z",
+    "http": {
+      "finalUrl": "https://www.sbdsjnb.co.za/",
+      "origin": "https://www.sbdsjnb.co.za",
+      "status": 200,
+      "ttfbMs": 1999,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": true,
+      "headers": {
+        "age": "576992",
+        "cache-control": "private,max-age=0,must-revalidate",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-language": "en",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 15:26:33 GMT",
+        "etag": "W/\"0f353d53a652e378213e95e40e6ab29f\"",
+        "link": "<https://static.parastorage.com/>; rel=preconnect; crossorigin, <https://static.parastorage.com/>; rel=preconnect, <https://static.wixstatic.com/>; rel=preconnect; crossorigin, <https://static.wixstatic.com/>; rel=preconnect, <https://siteassets.parastorage.com>; rel=preconnect; crossorigin",
+        "server": "Pepyaka",
+        "server-timing": "cache;desc=hit, varnish;desc=hit, dc;desc=sea1",
+        "set-cookie": "XSRF-TOKEN=1789399593|hS7kSSNtTxov; Path=/; Domain=www.sbdsjnb.co.za; Secure; SameSite=None",
+        "strict-transport-security": "max-age=31556952",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "x-cache-status": "HIT",
+        "x-content-type-options": "nosniff",
+        "x-meta-site-id": "b0d39d72-856f-4631-a829-065216e7ba5e",
+        "x-seen-by": "ui2Pjuc3zC1HEw7V2qXeyh9slopJdhD+WySraMrpIY8=,Ua1iSBCTq7qSXjmRCGE1NzUp1CI9a48MsxQnrWjIUS9hSWkbv3ze8Gq9XensZHciasxmO49Ws+MOyBsfq3FSyJSO4uqXZys+RCLJLnoysbc=,2d58ifebGbosy5xc+FRaloAWOuuY66mD1R8NefFDu3PqgUrWGlvO1Mftczt8rHeqH5CahN25DLfTcoHDYg14jQ==,2UNV7KOq4oGjA5+PKsX47ECQPVwlNvMJ3BpySO/DZXM=,2UNV7KOq4oGjA5+PKsX47HqjR+6CNmn/ng3r7CWVjR4=",
+        "x-wix-request-id": "1789399593.625153669461426"
+      },
+      "server": "Pepyaka",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "*.sbds.co.za",
+      "validFrom": "Aug  8 18:09:14 2026 GMT",
+      "validTo": "Nov  6 18:09:13 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 53,
+      "altNames": [
+        "*.sbds.co.za"
+      ],
+      "coversHost": false,
+      "valid": false
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Quantity Surveyors | SBDS Construction Cost Consultants",
+      "description": "SBDS Quantity Surveyors are Professional Construction Cost Consultants with over 49 years experience in commercial, residential, educational, infrastructure as well as luxury housing projects.",
+      "canonical": "https://www.sbdsjnb.co.za",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en",
+      "generator": "Wix.com Website Builder"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "",
+      "ogTitle": "Quantity Surveyors | SBDS Construction Cost Consultants"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [
+        "INTRODUCTION"
+      ],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 7,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 9,
+      "uniquePaths": 6,
+      "paths": [
+        "/",
+        "/about-us",
+        "/services",
+        "/project-gallery",
+        "/contact-us",
+        "/copy-of-about-us"
+      ],
+      "estimatedPageCount": 6,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "construction",
+        "engineering",
+        "transport",
+        "property"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://www.sbdsjnb.co.za/contact-us"
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [
+        "derbolt-components-registry\",2609:\"imagePlaceholder\",2616:\"linkUtilsService\",2624:\"group_2\",2689:\"TPABaseComponent\",2735"
+      ],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " top of pageHomeAbout UsServicesProject GalleryContact UsMoreUse tab to navigate through the menu items.INTRODUCTIONSBDS originated from a practice which was established in 1945 by Henry Muller. The practice expanded by merging with or absorbing various other practices of a similar nature. When Henry Muller retired in 1971, the four remaining partners renamed the practice Southby Bihl Detert and Slade. This title was re-styled to SBDS Quantity Surveyors in March 1996. The practice has grown substantially since its early days and today provides a wide range of construction cost management services in the infrastructure, building and civil engineering fields. SBDS is located in various centres in Southern Africa namely - Johannesburg, Cape Town, Durban, and Vryburg in South Africa and Windhoek in Namibia. Johannesburg+27 (11) 884 3236Cape Town+27 (21) 426 0322Durban+27 (31) 562 1780Vryburg+27 (53) 927 6004Windhoek+264 (61) 23 7205©2025 by SBDS Quantity Surveyors. Privacy Policy - PAIA bottom of page ",
+      "wordCount": 149,
+      "visible": "Home About Us Services Project Gallery Contact Us INTRODUCTION SBDS originated from a practice which was established in 1945 by Henry Muller. The practice expanded by merging with or absorbing various other practices of a similar nature. When Henry Muller retired in 1971, the four remaining partners renamed the practice Southby Bihl Detert and Slade. This title was re-styled to SBDS Quantity Surveyors in March 1996. The practice has grown substantially since its early days and today provides a wide range of construction cost management services in the infrastructure, building and civil engineering fields. SBDS is located in various centres in Southern Africa namely - Johannesburg, Cape Town, Durban, and Vryburg in South Africa and Windhoek in Namibia. Johannesburg +27 (11) 884 3236 Cape Town +27 (21) 426 0322 Durban +27 (31) 562 1780 Vryburg +27 (53) 927 6004 Windhoek +264 (61) 23 7205 ©2025 by SBDS Quantity Surveyors. Privacy Policy - PAIA ",
+      "visibleWordCount": 153
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 1313798,
+      "jsBytes": 634423,
+      "cssBytes": 0,
+      "imgBytes": 157849,
+      "fontBytes": 93052,
+      "htmlBytes": 395600,
+      "mediaBytes": 0,
+      "requestCount": 60,
+      "largestJs": "dist/clientWorker.4452910a.bundle.min.js (161 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.sbdsjnb.co.za/",
+          "kind": "html",
+          "bytes": 395600
+        },
+        {
+          "url": "https://www.sbdsjnb.co.za/_partials/wix-thunderbolt/dist/clientWorker.4452910a.bundle.min.js",
+          "kind": "js",
+          "bytes": 164943
+        },
+        {
+          "url": "https://static.wixstatic.com/media/62f26520e99441c6804b83aaf5423953.jpg/v1/fill/w_980,h_800,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/62f26520e99441c6804b83aaf5423953.jpg",
+          "kind": "img",
+          "bytes": 144950
+        },
+        {
+          "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.cc56b4b4.bundle.min.js",
+          "kind": "js",
+          "bytes": 57749
+        },
+        {
+          "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_6.b061daac.chunk.min.js",
+          "kind": "js",
+          "bytes": 57257
+        },
+        {
+          "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.91eb21e0.bundle.min.js",
+          "kind": "js",
+          "bytes": 43669
+        },
+        {
+          "url": "https://static.parastorage.com/unpkg/react-dom@18.3.1/umd/react-dom.production.min.js",
+          "kind": "js",
+          "bytes": 42906
+        },
+        {
+          "url": "https://static.parastorage.com/services/wix-thunderbolt/dist/domStore.ece10f59.chunk.min.js",
+          "kind": "js",
+          "bytes": 32161
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain; charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml; charset=utf-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org/",
+          "@type": "LocalBusiness",
+          "name": "SBDS Quantity Surveyors",
+          "url": "https://www.sbdsjnb.co.za",
+          "image": "https://static.wixstatic.com/media/56b0a5_4195f81382054e109430b32b282d7a8c~mv2.png",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "ZA",
+            "addressLocality": "Sandton",
+            "addressRegion": "GP",
+            "postalCode": "2057",
+            "streetAddress": "173 Rivonia Road"
+          },
+          "telephone": "0118843236"
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "WebSite",
+          "name": "SBDS",
+          "url": "https://www.sbdsjnb.co.za"
+        }
+      ],
+      "types": [
+        "LocalBusiness",
+        "PostalAddress",
+        "WebSite"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#0000ee",
+          "weight": 71
+        },
+        {
+          "hex": "#6dc7bb",
+          "weight": 14
+        },
+        {
+          "hex": "#444444",
+          "weight": 6
+        },
+        {
+          "hex": "#ede9e1",
+          "weight": 1
+        },
+        {
+          "hex": "#0f0f0f",
+          "weight": 1
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#6dc7bb",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Arial, Helvetica, sans-serif",
+        "\"Times New Roman\"",
+        "helvetica-w01-light, sans-serif"
+      ],
+      "logoUrl": "https://static.wixstatic.com/media/2424e1_34bc091cab804d5097d9f49778abbcc6~mv2.jpg/v1/fill/w_475,h_218,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Approved_Gauteng%20Logo.jpg",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 395600,
+    "_rendered": true
+  }
+}

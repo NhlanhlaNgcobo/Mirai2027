@@ -1,0 +1,1391 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:02:48.088Z",
+  "url": "abassa.co.za",
+  "slug": "a-bassa-and-sons",
+  "business": {
+    "name": "A.Bassa & Sons",
+    "location": "Durban CBD",
+    "sector": "Hardware and household wholesaler",
+    "website": "https://abassa.co.za/",
+    "linkedin": "",
+    "phone": "031 306 2667",
+    "phoneRejected": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\a-bassa-and-sons\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\a-bassa-and-sons\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 6369,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\a-bassa-and-sons\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\a-bassa-and-sons\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 10111,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "abassa.co.za",
+    "fetchedAt": "2026-12-10T16:00:36.545Z",
+    "http": {
+      "finalUrl": "https://abassa.co.za/",
+      "origin": "https://abassa.co.za",
+      "status": 200,
+      "ttfbMs": 100,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "public, max-age=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a67d75559bb79226-DUR",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 15:59:43 GMT",
+        "expires": "Fri, 11 Dec 2026 14:39:16 GMT",
+        "link": "<https://abassa.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://abassa.co.za/wp-json/wp/v2/pages/43476>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://abassa.co.za/>; rel=shortlink",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7LLbNpysnjfdWqF4MYOnES0QFoIocB27hUHAxzREydLcg2PTRoaYjZfRi1UtLprVHwZs54B42ZBSIlI0z7T7RKoZD4dZN3vKieZ1Z2TnfJPiQGjFVH6pF1leoWl3la8%3D\"}]}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding,User-Agent,User-Agent",
+        "x-litespeed-cache": "hit",
+        "x-powered-by": "PHP/8.3.37",
+        "x-turbo-charged-by": "LiteSpeed",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "cloudflare",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Google Trust Services",
+      "subject": "abassa.co.za",
+      "validFrom": "Nov 25 08:38:34 2026 GMT",
+      "validTo": "Feb 23 09:37:23 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 75,
+      "altNames": [
+        "abassa.co.za",
+        "*.abassa.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Wholesale Distributors - A.Bassa & Sons",
+      "description": "",
+      "canonical": "https://abassa.co.za/",
+      "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no",
+      "lang": "en-ZA",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "https://abassa.co.za/wp-content/uploads/2026/11/banner-and-cateories-Layout1.png",
+      "ogTitle": "Wholesale Distributors - A.Bassa & Sons"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [
+        "ENGINE",
+        "MAINTANANCE",
+        "POPULAR CATEGORIES",
+        "Newsletter signup"
+      ],
+      "h3": [
+        "ANIMAL",
+        "SPORTS-GAMES-TOYS",
+        "GARDEN TOOLS",
+        "HARDWARE",
+        "PAINTING ACCESSORIES",
+        "HOUSEHOLD GOODS",
+        "CLOTHING",
+        "KEY RINGS",
+        "SCHOOL PROJECT KITS",
+        "ANIMAL EAR TAGS 2PC BLANK 5CMX2CM",
+        "ANIMAL EAR TAG APPLICATOR 24CM",
+        "ANIMAL EAR TAG APPLICATOR 26.50CM",
+        "BULL NOSE RING METAL 6.9CM",
+        "ANIMAL BULL NOSE RING METAL 8.4CM",
+        "CATTLE NOSE RING PLASTIC 8.5CM",
+        "CATTLE NOSE RING PLIER APPLICATOR",
+        "CEILING SUSPENSION WIRE ROPE ASSORTED SIZES",
+        "LEAK DETECTOR WATER LEAKAGE TESTER",
+        "HEADLIGHT REPAIR KIT MULTI-FUNCTIONAL 37PC",
+        "TROWELS CORNER DRYWALL STAINLESS STEEL",
+        "GLASS FUSE 360 PC KIT",
+        "MOSQUITO COIL 5PC COIL",
+        "TRMMING KNIVES BLADE 18MM 10 PC IN BOX",
+        "SYLVANIA LED WALL LIGHT SOLAR 6500K 4W",
+        "SCHOOL PROJECT KIT LIGHT CIRCUIT WITH 1AA BATTERY HOLDER",
+        "SCHOOL PROJECT KIT JAWS OF LIFE HYDRAULIC",
+        "SCHOOL PROJECT KIT ELECTRO MAGNETIC",
+        "SCHOOL PROJECT SET ELECTRO MAGNETIC COMPLETE KIT",
+        "SCHOOL PROJECT SPARE GLOBE HOLDER ONLY",
+        "SCHOOL PROJECT SPARE GLOBE SCREW TYPE ONLY",
+        "SCHOOL PROJECT SPARE BUZZER ONLY",
+        "SCHOOL PROJECT KIT PULLEY/CRANE 3PC WHEEL",
+        "SCHOOL PROJECT KIT DOOR BELL",
+        "SCHOOL PROJECT KIT ALARM WITH MICRO SWITCH",
+        "SCHOOL PROJECT KIT MOTOR",
+        "SCHOOL PROJECT KIT CELLPHONE TOWER",
+        "SCHOOL PROJECT KIT LED+RESISTOR",
+        "SCHOOL PROJECT KIT LIGHT CIRCUIT WITH 2AA BATTERY HOLDER",
+        "SCHOOL PROJECT KIT SENSOR LIGHT",
+        "Thank You!"
+      ],
+      "h4": [
+        "About Us",
+        "Shipping/Courier",
+        "FAQ's",
+        "SAFETY GRASS FACE MASK",
+        "VIKING MEASURING TAPE 10MT X 25MM",
+        "HAMMER FIBERGLASS HANDLE 16OZ",
+        "BOLT CUTTER 900MM DROP FORGED",
+        "GLOVES LEATHER YELLOW",
+        "ALLEN KEY HEX 10 PIECE ON A CARD",
+        "PLIERS TILERS PINCERS 175MM",
+        "VIKING SCREWDRIVER 2 WAY 100MM",
+        "PLIERS COMBINATION 175MM",
+        "DRILL BIT MASONARY SET 8 PIECE BOX SET",
+        "VIKING ANGLE WRENCH 300MM",
+        "PLIERS SIDE CUTTER 150MM",
+        "SCISSORS TAILOR PAFF TSS 300MM",
+        "500+ Brands",
+        "Fast Shipping",
+        "After sales service",
+        "Secure Payments",
+        "A.Bassa & Sons Newsletter Signup"
+      ],
+      "h5": []
+    },
+    "panelTitles": [
+      "Skip to navigation",
+      "Skip to main content",
+      "Wholesale Merchants Since 1943",
+      "Contact us",
+      "About Us",
+      "031-306-2667",
+      "[email protected]",
+      "About FAQ’s Track Order",
+      "About",
+      "FAQ’s",
+      "Track Order",
+      "Login / Register",
+      "Sign in",
+      "Create an Account",
+      "Lost your password?",
+      "Menu",
+      "Home",
+      "Products",
+      "Specials",
+      "LATEST ARRIVALS 0-415",
+      "LATEST ARRIVALS 0-420",
+      "LATEST ARRIVALS 0-423",
+      "Shipping",
+      "Search",
+      "0 Wishlist",
+      "0 Compare",
+      "0 items R0.00",
+      "031 306 2667",
+      "ENGINE",
+      "MAINTANANCE",
+      "POPULAR CATEGORIES",
+      "ANIMAL",
+      "210 products",
+      "SPORTS-GAMES-TOYS",
+      "249 products",
+      "GARDEN TOOLS",
+      "157 products",
+      "HARDWARE",
+      "1089 products",
+      "PAINTING ACCESSORIES",
+      "6 products",
+      "HOUSEHOLD GOODS",
+      "687 products",
+      "CLOTHING",
+      "32 products",
+      "KEY RINGS",
+      "37 products",
+      "SCHOOL PROJECT KITS",
+      "153 products",
+      "LATEST ARRIVALS New in Stock Specials",
+      "LATEST ARRIVALS",
+      "New in Stock Specials",
+      "New in Stock",
+      "Add to compare",
+      "Quick view",
+      "Add to wishlist",
+      "ANIMAL EAR TAGS 2PC BLANK 5CMX2CM",
+      "Select options",
+      "ANIMAL EAR TAG APPLICATOR 24CM",
+      "Add to basket",
+      "ANIMAL EAR TAG APPLICATOR 26.50CM",
+      "BULL NOSE RING METAL 6.9CM",
+      "ANIMAL BULL NOSE RING METAL 8.4CM",
+      "CATTLE NOSE RING PLASTIC 8.5CM",
+      "CATTLE NOSE RING PLIER APPLICATOR",
+      "CEILING SUSPENSION WIRE ROPE ASSORTED SIZES",
+      "LEAK DETECTOR WATER LEAKAGE TESTER",
+      "HEADLIGHT REPAIR KIT MULTI-FUNCTIONAL 37PC",
+      "TROWELS CORNER DRYWALL STAINLESS STEEL",
+      "GLASS FUSE 360 PC KIT",
+      "MOSQUITO COIL 5PC COIL",
+      "TRMMING KNIVES BLADE 18MM 10 PC IN BOX",
+      "SYLVANIA LED WALL LIGHT SOLAR 6500K 4W",
+      "FEATURED PRODUCTS",
+      "Best Seller Featured Price Drop",
+      "Best Seller",
+      "Featured",
+      "Price Drop",
+      "-30%",
+      "-52%",
+      "SCHOOL PROJECT KIT JAWS OF LIFE HYDRAULIC",
+      "-49%",
+      "SCHOOL PROJECT KIT ELECTRO MAGNETIC",
+      "SCHOOL PROJECT SET ELECTRO MAGNETIC COMPLETE KIT",
+      "SCHOOL PROJECT SPARE GLOBE HOLDER ONLY",
+      "SCHOOL PROJECT SPARE GLOBE SCREW TYPE ONLY",
+      "SCHOOL PROJECT SPARE BUZZER ONLY",
+      "-9%",
+      "SCHOOL PROJECT KIT PULLEY/CRANE 3PC WHEEL",
+      "-53%",
+      "SCHOOL PROJECT KIT DOOR BELL",
+      "-51%",
+      "SCHOOL PROJECT KIT ALARM WITH MICRO SWITCH",
+      "-50%",
+      "SCHOOL PROJECT KIT MOTOR",
+      "-38%",
+      "SCHOOL PROJECT KIT CELLPHONE TOWER",
+      "-34%",
+      "SCHOOL PROJECT KIT LED+RESISTOR",
+      "-19%",
+      "-27%",
+      "SCHOOL PROJECT KIT SENSOR LIGHT",
+      "View More",
+      "Shipping/Courier",
+      "FAQ's",
+      "Where are you situated?",
+      "Do you deliver?",
+      "What is the cost of the courier?",
+      "When will my order be dispatched?",
+      "How long to delivery my order?",
+      "Can I return a product?",
+      "How do I get a refund?",
+      "Why have you cancelled my order?",
+      "SAFETY GRASS FACE MASK",
+      "VIKING MEASURING TAPE 10MT X 25MM",
+      "Read more",
+      "HAMMER FIBERGLASS HANDLE 16OZ",
+      "BOLT CUTTER 900MM DROP FORGED",
+      "GLOVES LEATHER YELLOW",
+      "ALLEN KEY HEX 10 PIECE ON A CARD",
+      "PLIERS TILERS PINCERS 175MM",
+      "VIKING SCREWDRIVER 2 WAY 100MM",
+      "PLIERS COMBINATION 175MM",
+      "DRILL BIT MASONARY SET 8 PIECE BOX SET",
+      "VIKING ANGLE WRENCH 300MM",
+      "PLIERS SIDE CUTTER 150MM",
+      "SCISSORS TAILOR PAFF TSS 300MM",
+      "500+ Brands",
+      "Fast Shipping",
+      "After sales service",
+      "Secure Payments",
+      "A.Bassa & Sons Newsletter Signup",
+      "My Account",
+      "Dashboard",
+      "Orders",
+      "Addresses",
+      "Account Details",
+      "Cart",
+      "Track Orders",
+      "Useful Links",
+      "Delivery",
+      "Certificates",
+      "All Products",
+      "Contact Us",
+      "Map",
+      "A.Bassa & Sons",
+      "Webfox",
+      "Select category",
+      "ANIMAL TRAPS",
+      "CAGE TRAP",
+      "LEG TRAP",
+      "REPELLENT",
+      "CASTRATORS",
+      "COW BELLS",
+      "DRINKING BOWLS",
+      "PET ACCESSORIES",
+      "CHAINS LEADS",
+      "CHOKE CHAINS",
+      "DOG CHAINS",
+      "DOG COLLARS",
+      "PET CAGES",
+      "SHEEP SHEARS",
+      "VETERINARY",
+      "COMBS",
+      "BOWSAWS",
+      "FORKS",
+      "HACKSAWS",
+      "HANDSAWS",
+      "HATCHETS",
+      "HEDGE SHEARS",
+      "HOE",
+      "HOSE PIPES",
+      "MACHETES",
+      "PICK HEAD",
+      "RAKES",
+      "SICKLES",
+      "SPADES & FORKS",
+      "SPRAYERS",
+      "TRIMMING LINES",
+      "WATERING CAN",
+      "HABERDASHERY",
+      "ELASTIC",
+      "NEEDLES",
+      "PINS",
+      "TAILORS ACCESSORIES",
+      "ADHESIVES & ABRASIVE",
+      "ABRASIVE PAPER",
+      "GLUES",
+      "OILS",
+      "SHARPENING STONES",
+      "TAPES",
+      "AIR VENTS",
+      "BARRIER TAPE",
+      "BOLT CUTTERS",
+      "BRUSHWARE",
+      "BLOCK BRUSH",
+      "BROOMS & BRUSHES",
+      "MOPS",
+      "WIRE BRUSH",
+      "BUILDERS BUCKETS",
+      "BUILDERS LINE",
+      "CABIN HOOKS",
+      "CABLE CLIPS",
+      "CABLE TIES",
+      "CAULKING GUN",
+      "CHALK LINE",
+      "CHISELS & BOLSTERS",
+      "BRICK BOLSTER",
+      "STEEL CHISEL",
+      "WOOD CHISEL",
+      "CROWBARS",
+      "CUP HOOKS",
+      "CUTTING & DRILLING",
+      "AUGER BITS",
+      "CUTTING DISCS",
+      "DRILLS",
+      "GRINDING",
+      "JACK PLANES",
+      "TILE CUTTERS",
+      "DOOR GUARD",
+      "FILES",
+      "G CLAMPS",
+      "GALVANIZED CHAIN",
+      "GLOVES",
+      "HAMMERS",
+      "HINGES & FASTENERS",
+      "BARREL BOLT",
+      "BUTT HINGES",
+      "PADBOLT",
+      "SAFETY HASP & STAPLES",
+      "SHACKLES & HOOK",
+      "TEE HINGES",
+      "WIRE HASP & STAPLES",
+      "HOSE CLAMPS",
+      "LEVELS",
+      "LOCKS",
+      "CUPBOARD LOCK",
+      "DISCUS",
+      "DOOR HANDLES",
+      "DOOR LOCKSET",
+      "ENTRANCE LOCKS",
+      "GATE LOCKS",
+      "KEYS",
+      "NIGHT LATCH",
+      "PADLOCKS",
+      "MEASURING TAPES",
+      "MITRE BOX",
+      "MUTTON CLOTH",
+      "NUMBERS",
+      "PAINT",
+      "PAINT BRUSH",
+      "PAINT ROLLER REFILLS",
+      "PAINT TINT",
+      "PAINT TRAY SETS",
+      "PICASSO PAINT BRUSHES",
+      "SPRAY PAINT",
+      "PEG BOARD HOOKS",
+      "PLIERS & WRENCHES",
+      "ANGLE WRENCH",
+      "PLIERS",
+      "REVOLVING BELT PUNCH",
+      "PLUMBING",
+      "BRASS FITTINGS",
+      "PVC FITTINGS",
+      "TAP LOCK",
+      "TAPS",
+      "THREAD TAPE",
+      "ROOFING",
+      "ROPES, WIRE & TWINE",
+      "GALVANIZED WIRE",
+      "NYLON ROPES",
+      "TWINE",
+      "ROUGHCAST",
+      "SAFETYWEAR",
+      "SCRAPERS",
+      "SCREWDRIVERS",
+      "SCREWS, NAILS & BOLTS",
+      "ANCHOR SCREW",
+      "POP RIVETS",
+      "RAWL BOLTS",
+      "SCREWS",
+      "SHELF BRACKET",
+      "SOLDERING",
+      "SPANNERS",
+      "STRAIGHT EDGE",
+      "THREADED BAR",
+      "TOOL BOX",
+      "TOWEL RAIL",
+      "TRI METER SQUARE",
+      "TRIMMING KNIVES",
+      "TROWELS",
+      "CORNER",
+      "GAUGING",
+      "JOINTERS",
+      "PLASTERING",
+      "POINTING",
+      "WALL HOOKS",
+      "WELDING",
+      "WINDOW HANDLES",
+      "WOOD WORKING",
+      "ARM BANDS",
+      "BABY ACCESSORIES",
+      "BOTTLES",
+      "SOOTHERS",
+      "TEATS",
+      "BAGS",
+      "BAKING",
+      "BELLS",
+      "CAR ACCESSORIES",
+      "CLEANING ACCESSORIES",
+      "CAPS/HATS",
+      "SHOE",
+      "SUIT COVERS",
+      "WATCH",
+      "CURTAIN",
+      "CUTLERY",
+      "DOOR STOPPERS",
+      "ELECTRICAL",
+      "APPLO",
+      "BATTERIES",
+      "CHIMNEYS",
+      "ELECTRICAL ACCESSORIES",
+      "REDISSON",
+      "SYLVANIA",
+      "TORCHES",
+      "FLASKS",
+      "FUNNELS",
+      "HAIR CLIPPER",
+      "HANGERS",
+      "IRONS",
+      "KITCHENWARE",
+      "MEDICAL",
+      "MINCERS",
+      "MIRRORS",
+      "MONEY BOX",
+      "MUTI GLASS BOTTLES",
+      "READING GLASSES",
+      "SCALES",
+      "PROJECT COMPLETE KITS",
+      "PROJECT COMPONENTS",
+      "PROJECT KITS",
+      "SCISSORS",
+      "SHAVING ACCESSORIES",
+      "SMOKING PIPES",
+      "STATIONERY",
+      "STRAINERS",
+      "SYRINGES",
+      "TACTICAL GEAR",
+      "TOILETRIES",
+      "TRAYS",
+      "UPHOLSTERY",
+      "CHAIR NAILS",
+      "WASHING LINE",
+      "WHISTLES",
+      "WICKS",
+      "WINDOW WASHER",
+      "KNIVES",
+      "BOOT KNIVES",
+      "BUTCHER KNIVES",
+      "KITCHEN KNIVES",
+      "LOCK KNIVES",
+      "MEAT CLEAVER",
+      "POCKET KNIVES",
+      "SHEATH KNIVES",
+      "SLAUGHTERING KNIVES",
+      "Other",
+      "OUTDOOR",
+      "BLOWLAMPS",
+      "GAS",
+      "PRIMUS",
+      "TENTS/UMBRELLA",
+      "SHOES",
+      "AWLS",
+      "COMPONENTS",
+      "SPECIALS",
+      "BICYCLE SPARES",
+      "CARROM",
+      "CRICKET",
+      "EXERCISE",
+      "FISHING",
+      "BAGS & BUCKETS",
+      "HATS",
+      "LINES & LURES",
+      "RODS",
+      "SPIKES",
+      "FOOTBALL",
+      "GAMES",
+      "PARTY ACCESSORIES",
+      "RIFLES",
+      "ROBOTS",
+      "TOYS",
+      "Unassigned",
+      "VIKING TOOLS",
+      "ACCESSORIES",
+      "ADHESIVES",
+      "BOWSAW",
+      "CHISELS",
+      "DRILL BITS",
+      "DUST MASKS",
+      "LOCKSETS",
+      "PAINT SCRAPERS",
+      "PIPE WRENCH",
+      "STEEL FILES",
+      "Popular requests",
+      "split key ring",
+      "mole trap",
+      "cat trap",
+      "carrom board",
+      "GUTTER BOLT AND NUT",
+      "FRIDGE MAGNETS",
+      "Close",
+      "Categories",
+      "Wishlist",
+      "Compare",
+      "Shopping cart",
+      "0 items Cart"
+    ],
+    "images": {
+      "total": 105,
+      "missingAlt": 7,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 1223,
+      "uniquePaths": 341,
+      "paths": [
+        "/",
+        "/contact-us",
+        "/contact-us/ket-elementor/contact-us",
+        "/cdn-cgi/l/email-protection",
+        "/about-us",
+        "/faqs",
+        "/track-order",
+        "/my-account",
+        "/my-account/lost-password",
+        "/shop",
+        "/product-category/specials",
+        "/product-category/specials/latest-arrivals-0-415",
+        "/product-category/specials/latest-arrivals-0-420",
+        "/product-category/specials/latest-arrivals-0-423",
+        "/payment-and-delivery",
+        "/wishlist",
+        "/compare",
+        "/basket",
+        "/product-category/household-goods/electrical-household-goods/sylvania",
+        "/product-category/hardware/adhesives-abrasive/oils",
+        "/product-category/hardware/paint",
+        "/product/window-washer-with-plastic-handle-40cm",
+        "/product-category/animal",
+        "/product-category/sports-games-toys",
+        "/product-category/garden-tools",
+        "/product-category/hardware",
+        "/product-category/hardware/paint/painting-accessories",
+        "/product-category/household-goods",
+        "/product-category/household-goods/clothing",
+        "/product-category/household-goods/key-rings",
+        "/product-category/household-goods/school-project-kits",
+        "/product/animal-ear-tags-2pc-blank-5cmx2cm",
+        "/product/animal-ear-tag-applicator-24cm",
+        "/product/animal-ear-tag-applicator-26-50cm",
+        "/product/bull-nose-ring-metal-6-9cm",
+        "/product/animal-bull-nose-ring-metal-8-4cm",
+        "/product/cattle-nose-ring-plastic-8-5cm",
+        "/product/cattle-nose-ring-plier-applicator",
+        "/product/ceiling-suspension-wire-rope-assorted-sizes",
+        "/product/leak-detector-water-leakage-tester"
+      ],
+      "estimatedPageCount": 341,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "SKIP TO NAVIGATION SKIP TO MAIN CONTENT · ENGINE · MAINTANANCE · Keep your vehicle running smoothly with the right tools and maintenance essentials. · PREMIUM ROLLERS, BRUSHES & TOOLS FOR A FLAWLESS FINISH EVERY TIME. · SHOWCASE SOLAR WALL LIGHTS OR LANDSCAPE LIGHTS IN A BEAUTIFUL NIGHTTIME SETTING. · POPULAR CATEGORIES · Shopping cart Close · No products in the basket. · Newsletter signup · Recei",
+      "foldParts": [
+        "SKIP TO NAVIGATION SKIP TO MAIN CONTENT",
+        "ENGINE",
+        "MAINTANANCE",
+        "Keep your vehicle running smoothly with the right tools and maintenance essentials.",
+        "PREMIUM ROLLERS, BRUSHES & TOOLS FOR A FLAWLESS FINISH EVERY TIME.",
+        "SHOWCASE SOLAR WALL LIGHTS OR LANDSCAPE LIGHTS IN A BEAUTIFUL NIGHTTIME SETTING.",
+        "POPULAR CATEGORIES",
+        "Shopping cart Close",
+        "No products in the basket.",
+        "Newsletter signup",
+        "Receive weekly emails about our product specials and more!",
+        "Join the A.Bassa & Sons Mailing List SUBSCRIBE NOW"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 67,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "solar",
+        "school",
+        "manufacturers",
+        "industrial",
+        "veterinary",
+        "plumbing",
+        "cleaning",
+        "electrical",
+        "medical",
+        "security"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 54
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Skip to navigation",
+          "href": "#menu-main-navigation"
+        },
+        {
+          "text": "Skip to main content",
+          "href": "#main-content"
+        },
+        {
+          "text": "Contact us",
+          "href": "https://abassa.co.za/contact-us/"
+        },
+        {
+          "text": "About Us",
+          "href": "https://abassa.co.za/contact-us/ket-elementor/contact-us/"
+        },
+        {
+          "text": "Track Order",
+          "href": "https://abassa.co.za/track-order/"
+        },
+        {
+          "text": "Log in",
+          "href": ""
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/animal-ear-tags-2pc-blank-5cmx2cm/"
+        },
+        {
+          "text": "Select options",
+          "href": "https://abassa.co.za/product/animal-ear-tags-2pc-blank-5cmx2cm/"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/animal-ear-tag-applicator-24cm/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=55143"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/animal-ear-tag-applicator-26-50cm/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=55140"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/bull-nose-ring-metal-6-9cm/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=55138"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/animal-bull-nose-ring-metal-8-4cm/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=55137"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/cattle-nose-ring-plastic-8-5cm/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=55136"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/cattle-nose-ring-plier-applicator/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=55134"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/ceiling-suspension-wire-rope-assorted-sizes/"
+        },
+        {
+          "text": "Select options",
+          "href": "https://abassa.co.za/product/ceiling-suspension-wire-rope-assorted-sizes/"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/leak-detector-water-leakage-tester/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=55125"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/headlight-repair-kit-multi-functional-37pc/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=55119"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/trowels-corner-drywall-stainless-steel/"
+        },
+        {
+          "text": "Select options",
+          "href": "https://abassa.co.za/product/trowels-corner-drywall-stainless-steel/"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/glass-fuse-360-pc-kit/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=54769"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/mosquito-coil-5pc-coil/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=54744"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/trmming-knives-blade-18mm-10-pc-in-box-2/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=54743"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/sylvania-led-wall-light-solar-6500k-4w/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=54555"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-light-circuit-kit-standard/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=19182"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-kit-hydraulic-jaws-of-life/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=20494"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-electro-magnetic-kit/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=19211"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-electro-magnetic-complete-kit/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=36030"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-kit-globe-holder-only/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=19213"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-kit-globe-screw-type-only/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=35810"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-kit-buzzer-only/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=35809"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-pulleycrane-3pc-wheel-kit/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=20591"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-kit/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=19221"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-alarm-kit-with-micro-switch/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=19209"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-kit-with-motor/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=19219"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-kit-cellphone-tower/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=20574"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-kit-2/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=19223"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-kit-light-circuit-with-2aa-battery-holder/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=52074"
+        },
+        {
+          "text": "Quick view",
+          "href": "https://abassa.co.za/product/school-project-sensor-light-kit/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=19215"
+        },
+        {
+          "text": "View More",
+          "href": "https://abassa.co.za/about-us/"
+        },
+        {
+          "text": "When will my order be dispatched?",
+          "href": ""
+        },
+        {
+          "text": "How long to delivery my order?",
+          "href": ""
+        },
+        {
+          "text": "Why have you cancelled my order?",
+          "href": ""
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=20720"
+        },
+        {
+          "text": "Read more",
+          "href": "https://abassa.co.za/product/viking-measuring-tape-10mt-x-25mm/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=16323"
+        },
+        {
+          "text": "Read more",
+          "href": "https://abassa.co.za/product/bolt-cutter-900mm-drop-forged/"
+        },
+        {
+          "text": "Read more",
+          "href": "https://abassa.co.za/?post_type=product&p=16451"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=16525"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=17843"
+        },
+        {
+          "text": "Read more",
+          "href": "https://abassa.co.za/product/viking-screwdriver-2-way-100mm/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=19900"
+        },
+        {
+          "text": "Read more",
+          "href": "https://abassa.co.za/product/drill-bit-masonary-set-8pcs-box/"
+        },
+        {
+          "text": "Read more",
+          "href": "https://abassa.co.za/product/viking-angle-wrench-300mm/"
+        },
+        {
+          "text": "Add to basket",
+          "href": "/?add-to-cart=19902"
+        },
+        {
+          "text": "Read more",
+          "href": "https://abassa.co.za/product/scissors-tailor-paff-tss-300mm/"
+        },
+        {
+          "text": "Orders",
+          "href": "https://abassa.co.za/my-account/orders/"
+        },
+        {
+          "text": "Track Orders",
+          "href": "https://abassa.co.za/track-order/"
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://abassa.co.za/contact-us/"
+        },
+        {
+          "text": "Subscribe Now",
+          "href": ""
+        }
+      ],
+      "primaryCtaText": "Skip to navigation",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [
+        "s_labels_name\":\"no\",\"product_categories_placeholder\":\"Select a category\",\"product_categories_no_results\":\"No matches fou"
+      ],
+      "clientLogos": 2,
+      "awards": 0,
+      "caseStudies": 15,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:031-306-2667"
+      ],
+      "mailtoLinks": [],
+      "whatsappLinks": [
+        "https://api.whatsapp.com/send?text=https%3A%2F%2Fabassa.co.za%2F",
+        "whatsapp://send?text=https%3A%2F%2Fabassa.co.za%2F"
+      ],
+      "forms": [
+        {
+          "action": "https://abassa.co.za/my-account/",
+          "method": "post",
+          "fields": [
+            {
+              "name": "username",
+              "type": "text",
+              "placeholder": "",
+              "required": false,
+              "label": "Username or email address *Required"
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "placeholder": "",
+              "required": false,
+              "label": "Password *Required"
+            },
+            {
+              "name": "rememberme",
+              "type": "checkbox",
+              "placeholder": "",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://abassa.co.za/my-account/"
+        },
+        {
+          "action": "https://abassa.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search for products",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://abassa.co.za/"
+        },
+        {
+          "action": "https://abassa.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search for products",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://abassa.co.za/"
+        },
+        {
+          "action": "https://abassa.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search for products",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://abassa.co.za/"
+        }
+      ]
+    },
+    "text": {
+      "body": " Skip to navigation Skip to main content Wholesale Merchants Since 1943 Contact us 46 Denis Hurley StreetDurbanKwaZulu-NatalSouth Africa4001 About Us Mon. – Fri:9:00am - 5:00pm 031-306-2667 info@abassa.co.za About FAQ’s Track Order Login / Register Sign inCreate an Account Username or email address *Required Password *Required Log in Lost your password? Remember me Menu Home Products Specials LATEST ARRIVALS 0-415 LATEST ARRIVALS 0-420 LATEST ARRIVALS 0-423 Shipping Menu Search 0 Wishlist 0 Compare 0 items R0.00 Search 031 306 2667 Login / Register Premium rollers, brushes & tools for a flawless finish every time. Showcase solar wall lights or landscape lights in a beautiful nighttime setting. ENGINE MAINTANANCE Keep your vehicle running smoothly with the right tools and maintenance essentials. POPULAR CATEGORIES ANIMAL 210 products SPORTS-GAMES-TOYS 249 products GARDEN TOOLS 157 products HARDWARE 1089 products PAINTING ACCESSORIES 6 products HOUSEHOLD GOODS 687 products CLOTHING 32 products KEY RINGS 37 products SCHOOL PROJECT KITS 153 products LATEST ARRIVALS New in Stock Specials Add to compare Quick view Add to wishlist ANIMAL EAR TAGS 2PC BLANK 5CMX2CM In stock R2.50 Select options This product has multiple variants. The options may be chosen on the product page SKU: 6009521637416 Weight 0.05 kg Dimensions 14 × 6 × 2.5 cm ANIMAL EAR TAGS 5x2CM BLUE , GREEN , RED , YELLOW Add to compare Quick view Add to wishlist ANIMAL EAR TAG APPLICATOR 24CM In stock R270.00 ANIMAL EAR TAG APPLICATOR 24CM quantity Add to basket SKU: 6009521637409 Weight 0.05 kg Dimensions 14 × 6 × 2.5 cm Add to compare Quick view Add to wishlist ANIMAL EAR TAG APPLICATOR 26.50CM In stock R450.00 ANIMAL EAR TAG APPLICATOR 26.50CM quantity Add to basket SKU: 6009521637393 Weight 0.05 kg Dimensions 14 × 6 × 2.5 cm Add to compare Quick view Add to wishlist BULL NOSE RING METAL 6.9CM In stock R65.00 BULL NOSE RING METAL 6.9CM quantity Add to basket SKU: 6009521637386 Weight 0.05 kg Dimensions 14 × 6 × 2.5 cm Add to compare Quick view Add to wishlist ANIMAL BULL NOSE RING METAL 8.4CM In stock R75.00 ANIMAL BULL NOSE RING METAL 8.4CM quantity Add to basket SKU: 6009521637362 Weight 0.05 kg Dimensions 14 × 6 × 2.5 cm Add to compare Quick view Add to wishlist CATTLE NOSE RING PLASTIC 8.5CM In stock R25.00 CATTLE NOSE RING PLASTIC 8.5CM quantity Add to basket SKU: 6009521637379 Weight 0.05 kg Dimensions 14 × 6 × 2.5 cm Add to compare Quick view Add to wishlist CATTLE NOSE RING PLIER APPLICATOR In stock R650.00 CATTLE NOSE RING PLIER APPLICATOR quantity Add to basket SKU: 6009521637355 Weight 0.05 kg Dimensions 14 × 6 × 2.5 cm Add to compare Quick view Add to wishlist CEILING SUSPENSION WIRE ROPE ASSORTED SIZES In stock R20.00 – R25.00Price range: R20.00 through R25.00 Select options This product has multiple variants. The options may be chosen on the product page SKU: 6009521637324 CEILING SUSPENSION WIRE ROPE 0.5M , 1.0M , 1.5M Add to compare Quick view Add to wishlist LEAK DETECTOR WATER LEAKAGE TESTER In stock R250.00 LEAK DETECTOR WATER LEAKAGE TESTER quantity Add to basket SKU: 6009521637317 Add to compare Quick view Add to wishlist HEADLIGHT REPAIR KIT MULTI-FUNCTIONAL 37PC In stock R175.00 HEADLIGHT REPAIR KIT MULTI-FUNCTIONAL 37PC quantity Add to basket SKU: 6009521637300 Weight 1 kg Dimensions 53 × 36 × 2 cm Add to compare Quick view Add to wishlist TROWELS CORNER DRYWALL STAINLESS STEEL In stock R20.00 Select options This product has multiple variants. The options may be chosen on the product page SKU: 6009521637096 TROWELS CORNER DRYWALL INSIDE , OUTSIDE Add to compare Quick view Add to wishlist GLASS FUSE 360 PC KIT In stock R225.00 GLASS FUSE 360 PC KIT quantity Add to basket SKU: 6009521603145 Weight 1 kg Dimensions 53 × 36 × 2 cm Add to compare Quick view Add to wishlist MOSQUITO COIL 5PC COIL In stock R15.50 MOSQUITO COIL 5PC COIL quantity Add to basket SKU: 6949147789161 Weight 0.04 kg Dimensions 11 × 11.5 × 3 cm Add to compare Quick view Add to wishlist TRMMING KNIVES BLADE 18MM 10 PC IN BOX In stock R8.00 TRMMING KNIVES BLADE 18MM 10 PC IN BOX quantity Add to basket SKU: 692525488359 Add to compare Quick view Add to wishlist SYLVANIA LED WALL LIGHT SOLAR 6500K 4W In stock R335.00 SYLVANIA LED WALL LIGHT SOLAR 6500K 4W quantity Add to basket SKU: 6009683870355 FEATURED PRODUCTS Best Seller Featured Price Drop -30% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT LIGHT CIRCUIT WITH 1AA BATTERY HOLDER In stock R37.00 Original price was: R37.00.R26.00Current price is: R26.00. SCHOOL PROJECT KIT LIGHT CIRCUIT WITH 1AA BATTERY HOLDER quantity Add to basket SKU: 6009521611416 -52% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT JAWS OF LIFE HYDRAULIC In stock R50.00 Original price was: R50.00.R24.00Current price is: R24.00. SCHOOL PROJECT KIT JAWS OF LIFE HYDRAULIC quantity Add to basket SKU: 6009521623051 Weight 0.05 kg Dimensions 16 × 11.5 × 2 cm -49% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT ELECTRO MAGNETIC In stock R95.00 Original price was: R95.00.R48.00Current price is: R48.00. SCHOOL PROJECT KIT ELECTRO MAGNETIC quantity Add to basket SKU: 6009703026717 Weight 0.053 kg Dimensions 9 × 10 × 3 cm Add to compare Quick view Add to wishlist SCHOOL PROJECT SET ELECTRO MAGNETIC COMPLETE KIT In stock R60.00 SCHOOL PROJECT SET ELECTRO MAGNETIC COMPLETE KIT quantity Add to basket SKU: 6009521627677 Weight 0.05 kg Add to compare Quick view Add to wishlist SCHOOL PROJECT SPARE GLOBE HOLDER ONLY In stock R13.00 SCHOOL PROJECT SPARE GLOBE HOLDER ONLY quantity Add to basket SKU: 6009703021552 Add to compare Quick view Add to wishlist SCHOOL PROJECT SPARE GLOBE SCREW TYPE ONLY In stock R8.00 SCHOOL PROJECT SPARE GLOBE SCREW TYPE ONLY quantity Add to basket SKU: 600952163884 Weight 0.05 kg Add to compare Quick view Add to wishlist SCHOOL PROJECT SPARE BUZZER ONLY In stock R30.00 SCHOOL PROJECT SPARE BUZZER ONLY quantity Add to basket SKU: 6009521623136 Weight 0.05 kg -9% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT PULLEY/CRANE 3PC WHEEL In stock R55.00 Original price was: R55.00.R50.00Current price is: R50.00. SCHOOL PROJECT KIT PULLEY/CRANE 3PC WHEEL quantity Add to basket SKU: 6009703026847 -53% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT DOOR BELL In stock R60.00 Original price was: R60.00.R28.00Current price is: R28.00. SCHOOL PROJECT KIT DOOR BELL quantity Add to basket SKU: 6009521629619 -51% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT ALARM WITH MICRO SWITCH In stock R65.00 Original price was: R65.00.R32.00Current price is: R32.00. SCHOOL PROJECT KIT ALARM WITH MICRO SWITCH quantity Add to basket SKU: 6009703026540 Weight 0.015 kg Dimensions 8 × 2 × 10 cm -50% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT MOTOR In stock R70.00 Original price was: R70.00.R35.00Current price is: R35.00. SCHOOL PROJECT KIT MOTOR quantity Add to basket SKU: 6009703026557 Weight 0.03 kg Dimensions 12 × 10 × 1.5 cm -38% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT CELLPHONE TOWER In stock R50.00 Original price was: R50.00.R31.00Current price is: R31.00. SCHOOL PROJECT KIT CELLPHONE TOWER quantity Add to basket SKU: 6009703026748 Weight 0.017 kg Dimensions 7 × 10 × 2 cm -34% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT LED+RESISTOR In stock R50.00 Original price was: R50.00.R33.00Current price is: R33.00. SCHOOL PROJECT KIT LED+RESISTOR quantity Add to basket SKU: 6009703023822 Weight 0.017 kg Dimensions 7 × 10 × 2 cm -19% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT LIGHT CIRCUIT WITH 2AA BATTERY HOLDER In stock R37.00 Original price was: R37.00.R30.00Current price is: R30.00. SCHOOL PROJECT KIT LIGHT CIRCUIT WITH 2AA BATTERY HOLDER quantity Add to basket SKU: 6009703021569 -27% Add to compare Quick view Add to wishlist SCHOOL PROJECT KIT SENSOR LIGHT In stock R55.00 Original price was: R55.00.R40.00Current price is: R40.00. SCHOOL PROJECT KIT SENSOR LIGHT quantity Add to basket SKU: 6009703026564 Weight 0.012 kg Dimensions 7 × 9.5 × 2 cm About Us Learn more about A.Bassa & sons View More Shipping/Courier We deliver nationwide using only the best courier services. Free Delivery Over R500.00 FAQ's Where are you situated? 46 Denis Hurley Street Durban Kwa Zulu Natal 0313062667. Do you deliver? Yes, we offer Door to Door courier Service throughout South Africa. What is the cost of the courier? Over R1000 Free Delivery. The cost of the courier will be displayed to you before payment. When will my order be dispatched? All order placed before 15:00pm will be dispatched the same day. How long to delivery my order? Gauteng 1 to 2 Working DaysCape Town 2-4 Working Days National 2-6 Working DaysRemote Areas 2-7 Working Days What should I do if an item is missing or incorrect? Please contact us within 7 Days of receiving you order. Can I return a product? Yes, please contact us with 7 days. Can I make changes to my order after it’s been placed? It is not possible to add or remove items in your order. On selected orders, we could make changes to your scheduled delivery date, delivery address, shipping method or assist with an order item cancellation. How do I get a refund? Refunds will be processed via the original payment method used for your original order(s). If you paid by EFT using PayFast, Masterpass, you will need to provide your banking details during the refund process.Once your refund request has been processed, funds may take 3–5 business days to reflect in your account and are subject to your bank’s processing times. Why have you cancelled my order? Payment not ReceivedAll our payment methods require payment to be made at checkout, If you do not complete payment within 24 hours, your order will automatically be cancelled.Stock ConstraintsWhile we make every effort to make sure our stock information is accurate when you place an order, occasionally we may run out of stock after an order has been placed.Unable to Deliver Your OrderAn SMS will be sent to you confirming your scheduled delivery date before each delivery attempt. We will automatically reschedule your delivery, contact you via email or telephone to confirm a new date if you were not available for delivery. If after 2 unsuccessful delivery attempts, we are still unable to reach you, your delivery will be cancelled. SAFETY GRASS FACE MASK R75.00 EACH Add to basket VIKING MEASURING TAPE 10MT X 25MM R85.00 CARD Read more HAMMER FIBERGLASS HANDLE 16OZ R80.00 EACH Add to basket BOLT CUTTER 900MM DROP FORGED R450.00 EACH Read more GLOVES LEATHER YELLOW R39.90 EACH Read more ALLEN KEY HEX 10 PIECE ON A CARD R25.00 CARD Add to basket PLIERS TILERS PINCERS 175MM R50.00 EACH Add to basket VIKING SCREWDRIVER 2 WAY 100MM R21.00 CARD Read more PLIERS COMBINATION 175MM R45.00 CARD Add to basket DRILL BIT MASONARY SET 8 PIECE BOX SET R24.00 BOX Read more VIKING ANGLE WRENCH 300MM R125.00 CARD Read more PLIERS SIDE CUTTER 150MM R50.00 EACH Add to basket SCISSORS TAILOR PAFF TSS 300MM R140.00 EACH Read more 500+ Brands Quality products Fast Shipping Nationwide shipping After sales service Track your orders Secure Payments By Payfast A.Bassa & Sons Newsletter Signup Be the first to know. Sign up to our newsletter today A.Bassa & Sons Wholesalers are importers, distributors and manufacturers of a wide range of domestic and industrial hardware, building suppliers and household products. My Account Dashboard Orders Addresses Account Details Cart Track Orders Shipping Useful Links Home About Us Delivery FAQ's Certificates All Products Contact Us Contact Us 031-306-2667 46 Denis Hurley Street Durban KwaZulu-Natal South Africa 4001 info@abassa.co.za Mon – Fri: 9-5pm Map A.Bassa & Sons 2025 Powered by Webfox. Select category Select category ANIMAL ANIMAL TRAPS CAGE TRAP LEG TRAP REPELLENT CASTRATORS COW BELLS DRINKING BOWLS PET ACCESSORIES CHAINS LEADS CHOKE CHAINS DOG CHAINS DOG COLLARS PET CAGES SHEEP SHEARS VETERINARY COMBS GARDEN TOOLS BOWSAWS FORKS HACKSAWS HANDSAWS HATCHETS HEDGE SHEARS HOE HOSE PIPES MACHETES PICK HEAD RAKES SICKLES SPADES & FORKS SPRAYERS TRIMMING LINES WATERING CAN HABERDASHERY ELASTIC NEEDLES PINS TAILORS ACCESSORIES HARDWARE ADHESIVES & ABRASIVE ABRASIVE PAPER GLUES OILS SHARPENING STONES TAPES AIR VENTS BARRIER TAPE BOLT CUTTERS BRUSHWARE BLOCK BRUSH BROOMS & BRUSHES MOPS WIRE BRUSH BUILDERS BUCKETS BUILDERS LINE CABIN HOOKS CABLE CLIPS CABLE TIES CAULKING GUN CHALK LINE CHISELS & BOLSTERS BRICK BOLSTER BRICK BOLSTER STEEL CHISEL WOOD CHISEL CROWBARS CUP HOOKS CUTTING & DRILLING AUGER BITS CUTTING DISCS DRILLS GRINDING JACK PLANES TILE CUTTERS DOOR GUARD FILES G CLAMPS GALVANIZED CHAIN GLOVES HAMMERS HINGES & FASTENERS BARREL BOLT BUTT HINGES PADBOLT SAFETY HASP & STAPLES SHACKLES & HOOK TEE HINGES WIRE HASP & STAPLES HOSE CLAMPS LEVELS LOCKS CUPBOARD LOCK DISCUS DOOR HANDLES DOOR LOCKSET ENTRANCE LOCKS GATE LOCKS KEYS NIGHT LATCH PADLOCKS MEASURING TAPES MITRE BOX MUTTON CLOTH NUMBERS PAINT PAINT BRUSH PAINT ROLLER REFILLS PAINT TINT PAINT TRAY SETS PAINTING ACCESSORIES PICASSO PAINT BRUSHES SPRAY PAINT PEG BOARD HOOKS PLIERS & WRENCHES ANGLE WRENCH PLIERS REVOLVING BELT PUNCH PLUMBING BRASS FITTINGS PVC FITTINGS TAP LOCK TAPS THREAD TAPE ROOFING ROPES, WIRE & TWINE GALVANIZED WIRE NYLON ROPES TWINE ROUGHCAST SAFETYWEAR SCRAPERS SCREWDRIVERS SCREWS, NAILS & BOLTS ANCHOR SCREW POP RIVETS RAWL BOLTS SCREWS SHELF BRACKET SOLDERING SPANNERS STRAIGHT EDGE THREADED BAR TOOL BOX TOWEL RAIL TRI METER SQUARE TRIMMING KNIVES TROWELS CORNER GAUGING JOINTERS PLASTERING POINTING WALL HOOKS WELDING WINDOW HANDLES WOOD WORKING HOUSEHOLD GOODS ARM BANDS BABY ACCESSORIES BABY ACCESSORIES BOTTLES SOOTHERS TEATS BAGS BAKING BELLS CAR ACCESSORIES CLEANING ACCESSORIES CLOTHING CAPS/HATS SHOE SUIT COVERS WATCH COMBS CURTAIN CUTLERY DOOR STOPPERS ELECTRICAL APPLO BATTERIES CHIMNEYS ELECTRICAL ACCESSORIES REDISSON SYLVANIA TORCHES FLASKS FUNNELS HAIR CLIPPER HANGERS IRONS KEY RINGS KITCHENWARE MEDICAL MINCERS MIRRORS MONEY BOX MUTI GLASS BOTTLES READING GLASSES SCALES SCHOOL PROJECT KITS PROJECT COMPLETE KITS PROJECT COMPONENTS PROJECT KITS SCISSORS SHAVING ACCESSORIES SMOKING PIPES STATIONERY STRAINERS SYRINGES TACTICAL GEAR TOILETRIES TRAYS UPHOLSTERY CHAIR NAILS WASHING LINE WHISTLES WICKS WINDOW WASHER KNIVES BOOT KNIVES BUTCHER KNIVES KITCHEN KNIVES LOCK KNIVES MEAT CLEAVER POCKET KNIVES SHEATH KNIVES SLAUGHTERING KNIVES Other OUTDOOR BLOWLAMPS GAS PRIMUS TENTS/UMBRELLA SHOES AWLS COMPONENTS TWINE SPECIALS LATEST ARRIVALS 0-415 LATEST ARRIVALS 0-420 LATEST ARRIVALS 0-423 SPORTS-GAMES-TOYS BICYCLE SPARES CARROM CRICKET EXERCISE FISHING BAGS & BUCKETS HATS LINES & LURES RODS SPIKES FOOTBALL GAMES PARTY ACCESSORIES RIFLES ROBOTS TOYS Unassigned VIKING TOOLS ACCESSORIES ADHESIVES ANGLE WRENCH BOWSAW CHISELS DRILL BITS DUST MASKS ELECTRICAL LOCKSETS MEASURING TAPES PADLOCKS PAINT SCRAPERS PIPE WRENCH PLIERS SCREWDRIVERS STEEL FILES TROWELS Search Popular requests split key ring mole trap cat trap carrom board ANIMAL ANIMAL TRAPS CAGE TRAP LEG TRAP REPELLENT CASTRATORS COW BELLS PET ACCESSORIES CHAINS LEADS CHOKE CHAINS DOG COLLARS DOG CHAINS PET CAGES DRINKING BOWLS SHEEP SHEARS VETERINARY GARDEN TOOLS BOWSAWS FORKS HACKSAWS HATCHETS HANDSAWS HEDGE SHEARS HOE HOSE PIPES MACHETES PICK HEAD RAKES SPADES & FORKS SPRAYERS SICKLES TRIMMING LINES WATERING CAN HABERDASHERY ELASTIC PINS NEEDLES TAILORS ACCESSORIES HARDWARE ADHESIVES & ABRASIVE ABRASIVE PAPER GLUES OILS SHARPENING STONES TAPES AIR VENTS DOOR GUARD BARRIER TAPE BOLT CUTTERS BRUSHWARE BLOCK BRUSH BROOMS & BRUSHES MOPS WIRE BRUSH BUILDERS BUCKETS BUILDERS LINE CABIN HOOKS CABLE CLIPS CABLE TIES CAULKING GUN CHALK LINE CHISELS & BOLSTERS BRICK BOLSTER STEEL CHISEL WOOD CHISEL CROWBARS CUP HOOKS CUTTING & DRILLING AUGER BITS CUTTING DISCS DRILLS GRINDING JACK PLANES TILE CUTTERS FILES GALVANIZED CHAIN G CLAMPS GLOVES HAMMERS HINGES & FASTENERS BARREL BOLT BUTT HINGES PADBOLT SAFETY HASP & STAPLES SHACKLES & HOOK TEE HINGES WIRE HASP & STAPLES HOSE CLAMPS LEVELS LOCKS CUPBOARD LOCK DISCUS DOOR HANDLES DOOR LOCKSET ENTRANCE LOCKS GATE LOCKS KEYS NIGHT LATCH PADLOCKS MITRE BOX MEASURING TAPES MUTTON CLOTH NUMBERS PAINT PAINTING ACCESSORIES PAINT BRUSH PAINT ROLLER REFILLS PAINT TINT PAINT TRAY SETS PICASSO PAINT BRUSHES SPRAY PAINT PEG BOARD HOOKS PLIERS & WRENCHES ANGLE WRENCH PLIERS REVOLVING BELT PUNCH PLUMBING PVC FITTINGS TAP LOCK TAPS THREAD TAPE BRASS FITTINGS ROOFING ROPES, WIRE & TWINE GALVANIZED WIRE NYLON ROPES TWINE ROUGHCAST SAFETYWEAR SOLDERING SCRAPERS SCREWS, NAILS & BOLTS ANCHOR SCREW GUTTER BOLT AND NUT POP RIVETS RAWL BOLTS SCREWS SHELF BRACKET SPANNERS SCREWDRIVERS STRAIGHT EDGE TOWEL RAIL TROWELS CORNER GAUGING JOINTERS PLASTERING POINTING TOOL BOX TRIMMING KNIVES TRI METER SQUARE THREADED BAR WALL HOOKS WELDING WINDOW HANDLES WOOD WORKING HOUSEHOLD GOODS ARM BANDS BABY ACCESSORIES BABY ACCESSORIES BOTTLES SOOTHERS TEATS BAGS BAKING BELLS CAR ACCESSORIES CLEANING ACCESSORIES CLOTHING CAPS/HATS SHOE SUIT COVERS WATCH COMBS CURTAIN CUTLERY DOOR STOPPERS ELECTRICAL APPLO BATTERIES CHIMNEYS ELECTRICAL ACCESSORIES REDISSON SYLVANIA TORCHES FLASKS FRIDGE MAGNETS FUNNELS HAIR CLIPPER HANGERS IRONS KEY RINGS KITCHENWARE MEDICAL MINCERS MIRRORS MONEY BOX MUTI GLASS BOTTLES READING GLASSES SCALES SCHOOL PROJECT KITS PROJECT COMPLETE KITS PROJECT COMPONENTS PROJECT KITS SCISSORS SHAVING ACCESSORIES SMOKING PIPES STATIONERY STRAINERS SYRINGES TACTICAL GEAR TRAYS TOILETRIES UPHOLSTERY CHAIR NAILS WASHING LINE WHISTLES WICKS WINDOW WASHER KNIVES BOOT KNIVES BUTCHER KNIVES KITCHEN KNIVES LOCK KNIVES MEAT CLEAVER POCKET KNIVES SHEATH KNIVES SLAUGHTERING KNIVES OUTDOOR BLOWLAMPS GAS PRIMUS TENTS/UMBRELLA SHOES AWLS COMPONENTS TWINE SPORTS-GAMES-TOYS PARTY ACCESSORIES BICYCLE SPARES CARROM CRICKET EXERCISE FISHING BAGS & BUCKETS HATS LINES & LURES RODS SPIKES FOOTBALL GAMES TOYS VIKING TOOLS ACCESSORIES ADHESIVES ANGLE WRENCH BOWSAW CHISELS DRILL BITS DUST MASKS ELECTRICAL LOCKSETS MEASURING TAPES PADLOCKS PAINT SCRAPERS PIPE WRENCH PLIERS SCREWDRIVERS STEEL FILES TROWELS SPECIALS LATEST ARRIVALS 0-415 LATEST ARRIVALS 0-420 LATEST ARRIVALS 0-423 Close Menu Categories ANIMAL ANIMAL TRAPS CAGE TRAP LEG TRAP REPELLENT CASTRATORS COW BELLS PET ACCESSORIES CHAINS LEADS CHOKE CHAINS DOG COLLARS DOG CHAINS PET CAGES DRINKING BOWLS SHEEP SHEARS VETERINARY GARDEN TOOLS BOWSAWS FORKS HACKSAWS HATCHETS HANDSAWS HEDGE SHEARS HOE HOSE PIPES MACHETES PICK HEAD RAKES SPADES & FORKS SPRAYERS SICKLES TRIMMING LINES WATERING CAN HABERDASHERY ELASTIC PINS NEEDLES TAILORS ACCESSORIES HARDWARE ADHESIVES & ABRASIVE ABRASIVE PAPER GLUES OILS SHARPENING STONES TAPES AIR VENTS DOOR GUARD BARRIER TAPE BOLT CUTTERS BRUSHWARE BLOCK BRUSH BROOMS & BRUSHES MOPS WIRE BRUSH BUILDERS BUCKETS BUILDERS LINE CABIN HOOKS CABLE CLIPS CABLE TIES CAULKING GUN CHALK LINE CHISELS & BOLSTERS BRICK BOLSTER STEEL CHISEL WOOD CHISEL CROWBARS CUP HOOKS CUTTING & DRILLING AUGER BITS CUTTING DISCS DRILLS GRINDING JACK PLANES TILE CUTTERS FILES GALVANIZED CHAIN G CLAMPS GLOVES HAMMERS HINGES & FASTENERS BARREL BOLT BUTT HINGES PADBOLT SAFETY HASP & STAPLES SHACKLES & HOOK TEE HINGES WIRE HASP & STAPLES HOSE CLAMPS LEVELS LOCKS CUPBOARD LOCK DISCUS DOOR HANDLES DOOR LOCKSET ENTRANCE LOCKS GATE LOCKS KEYS NIGHT LATCH PADLOCKS MITRE BOX MEASURING TAPES MUTTON CLOTH NUMBERS PAINT PAINTING ACCESSORIES PAINT BRUSH PAINT ROLLER REFILLS PAINT TINT PAINT TRAY SETS PICASSO PAINT BRUSHES SPRAY PAINT PEG BOARD HOOKS PLIERS & WRENCHES ANGLE WRENCH PLIERS REVOLVING BELT PUNCH PLUMBING PVC FITTINGS TAP LOCK TAPS THREAD TAPE BRASS FITTINGS ROOFING ROPES, WIRE & TWINE GALVANIZED WIRE NYLON ROPES TWINE ROUGHCAST SAFETYWEAR SOLDERING SCRAPERS SCREWS, NAILS & BOLTS ANCHOR SCREW GUTTER BOLT AND NUT POP RIVETS RAWL BOLTS SCREWS SHELF BRACKET SPANNERS SCREWDRIVERS STRAIGHT EDGE TOWEL RAIL TROWELS CORNER GAUGING JOINTERS PLASTERING POINTING TOOL BOX TRIMMING KNIVES TRI METER SQUARE THREAD",
+      "wordCount": 3404,
+      "visible": "SKIP TO NAVIGATION SKIP TO MAIN CONTENT Wholesale Merchants Since 1943 Contact Us About FAQ’s Track Order Login / Register ** Home Products Specials Shipping Menu SEARCH 0 0 0 PREMIUM ROLLERS, BRUSHES & TOOLS FOR A FLAWLESS FINISH EVERY TIME. SHOWCASE SOLAR WALL LIGHTS OR LANDSCAPE LIGHTS IN A BEAUTIFUL NIGHTTIME SETTING. ENGINE MAINTANANCE Keep your vehicle running smoothly with the right tools and maintenance essentials. POPULAR CATEGORIES ANIMAL 210 products SPORTS-GAMES-TOYS 249 products GARDEN TOOLS 157 products HARDWARE 1089 products PAINTING ACCESSORIES 6 products HOUSEHOLD GOODS 687 products CLOTHING 32 products KEY RINGS 37 products SCHOOL PROJECT KITS 153 products LATEST ARRIVALS New in Stock Specials ANIMAL EAR TAGS 2PC BLANK 5CMX2CM In stock R2.50 SELECT OPTIONS This product has multiple variants. The options may be chosen on the product page SKU: 6009521637416 ANIMAL EAR TAG APPLICATOR 24CM In stock R270.00 ANIMAL EAR TAG APPLICATOR 24CM quantity ADD TO BASKET SKU: 6009521637409 ANIMAL EAR TAG APPLICATOR 26.50CM In stock R450.00 ADD TO BASKET SKU: 6009521637393 BULL NOSE RING METAL 6.9CM In stock R65.00 BULL NOSE RING METAL 6.9CM quantity ADD TO BASKET SKU: 6009521637386 ANIMAL BULL NOSE RING METAL 8.4CM In stock R75.00 ANIMAL BULL NOSE RING METAL 8.4CM quantity ADD TO BASKET SKU: 6009521637362 CATTLE NOSE RING PLASTIC 8.5CM In stock R25.00 CATTLE NOSE RING PLASTIC 8.5CM quantity ADD TO BASKET SKU: 6009521637379 CATTLE NOSE RING PLIER APPLICATOR In stock R650.00 CATTLE NOSE RING PLIER APPLICATOR quantity ADD TO BASKET SKU: 6009521637355 CEILING SUSPENSION WIRE ROPE ASSORTED SIZES In stock R20.00 – R25.00 Price range: R20.00 through R25.00 SELECT OPTIONS This product has multiple variants. The options may be chosen on the product page SKU: 6009521637324 LEAK DETECTOR WATER LEAKAGE TESTER In stock R250.00 LEAK DETECTOR WATER LEAKAGE TESTER quantity ADD TO BASKET SKU: 6009521637317 HEADLIGHT REPAIR KIT MULTI-FUNCTIONAL 37PC In stock R175.00 ADD TO BASKET SKU: 6009521637300 TROWELS CORNER DRYWALL STAINLESS STEEL In stock R20.00 SELECT OPTIONS This product has multiple variants. The options may be chosen on the product page SKU: 6009521637096 GLASS FUSE 360 PC KIT In stock R225.00 ADD TO BASKET SKU: 6009521603145 MOSQUITO COIL 5PC COIL In stock R15.50 MOSQUITO COIL 5PC COIL quantity ADD TO BASKET SKU: 6949147789161 TRMMING KNIVES BLADE 18MM 10 PC IN BOX In stock R8.00 TRMMING KNIVES BLADE 18MM 10 PC IN BOX quantity ADD TO BASKET SKU: 692525488359 SYLVANIA LED WALL LIGHT SOLAR 6500K 4W In stock R335.00 SYLVANIA LED WALL LIGHT SOLAR 6500K 4W quantity ADD TO BASKET SKU: 6009683870355 FEATURED PRODUCTS Best Seller Featured Price Drop -30% SCHOOL PROJECT KIT LIGHT CIRCUIT WITH 1AA BATTERY HOLDER In stock R37.00 Original price was: R37.00. R26.00 Current price is: R26.00. SCHOOL PROJECT KIT LIGHT CIRCUIT WITH 1AA BATTERY HOLDER quantity ADD TO BASKET SKU: 6009521611416 -52% SCHOOL PROJECT KIT JAWS OF LIFE HYDRAULIC In stock R50.00 Original price was: R50.00. R24.00 Current price is: R24.00. SCHOOL PROJECT KIT JAWS OF LIFE HYDRAULIC quantity ADD TO BASKET SKU: 6009521623051 -49% SCHOOL PROJECT KIT ELECTRO MAGNETIC In stock R95.00 Original price was: R95.00. R48.00 Current price is: R48.00. SCHOOL PROJECT KIT ELECTRO MAGNETIC quantity ADD TO BASKET SKU: 6009703026717 SCHOOL PROJECT SET ELECTRO MAGNETIC COMPLETE KIT In stock R60.00 SCHOOL PROJECT SET ELECTRO MAGNETIC COMPLETE KIT quantity ADD TO BASKET SKU: 6009521627677 SCHOOL PROJECT SPARE GLOBE HOLDER ONLY In stock R13.00 SCHOOL PROJECT SPARE GLOBE HOLDER ONLY quantity ADD TO BASKET SKU: 6009703021552 SCHOOL PROJECT SPARE GLOBE SCREW TYPE ONLY In stock R8.00 SCHOOL PROJECT SPARE GLOBE SCREW TYPE ONLY quantity ADD TO BASKET SKU: 600952163884 SCHOOL PROJECT SPARE BUZZER ONLY In stock R30.00 SCHOOL PROJECT SPARE BUZZER ONLY quantity ADD TO BASKET SKU: 6009521623136 -9% SCHOOL PROJECT KIT PULLEY/CRANE 3PC WHEEL In stock R55.00 Original price was: R55.00. R50.00 Current price is: R50.00. SCHOOL PROJECT KIT PULLEY/CRANE 3PC WHEEL quantity ADD TO BASKET SKU: 6009703026847 -53% SCHOOL PROJECT KIT DOOR BELL In stock R60.00 Original price was: R60.00. R28.00 Current price is: R28.00. SCHOOL PROJECT KIT DOOR BELL quantity ADD TO BASKET SKU: 6009521629619 -51% SCHOOL PROJECT KIT ALARM WITH MICRO SWITCH In stock R65.00 Original price was: R65.00. R32.00 Current price is: R32.00. SCHOOL PROJECT KIT ALARM WITH MICRO SWITCH quantity ADD TO BASKET SKU: 6009703026540 -50% SCHOOL PROJECT KIT MOTOR In stock R70.00 Original price was: R70.00. R35.00 Current price is: R35.00. SCHOOL PROJECT KIT MOTOR quantity ADD TO BASKET SKU: 6009703026557 -38% SCHOOL PROJECT KIT CELLPHONE TOWER In stock R50.00 Original price was: R50.00. R31.00 Current price is: R31.00. SCHOOL PROJECT KIT CELLPHONE TOWER quantity ADD TO BASKET SKU: 6009703026748 -34% SCHOOL PROJECT KIT LED+RESISTOR In stock R50.00 Original price was: R50.00. R33.00 Current price is: R33.00. SCHOOL PROJECT KIT LED+RESISTOR quantity ADD TO BASKET SKU: 6009703023822 -19% SCHOOL PROJECT KIT LIGHT CIRCUIT WITH 2AA BATTERY HOLDER In stock R37.00 Original price was: R37.00. R30.00 Current price is: R30.00. SCHOOL PROJECT KIT LIGHT CIRCUIT WITH 2AA BATTERY HOLDER quantity ADD TO BASKET SKU: 6009703021569 -27% SCHOOL PROJECT KIT SENSOR LIGHT In stock R55.00 Original price was: R55.00. R40.00 Current price is: R40.00. SCHOOL PROJECT KIT SENSOR LIGHT quantity ADD TO BASKET SKU: 6009703026564 About Us Learn more about A.Bassa & sons VIEW MORE Shipping/Courier We deliver nationwide using only the best courier services. Free Delivery Over R500.00 FAQ's Where are you situated? 46 Denis Hurley Street Durban Kwa Zulu Natal 0313062667. Do you deliver? What is the cost of the courier? When will my order be dispatched? How long to delivery my order? What should I do if an item is missing or incorrect? Can I return a product? Can I make changes to my order after it’s been placed? How do I get a refund? Why have you cancelled my order? 500+ Brands Quality products Fast Shipping Nationwide shipping After sales service Track your orders Secure Payments By Payfast A.Bassa & Sons Newsletter Signup Be the first to know. Sign up to our newsletter today A.Bassa & Sons Wholesalers are importers, distributors and manufacturers of a wide range of domestic and industrial hardware, building suppliers and household products. My Account Dashboard Orders Addresses Account Details Cart Track Orders Shipping Useful Links Home About Us Delivery FAQ's Certificates All Products Contact Us Contact Us 031-306-2667 46 Denis Hurley Street Durban KwaZulu-Natal South Africa 4001 info@abassa.co.za Mon – Fri: 9-5pm Map A.Bassa & Sons 2025 Powered by Webfox. Close MENU CATEGORIES ANIMAL GARDEN TOOLS HABERDASHERY HARDWARE HOUSEHOLD GOODS KNIVES OUTDOOR SHOES SPORTS-GAMES-TOYS VIKING TOOLS SPECIALS Shopping cart Close No products in the basket. RETURN TO SHOP × Newsletter signup Receive weekly emails about our product specials and more! Join the A.Bassa & Sons Mailing List SUBSCRIBE NOW",
+      "visibleWordCount": 1102
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": false,
+      "gtm": true,
+      "metaPixel": true,
+      "linkedinInsight": false,
+      "googleAds": true,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 12297650,
+      "jsBytes": 2559432,
+      "cssBytes": 249596,
+      "imgBytes": 5688515,
+      "fontBytes": 210240,
+      "htmlBytes": 1403694,
+      "mediaBytes": 0,
+      "requestCount": 377,
+      "largestJs": "js/twk-main.js (337 KB)",
+      "heaviest": [
+        {
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/3745901238:1796916132:MvqUcnvljEIv11KMPO9NS9R9e20S_UPkIZbiq3ZlyU0/a67d757c3a579c03/CgYweeuCyfLL3tuvjul-gyKHCAZY22ZmcnQxRP4Aq655e0vqqDbkeFEKF1gIYNDJqpwkID16v21KXG8-GyZfD3zMLMqaHkMsYMTjw2J-BQp7VFpdit6kRUAHYn1I9psQNQ",
+          "kind": "other",
+          "bytes": 2157708
+        },
+        {
+          "url": "https://abassa.co.za/wp-content/uploads/2026/05/homepop.jpg",
+          "kind": "img",
+          "bytes": 796942
+        },
+        {
+          "url": "https://abassa.co.za/",
+          "kind": "html",
+          "bytes": 683806
+        },
+        {
+          "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4xz1z/0x4AAAAAAB3ONqjH4ba3vAV6/light/fbE/new/normal?lang=auto",
+          "kind": "html",
+          "bytes": 678805
+        },
+        {
+          "url": "https://embed.tawk.to/_s/v4/assets/images/attention-grabbers/30-r-bl.svg",
+          "kind": "img",
+          "bytes": 530326
+        },
+        {
+          "url": "https://abassa.co.za/wp-content/uploads/2025/11/paint-sets-bg5.png",
+          "kind": "img",
+          "bytes": 498434
+        },
+        {
+          "url": "https://embed.tawk.to/_s/v4/app/6b17bb88360/js/twk-main.js",
+          "kind": "js",
+          "bytes": 345519
+        },
+        {
+          "url": "https://abassa.co.za/wp-content/uploads/2026/01/School-Project-kits11.jpg",
+          "kind": "img",
+          "bytes": 266868
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain; charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://abassa.co.za/",
+              "url": "https://abassa.co.za/",
+              "name": "Wholesale Distributors - A.Bassa &amp; Sons",
+              "isPartOf": {
+                "@id": "https://abassa.co.za/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://abassa.co.za/#primaryimage"
+              },
+              "image": {
+                "@id": "https://abassa.co.za/#primaryimage"
+              },
+              "thumbnailUrl": "https://abassa.co.za/wp-content/uploads/2026/11/banner-and-cateories-Layout1.png",
+              "datePublished": "2025-05-14T14:18:45+00:00",
+              "dateModified": "2026-12-01T14:49:57+00:00",
+              "breadcrumb": {
+                "@id": "https://abassa.co.za/#breadcrumb"
+              },
+              "inLanguage": "en-ZA",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://abassa.co.za/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-ZA",
+              "@id": "https://abassa.co.za/#primaryimage",
+              "url": "https://abassa.co.za/wp-content/uploads/2026/11/banner-and-cateories-Layout1.png",
+              "contentUrl": "https://abassa.co.za/wp-content/uploads/2026/11/banner-and-cateories-Layout1.png",
+              "width": 632,
+              "height": 239
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://abassa.co.za/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://abassa.co.za/#website",
+              "url": "https://abassa.co.za/",
+              "name": "A.Bassa &amp; Sons",
+              "description": "Wholesale Merchants Since 1943",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://abassa.co.za/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-ZA"
+            }
+          ]
+        }
+      ],
+      "types": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ]
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 2,
+      "linksWithoutText": 427,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#1246ab",
+          "weight": 1243
+        },
+        {
+          "hex": "#777777",
+          "weight": 907
+        },
+        {
+          "hex": "#333333",
+          "weight": 426
+        },
+        {
+          "hex": "#242424",
+          "weight": 246
+        },
+        {
+          "hex": "#a5a5a5",
+          "weight": 202
+        },
+        {
+          "hex": "#767676",
+          "weight": 78
+        },
+        {
+          "hex": "#bbbbbb",
+          "weight": 48
+        },
+        {
+          "hex": "#1245aa",
+          "weight": 14
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#f3f3f3",
+          "why": "button bg"
+        },
+        {
+          "hex": "#f3f3f3",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1246ab",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1246ab",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1246ab",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "\"Work Sans\", Arial, Helvetica, sans-serif",
+        "sans-serif",
+        "Mulish, Arial, Helvetica, sans-serif"
+      ],
+      "logoUrl": "https://abassa.co.za/wp-content/uploads/2022/11/67.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 683806,
+    "_rendered": true
+  }
+}

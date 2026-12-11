@@ -1,0 +1,602 @@
+{
+  "generatedAt": "2026-09-17T15:27:16.351Z",
+  "business": {
+    "name": "Grimaldi's Umhlanga",
+    "location": "Umhlanga",
+    "sector": "Restaurant — Italian, Amalfi coast",
+    "website": "https://www.grimaldis.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "Steve Christodoulou",
+    "contactRole": "Co-founder",
+    "contactRoute": "Founders Steve Christodoulou, Jason Roberts and Tim Lander — also trades at Durban Country Club"
+  },
+  "conversionScore": 51,
+  "healthScore": 76,
+  "grade": {
+    "letter": "D",
+    "label": "Losing most enquiries"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 7,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 11,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 0,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 10,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 15,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 8,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "No tel: link in page code",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "email-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No email address published",
+      "evidence": "No mailto: link in page code",
+      "effect": "No alternative way to enquire if the form fails",
+      "points": 3
+    },
+    {
+      "id": "form-present",
+      "severity": "critical",
+      "effort": "standard",
+      "title": "No enquiry form on the site",
+      "evidence": "No <form> element in page source",
+      "effect": "Visitors have no structured way to enquire",
+      "points": 3
+    },
+    {
+      "id": "h1-present",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No H1 heading on the page",
+      "evidence": "No <h1> in page source",
+      "effect": "Google and screen readers cannot identify the page subject",
+      "points": 4
+    },
+    {
+      "id": "sitemap",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No sitemap.xml",
+      "evidence": "/sitemap.xml -> HTTP 404",
+      "effect": "Google has no map of the site",
+      "points": 2
+    },
+    {
+      "id": "audience-named",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page never names who the service is for",
+      "evidence": "No industry, sector or customer type named on the page",
+      "effect": "Copy reads as generic; no self-identification by the buyer",
+      "points": 3
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "case-studies",
+      "severity": "medium",
+      "effort": "project",
+      "title": "No portfolio, case studies or examples of work",
+      "evidence": "No work, portfolio or case-study section",
+      "effect": "The work is the sales pitch - and it is absent",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "canonical",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No canonical tag",
+      "evidence": "No <link rel=\"canonical\">",
+      "effect": "Duplicate-content risk across www/non-www and query strings",
+      "points": 1
+    },
+    {
+      "id": "awards",
+      "severity": "low",
+      "effort": "quick",
+      "title": "Awards and credentials not shown",
+      "evidence": "No award, certification or accreditation on the page",
+      "effect": "Earned credibility left on the table",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    },
+    {
+      "id": "client-logos",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No client logos displayed",
+      "evidence": "No client/partner logo strip found",
+      "effect": "Missing instant trust signal",
+      "points": 2
+    },
+    {
+      "id": "about-team",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No About or team information",
+      "evidence": "No about or team section",
+      "effect": "Buyers cannot see who they would be working with",
+      "points": 1
+    }
+  ],
+  "wins": [
+    {
+      "id": "analytics",
+      "title": "Analytics installed and collecting",
+      "evidence": "GA4 detected"
+    },
+    {
+      "id": "cta-present",
+      "title": "Clear call to action on the page",
+      "evidence": "\"View Menu & Venue\""
+    },
+    {
+      "id": "ssl-valid",
+      "title": "SSL certificate valid and covering the domain",
+      "evidence": "Valid until Nov 27 13:07:58 2026 GMT (74 days)"
+    },
+    {
+      "id": "https",
+      "title": "HTTPS enforced with redirect from http",
+      "evidence": "301 -> https"
+    },
+    {
+      "id": "viewport",
+      "title": "Mobile viewport correctly configured",
+      "evidence": "viewport: width=device-width, initial-scale=1"
+    },
+    {
+      "id": "value-prop",
+      "title": "Value proposition visible in the first screen",
+      "evidence": "First screen reads: \"At Grimaldi’s we bring the wonders of the Amalfi coastline to our customers doorstep. · V…\""
+    },
+    {
+      "id": "multi-page",
+      "title": "Multiple indexable pages for search visibility",
+      "evidence": "3 page(s) detected"
+    },
+    {
+      "id": "conversion-tracking",
+      "title": "Conversion and goal tracking configured",
+      "evidence": "Event/goal tracking detected"
+    },
+    {
+      "id": "cta-above-fold",
+      "title": "Call to action visible without scrolling",
+      "evidence": "\"View Menu & Venue\" above the fold"
+    },
+    {
+      "id": "title-good",
+      "title": "Page title is well-formed and keyword-bearing",
+      "evidence": "<title>Grimaldi's | Umhlanga Restaurant</title> (32 chars)"
+    },
+    {
+      "id": "meta-description",
+      "title": "Meta description written and correctly sized",
+      "evidence": "meta description (140 chars)"
+    },
+    {
+      "id": "og-tags",
+      "title": "Social preview (Open Graph) tags present",
+      "evidence": "og:title, og:image present"
+    },
+    {
+      "id": "services-visible",
+      "title": "Services readable without clicking to open panels",
+      "evidence": "Service copy is visible without interaction"
+    },
+    {
+      "id": "page-weight",
+      "title": "Page weight is reasonable for mobile data",
+      "evidence": "1294 KB total transfer"
+    },
+    {
+      "id": "js-weight",
+      "title": "JavaScript payload is under control",
+      "evidence": "529 KB JavaScript (41% of page weight) - js/webflow.schunk.2acf25f1d51928fd.js (188 KB)"
+    },
+    {
+      "id": "nav-real-pages",
+      "title": "Navigation leads to real, indexable pages",
+      "evidence": "3 distinct pages linked"
+    },
+    {
+      "id": "ttfb",
+      "title": "Fast server response",
+      "evidence": "TTFB 476 ms"
+    },
+    {
+      "id": "image-health",
+      "title": "Images load correctly and carry descriptive alt text",
+      "evidence": "6 images, all with descriptive alt text"
+    },
+    {
+      "id": "robots",
+      "title": "robots.txt published",
+      "evidence": "/robots.txt -> HTTP 200"
+    },
+    {
+      "id": "zoom-enabled",
+      "title": "Pinch-zoom permitted on mobile",
+      "evidence": "Zoom permitted"
+    }
+  ],
+  "quickWins": [
+    "phone-visible",
+    "email-visible",
+    "h1-present",
+    "sitemap"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.61,
+    "packageTotal": 3849,
+    "customTotal": 10045,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Menu",
+      "Book a table",
+      "Gallery",
+      "About / Our story",
+      "Find us",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "grimaldis.co.za",
+    "fetchedAt": "2026-09-14T13:57:27.423Z",
+    "http": {
+      "finalUrl": "https://www.grimaldis.co.za/",
+      "origin": "https://www.grimaldis.co.za",
+      "status": 200,
+      "ttfbMs": 476,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "age": "2392988",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a3afe6661f169bff-DUR",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Sep 2026 13:57:18 GMT",
+        "last-modified": "Tue, 18 Aug 2026 05:17:09 GMT",
+        "link": "<https://cdn.prod.website-files.com>; rel=preconnect; crossorigin, <https://cdn.prod.website-files.com/5fbb9102229d2116a149e160/css/grimaldis.webflow.shared.7e04748b9.css>; rel=preload; as=style; crossorigin; integrity=\"sha384-fgR0i5uH3wwLdfnSR430QZ6Bcux0GMcH9ri8FCGNdt617lqUG4beKQvDx+Ks8EHJ\", <https://fonts.googleapis.com>; rel=preconnect, <https://fonts.gstatic.com>; rel=preconnect; crossorigin",
+        "server": "cloudflare",
+        "set-cookie": "_cfuvid=XTQJICGSlGoPZL62co4DtGoXDEean7wDLV.xdwKL9tA-1789394238.4229164-1.0.1.1-MnJRDA9Cru6WgF_Rn8_A84hAl5Thi7GHuM4O7cq6848; HttpOnly; SameSite=None; Secure; Path=/; Domain=www.grimaldis.co.za",
+        "strict-transport-security": "max-age=31536000",
+        "surrogate-control": "max-age=2147483647",
+        "surrogate-key": "www.grimaldis.co.za 5fbb9102229d2116a149e160 pageId:6093dcce1e6598243c636262",
+        "transfer-encoding": "chunked",
+        "vary": "accept-encoding",
+        "x-lambda-id": "71730508-e3a2-4ad1-ab07-b07557947692",
+        "x-wf-region": "us-east-1"
+      },
+      "server": "cloudflare",
+      "lastModified": "Tue, 18 Aug 2026 05:17:09 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Google Trust Services",
+      "subject": "grimaldis.co.za",
+      "validFrom": "Aug 29 12:08:02 2026 GMT",
+      "validTo": "Nov 27 13:07:58 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 74,
+      "altNames": [
+        "grimaldis.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Grimaldi's | Umhlanga Restaurant",
+      "description": "A modern take on Italian food that still maintains all the comforts we all love about Italy's cuisine. Visit us 6 Lagoon Dr, Umhlanga, 4320.",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "",
+      "generator": "Webflow"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": true,
+      "ogImage": "",
+      "ogTitle": "Grimaldi's | Umhlanga Restaurant"
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 6,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 3,
+      "uniquePaths": 3,
+      "paths": [
+        "/umhlanga",
+        "/durban-country-club",
+        "/cotswold"
+      ],
+      "estimatedPageCount": 3,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "At Grimaldi’s we bring the wonders of the Amalfi coastline to our customers doorstep. · View Menu & Venue View Menu & Venue View Menu & Venue",
+      "foldParts": [
+        "At Grimaldi’s we bring the wonders of the Amalfi coastline to our customers doorstep.",
+        "View Menu & Venue View Menu & Venue View Menu & Venue"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 27,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "View Menu & Venue",
+          "href": "/umhlanga"
+        },
+        {
+          "text": "View Menu & Venue",
+          "href": "/durban-country-club"
+        },
+        {
+          "text": "View Menu & Venue",
+          "href": "/cotswold"
+        }
+      ],
+      "primaryCtaText": "View Menu & Venue",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": "At Grimaldi’s we bring the wonders of the Amalfi coastline to our customers doorstep. View Menu & VenueView Menu & VenueView Menu & Venue",
+      "wordCount": 24,
+      "visible": "At Grimaldi’s we bring the wonders of the Amalfi coastline to our customers doorstep. View Menu & Venue View Menu & Venue View Menu & Venue",
+      "visibleWordCount": 26
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": true
+    },
+    "assets": {
+      "totalBytes": 1324648,
+      "jsBytes": 541568,
+      "cssBytes": 258584,
+      "imgBytes": 260072,
+      "fontBytes": 255716,
+      "htmlBytes": 8708,
+      "mediaBytes": 0,
+      "requestCount": 23,
+      "largestJs": "js/webflow.schunk.2acf25f1d51928fd.js (188 KB)",
+      "heaviest": [
+        {
+          "url": "https://cdn.prod.website-files.com/5fbb9102229d2116a149e160/js/webflow.schunk.2acf25f1d51928fd.js",
+          "kind": "js",
+          "bytes": 192595
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-2XVXBZ1JCM",
+          "kind": "js",
+          "bytes": 174786
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/5fbb9102229d2116a149e160/css/grimaldis.webflow.shared.7e04748b9.css",
+          "kind": "css",
+          "bytes": 146862
+        },
+        {
+          "url": "https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700%7COpen+Sans:300,300italic,400,400italic,600,600italic,700,700italic,800,800italic%7CMontserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CRoboto+Mono:300,400,500,600,700%7CYellowtail:300,400,500,600,700",
+          "kind": "css",
+          "bytes": 111722
+        },
+        {
+          "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=5fbb9102229d2116a149e160",
+          "kind": "js",
+          "bytes": 89476
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/5fbb9102229d2116a149e160/652c2626b05ba5609df0accb_Bundlex%20-%20Black%20Friday%202.1-p-500.jpg",
+          "kind": "img",
+          "bytes": 82325
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/5fbb9102229d2116a149e160/609a6f460ce3e93114b46445_Grimaldi%27s%20Pearls%20Umhlanga%20copy-p-500.jpeg",
+          "kind": "img",
+          "bytes": 81061
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/5fbb9102229d2116a149e160/609a55f4fb96152c073a07af_Grimaldi%27s%20Durban%20Country%20Club-p-500.jpeg",
+          "kind": "img",
+          "bytes": 65731
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain; charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=utf-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": true,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#174B63",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#DFC04B",
+          "weight": 99,
+          "source": "supplied"
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#262527",
+          "why": "button bg"
+        },
+        {
+          "hex": "#262527",
+          "why": "button bg"
+        },
+        {
+          "hex": "#262527",
+          "why": "button bg"
+        }
+      ],
+      "fonts": [
+        "sans-serif",
+        "\"Open Sans\", sans-serif"
+      ],
+      "logoUrl": "images/logo.png",
+      "wordmark": "Grimaldi's Umhlanga",
+      "tokens": {
+        "primary": "#174B63",
+        "accent": "#DFC04B",
+        "background": "#FBF9F2",
+        "surface": "#FFFFFF",
+        "text": "#252525",
+        "muted": "#59564F",
+        "border": "#817C72"
+      },
+      "logoOrigin": "https://cdn.prod.website-files.com/5fbb9102229d2116a149e160/609a557ad5b2bbfeab21954b_Grimaldis%20logo%20Durban%20Country%20Club-p-500.jpeg",
+      "logoMono": true,
+      "darkest": "#262527",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 8708,
+    "_rendered": true
+  }
+}

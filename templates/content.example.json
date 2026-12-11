@@ -1,0 +1,93 @@
+{
+  "_comment": "Content pack — the hand-off between the automated engine and written judgement. Every field is OPTIONAL; anything omitted falls back to a value derived from the crawl. Pass with: node src/cli.js build <url> --content templates/content.example.json",
+
+  "preparedBy": "MiraiStack — web design & hosting",
+
+  "business": {
+    "name": "Montso Solutions",
+    "location": "Johannesburg",
+    "sector": "Video production & 3D animation",
+    "phone": "+27 11 000 0000",
+    "email": "info@montsosolutions.com",
+    "whatsapp": "27110000000",
+    "linkedin": "https://www.linkedin.com/company/montso-solutions/"
+  },
+
+  "_headline_note": "Give the mock-up a real proposition. Name the outcome and the buyer — never a slogan. Without this the engine falls back to sector copy ('Seafood dining in Umhlanga'), which is accurate but says nothing only you could say.",
+  "headline": "Videos and 3D animation that make complex work easy to understand.",
+  "subhead": "Explainer films, product visualisation and site documentation for mining, industrial and manufacturing brands in Johannesburg.",
+  "cta": "Book a free consultation",
+  "cta2": "See our work",
+  "reassurance": "Free, no-obligation quote · We reply within one working day",
+
+  "_brand_note2": "Supply `brand` when there is nothing to extract — a parked or suspended domain has no logo or colours. Omit it to use what the crawler found on the live site.",
+  "_images_note": "Imagery is picked up automatically from assets/prospects/<slug>/ — nothing to configure here. A hero-*.png switches the mock-up to a full-bleed photographic hero. The concept-imagery disclosure is added automatically and must not be removed.",
+
+  "_proofPoints_note": "ONLY use figures the client has confirmed. Never invent statistics for a document that goes to a prospect.",
+  "proofPoints": [
+    { "n": "2024", "l": "Media Innovator Award winner" },
+    { "n": "Jo'burg", "l": "On site anywhere in Gauteng" },
+    { "n": "1 day", "l": "Reply to every enquiry" }
+  ],
+
+  "services": [
+    { "name": "Video Production", "desc": "Site films, safety and training video, corporate documentation.", "link": "Document a process" },
+    { "name": "3D Animation & CGI", "desc": "Show how equipment works without a site visit or a shutdown.", "link": "Visualise a product" },
+    { "name": "2D Animation", "desc": "Explain a complex process in ninety seconds.", "link": "Explain a process" },
+    { "name": "Digital Marketing", "desc": "Get the finished work in front of the people who buy.", "link": "Reach your buyers" }
+  ],
+
+  "caseStudies": [
+    { "sector": "Mining", "title": "Shaft safety induction film", "problem": "New contractors were failing the written induction.", "result": "Induction pass rate up, time on site down", "thumbLabel": "Project still" }
+  ],
+
+  "process": [
+    { "t": "Get in touch", "d": "Tell us what you need. We reply within one working day." },
+    { "t": "Fixed quote", "d": "A written scope and price before any work starts." },
+    { "t": "We produce", "d": "Regular cuts for review, agreed timeline, no surprises." },
+    { "t": "Delivery", "d": "Final files in every format you need, plus the source." }
+  ],
+
+  "testimonial": { "quote": "Real client quote goes here.", "author": "Name, Role, Company" },
+  "award": { "title": "2024 Media Innovator Award", "detail": "Recognised for innovation in industrial communication." },
+
+  "faqs": [
+    { "q": "What does a project cost?", "a": "Most explainer films run between X and Y. You get a fixed written quote before anything starts." },
+    { "q": "How long does it take?", "a": "Typically N weeks from brief to final delivery." },
+    { "q": "Do you work on site?", "a": "Yes — anywhere in the country, with all required inductions and PPE." }
+  ],
+
+  "_narrative_note": "Overrides for the audit PDF. Omit any key to use the crawl-derived default, which is accurate but generic.",
+  "narrative": {
+    "coverHeadline": "A website that brings Montso Solutions enquiries.",
+    "coverSub": "An audit of montsosolutions.com, the issues costing you leads, and a redesign built to convert visitors into consultations.",
+    "summary": [
+      "We reviewed montsosolutions.com from a visitor's point of view and under the hood — page code, server behaviour and search-engine readiness.",
+      "The site is well hosted and loads quickly, but it is not doing the one job a business website has: turning visitors into enquiries."
+    ],
+    "criticalSummary": "The contact form posts to a file that does not exist, so every submission since launch has been lost. There is no phone number, email address or WhatsApp link anywhere on the page.",
+    "desktopFoldCaption": "A visitor sees a logo and a slogan. Nothing says what you do, for whom, or what to do next.",
+    "mobileFoldCaption": "Only the logo is visible. Over half of South African business web traffic is on phones.",
+    "visitorExperience": [
+      "No headline, no call to action. There is not a single button on the page.",
+      "Services are hidden in click-to-open panels — a visitor has to work to discover what you do."
+    ],
+    "recommendations": [
+      "Immediate fixes (first week): working contact form, visible phone / email / WhatsApp, analytics installed.",
+      "Redesign the homepage around a clear headline, the showreel, one call to action and real proof.",
+      "Add service pages so Google can find you for the work you actually sell.",
+      "Ongoing hosting and care so the site stays fast, secure and up to date."
+    ],
+    "mockIntro": "A working mock-up of the new homepage has been built — real, responsive HTML, not a drawing. Your actual logo and brand colours are used.",
+    "principles": [
+      { "t": "Say it in five seconds", "d": "A prospect knows immediately whether they are in the right place." },
+      { "t": "Show the work", "d": "For a studio, the portfolio is the argument." },
+      { "t": "Make contact effortless", "d": "WhatsApp, phone and email visible; a three-field form." },
+      { "t": "Earn the ranking", "d": "A page per service with real copy and structured data." }
+    ],
+    "comparison": [
+      { "k": "First impression", "now": "Logo and a slogan; content hidden until scrolled", "next": "Outcome headline, showreel, one clear button, proof" }
+    ],
+    "proposalIntro": "A working mock-up of the new homepage has already been built using your existing logo and brand colours."
+  }
+}

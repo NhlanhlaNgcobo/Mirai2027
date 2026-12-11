@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:13:18.798Z",
+  "url": "refugeesocialservices.co.za",
+  "slug": "refugee-social-services",
+  "business": {
+    "name": "Refugee Social Services",
+    "location": "Durban CBD",
+    "sector": "NGO",
+    "website": "https://refugeesocialservices.co.za/",
+    "linkedin": "",
+    "phone": "031 001 7293",
+    "phoneRejected": "",
+    "email": "admin@refugeesocialservices.co.za",
+    "whatsapp": "",
+    "contactName": "Yasmin Rajah",
+    "contactRole": "Director",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\refugee-social-services\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\refugee-social-services\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 6312,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\refugee-social-services\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\refugee-social-services\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 12201,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "refugeesocialservices.co.za",
+    "fetchedAt": "2026-12-10T16:12:30.717Z",
+    "http": {
+      "finalUrl": "https://refugeesocialservices.co.za/",
+      "origin": "https://refugeesocialservices.co.za",
+      "status": 200,
+      "ttfbMs": 1091,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "cache-control": "no-transform, no-cache, must-revalidate, max-age=0",
+        "connection": "Upgrade, Keep-Alive",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 16:11:17 GMT",
+        "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://refugeesocialservices.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://refugeesocialservices.co.za/>; rel=shortlink",
+        "server": "Apache/2.4.67 (AlmaLinux)",
+        "set-cookie": "pll_language=en; expires=Fri, 10-Dec-2027 16:11:17 GMT; Max-Age=31536000; path=/; secure",
+        "transfer-encoding": "chunked",
+        "upgrade": "h2",
+        "x-powered-by": "PHP/7.4.33"
+      },
+      "server": "Apache/2.4.67 (AlmaLinux)",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "refugeesocialservices.co.za",
+      "validFrom": "Nov 26 10:51:49 2026 GMT",
+      "validTo": "Feb 24 10:51:48 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 76,
+      "altNames": [
+        "ftp.refugeesocialservices.co.za",
+        "mail.refugeesocialservices.co.za",
+        "refugeesocialservices.co.za",
+        "www.refugeesocialservices.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Refugee Social Services – RSS",
+      "description": "",
+      "canonical": "https://refugeesocialservices.co.za/",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 5.0.22"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [
+        "RSS works in collaboration and networks with a variety of stakeholders to raise awareness regarding challenges faced by refugees and to lobby and advocate for refugee rights. We contribute to policy discussions and changes affecting the communities we serve."
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 42,
+      "missingAlt": 0,
+      "genericAlt": 3,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 84,
+      "uniquePaths": 15,
+      "paths": [
+        "/",
+        "/about",
+        "/our-team",
+        "/gallery",
+        "/npo-certificates",
+        "/constitution",
+        "/reports",
+        "/partners-donors",
+        "/updates",
+        "/updates/events-activities",
+        "/rss-in-the-media",
+        "/resources",
+        "/donate",
+        "/shop",
+        "/contact"
+      ],
+      "estimatedPageCount": 15,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "(031) 001 7293 · admin@refugeesocialservices.co.za · LATEST POSTS",
+      "foldParts": [
+        "(031) 001 7293",
+        "admin@refugeesocialservices.co.za",
+        "LATEST POSTS"
+      ],
+      "valuePropAboveFold": false,
+      "foldWords": 8,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "legal",
+        "school",
+        "hospitality"
+      ],
+      "servicesHidden": true,
+      "accordionCount": 8
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact",
+          "href": "https://refugeesocialservices.co.za/contact/"
+        },
+        {
+          "text": "Contact",
+          "href": "https://refugeesocialservices.co.za/contact/"
+        },
+        {
+          "text": "Contact",
+          "href": "http://refugeesocialservices.co.za/contact/"
+        }
+      ],
+      "primaryCtaText": "Contact",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 1,
+      "placeholderTestimonials": [
+        "2%3A1%2C%22thumbnail_size%22%3A300%2C%22placeholderImgSrc%22%3A%22https%3A%5C%2F%5C%2Frefugeesocialservices.co.za%5C%2Fw"
+      ],
+      "clientLogos": 16,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:+(031)0017293"
+      ],
+      "mailtoLinks": [
+        "mailto:admin@refugeesocialservices.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "https://refugeesocialservices.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://refugeesocialservices.co.za/"
+        },
+        {
+          "action": "https://refugeesocialservices.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://refugeesocialservices.co.za/"
+        },
+        {
+          "action": "https://refugeesocialservices.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://refugeesocialservices.co.za/"
+        },
+        {
+          "action": "https://refugeesocialservices.co.za/",
+          "method": "get",
+          "fields": [
+            {
+              "name": "s",
+              "type": "text",
+              "placeholder": "Search",
+              "required": false,
+              "label": ""
+            }
+          ],
+          "jsHandled": false,
+          "actionStatus": 200,
+          "actionUrl": "https://refugeesocialservices.co.za/"
+        }
+      ]
+    },
+    "text": {
+      "body": " (031) 001 7293admin@refugeesocialservices.co.zaLatest Posts Home About About Our Team Our Projects Gallery Transparency NPO Certificates Constitution Reports Partners & Donors Updates Events & activities RSS in the media Resources Donate Shop Contact Home About About Our Team Our Projects Gallery Transparency NPO Certificates Constitution Reports Partners & Donors Updates Events & activities RSS in the media Resources Donate Shop Contact Our Story Refugee Social Services was a project of the Mennonite Central Committee and was known as the MCC: Refugee Project before we registered as an independent not for profit organisation in July 2008. Refugee Social Services provides a holistic package of services that aims to enhance protection and develop the capacity of vulnerable refugees and asylum seekers to attain integration and independence. The services provided include orientation to refugee rights and responsibilities in South Africa, relevant information on accessing services, casework that include referrals, time limited material assistance, psycho social counselling, therapy and support groups, as well as an extensive community outreach and information services encompassing health, education and income generation projects. All services provided by RSS serve to promote protection, self-reliance and independence. Read More Our ProjectsRead more!The more nonprofits focus on their mission, the more public confidence they will have.Details Become A VolunteerJoin Us NowWhether it’s working with children, lending a hand with a maintenance project or joining us in the office.DetailsAll EventsGet InvolvedJoin us at our special events to help our clients. Every bit helpsEvents Our Services Orientation/Info SessionOpen to new and returning refugees and asylum seekers. Monday mornings at 08:30 at the RSS Office in Durban and on Wednesdays at 10:00am at the MCC Office at Project Gateway, 4 Burger Street, PmbPsychosocial ServicesFor those who have experienced grief and trauma, family crisis, survivors of all forms of violenceIntake/Screening for holistic assessmentFor individual services ReferralsFor specialist services i.e., hospitals, schools, legal service providers, government departments other NGO'sLife Skills TrainingFor youth at risk and newly arrived asylum seekers and refugees.Facilitating VoluntaryFor repatriation and other durable solutions Language Programme for Adults and ChildrenEnglish language classes for Adults and children out of school. French language for secondary school learners.Skills Training and Livelihood ActivitiesVocational skills training eg. cosmetology, hospitality, child and adult care givers courses and craft development programmeFacilitating AccessTo education into both primary and secondary schools and health services. Child Protection ServicesServices to orphans and unaccompanied and separated minors, assistance with documentationOutreach and InformationBuilding community support networks, providing information on health and other issues and encouraging referrals from the community through the peer education programme.EventsOther Peoples Film Festival 20th June - 27th June commenting World Refugee Day, Wellness Days commerating World AIDS Day and 16 Days of Activism against Violence RSS works in collaboration and networks with a variety of stakeholders to raise awareness regarding challenges faced by refugees and to lobby and advocate for refugee rights. We contribute to policy discussions and changes affecting the communities we serve. EventsJoin us at our latest events. NewsRead the latest news. TestimonialsHear from our friends! Service ProviderConsortium for Refugees and Migrants in South AfricaCoRMSAFunderThe UN Refugee AgencyUNHCRFunderThe ELMA FoundationELMAFunderBureau of Population, Refugees, and Migration (PRM) U.S. Department of StateBureau of Population, Refugees, and Migration (PRM) U.S. Department of StateFunderThe Claude Leon FoundationCLFPartnerRefugee Pastoral CareRPCPartnerBlack SashBSService ProviderDiakonia CentreDCService ProviderAlliance FrancaiseAFService ProviderTalk English“Talk English has worked with Refugee Social Services for more than 12 years teaching English to mostly women and children, their most marginalised clients. RSS provides unique holistic support for refugees and also acts as a link to other organisations working in the field. We have found their management creatively responsive to individual refugee needs for legal support, recognition and integration”Service ProviderLawyers for Human RightsLHRService ProviderThusaThusa ITService ProviderLegal Resource CentreLRCService ProviderConsortium for Refugees and Migrants in South AfricaCoRMSAFunderThe UN Refugee AgencyUNHCR 0Sponsors 0Projects 13People 132Individuals 1Volunteers 0Country Social MediaKeep up with us EventsJoin us at our latest events! FacebookLike our Page! InstagramFollow Us! Instagram post 2334943164288684539_8463237211 Instagram post 2333641069673453907_8463237211 Instagram post 2333630677790299973_8463237211 Instagram post 2314144407141966700_8463237211 Instagram post 2268950023161307507_8463237211 Instagram post 2263910612531101638_8463237211 Load More... Follow on Instagram JOIN YOUR HAND WITH US FOR A BETTER LIFE. Volunteering connects you to others!. Become a Volunteer Search Search Search Categories No categories Our Facebook Page EFT Banking Details Contact N242 Diakonia Centre, 20 Diakonia Avenue, Durban, 4001admin@refugeesocialservices.co.za(031) 001 7293(086) 602 1690ContactMenu Home About Our Team Our Projects Events EFT Banking Details Our Office © 2026 Refugee Social Services | Website Development by Geoviridis (PTY) Ltd | All rights reserved ",
+      "wordCount": 735,
+      "visible": "(031) 001 7293admin@refugeesocialservices.co.za LATEST POSTS HOME ABOUT TRANSPARENCY UPDATES RESOURCES DONATE SHOP CONTACT OUR STORY Refugee Social Services was a project of the Mennonite Central Committee and was known as the MCC: Refugee Project before we registered as an independent not for profit organisation in July 2008. Refugee Social Services provides a holistic package of services that aims to enhance protection and develop the capacity of vulnerable refugees and asylum seekers to attain integration and independence. The services provided include orientation to refugee rights and responsibilities in South Africa, relevant information on accessing services, casework that include referrals, time limited material assistance, psycho social counselling, therapy and support groups, as well as an extensive community outreach and information services encompassing health, education and income generation projects. All services provided by RSS serve to promote protection, self-reliance and independence. READ MORE OUR PROJECTS READ MORE! The more nonprofits focus on their mission, the more public confidence they will have. DETAILS BECOME A VOLUNTEER JOIN US NOW Whether it’s working with children, lending a hand with a maintenance project or joining us in the office. DETAILS ALL EVENTS GET INVOLVED Join us at our special events to help our clients. Every bit helps EVENTS OUR SERVICES Orientation/Info Session Open to new and returning refugees and asylum seekers. Monday mornings at 08:30 at the RSS Office in Durban and on Wednesdays at 10:00am at the MCC Office at Project Gateway, 4 Burger Street, Pmb Psychosocial Services For those who have experienced grief and trauma, family crisis, survivors of all forms of violence Intake/Screening for holistic assessment For individual services Referrals For specialist services i.e., hospitals, schools, legal service providers, government departments other NGO's Life Skills Training For youth at risk and newly arrived asylum seekers and refugees. Facilitating Voluntary For repatriation and other durable solutions Language Programme for Adults and Children English language classes for Adults and children out of school. French language for secondary school learners. Skills Training and Livelihood Activities Vocational skills training eg. cosmetology, hospitality, child and adult care givers courses and craft development programme Facilitating Access To education into both primary and secondary schools and health services. Child Protection Services Services to orphans and unaccompanied and separated minors, assistance with documentation Outreach and Information Building community support networks, providing information on health and other issues and encouraging referrals from the community through the peer education programme. Events Other Peoples Film Festival 20th June - 27th June commenting World Refugee Day, Wellness Days commerating World AIDS Day and 16 Days of Activism against Violence RSS works in collaboration and networks with a variety of stakeholders to raise awareness regarding challenges faced by refugees and to lobby and advocate for refugee rights. We contribute to policy discussions and changes affecting the communities we serve. EVENTS Join us at our latest events. NEWS Read the latest news. TESTIMONIALS Hear from our friends! Service Provider Consortium for Refugees and Migrants in South Africa CoRMSA Funder The UN Refugee Agency UNHCR Funder The ELMA Foundation ELMA Funder Bureau of Population, Refugees, and Migration (PRM) U.S. Department of State Bureau of Population, Refugees, and Migration (PRM) U.S. Department of State Funder The Claude Leon Foundation CLF Partner Refugee Pastoral Care RPC Partner Black Sash BS Service Provider Diakonia Centre DC Service Provider Alliance Francaise AF Service Provider Talk English “Talk English has worked with Refugee Social Services for more than 12 years teaching English to mostly women and children, their most marginalised clients. RSS provides unique holistic support for refugees and also acts as a link to other organisations working in the field. We have found their management creatively responsive to individual refugee needs for legal support, recognition and integration” Service Provider Lawyers for Human Rights LHR Service Provider Thusa Thusa IT Service Provider Legal Resource Centre LRC Service Provider Consortium for Refugees and Migrants in South Africa CoRMSA Funder The UN Refugee Agency UNHCR 0 SPONSORS 0 PROJECTS 14 PEOPLE 140 INDIVIDUALS 1 VOLUNTEERS 0 COUNTRY SOCIAL MEDIA Keep up with us EVENTS Join us at our latest events! FACEBOOK Like our Page! INSTAGRAM Follow Us! Instagram post 2334943164288684539_8463237211 Instagram post 2333641069673453907_8463237211 Instagram post 2333630677790299973_8463237211 Instagram post 2314144407141966700_8463237211 Instagram post 2268950023161307507_8463237211 Instagram post 2263910612531101638_8463237211 Load More... Follow on Instagram JOIN YOUR HAND WITH US FOR A BETTER LIFE. Volunteering connects you to others!. BECOME A VOLUNTEER CONTACT N242 Diakonia Centre, 20 Diakonia Avenue, Durban, 4001 admin@refugeesocialservices.co.za (031) 001 7293 (086) 602 1690 CONTACT MENU Home About Our Team Our Projects Events EFT BANKING DETAILS OUR OFFICE © 2026 Refugee Social Services | Website Development by Geoviridis (PTY) Ltd | All rights reserved",
+      "visibleWordCount": 768
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 8926837,
+      "jsBytes": 757468,
+      "cssBytes": 1129638,
+      "imgBytes": 6757464,
+      "fontBytes": 146564,
+      "htmlBytes": 135367,
+      "mediaBytes": 0,
+      "requestCount": 117,
+      "largestJs": "js/give.js (105 KB)",
+      "heaviest": [
+        {
+          "url": "https://refugeesocialservices.co.za/wp-content/uploads/2019/03/english-class-lesson01.jpg",
+          "kind": "img",
+          "bytes": 952494
+        },
+        {
+          "url": "https://refugeesocialservices.co.za/wp-content/uploads/2019/04/Banner02.jpg",
+          "kind": "img",
+          "bytes": 910863
+        },
+        {
+          "url": "https://refugeesocialservices.co.za/wp-content/uploads/2019/03/Join-Us-1.jpg",
+          "kind": "img",
+          "bytes": 909370
+        },
+        {
+          "url": "https://refugeesocialservices.co.za/wp-content/uploads/2017/06/Team01.jpg?id=1266",
+          "kind": "img",
+          "bytes": 877276
+        },
+        {
+          "url": "https://refugeesocialservices.co.za/wp-content/uploads/2019/04/Banner-Staff02.jpg",
+          "kind": "img",
+          "bytes": 817083
+        },
+        {
+          "url": "https://refugeesocialservices.co.za/wp-content/uploads/2019/11/Team-Happy01.jpg?id=1756",
+          "kind": "img",
+          "bytes": 673222
+        },
+        {
+          "url": "https://refugeesocialservices.co.za/wp-content/plugins/js_composer/assets/css/js_composer.min.css?ver=5.7",
+          "kind": "css",
+          "bytes": 484758
+        },
+        {
+          "url": "https://refugeesocialservices.co.za/wp-content/uploads/2019/04/RSS-opening01.jpg?id=1529",
+          "kind": "img",
+          "bytes": 388733
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/plain; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 4,
+      "linksWithoutText": 29,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#1e73be",
+          "weight": 217
+        },
+        {
+          "hex": "#e26900",
+          "weight": 100
+        },
+        {
+          "hex": "#777777",
+          "weight": 44
+        },
+        {
+          "hex": "#666666",
+          "weight": 23
+        },
+        {
+          "hex": "#002c50",
+          "weight": 18
+        },
+        {
+          "hex": "#161616",
+          "weight": 16
+        },
+        {
+          "hex": "#ebebeb",
+          "weight": 15
+        },
+        {
+          "hex": "#1484fc",
+          "weight": 14
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ffffff",
+          "why": "button border"
+        },
+        {
+          "hex": "#ffffff",
+          "why": "header bg"
+        },
+        {
+          "hex": "#1e73be",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Poppins",
+        "Montserrat",
+        "sans-serif"
+      ],
+      "logoUrl": "https://refugeesocialservices.co.za/wp-content/uploads/2017/06/Transparent-01.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 135365,
+    "_rendered": true
+  }
+}

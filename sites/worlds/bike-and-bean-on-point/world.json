@@ -1,0 +1,10 @@
+{
+  "images": [
+    { "name": "harbour", "src": "https://bikebeandurban.com/wp-content/uploads/2022/08/BikeandBean_OnPoint2.jpg", "width": 999 },
+    { "name": "ship", "src": "https://bikebeandurban.com/wp-content/uploads/2022/08/BikeandBean_OnPoint1.jpg", "width": 1000 },
+    { "name": "counter", "src": "https://bikebeandurban.com/wp-content/uploads/2022/08/BikeandBean_On_Point1.jpg", "width": 1000 },
+    { "name": "croissant", "src": "https://bikebeandurban.com/wp-content/uploads/2022/08/BikeandBean_On_Point8.jpg", "width": 999 },
+    { "name": "viki", "src": "https://bikebeandurban.com/wp-content/uploads/2022/08/VikiFerreiraBikeandBeanOwner.jpg", "width": 665 },
+    { "name": "popup", "src": "https://bikebeandurban.com/wp-content/uploads/2025/04/pop2.jpg", "width": 1024 }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T16:03:19.350Z",
+  "url": "habibihubbly.co.za",
+  "slug": "habibi-hubbly",
+  "business": {
+    "name": "Habibi Hubbly",
+    "location": "Durban CBD",
+    "sector": "Hubbly wholesaler and retailer",
+    "website": "https://habibihubbly.co.za/",
+    "linkedin": "",
+    "phone": "031 301 1867",
+    "phoneRejected": "",
+    "email": "info@habibihubbly.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\habibi-hubbly\\screenshots\\desktop-fold.png",
+    "desktopFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\habibi-hubbly\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 2650,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\habibi-hubbly\\screenshots\\mobile-fold.png",
+    "mobileFull": "c:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\habibi-hubbly\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 1829,
+      "docWidth": 435,
+      "innerWidth": 435
+    }
+  },
+  "signals": {
+    "input": "habibihubbly.co.za",
+    "fetchedAt": "2026-12-10T16:03:02.154Z",
+    "http": {
+      "finalUrl": "https://habibihubbly.co.za/",
+      "origin": "https://habibihubbly.co.za",
+      "status": 200,
+      "ttfbMs": 83,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Keep-Alive",
+        "content-length": "59271",
+        "content-type": "text/html",
+        "date": "Thu, 10 Dec 2026 16:02:35 GMT",
+        "etag": "\"e787-53ca2893e1cd8\"",
+        "keep-alive": "timeout=5, max=100",
+        "last-modified": "Fri, 16 Sep 2016 16:34:28 GMT",
+        "server": "Apache"
+      },
+      "server": "Apache",
+      "lastModified": "Fri, 16 Sep 2016 16:34:28 GMT"
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "www.habibihubbly.co.za",
+      "validFrom": "Nov 11 23:44:51 2026 GMT",
+      "validTo": "Feb  9 23:44:50 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 61,
+      "altNames": [
+        "ftp.habibihubbly.co.za",
+        "habibihubbly.co.za",
+        "mail.habibihubbly.co.za",
+        "www.habibihubbly.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "HABIBI HUBBLY | HOME",
+      "description": "HABIBI HUBBLY IS A DURBAN BASED WHOLESALER AND RETAILER OF THE FINEST HUBBLY PRODUCTS AND ACCESSORIES.",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "lang": "en-GB",
+      "generator": "2015.2.1.352"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [
+      "HOME",
+      "HUBBLYS",
+      "TOBACCO",
+      "CHARCOAL",
+      "ACCESSORIES",
+      "CONTACT"
+    ],
+    "images": {
+      "total": 22,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 84,
+      "uniquePaths": 7,
+      "paths": [
+        "/index.html",
+        "/hubblys.html",
+        "/tobacco.html",
+        "/charcoal.html",
+        "/accessories.html",
+        "/contact.html",
+        "/smoking-guide.html"
+      ],
+      "estimatedPageCount": 7,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": true,
+      "accordionCount": 8
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "CONTACT",
+          "href": "contact.html"
+        },
+        {
+          "text": "CONTACT",
+          "href": "contact.html"
+        },
+        {
+          "text": "CONTACT",
+          "href": "contact.html"
+        }
+      ],
+      "primaryCtaText": "CONTACT",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " HOME HUBBLYS TOBACCO CHARCOAL ACCESSORIES CONTACT TOBACCO VIEW OUR WIDE RANGE OF HUBBLY TOBACCO HUBBLYS VIEW OUR RANGE OF HUBBLY PIPES CHARCOAL VIEW OUR RANGE OF HUBBLY COALS ACCESSORIES VIEW OUR RANGE OF HUBBLY ACCESSORIES ABOUT US HABIBI HUBBLY IS A DURBAN BASED WHOLESALER AND RETAILER OF THE FINEST HUBBLY PRODUCTS AND ACCESSORIES. WE ARE COMMITTED TO PROVIDING THE BEST CUSTOMER SERVICE AND PROVIDING A WIDE RANGE OF QUALITY PRODUCTS AT THE BEST PRICES TO ENSURE THE MOST ENJOYABLE SMOKING EXPERIENCE . VIEW GUIDE SMOKING GUIDE FOR THE BEGINNER OR REGULAR SMOKER, A BASIC GUIDE FOR PROPER SET UP AND PREPARATION OF THE HUBBLY TO GAIN THE BEST SMOKE EXPERIENCE. © 2016 Habibi Hubbly. All Rights Reserved HOMEHUBBLYSTOBACCOCHARCOALACCESSORIESCONTACT HUBBLYS VIEW OUR RANGE OF HUBBLY PIPES TOBACCO VIEW OUR WIDE RANGE OF HUBBLY TOBACCO CHARCOAL VIEW OUR RANGE OF HUBBLY COALS ACCESSORIES VIEW OUR RANGE OF HUBBLY ACCESSORIES ABOUT US HABIBI HUBBLY IS A DURBAN BASED WHOLESALER AND RETAILER OF THE FINEST HUBBLY PRODUCTS AND ACCESSORIES. WE ARE COMMITTED TO PROVIDING THE BEST CUSTOMER SERVICE AND PROVIDING A WIDE RANGE OF QUALITY PRODUCTS AT THE BEST PRICES TO ENSURE THE MOST ENJOYABLE SMOKING EXPERIENCE . VIEW GUIDE SMOKING GUIDE FOR THE BEGINNER OR REGULAR SMOKER, A BASIC GUIDE FOR PROPER SET UP AND PREPARATION OF THE HUBBLY TO GAIN THE BEST SMOKE EXPERIENCE. HOMEHUBBLYSTOBACCOCHARCOALACCESSORIESCONTACT HUBBLYS VIEW OUR RANGE OF HUBBLY PIPES TOBACCO VIEW OUR WIDE RANGE OF HUBBLY TOBACCO CHARCOAL VIEW OUR RANGE OF HUBBLY COALS ACCESSORIES VIEW OUR RANGE OF HUBBLY ACCESSORIES ABOUT US HABIBI HUBBLY IS A DURBAN BASED WHOLESALER AND RETAILER OF THE FINEST HUBBLY PRODUCTS AND ACCESSORIES. WE ARE COMMITTED TO PROVIDING THE BEST CUSTOMER SERVICE AND PROVIDING A WIDE RANGE OF QUALITY PRODUCTS AT THE BEST PRICES TO ENSURE THE MOST ENJOYABLE SMOKING EXPERIENCE . SMOKING GUIDE FOR THE BEGINNER OR REGULAR SMOKER, A BASIC GUIDE FOR PROPER SET UP AND PREPARATION OF THE HUBBLY TO GAIN THE BEST SMOKE EXPERIENCE. VIEW GUIDE ",
+      "wordCount": 327,
+      "visible": "HOME HUBBLYS TOBACCO CHARCOAL ACCESSORIES CONTACT TOBACCO VIEW OUR WIDE RANGE OF HUBBLY TOBACCO HUBBLYS VIEW OUR RANGE OF HUBBLY PIPES CHARCOAL VIEW OUR RANGE OF HUBBLY COALS ACCESSORIES VIEW OUR RANGE OF HUBBLY ACCESSORIES ABOUT US HABIBI HUBBLY IS A DURBAN BASED WHOLESALER AND RETAILER OF THE FINEST HUBBLY PRODUCTS AND ACCESSORIES. WE ARE COMMITTED TO PROVIDING THE BEST CUSTOMER SERVICE AND PROVIDING A WIDE RANGE OF QUALITY PRODUCTS AT THE BEST PRICES TO ENSURE THE MOST ENJOYABLE SMOKING EXPERIENCE . VIEW GUIDE SMOKING GUIDE FOR THE BEGINNER OR REGULAR SMOKER, A BASIC GUIDE FOR PROPER SET UP AND PREPARATION OF THE HUBBLY TO GAIN THE BEST SMOKE EXPERIENCE. © 2016 Habibi Hubbly. All Rights Reserved ",
+      "visibleWordCount": 117
+    },
+    "analytics": {
+      "ga4": true,
+      "ua": true,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 2042933,
+      "jsBytes": 454122,
+      "cssBytes": 92412,
+      "imgBytes": 1382429,
+      "fontBytes": 54448,
+      "htmlBytes": 59507,
+      "mediaBytes": 0,
+      "requestCount": 43,
+      "largestJs": "gtag/js (164 KB)",
+      "heaviest": [
+        {
+          "url": "https://habibihubbly.co.za/images/9246484.jpg?crc=166131949",
+          "kind": "img",
+          "bytes": 316425
+        },
+        {
+          "url": "https://habibihubbly.co.za/images/shisha-smoking.jpg?crc=32388455",
+          "kind": "img",
+          "bytes": 308508
+        },
+        {
+          "url": "https://habibihubbly.co.za/images/background.jpg?crc=143052432",
+          "kind": "img",
+          "bytes": 185591
+        },
+        {
+          "url": "https://habibihubbly.co.za/images/qpthwro.jpg?crc=245353603",
+          "kind": "img",
+          "bytes": 170378
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-E4544VHDP2&cx=c&_slc=1",
+          "kind": "js",
+          "bytes": 168094
+        },
+        {
+          "url": "https://habibihubbly.co.za/images/maxresdefault%20(1).jpg?crc=4038029692",
+          "kind": "img",
+          "bytes": 106176
+        },
+        {
+          "url": "https://habibihubbly.co.za/scripts/jquery-1.8.3.min.js?crc=209076791",
+          "kind": "js",
+          "bytes": 94115
+        },
+        {
+          "url": "https://habibihubbly.co.za/images/hookah_smoke_silhouette.jpg?crc=4256048279",
+          "kind": "img",
+          "bytes": 84867
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=iso-8859-1"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 39,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#c1272d",
+          "weight": 31
+        },
+        {
+          "hex": "#0000ff",
+          "weight": 15
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "lato, sans-serif",
+        "\"Times New Roman\""
+      ],
+      "logoUrl": "",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 59271,
+    "_rendered": true
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "generatedAt": "2026-09-17T15:26:09.099Z",
+  "business": {
+    "name": "Crane & Feathers",
+    "location": "Umhlanga Rocks",
+    "sector": "Restaurant — contemporary fusion dining",
+    "website": "https://craneandfeathers.co.za/cgi-sys/suspendedpage.cgi",
+    "linkedin": "",
+    "phone": "",
+    "email": "webmaster@craneandfeathers.co.za",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No owner named publicly. Oceans Mall — visit or phone the restaurant. URGENT: hosting suspended, so confirm they are still trading before sending anything."
+  },
+  "conversionScore": 0,
+  "healthScore": 46,
+  "grade": {
+    "letter": "F",
+    "label": "No website published"
+  },
+  "categories": {
+    "contact": {
+      "label": "Contact & conversion path",
+      "score": 0,
+      "max": 25
+    },
+    "clarity": {
+      "label": "Clarity & value proposition",
+      "score": 0,
+      "max": 20
+    },
+    "proof": {
+      "label": "Proof & credibility",
+      "score": 0,
+      "max": 15
+    },
+    "findability": {
+      "label": "Findability (SEO)",
+      "score": 0,
+      "max": 15
+    },
+    "speed": {
+      "label": "Speed & mobile",
+      "score": 0,
+      "max": 15
+    },
+    "measurement": {
+      "label": "Measurement",
+      "score": 0,
+      "max": 10
+    }
+  },
+  "issues": [
+    {
+      "id": "no-website",
+      "severity": "critical",
+      "effort": "project",
+      "title": "Hosting account suspended — the site is offline",
+      "evidence": "<title>Account Suspended</title>",
+      "effect": "There is nothing for a customer to find, and nothing for Google to rank",
+      "points": 0
+    },
+    {
+      "id": "analytics",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No analytics installed - traffic has never been measured",
+      "evidence": "No GA4 / Tag Manager / pixel in code",
+      "effect": "Cannot measure traffic, prove ROI, or run ads properly",
+      "points": 5
+    },
+    {
+      "id": "phone-visible",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "No working clickable phone number",
+      "evidence": "No tel: link in page code",
+      "effect": "Mobile visitors cannot call in one tap",
+      "points": 4
+    },
+    {
+      "id": "ssl-valid",
+      "severity": "critical",
+      "effort": "quick",
+      "title": "SSL certificate is invalid — every visitor sees a security warning",
+      "evidence": "Certificate expired Sep  2 12:26:47 2026 GMT (12 days ago)",
+      "effect": "Browsers block the page with a full-screen warning — visitors leave before seeing it",
+      "points": 3
+    },
+    {
+      "id": "form-present",
+      "severity": "critical",
+      "effort": "standard",
+      "title": "No enquiry form on the site",
+      "evidence": "No <form> element in page source",
+      "effect": "Visitors have no structured way to enquire",
+      "points": 3
+    },
+    {
+      "id": "h1-present",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No H1 heading on the page",
+      "evidence": "No <h1> in page source",
+      "effect": "Google and screen readers cannot identify the page subject",
+      "points": 4
+    },
+    {
+      "id": "conversion-tracking",
+      "severity": "high",
+      "effort": "standard",
+      "title": "No conversion or goal tracking",
+      "evidence": "No form-submit, call-click or WhatsApp-click events",
+      "effect": "Traffic can be counted but enquiries cannot",
+      "points": 3
+    },
+    {
+      "id": "multi-page",
+      "severity": "high",
+      "effort": "project",
+      "title": "Single page - no service or location pages",
+      "evidence": "1 page(s) detected",
+      "effect": "Cannot rank for individual service or location searches",
+      "points": 3
+    },
+    {
+      "id": "title-good",
+      "severity": "high",
+      "effort": "quick",
+      "title": "Page title is missing, too short or not keyword-bearing",
+      "evidence": "<title>Account Suspended</title> (17 chars)",
+      "effect": "Poor Google listing; no reason to click",
+      "points": 2
+    },
+    {
+      "id": "meta-description",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No meta description",
+      "evidence": "No <meta name=\"description\">",
+      "effect": "Google writes its own snippet; click-through suffers",
+      "points": 2
+    },
+    {
+      "id": "og-tags",
+      "severity": "high",
+      "effort": "quick",
+      "title": "No social preview (Open Graph) tags",
+      "evidence": "No og: meta tags",
+      "effect": "Blank preview when shared on WhatsApp / LinkedIn",
+      "points": 2
+    },
+    {
+      "id": "audience-named",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "Page never names who the service is for",
+      "evidence": "No industry, sector or customer type named on the page",
+      "effect": "Copy reads as generic; no self-identification by the buyer",
+      "points": 3
+    },
+    {
+      "id": "testimonials-present",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No testimonials or reviews on the site",
+      "evidence": "No testimonial section found",
+      "effect": "No social proof to counter buyer risk",
+      "points": 3
+    },
+    {
+      "id": "case-studies",
+      "severity": "medium",
+      "effort": "project",
+      "title": "No portfolio, case studies or examples of work",
+      "evidence": "No work, portfolio or case-study section",
+      "effect": "The work is the sales pitch - and it is absent",
+      "points": 3
+    },
+    {
+      "id": "whatsapp",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No WhatsApp contact option",
+      "evidence": "No wa.me / api.whatsapp.com link",
+      "effect": "Missing the fastest-reply channel in the SA market",
+      "points": 2
+    },
+    {
+      "id": "schema",
+      "severity": "medium",
+      "effort": "standard",
+      "title": "No structured data (schema.org)",
+      "evidence": "No JSON-LD or microdata",
+      "effect": "No rich result or LocalBusiness panel eligibility",
+      "points": 2
+    },
+    {
+      "id": "canonical",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "No canonical tag",
+      "evidence": "No <link rel=\"canonical\">",
+      "effect": "Duplicate-content risk across www/non-www and query strings",
+      "points": 1
+    },
+    {
+      "id": "zoom-enabled",
+      "severity": "medium",
+      "effort": "quick",
+      "title": "Pinch-zoom disabled on mobile",
+      "evidence": "viewport meta: user-scalable=no",
+      "effect": "Accessibility failure flagged by Google",
+      "points": 1
+    },
+    {
+      "id": "awards",
+      "severity": "low",
+      "effort": "quick",
+      "title": "Awards and credentials not shown",
+      "evidence": "No award, certification or accreditation on the page",
+      "effect": "Earned credibility left on the table",
+      "points": 2
+    },
+    {
+      "id": "remarketing-pixel",
+      "severity": "low",
+      "effort": "quick",
+      "title": "No remarketing pixel",
+      "evidence": "No remarketing pixel installed",
+      "effect": "Cannot re-reach the 97% who leave without enquiring",
+      "points": 2
+    },
+    {
+      "id": "client-logos",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No client logos displayed",
+      "evidence": "No client/partner logo strip found",
+      "effect": "Missing instant trust signal",
+      "points": 2
+    },
+    {
+      "id": "about-team",
+      "severity": "low",
+      "effort": "standard",
+      "title": "No About or team information",
+      "evidence": "No about or team section",
+      "effect": "Buyers cannot see who they would be working with",
+      "points": 1
+    }
+  ],
+  "wins": [],
+  "quickWins": [
+    "analytics",
+    "phone-visible",
+    "ssl-valid",
+    "h1-present",
+    "title-good",
+    "meta-description",
+    "og-tags"
+  ],
+  "quote": {
+    "recommended": "custom",
+    "escalated": true,
+    "ratio": 2.95,
+    "packageTotal": 3849,
+    "customTotal": 11343,
+    "package": "Professional",
+    "hosting": "Premium",
+    "pages": [
+      "Home",
+      "Menu",
+      "Book a table",
+      "Gallery",
+      "About / Our story",
+      "Find us",
+      "Contact",
+      "Privacy policy"
+    ]
+  },
+  "signals": {
+    "input": "craneandfeathers.co.za",
+    "fetchedAt": "2026-09-14T13:50:55.812Z",
+    "http": {
+      "finalUrl": "https://craneandfeathers.co.za/cgi-sys/suspendedpage.cgi",
+      "origin": "https://craneandfeathers.co.za",
+      "status": 200,
+      "ttfbMs": 316,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": true,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, h3-Q050=\":443\"; ma=2592000, h3-Q046=\":443\"; ma=2592000, h3-Q043=\":443\"; ma=2592000, quic=\":443\"; ma=2592000; v=\"43,46\"",
+        "cache-control": "public, max-age=86400",
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-type": "text/html",
+        "date": "Mon, 14 Sep 2026 13:50:40 GMT",
+        "expires": "Tue, 15 Sep 2026 13:50:40 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "server": "LiteSpeed",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding,User-Agent,User-Agent",
+        "x-xss-protection": "1; mode=block"
+      },
+      "server": "LiteSpeed",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "craneandfeathers.co.za",
+      "validFrom": "Jun  4 12:26:48 2026 GMT",
+      "validTo": "Sep  2 12:26:47 2026 GMT",
+      "expired": true,
+      "notYetValid": false,
+      "daysExpired": 12,
+      "daysToExpiry": 0,
+      "altNames": [
+        "*.craneandfeathers.co.za",
+        "craneandfeathers.co.za"
+      ],
+      "coversHost": true,
+      "valid": false
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Account Suspended",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=1",
+      "lang": "",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 0,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 1,
+      "uniquePaths": 0,
+      "paths": [],
+      "estimatedPageCount": 1,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Account Suspended · This Account has been suspended. Contact your hosting provider for more information.",
+      "foldParts": [
+        "Account Suspended",
+        "This Account has been suspended. Contact your hosting provider for more information."
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 15,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact your hosting provider",
+          "href": "mailto:webmaster@craneandfeathers.co.za"
+        }
+      ],
+      "primaryCtaText": "Contact your hosting provider",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:webmaster@craneandfeathers.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Account Suspended This Account has been suspended. Contact your hosting provider for more information. ",
+      "wordCount": 14,
+      "visible": " Account Suspended This Account has been suspended. Contact your hosting provider for more information.",
+      "visibleWordCount": 14
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 81156,
+      "jsBytes": 0,
+      "cssBytes": 34734,
+      "imgBytes": 0,
+      "fontBytes": 38784,
+      "htmlBytes": 7638,
+      "mediaBytes": 0,
+      "requestCount": 3,
+      "largestJs": "",
+      "heaviest": [
+        {
+          "url": "https://use.fontawesome.com/releases/v5.0.6/webfonts/fa-solid-900.woff2",
+          "kind": "font",
+          "bytes": 38784
+        },
+        {
+          "url": "https://use.fontawesome.com/releases/v5.0.6/css/all.css",
+          "kind": "css",
+          "bytes": 34734
+        },
+        {
+          "url": "https://craneandfeathers.co.za/cgi-sys/suspendedpage.cgi",
+          "kind": "html",
+          "bytes": 7638
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": true,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#173B46",
+          "weight": 100,
+          "source": "supplied"
+        },
+        {
+          "hex": "#B58A4C",
+          "weight": 99,
+          "source": "supplied"
+        },
+        {
+          "hex": "#9a5b34",
+          "weight": 40,
+          "source": "page",
+          "support": 2
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "Inter"
+      ],
+      "logoUrl": "images/logo.jpg",
+      "wordmark": "Crane & Feathers",
+      "tokens": {
+        "primary": "#173B46",
+        "accent": "#B58A4C",
+        "background": "#FAF7F1",
+        "surface": "#FFFFFF",
+        "text": "#20201E",
+        "muted": "#59564F",
+        "border": "#817C72"
+      },
+      "logoOrigin": "",
+      "logoMono": true,
+      "darkest": "#20201e",
+      "hasAccent": true,
+      "origin": "content pack"
+    },
+    "rawHtmlBytes": 7638,
+    "_rendered": true
+  }
+}

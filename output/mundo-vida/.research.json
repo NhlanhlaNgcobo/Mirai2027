@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T13:51:31.165Z",
+  "url": "mundovida.co.za",
+  "slug": "mundo-vida",
+  "business": {
+    "name": "Mundo Vida",
+    "location": "Umdloti Beach",
+    "sector": "Restaurant — contemporary beachfront dining",
+    "website": "https://mundovida.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mundo-vida\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mundo-vida\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 0,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mundo-vida\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\mundo-vida\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 0,
+      "docWidth": 980,
+      "innerWidth": 980
+    }
+  },
+  "signals": {
+    "input": "mundovida.co.za",
+    "fetchedAt": "2026-09-14T13:51:19.184Z",
+    "http": {
+      "finalUrl": "https://mundovida.co.za/",
+      "origin": "https://mundovida.co.za",
+      "status": 404,
+      "ttfbMs": 633,
+      "https": true,
+      "redirectedToHttps": false,
+      "tlsBypassed": false,
+      "headers": {
+        "age": "0",
+        "content-length": "2999",
+        "content-type": "text/html;charset=utf-8",
+        "date": "Mon, 14 Sep 2026 13:51:08 GMT",
+        "server": "Squarespace",
+        "set-cookie": "crumb=BZOgDF2egD2XN2RhZDA4NTZjYWJjNWZkYTQ3NTYzYzM5MmQ2NzJl;Secure;Path=/",
+        "x-contextid": "tfwXqxOc/nZuI0XNU"
+      },
+      "server": "Squarespace",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "DigiCert Inc",
+      "subject": "*.squarespace.com",
+      "validFrom": "Feb 10 00:00:00 2026 GMT",
+      "validTo": "Mar  3 23:59:59 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 170,
+      "altNames": [
+        "*.squarespace.com",
+        "squarespace.com",
+        "*.campaign-preferences.com",
+        "campaign-preferences.com",
+        "*.sqsp.net",
+        "sqsp.net",
+        "*.sqspcdn.com",
+        "static1.1.sqspcdn.com",
+        "static2.1.sqspcdn.com",
+        "static1.2.sqspcdn.com",
+        "cdn1.1.sqspcdn.com",
+        "sqspcdn.com",
+        "*.engage.squarespace-mail.com",
+        "engage.squarespace-mail.com"
+      ],
+      "coversHost": false,
+      "valid": false
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Squarespace - Domain Not Claimed",
+      "description": "",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "",
+      "lang": "",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [],
+      "h2": [],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 0,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 0,
+      "uniquePaths": 0,
+      "paths": [],
+      "estimatedPageCount": 1,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "Domain Not Claimed This domain has been mapped to Squarespace, but it has not yet been claimed by a website. If this is your domain, claim it in the Domains tab of your Website Manager.",
+      "foldParts": [
+        "Domain Not Claimed This domain has been mapped to Squarespace, but it has not yet been claimed by a website. If this is your domain, claim it in the Domains tab of your Website Manager."
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 35,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [],
+      "primaryCtaText": "",
+      "ctaAboveFold": false
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 0,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Domain Not ClaimedThis domain has been mapped to Squarespace, but it has not yet been claimed by a website. If this is your domain, claim it in the Domains tab of your Website Manager.",
+      "wordCount": 34,
+      "visible": " Domain Not Claimed This domain has been mapped to Squarespace, but it has not yet been claimed by a website. If this is your domain, claim it in the Domains tab of your Website Manager.",
+      "visibleWordCount": 35
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 940099,
+      "jsBytes": 846845,
+      "cssBytes": 88096,
+      "imgBytes": 2159,
+      "fontBytes": 0,
+      "htmlBytes": 2999,
+      "mediaBytes": 0,
+      "requestCount": 14,
+      "largestJs": "scripts-compressed/common-12fd9751f7f3bb66-min.en-US.js (251 KB)",
+      "heaviest": [
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/common-12fd9751f7f3bb66-min.en-US.js",
+          "kind": "js",
+          "bytes": 256911
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/common-vendors-5001a530f667e618-min.en-US.js",
+          "kind": "js",
+          "bytes": 183888
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/dialog-1e1958ae91f2c08d-min.en-US.js",
+          "kind": "js",
+          "bytes": 144437
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/common-vendors-stable-784b947826b4c445-min.en-US.js",
+          "kind": "js",
+          "bytes": 70831
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/system-page-d5ed4a86e5a0990e-min.en-US.js",
+          "kind": "js",
+          "bytes": 69722
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/scripts-compressed/extract-css-moment-js-vendor-a5cfdec1ae227f33-min.en-US.js",
+          "kind": "js",
+          "bytes": 45019
+        },
+        {
+          "url": "https://assets.squarespace.com/universal/styles-compressed/system-page-b1a60248af115fb6-min.en-US.css",
+          "kind": "css",
+          "bytes": 44874
+        },
+        {
+          "url": "https://assets.squarespace.com/@sqs/polyfiller/1.6/modern.js",
+          "kind": "js",
+          "bytes": 42447
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html;charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html;charset=utf-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": true,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 0,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#2f7d94",
+          "weight": 38
+        },
+        {
+          "hex": "#d9b38a",
+          "weight": 20
+        },
+        {
+          "hex": "#1d2a30",
+          "weight": 30
+        }
+      ],
+      "deliberate": [],
+      "fonts": [
+        "Inter"
+      ],
+      "logoUrl": "",
+      "wordmark": "Mundo Vida"
+    },
+    "rawHtmlBytes": 2999,
+    "_rendered": true
+  }
+}

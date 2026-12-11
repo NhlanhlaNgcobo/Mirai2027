@@ -1,0 +1,9 @@
+{
+  "images": [
+    { "name": "samora", "src": "https://cardinalproperties.co.za/wp-content/uploads/2020/10/OO1706-CARDINAL-PROPERTIES-WEBSITE-DEVELOPMENT-PROPERTY-PAGE-CAROUSEL-1-2.jpg", "width": 575 },
+    { "name": "corporate", "src": "https://cardinalproperties.co.za/wp-content/uploads/2020/10/OO1706-CARDINAL-PROPERTIES-WEBSITE-DEVELOPMENT-PROPERTY-PAGE-CAROUSEL-1-7.jpg", "width": 575 },
+    { "name": "zumaysha", "src": "https://cardinalproperties.co.za/wp-content/uploads/2020/10/OO1706-CARDINAL-PROPERTIES-WEBSITE-DEVELOPMENT-PROPERTY-PAGE-CAROUSEL-1-9.jpg", "width": 575 },
+    { "name": "richmond", "src": "https://cardinalproperties.co.za/wp-content/uploads/2020/10/OO1706-CARDINAL-PROPERTIES-WEBSITE-DEVELOPMENT-PROPERTY-PAGE-CAROUSEL-1-13.jpg", "width": 575 },
+    { "name": "aerial", "src": "https://cardinalproperties.co.za/wp-content/uploads/2020/10/OO1706-CARDINAL-PROPERTIES-WEBSITE-DEVELOPMENT-PROPERTY-PAGE-CAROUSEL-1-1.jpg", "width": 575 }
+  ]
+}

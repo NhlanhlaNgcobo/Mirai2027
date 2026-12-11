@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T15:31:31.851Z",
+  "url": "srsqs.co.za",
+  "slug": "srs-quantity-surveyors",
+  "business": {
+    "name": "SRS Quantity Surveyors",
+    "location": "Durban",
+    "sector": "Quantity surveying & cost management",
+    "website": "https://srsqs.co.za/",
+    "linkedin": "",
+    "phone": "",
+    "email": "",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": "No principal named publicly. 14+ years in KZN per their site."
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\srs-quantity-surveyors\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\srs-quantity-surveyors\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 6662,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\srs-quantity-surveyors\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\srs-quantity-surveyors\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 9745,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "srsqs.co.za",
+    "fetchedAt": "2026-09-14T15:31:04.892Z",
+    "http": {
+      "finalUrl": "https://srsqs.co.za/",
+      "origin": "https://srsqs.co.za",
+      "status": 200,
+      "ttfbMs": 137,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "259985",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Sep 2026 15:30:49 GMT",
+        "etag": "W/\"6b4dcc869749d4d86588966c556df532\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "transfer-encoding": "chunked",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "cpt1::xfv7r-1789399849102-fe10f4afcedb"
+      },
+      "server": "Vercel",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "srsqs.co.za",
+      "validFrom": "Aug  7 21:56:07 2026 GMT",
+      "validTo": "Nov  5 21:56:06 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 52,
+      "altNames": [
+        "srsqs.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "SRSQS - Quantity Surveying & Cost Management",
+      "description": "SRSQS: The space between precision and profitability. Professional Quantity Surveying and Construction Cost Management.",
+      "canonical": "",
+      "robotsMeta": "",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en",
+      "generator": ""
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Welcome to SRSQS"
+      ],
+      "h2": [
+        "Welcome to SRSQS",
+        "What We Do",
+        "The multi-disciplinary partner ensuring your project's success",
+        "Ready to start your next landmark project?"
+      ],
+      "h3": [
+        "Trusted by industry leaders",
+        "Quantity Surveying",
+        "Architecture",
+        "Civil and Structural Engineering",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Project Management",
+        "Occupational Health & Safety"
+      ],
+      "h4": [
+        "Navigation",
+        "Pretoria Office",
+        "Polokwane Office"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 44,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 25,
+      "uniquePaths": 13,
+      "paths": [
+        "/",
+        "/projects",
+        "/services",
+        "/about",
+        "/insights",
+        "/careers",
+        "/services/quantity-surveying",
+        "/services/architecture",
+        "/services/civil-structural-engineering",
+        "/services/electrical-engineering",
+        "/services/mechanical-engineering",
+        "/services/project-management",
+        "/services/occupational-health-safety"
+      ],
+      "estimatedPageCount": 13,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "HOME PROJECTS + SERVICES + ABOUT INSIGHTS CAREERS ENQUIRE NOW arrow_forward",
+      "foldParts": [
+        "HOME PROJECTS + SERVICES + ABOUT INSIGHTS CAREERS ENQUIRE NOW arrow_forward"
+      ],
+      "valuePropAboveFold": true,
+      "foldWords": 11,
+      "audienceNamed": true,
+      "audienceTerms": [
+        "construction",
+        "engineering",
+        "architect",
+        "financial",
+        "architecturewe",
+        "architectural",
+        "homeowners",
+        "electrical",
+        "manufacturing",
+        "mining"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 0
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Enquire nowarrow_forward",
+          "href": ""
+        },
+        {
+          "text": "Send Enquiryarrow_right_alt",
+          "href": ""
+        },
+        {
+          "text": "Contact",
+          "href": "/#contact"
+        }
+      ],
+      "primaryCtaText": "Enquire nowarrow_forward",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 1,
+      "awards": 0,
+      "caseStudies": 17,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [],
+      "whatsappLinks": [],
+      "forms": [
+        {
+          "action": "javascript:throw new Error('React form unexpectedly submitted.')",
+          "method": "get",
+          "fields": [
+            {
+              "name": "fullName",
+              "type": "text",
+              "placeholder": "Enter your full name",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "placeholder": "name@company.com",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "service",
+              "type": "select",
+              "placeholder": "",
+              "required": true,
+              "label": ""
+            },
+            {
+              "name": "message",
+              "type": "textarea",
+              "placeholder": "Tell us more about your project goals and how we can support you...",
+              "required": true,
+              "label": ""
+            }
+          ],
+          "jsHandled": false
+        }
+      ]
+    },
+    "text": {
+      "body": "HomeProjects+Services+AboutInsightsCareersEnquire nowarrow_forwardmenuWelcome to SRSQS Your professional partner in construction cost management and contractual excellence, dedicated to the success of every project.Trusted by industry leadersWelcome to SRSQSA unique merging of different qualities of engineering disciplines and expertise is brought together at SRSQS Quantity Surveyors, enabling us to deliver world class solutions to our customers across the broad spectrum of activities.The group’s strength is sustained by highly Professional qualified team and associates who operate with the full weight of the group’s resources, services and products behind them through our offices in Centurion and Polokwane.Being in acquisition of 100% BEE ownership and management ensures that we are fully committed to maintaining our valued reputation to develop into a “fit for purpose strategy” by providing high precision multi-disciplinary full house engineering services.We offer our clients a full turnkey consulting solution, accurate costing, and expert advice. Our management team, professional engineers and architect have high quality construction experience with the right knowledge and skills.ServicesWhat We DoOur primary focus is management of engineering and construction cost. From recommending strategies to determining budgets and approving payments we have proven techniques for ensuring accuracy, consistency and transparency.Quantity SurveyingOur quantity surveying services are provided by cost and financial specialists in the construction industry. Our expertise is diverse, encompassing: • Determining project feasibility • Preparing documentation for competitive tendering • Negotiating contracts and managing tenders • Exercising rigorous financial control to ensure cash flow and profitability • Overseeing subcontractors and suppliers • Finalizing all financial aspects upon project completion We pride ourselves on being exceptionally organized and methodical in every project we undertake.ArchitectureWe provides a full range of architectural and associated services which are particularly concerned with the on-going development concept and new building technologies design systems that optimize economic sustainable built solutions, Quality management tailor made for each client’s brief and delivery concept requirements and provide technical professional services to the clientele with intentions of human upliftment and development within the built environment.Civil and Structural EngineeringIn the field of civil and structural engineering, we offer expert design and analysis services. Our capabilities range from designing individual structural elements to ensuring the structural design and integrity of entire building systems. Our professional engineering discipline encompasses the design, construction, and maintenance of the physical and naturally built environment, including roads, bridges, canals, dams, and buildings. We serve both the public sector, from municipal to national governments, and the private sector, ranging from individual homeowners to international corporations.Electrical EngineeringWe offer professional electrical engineering services across a wide range of industries with flexible, adaptable expertise. Our approach focuses on safe, compliant, and efficient electrical solutions delivered in coordination with multidisciplinary design teams. We support clients from early project planning through to implementation, ensuring that electrical systems are aligned with regulatory requirements, project objectives, and industry best practice.Mechanical EngineeringIn this discipline, we apply the principles of engineering, physics, and materials science for the design, analysis, manufacturing, and maintenance of mechanical systems. It is the branch of engineering that involves the design, production, and operation of machinery.Project ManagementDelivery without compromise. We coordinate multidisciplinary teams and manage timelines.Occupational Health & SafetyOur Occupational Health & Safety (OHS) services prioritize the safety, health, and welfare of everyone engaged in work. We aim to foster a safe work environment and minimize risks for all parties involved. We specialize in: • Mining (Open Cast, Shaft Sinking, Underground) • Refineries & Process Plants • Infrastructure & Commercial Buildings • Earthworks & Civil Works • Structural Steel, Electrical & Instrumentation WorksThe multi-disciplinary partner ensuring your project's successIn an industry where complexity is the norm, we provide the integrated expertise you need to build with confidence. From architectural concept to engineering execution and final account, we are your project guardians.play_arrow0:000:00play_arrowvolume_upSRSQS PresentationReady to start your next landmark project?Partner with our multi-disciplinary team of experts to deliver excellence. Request a consultation today.Full NameEmail AddressInterested ServiceSelect a service categoryQuantity SurveyingArchitectureCivil and Structural EngineeringElectrical EngineeringMechanical EngineeringProject ManagementOccupational Health & Safetyexpand_moreYour MessageSend Enquiryarrow_right_altThe practice prides itself of being in acquisition 100% BEE ownership and management. Our aim is to develop into a \"fit for purpose\" by providing high precision quantity surveying and engineering.NavigationHomeServicesProjectsAboutCareersContactPretoria Office22 Karee Street Irene,Southdowns Office Park, Block D, Suite 12-14Tel: 012 665 2632Polokwane Office100 Marshall Street,Polokwane CentralTel: 015 291 1005© 2026 SRSQS. All Rights Reserved.Privacy PolicyTerms & Conditions",
+      "wordCount": 713,
+      "visible": "HOME PROJECTS + SERVICES + ABOUT INSIGHTS CAREERS ENQUIRE NOW arrow_forward WELCOME TO SRSQS Your professional partner in construction cost management and contractual excellence, dedicated to the success of every project. TRUSTED BY INDUSTRY LEADERS Welcome to SRSQS A unique merging of different qualities of engineering disciplines and expertise is brought together at SRSQS Quantity Surveyors, enabling us to deliver world class solutions to our customers across the broad spectrum of activities. The group’s strength is sustained by highly Professional qualified team and associates who operate with the full weight of the group’s resources, services and products behind them through our offices in Centurion and Polokwane. Being in acquisition of 100% BEE ownership and management ensures that we are fully committed to maintaining our valued reputation to develop into a “fit for purpose strategy” by providing high precision multi-disciplinary full house engineering services. We offer our clients a full turnkey consulting solution, accurate costing, and expert advice. Our management team, professional engineers and architect have high quality construction experience with the right knowledge and skills. SERVICES What We Do Our primary focus is management of engineering and construction cost. From recommending strategies to determining budgets and approving payments we have proven techniques for ensuring accuracy, consistency and transparency. Quantity Surveying Our quantity surveying services are provided by cost and financial specialists in the construction industry. Our expertise is diverse, encompassing: • Determining project feasibility • Preparing documentation for competitive tendering • Negotiating contracts and managing tenders • Exercising rigorous financial control to ensure cash flow and profitability • Overseeing subcontractors and suppliers • Finalizing all financial aspects upon project completion We pride ourselves on being exceptionally organized and methodical in every project we undertake. Architecture We provides a full range of architectural and associated services which are particularly concerned with the on-going development concept and new building technologies design systems that optimize economic sustainable built solutions, Quality management tailor made for each client’s brief and delivery concept requirements and provide technical professional services to the clientele with intentions of human upliftment and development within the built environment. Civil and Structural Engineering In the field of civil and structural engineering, we offer expert design and analysis services. Our capabilities range from designing individual structural elements to ensuring the structural design and integrity of entire building systems. Our professional engineering discipline encompasses the design, construction, and maintenance of the physical and naturally built environment, including roads, bridges, canals, dams, and buildings. We serve both the public sector, from municipal to national governments, and the private sector, ranging from individual homeowners to international corporations. Electrical Engineering We offer professional electrical engineering services across a wide range of industries with flexible, adaptable expertise. Our approach focuses on safe, compliant, and efficient electrical solutions delivered in coordination with multidisciplinary design teams. We support clients from early project planning through to implementation, ensuring that electrical systems are aligned with regulatory requirements, project objectives, and industry best practice. Mechanical Engineering In this discipline, we apply the principles of engineering, physics, and materials science for the design, analysis, manufacturing, and maintenance of mechanical systems. It is the branch of engineering that involves the design, production, and operation of machinery. Project Management Delivery without compromise. We coordinate multidisciplinary teams and manage timelines. Occupational Health & Safety Our Occupational Health & Safety (OHS) services prioritize the safety, health, and welfare of everyone engaged in work. We aim to foster a safe work environment and minimize risks for all parties involved. We specialize in: • Mining (Open Cast, Shaft Sinking, Underground) • Refineries & Process Plants • Infrastructure & Commercial Buildings • Earthworks & Civil Works • Structural Steel, Electrical & Instrumentation Works The multi-disciplinary partner ensuring your project's success In an industry where complexity is the norm, we provide the integrated expertise you need to build with confidence. From architectural concept to engineering execution and final account, we are your project guardians. play_arrow 0:00 0:00 play_arrow volume_up SRSQS PRESENTATION READY TO START YOUR NEXT LANDMARK PROJECT? Partner with our multi-disciplinary team of experts to deliver excellence. Request a consultation today. FULL NAME EMAIL ADDRESS INTERESTED SERVICE Select a service category Quantity Surveying Architecture Civil and Structural Engineering Electrical Engineering Mechanical Engineering Project Management Occupational Health & Safety expand_more YOUR MESSAGE SEND ENQUIRY arrow_right_alt The practice prides itself of being in acquisition 100% BEE ownership and management. Our aim is to develop into a \"fit for purpose\" by providing high precision quantity surveying and engineering. Navigation Home Services Projects About Careers Contact Pretoria Office 22 Karee Street Irene, Southdowns Office Park, Block D, Suite 12-14 Tel: 012 665 2632 Polokwane Office 100 Marshall Street, Polokwane Central Tel: 015 291 1005 © 2026 SRSQS. All Rights Reserved. Privacy Policy Terms & Conditions",
+      "visibleWordCount": 790
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 6843925,
+      "jsBytes": 462602,
+      "cssBytes": 13716,
+      "imgBytes": 5003972,
+      "fontBytes": 1204928,
+      "htmlBytes": 54699,
+      "mediaBytes": 0,
+      "requestCount": 88,
+      "largestJs": "4d/main.js (83 KB)",
+      "heaviest": [
+        {
+          "url": "https://srsqs.co.za/about-hero.webp",
+          "kind": "img",
+          "bytes": 1572896
+        },
+        {
+          "url": "https://srsqs.co.za/projects-hero.webp",
+          "kind": "img",
+          "bytes": 1431742
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/materialsymbolsoutlined/v371/kJEPBvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzBwG-RpA6RzaxHMPdY40KH8nGzv3fzfVJO1Q.woff2",
+          "kind": "font",
+          "bytes": 1131920
+        },
+        {
+          "url": "https://srsqs.co.za/services/mechanical.webp",
+          "kind": "img",
+          "bytes": 214898
+        },
+        {
+          "url": "https://srsqs.co.za/services/architecture.webp",
+          "kind": "img",
+          "bytes": 214888
+        },
+        {
+          "url": "https://srsqs.co.za/services/project-management.webp",
+          "kind": "img",
+          "bytes": 212478
+        },
+        {
+          "url": "https://srsqs.co.za/projects/heidelberg.webp",
+          "kind": "img",
+          "bytes": 212288
+        },
+        {
+          "url": "https://srsqs.co.za/services/civil-structural.webp",
+          "kind": "img",
+          "bytes": 161730
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": "text/html; charset=utf-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 6,
+      "linksWithoutText": 3,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#1f2937",
+          "weight": 275
+        },
+        {
+          "hex": "#ff4500",
+          "weight": 82
+        },
+        {
+          "hex": "#9ca3af",
+          "weight": 32
+        },
+        {
+          "hex": "#242424",
+          "weight": 20
+        },
+        {
+          "hex": "#6b7280",
+          "weight": 11
+        },
+        {
+          "hex": "#2d2d2d",
+          "weight": 3
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#ff4500",
+          "why": "css --color-primary"
+        },
+        {
+          "hex": "#ff4500",
+          "why": "button bg"
+        },
+        {
+          "hex": "#ff4500",
+          "why": "button bg"
+        },
+        {
+          "hex": "#1f2937",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "\"Material Symbols Outlined\""
+      ],
+      "logoUrl": "https://srsqs.co.za/logo-white.png",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 52641,
+    "_rendered": true
+  }
+}

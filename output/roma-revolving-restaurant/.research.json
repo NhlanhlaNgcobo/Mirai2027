@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "researchedAt": "2026-12-10T13:48:45.055Z",
+  "url": "roma.co.za",
+  "slug": "roma-revolving-restaurant",
+  "business": {
+    "name": "Roma Revolving Restaurant",
+    "location": "Durban CBD",
+    "sector": "Restaurant",
+    "website": "https://www.roma.co.za/",
+    "linkedin": "",
+    "phone": "031 337 6707",
+    "phoneRejected": "",
+    "email": "info@roma.co.za",
+    "whatsapp": "",
+    "contactName": "Leopardi brothers (no first names given)",
+    "contactRole": "Managers (owned by the Reelin Group, managed by the Leopardi brothers)",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\roma-revolving-restaurant\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\roma-revolving-restaurant\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 1675,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\roma-revolving-restaurant\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\roma-revolving-restaurant\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 2149,
+      "docWidth": 405,
+      "innerWidth": 405
+    }
+  },
+  "signals": {
+    "input": "roma.co.za",
+    "fetchedAt": "2026-12-10T13:48:29.573Z",
+    "http": {
+      "finalUrl": "https://www.roma.co.za/",
+      "origin": "https://www.roma.co.za",
+      "status": 200,
+      "ttfbMs": 248,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000",
+        "connection": "Keep-Alive",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 13:48:18 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://www.roma.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://www.roma.co.za/wp-json/wp/v2/pages/53>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.roma.co.za/>; rel=shortlink",
+        "server": "LiteSpeed",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/7.4.33"
+      },
+      "server": "LiteSpeed",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "roma.co.za",
+      "validFrom": "Dec  9 00:11:36 2026 GMT",
+      "validTo": "Mar  9 00:11:35 2027 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 88,
+      "altNames": [
+        "roma.co.za",
+        "www.roma.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "",
+      "description": "",
+      "canonical": "https://www.roma.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 7.2"
+    },
+    "og": {
+      "hasOg": true,
+      "hasTwitter": false,
+      "ogImage": "https://www.roma.co.za/wp-content/uploads/2016/07/Untitled-1-e1469537887221.png",
+      "ogTitle": "HOME"
+    },
+    "headings": {
+      "h1": [
+        "THE ONLY REVOLVING RESTAURANT IN THE SOUTHERN HEMISPHERE"
+      ],
+      "h2": [
+        "DELICIOUS ITALIAN CUISINE • GREAT WINE • SPECTACULAR 360° VIEWS",
+        "RIVER GOLD WINE"
+      ],
+      "h3": [],
+      "h4": [],
+      "h5": []
+    },
+    "panelTitles": [
+      "Toggle SlidingBar Area",
+      "BOOKINGS ENQUIRY",
+      "FACEBOOK",
+      "INSTAGRAM",
+      "HOME",
+      "ABOUT",
+      "ROMA SKYY",
+      "FUNCTIONS",
+      "TOUR",
+      "CONTACT US",
+      "Admin",
+      "MENU",
+      "CELEBRATE YOUR SPECIAL EVENT!",
+      "BOOK NOW",
+      "Van Der Spuy Creative"
+    ],
+    "images": {
+      "total": 9,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": [
+        "//www.roma.co.za/wp-content/uploads/2016/07/Untitled-1-e1469537887221.png",
+        "//www.roma.co.za/wp-content/uploads/2016/08/apple-retina-version.png",
+        "//www.roma.co.za/wp-content/uploads/2016/07/Untitled-1-e1469537887221.png",
+        "//www.roma.co.za/wp-content/uploads/2016/08/retina-ready-mobile-logo.png",
+        "https://www.roma.co.za/wp-content/uploads/2016/07/harbour.jpg",
+        "https://www.roma.co.za/wp-content/uploads/2016/07/skyscape1.jpg",
+        "https://www.roma.co.za/wp-content/uploads/2016/07/skyscape2.jpg",
+        "https://www.roma.co.za/wp-content/uploads/2016/07/skyscape3.jpg",
+        "https://www.roma.co.za/wp-content/uploads/2017/02/winestock-300x191.jpg"
+      ]
+    },
+    "pages": {
+      "internalLinks": 22,
+      "uniquePaths": 8,
+      "paths": [
+        "/",
+        "/about",
+        "/skyy-bar",
+        "/functions",
+        "/tour",
+        "/contact-us",
+        "/author/admin",
+        "/book-online"
+      ],
+      "estimatedPageCount": 8,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [
+        "restaurant"
+      ],
+      "servicesHidden": false,
+      "accordionCount": 2
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "BOOKINGS ENQUIRY",
+          "href": "mailto:info@roma.co.za"
+        },
+        {
+          "text": "FACEBOOK",
+          "href": "https://www.facebook.com/Roma-Revolving-Restaurant-168851939844960/"
+        },
+        {
+          "text": "CONTACT US",
+          "href": "https://www.roma.co.za/contact-us/"
+        },
+        {
+          "text": "CONTACT US",
+          "href": "https://www.roma.co.za/contact-us/"
+        },
+        {
+          "text": "MENU",
+          "href": "https://www.roma.co.za/wp-content/uploads/2025/08/Roma_Revolving_Menu-2025_online.pdf"
+        },
+        {
+          "text": "CELEBRATE YOUR SPECIAL EVENT!",
+          "href": "https://www.roma.co.za/functions"
+        },
+        {
+          "text": "BOOK NOW",
+          "href": "https://www.roma.co.za/book-online/"
+        }
+      ],
+      "primaryCtaText": "BOOKINGS ENQUIRY",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 4,
+      "awards": 0,
+      "caseStudies": 0,
+      "hasAbout": false
+    },
+    "contact": {
+      "telLinks": [],
+      "mailtoLinks": [
+        "mailto:info@roma.co.za"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Toggle SlidingBar Area ROMAREVOLVINGRESTAURANTBOOKINGS } BOOKINGS ENQUIRY CALL 031 337 6707 FACEBOOK / INSTAGRAM HOMEABOUTROMA SKYYFUNCTIONSTOURCONTACT USHOMEABOUTROMA SKYYFUNCTIONSTOURCONTACT US Go to...HOMEABOUTROMA SKYYFUNCTIONSTOURCONTACT US Go to...HOMEABOUTROMA SKYYFUNCTIONSTOURCONTACT US HOME Admin 2023-09-18T09:18:14+00:00 THE ONLY REVOLVING RESTAURANT IN THE SOUTHERN HEMISPHERE DELICIOUS ITALIAN CUISINE • GREAT WINE • SPECTACULAR 360° VIEWS This legendary exclusive revolving restaurant was officially opened in February 1973. The Roma was born from a concept pioneered by Bartholoeo Ribero, Turi and Gino Leopardi. Now proudly owned by the Reelin Group and managed by the Leopardi brothers. We are proud to say that we are the only genuine revolving restaurant in the southern hemisphere and the 3rd of its kind in the world. Roma Revolving Restaurant also boasts the unique feature, as two others do, of a revolving window and floor area! The restaurant is situated on the 32nd Level of the John Ross House overlooking the whole of Durban and surrounding areas with excellent sea and bay views. MENU CELEBRATE YOUR SPECIAL EVENT!BOOK NOW RIVER GOLD WINE “River Gold” is our own boutique wine, loving cultivated at our private chateau in Cape Town, and is available from our in-house wine cellar. Copyright 2016 Roma Revolving Restaurant | Designed by Van Der Spuy Creative Go to Top",
+      "wordCount": 207,
+      "visible": " Toggle SlidingBar Area ROMA REVOLVING RESTAURANT BOOKINGS } BOOKINGS ENQUIRY CALL 031 337 6707 FACEBOOK / INSTAGRAM HOME ABOUT ROMA SKYY FUNCTIONS TOUR CONTACT US THE ONLY REVOLVING RESTAURANT IN THE SOUTHERN HEMISPHERE DELICIOUS ITALIAN CUISINE • GREAT WINE • SPECTACULAR 360° VIEWS This legendary exclusive revolving restaurant was officially opened in February 1973. The Roma was born from a concept pioneered by Bartholoeo Ribero, Turi and Gino Leopardi. Now proudly owned by the Reelin Group and managed by the Leopardi brothers. We are proud to say that we are the only genuine revolving restaurant in the southern hemisphere and the 3rd of its kind in the world. Roma Revolving Restaurant also boasts the unique feature, as two others do, of a revolving window and floor area! The restaurant is situated on the 32nd Level of the John Ross House overlooking the whole of Durban and surrounding areas with excellent sea and bay views. MENU CELEBRATE YOUR SPECIAL EVENT! BOOK NOW RIVER GOLD WINE “River Gold” is our own boutique wine, loving cultivated at our private chateau in Cape Town, and is available from our in-house wine cellar. Copyright 2016 Roma Revolving Restaurant | Designed by Van Der Spuy Creative",
+      "visibleWordCount": 200
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 1109502,
+      "jsBytes": 347587,
+      "cssBytes": 99198,
+      "imgBytes": 497055,
+      "fontBytes": 112496,
+      "htmlBytes": 53166,
+      "mediaBytes": 0,
+      "requestCount": 34,
+      "largestJs": "js/main.min.js (147 KB)",
+      "heaviest": [
+        {
+          "url": "https://www.roma.co.za/wp-content/themes/avada/Avada%20for%20Roma/assets/js/main.min.js?ver=4.0.3",
+          "kind": "js",
+          "bytes": 150144
+        },
+        {
+          "url": "https://www.roma.co.za/wp-content/uploads/2016/07/skyscape3.jpg",
+          "kind": "img",
+          "bytes": 127172
+        },
+        {
+          "url": "https://www.roma.co.za/wp-content/uploads/2016/07/skyscape1.jpg",
+          "kind": "img",
+          "bytes": 123506
+        },
+        {
+          "url": "https://www.roma.co.za/wp-content/uploads/2016/07/skyscape2.jpg",
+          "kind": "img",
+          "bytes": 101544
+        },
+        {
+          "url": "https://www.roma.co.za/wp-content/uploads/2016/11/background.jpg",
+          "kind": "img",
+          "bytes": 99710
+        },
+        {
+          "url": "https://www.roma.co.za/wp-content/plugins/revslider/public/assets/js/rs6.min.js?ver=6.4.11",
+          "kind": "js",
+          "bytes": 91616
+        },
+        {
+          "url": "https://www.roma.co.za/",
+          "kind": "html",
+          "bytes": 53166
+        },
+        {
+          "url": "https://www.roma.co.za/wp-content/themes/avada/Avada%20for%20Roma/style.css?ver=4.0.3",
+          "kind": "css",
+          "bytes": 50615
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 404,
+        "ok": false,
+        "contentType": ""
+      },
+      "sitemapXml": {
+        "status": 404,
+        "ok": false,
+        "contentType": ""
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": false,
+      "langMissing": false,
+      "inputsWithoutLabel": 0,
+      "linksWithoutText": 2,
+      "hasSkipLink": false
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#333333",
+          "weight": 49
+        },
+        {
+          "hex": "#f44336",
+          "weight": 40
+        },
+        {
+          "hex": "#333132",
+          "weight": 16
+        },
+        {
+          "hex": "#f2f1ea",
+          "weight": 16
+        },
+        {
+          "hex": "#8c8989",
+          "weight": 16
+        },
+        {
+          "hex": "#008000",
+          "weight": 12
+        },
+        {
+          "hex": "#d7d6d6",
+          "weight": 8
+        },
+        {
+          "hex": "#1d1d1d",
+          "weight": 7
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#333132",
+          "why": "button bg"
+        },
+        {
+          "hex": "#333132",
+          "why": "button bg"
+        },
+        {
+          "hex": "#d7d6d6",
+          "why": "header bg"
+        }
+      ],
+      "fonts": [
+        "Roboto",
+        "\"Times New Roman\"",
+        "WASK-NEW"
+      ],
+      "logoUrl": "",
+      "wordmark": ""
+    },
+    "rawHtmlBytes": 53166,
+    "_rendered": true
+  }
+}

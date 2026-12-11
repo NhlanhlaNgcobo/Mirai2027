@@ -1,0 +1,403 @@
+{
+  "version": 1,
+  "researchedAt": "2026-09-14T13:57:19.044Z",
+  "url": "lordprawnumhlanga.co.za",
+  "slug": "lord-prawn-umhlanga",
+  "business": {
+    "name": "Lord Prawn Umhlanga",
+    "location": "Umhlanga",
+    "sector": "Restaurant - seafood",
+    "website": "https://lordprawnumhlanga.co.za/",
+    "linkedin": "",
+    "phone": "031 561 1133",
+    "email": "lordprawnumh@gmail.com",
+    "whatsapp": "",
+    "contactName": "",
+    "contactRole": "",
+    "contactRoute": ""
+  },
+  "shots": {
+    "desktopFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\lord-prawn-umhlanga\\screenshots\\desktop-fold.png",
+    "desktopFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\lord-prawn-umhlanga\\screenshots\\desktop-full.png",
+    "desktopDims": {
+      "scrollHeight": 5662,
+      "docWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobileFold": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\lord-prawn-umhlanga\\screenshots\\mobile-fold.png",
+    "mobileFull": "C:\\Users\\user\\Desktop\\website Builder and proposal generator\\output\\lord-prawn-umhlanga\\screenshots\\mobile-full.png",
+    "mobileDims": {
+      "scrollHeight": 7073,
+      "docWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "signals": {
+    "input": "lordprawnumhlanga.co.za",
+    "fetchedAt": "2026-09-14T13:56:57.302Z",
+    "http": {
+      "finalUrl": "https://lordprawnumhlanga.co.za/",
+      "origin": "https://lordprawnumhlanga.co.za",
+      "status": 200,
+      "ttfbMs": 1022,
+      "https": true,
+      "redirectedToHttps": true,
+      "tlsBypassed": false,
+      "headers": {
+        "connection": "Upgrade, Keep-Alive",
+        "content-encoding": "gzip",
+        "content-length": "17921",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 14 Sep 2026 13:56:45 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "link": "<https://lordprawnumhlanga.co.za/wp-json/>; rel=\"https://api.w.org/\", <https://lordprawnumhlanga.co.za/wp-json/wp/v2/pages/9>; rel=\"alternate\"; type=\"application/json\", <https://lordprawnumhlanga.co.za/>; rel=shortlink",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "vary": "Accept-Encoding"
+      },
+      "server": "Apache",
+      "lastModified": ""
+    },
+    "cert": {
+      "ok": true,
+      "issuer": "Let's Encrypt",
+      "subject": "lordprawnumhlanga.co.za",
+      "validFrom": "Jul 25 13:32:57 2026 GMT",
+      "validTo": "Oct 23 13:32:56 2026 GMT",
+      "expired": false,
+      "notYetValid": false,
+      "daysExpired": 0,
+      "daysToExpiry": 39,
+      "altNames": [
+        "imap.lordprawnumhlanga.co.za",
+        "lordprawnumhlanga.co.za",
+        "mail.lordprawnumhlanga.co.za",
+        "smtp.lordprawnumhlanga.co.za",
+        "www.lordprawnumhlanga.co.za"
+      ],
+      "coversHost": true,
+      "valid": true
+    },
+    "domainIssue": null,
+    "meta": {
+      "title": "Lord Prawn Umhlanga",
+      "description": "",
+      "canonical": "https://lordprawnumhlanga.co.za/",
+      "robotsMeta": "max-image-preview:large",
+      "viewport": "width=device-width, initial-scale=1, maximum-scale=1",
+      "lang": "en-US",
+      "generator": "WordPress 6.5.10"
+    },
+    "og": {
+      "hasOg": false,
+      "hasTwitter": false,
+      "ogImage": "",
+      "ogTitle": ""
+    },
+    "headings": {
+      "h1": [
+        "Click here to leave a review",
+        "Click here to leave a review",
+        "Welcome To Lord Prawn",
+        "Welcome To Lord Prawn",
+        "Our Menu",
+        "Daily Specials",
+        "Set Menu",
+        "Lunch Menu",
+        "Our Menu",
+        "Visit Us",
+        "Contact Us"
+      ],
+      "h2": [
+        "Come Indulge",
+        "Million Dollar Platter For 2",
+        "Langoustine’s",
+        "We Deliver",
+        "Come Indulge",
+        "We Deliver"
+      ],
+      "h3": [],
+      "h4": [
+        "Natural Oysters"
+      ],
+      "h5": []
+    },
+    "panelTitles": [],
+    "images": {
+      "total": 33,
+      "missingAlt": 0,
+      "genericAlt": 0,
+      "broken": []
+    },
+    "pages": {
+      "internalLinks": 75,
+      "uniquePaths": 9,
+      "paths": [
+        "/",
+        "/contact-us",
+        "/daily-specials",
+        "/our-menu",
+        "/set-menus",
+        "/lunch-menu",
+        "/gallery",
+        "/about-us",
+        "/privacy-policy"
+      ],
+      "estimatedPageCount": 9,
+      "isSinglePage": false
+    },
+    "clarity": {
+      "aboveFoldText": "",
+      "foldParts": [],
+      "valuePropAboveFold": false,
+      "foldWords": 0,
+      "audienceNamed": false,
+      "audienceTerms": [],
+      "servicesHidden": true,
+      "accordionCount": 3
+    },
+    "cta": {
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "https://lordprawnumhlanga.co.za/contact-us/"
+        },
+        {
+          "text": "contact us",
+          "href": "https://lordprawnumhlanga.co.za/contact-us/"
+        },
+        {
+          "text": "view our menu",
+          "href": "https://lordprawnumhlanga.co.za/wp-content/uploads/2023/07/6009-Lord-Prawn-Menu-Wine-List-JUL-23-_2_.pdf"
+        },
+        {
+          "text": "contact us",
+          "href": "/contact-us"
+        },
+        {
+          "text": "learn more",
+          "href": "/about-us"
+        },
+        {
+          "text": "learn more",
+          "href": "/about-us"
+        },
+        {
+          "text": "view our menu",
+          "href": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/12/Lord-Prawn-menu-Dec-2025.pdf"
+        },
+        {
+          "text": "view our specials",
+          "href": "/daily-specials"
+        },
+        {
+          "text": "VIEW SET MENU",
+          "href": "/set-menus"
+        },
+        {
+          "text": "view lunch menus",
+          "href": "https://lordprawnumhlanga.co.za/lunch-menu/"
+        },
+        {
+          "text": "download our menu",
+          "href": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/12/Lord-Prawn-menu-Dec-2025.pdf"
+        },
+        {
+          "text": "get directions",
+          "href": "https://www.google.com/maps/place/Lord+Prawn+Fish+%26+Grill/@-29.726106,31.086551,15z/data=!4m5!3m4!1s0x0:0x64ea12299b5819c9!8m2!3d-29.726106!4d31.086551"
+        },
+        {
+          "text": "get in touch",
+          "href": "/contact-us"
+        },
+        {
+          "text": "Contact Us",
+          "href": "https://lordprawnumhlanga.co.za/contact-us/"
+        }
+      ],
+      "primaryCtaText": "Contact Us",
+      "ctaAboveFold": true
+    },
+    "proof": {
+      "testimonialBlocks": 0,
+      "placeholderTestimonials": [],
+      "clientLogos": 18,
+      "awards": 0,
+      "caseStudies": 6,
+      "hasAbout": true
+    },
+    "contact": {
+      "telLinks": [
+        "tel:0315611133",
+        "tel:0315611133",
+        "tel:0315847777",
+        "tel:0315847777"
+      ],
+      "mailtoLinks": [
+        "mailto:lordprawnumh@gmail.com",
+        "mailto:lordprawnumh@gmail.com"
+      ],
+      "whatsappLinks": [],
+      "forms": []
+    },
+    "text": {
+      "body": " Skip to content Bookings & Queries - 031 561 1133 Bookings & Queries - 031 561 1133 Home Contact Us Specials Our Menu Set Menus Lunch Menu Gallery About Us Come Indulge We serve delicious, creative seafood in an environment that exemplifies quality and convenience. contact us Natural Oysters Million Dollar Platter For 2 Langoustine’s 1KG Queen Prawns Click here to leave a review We Deliver Click On One Of The Below Come Indulge We serve delicious, creative seafood in an environment that exemplifies quality and convenienc view our menu contact us Click here to leave a review We Deliver Click On One Of The Below LORD PRAWN Recommended onRestaurant Guru 2019 Welcome To Lord Prawn Lord Prawn has been a family run business for 49 years, along with an amazing new management and team of loyal and conscientious staff members, some of which have been at Lord Prawn since the start. At Lord Prawn we strive to constantly serve the best quality of food at a reasonable price, but with a genuine want to please our customers with great service and in turn build strong customer relationships and add to our Prawn family! We invite you to come experience the LORD PRAWN way… learn more LORD PRAWN Recommended onRestaurant Guru 2019 Welcome To Lord Prawn Lord Prawn has been a family run business for 49 years, along with an amazing new management and team of loyal and conscientious staff members, some of which have been at Lord Prawn since the start. At Lord Prawn we strive to constantly serve the best quality of food at a reasonable price, but with a genuine want to please our customers with great service and in turn build strong customer relationships and add to our Prawn family! We invite you to come experience the LORD PRAWN way… learn more Our Menu Find your favourite meal at Lord Prawn. view our menu Daily Specials Our Daily Specials are sure to fill you up. view our specials Set Menu Enjoy our Starters, Main Course and Desserts. VIEW SET MENU Lunch Menu 12pm to 3pm excluding Public holidays. Lunch menu not available between 16 December to 10 January. view lunch menus Our Menu We have many delicious options on offers. download our menu Visit Us Visit Lord Prawn today! get directions Contact Us For more information, bookings or enquiries. get in touch Copyright 2026 © Lord Prawn Umhlanga | Powered By Carver Media*photos used are just for illustration purposes**We reserve the right that the correct prices will be instore* Privacy Policy Home Contact Us Specials Our Menu Set Menus Lunch Menu Gallery About Us ",
+      "wordCount": 438,
+      "visible": "Skip to content BOOKINGS & QUERIES - 031 561 1133 HOME CONTACT US SPECIALS OUR MENU GALLERY ABOUT US Come Indulge We serve delicious, creative seafood in an environment that exemplifies quality and convenience. CONTACT US Natural Oysters Million Dollar Platter For 2 Langoustine’s 1KG Queen Prawns Click here to leave a review We Deliver Click On One Of The Below LORD PRAWN RECOMMENDED ON Restaurant Guru 2019 Welcome To Lord Prawn Lord Prawn has been a family run business for 49 years, along with an amazing new management and team of loyal and conscientious staff members, some of which have been at Lord Prawn since the start. At Lord Prawn we strive to constantly serve the best quality of food at a reasonable price, but with a genuine want to please our customers with great service and in turn build strong customer relationships and add to our Prawn family! We invite you to come experience the LORD PRAWN way… LEARN MORE Our Menu Find your favourite meal at Lord Prawn. VIEW OUR MENU Daily Specials Our Daily Specials are sure to fill you up. VIEW OUR SPECIALS Set Menu Enjoy our Starters, Main Course and Desserts. VIEW SET MENU Lunch Menu 12pm to 3pm excluding Public holidays. Lunch menu not available between 16 December to 10 January. VIEW LUNCH MENUS Our Menu We have many delicious options on offers. DOWNLOAD OUR MENU Visit Us Visit Lord Prawn today! GET DIRECTIONS Contact Us For more information, bookings or enquiries. GET IN TOUCH Copyright 2026 © Lord Prawn Umhlanga | Powered By Carver Media *photos used are just for illustration purposes* *We reserve the right that the correct prices will be instore* Privacy Policy",
+      "visibleWordCount": 283
+    },
+    "analytics": {
+      "ga4": false,
+      "ua": false,
+      "gtm": false,
+      "metaPixel": false,
+      "linkedinInsight": false,
+      "googleAds": false,
+      "hotjar": false,
+      "clarity": false,
+      "tiktokPixel": false,
+      "plausible": false,
+      "matomo": false,
+      "conversionTracking": false
+    },
+    "assets": {
+      "totalBytes": 7837311,
+      "jsBytes": 773257,
+      "cssBytes": 199028,
+      "imgBytes": 6707109,
+      "fontBytes": 82272,
+      "htmlBytes": 72854,
+      "mediaBytes": 0,
+      "requestCount": 85,
+      "largestJs": "BnqMGSY_YP4cCmbNINHpJPkd/recaptcha__en.js (347 KB)",
+      "heaviest": [
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2023/06/Picsart_23-05-07_09-20-57-442-1-1536x1067.png",
+          "kind": "img",
+          "bytes": 1325201
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/12/RestaurantGuru_Certificate1.png",
+          "kind": "img",
+          "bytes": 853419
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2022/11/fried-shrimps-with-herbs-close-up-view-scaled.jpg",
+          "kind": "img",
+          "bytes": 785762
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2023/06/Picsart_23-05-07_09-20-57-442-1-1024x711.png",
+          "kind": "img",
+          "bytes": 726521
+        },
+        {
+          "url": "https://www.gstatic.com/recaptcha/releases/BnqMGSY_YP4cCmbNINHpJPkd/recaptcha__en.js",
+          "kind": "js",
+          "bytes": 354940
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/02/lord-prawn-banner.jpg",
+          "kind": "img",
+          "bytes": 305269
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2019/04/banner-1.jpg",
+          "kind": "img",
+          "bytes": 304948
+        },
+        {
+          "url": "https://lordprawnumhlanga.co.za/wp-content/uploads/2024/07/banner3.jpg",
+          "kind": "img",
+          "bytes": 281541
+        }
+      ]
+    },
+    "seoFiles": {
+      "robotsTxt": {
+        "status": 200,
+        "ok": true,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "sitemapXml": {
+        "status": 200,
+        "ok": true,
+        "contentType": "application/xml; charset=UTF-8"
+      }
+    },
+    "schema": {
+      "jsonLd": [],
+      "types": []
+    },
+    "a11y": {
+      "zoomDisabled": true,
+      "langMissing": false,
+      "inputsWithoutLabel": 1,
+      "linksWithoutText": 25,
+      "hasSkipLink": true
+    },
+    "brand": {
+      "colors": [
+        {
+          "hex": "#dd3333",
+          "weight": 309
+        },
+        {
+          "hex": "#4e7dff",
+          "weight": 166
+        },
+        {
+          "hex": "#f1f1f1",
+          "weight": 53
+        },
+        {
+          "hex": "#1d3d55",
+          "weight": 15
+        },
+        {
+          "hex": "#666666",
+          "weight": 12
+        },
+        {
+          "hex": "#b71c1c",
+          "weight": 9
+        },
+        {
+          "hex": "#ed1c24",
+          "weight": 9
+        },
+        {
+          "hex": "#f0f0f1",
+          "weight": 8
+        }
+      ],
+      "deliberate": [
+        {
+          "hex": "#dd3333",
+          "why": "button border"
+        },
+        {
+          "hex": "#dd3333",
+          "why": "button bg"
+        },
+        {
+          "hex": "#dd3333",
+          "why": "button bg"
+        },
+        {
+          "hex": "#dd3333",
+          "why": "link"
+        }
+      ],
+      "fonts": [
+        "Lato, sans-serif",
+        "sans-serif",
+        "Akrobat-Bold, \"Helvetica Neue\", Arial, sans-serif"
+      ],
+      "logoUrl": "https://lordprawnumhlanga.co.za/wp-content/uploads/2025/04/Lord-Prawn-NEW-logo_Option-3-1024x723.png",
+      "wordmark": "HOME CONTACT US SPECIALS OUR MENU GALLERY ABOUT US"
+    },
+    "rawHtmlBytes": 114363,
+    "_rendered": true
+  }
+}
