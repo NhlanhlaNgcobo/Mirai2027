@@ -379,7 +379,8 @@ select.stin{min-width:176px}
 </section>
 <section class="view" id="v-expenses">
   <div class="top"><div><h1>Debit orders and subscriptions</h1><p>Every cost that repeats: rent, software, hosting, phone, insurance and debit orders. Each one shows on the money calendar in red on the day it goes off.</p></div>
-    <button class="btn pri" type="button" id="xAdd">Add a recurring expense</button></div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px"><label class="btn" for="bkFile">Upload bank statement (CSV or PDF)</label><button class="btn pri" type="button" id="xAdd">Add a recurring expense</button></div></div>
+  <p class="note" id="xMsg" role="status" style="margin:-8px 0 14px"></p>
   <div class="figs" id="xFigs"></div>
   <div id="xRun"></div>
   <div class="card" style="margin-bottom:22px"><h3>Quick add</h3><p class="note" style="margin:0 0 10px">Pick a common cost to fill in the name and category, then add the amount and the debit date.</p><div class="tpl" id="xTpl"></div></div>
@@ -423,7 +424,9 @@ select.stin{min-width:176px}
   <div class="top"><div><h1>Settings</h1><p>Our prices, our services and the documents we keep on file. Proposals use these prices, and every tender is checked against the documents list so you can see what is missing before you bid.</p></div></div>
   <div class="stsec"><h2>Pricing</h2><p class="note" style="margin:0 0 12px">Change a price and it is used in every new proposal straight away. Saved for the whole team.</p><div id="stPrice"></div></div>
   <div class="stsec"><h2>Services</h2><div id="stSvc"></div></div>
-  <div class="stsec"><h2>Documents on hand</h2><p class="note" style="margin:0 0 12px">Mark what you have, when it expires and where it is kept. Nothing is assumed: a document counts as ready only once someone marks it On hand.</p><div class="figs" id="stFigs"></div><div id="stTodo"></div><div style="margin:0 0 12px"><button class="btn pri" type="button" id="dcAdd">Add a document</button></div><div id="stDocs"></div></div>
+  <div class="stsec"><h2>Documents on hand</h2><p class="note" style="margin:0 0 12px">Mark what you have, when it expires and where it is kept. Nothing is assumed: a document counts as ready only once someone marks it On hand.</p><div class="figs" id="stFigs"></div><div id="stTodo"></div><div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px"><label class="btn pri" for="dcFiles">Upload documents</label><input type="file" id="dcFiles" multiple accept=".pdf,.png,.jpg,.jpeg,.webp,.docx,.txt,application/pdf,image/*" hidden><button class="btn" type="button" id="dcAdd">Add a document by hand</button></div>
+  <p class="note" style="margin:0 0 8px">Upload the CSD report, tax PIN, B-BBEE affidavit, CIPC papers and the rest, several at once. Each file is recognised from its name and contents, marked On hand, its expiry date is read where it is printed, and it is stored so anyone in the team can open it. Every tender is re-checked straight away.</p>
+  <div id="dcUpMsg" role="status" style="margin:0 0 16px"></div><div id="stDocs"></div></div>
 </section>
 <section class="view" id="v-services">
   <div class="top"><div><h1>Services</h1><p>Everything MiraiStack sells, in two lines: Web and digital, and Automations (the services that came over from Kengan Automations). Set a price on an Automations service and it shows up as an add-on in proposals. Tick services on a lead to track what they need.</p></div><button class="btn pri" type="button" id="svAdd">Add a service</button></div>
@@ -488,6 +491,8 @@ select.stin{min-width:176px}
   <div class="grid2"><label class="f">Category<select id="dcCat"></select></label><label class="f">Status<select id="dcStatus"><option value="">Not marked yet</option><option value="have">On hand</option><option value="busy">Busy getting it</option><option value="missing">Missing</option></select></label></div>
   <div class="grid2"><label class="f">Valid until (if it expires)<input id="dcValid" type="date"></label><label class="f">Where it is kept<input id="dcWhere" placeholder="Folder, drive link or who has it"></label></div>
   <label class="f">Notes<textarea id="dcNotes" style="min-height:70px"></textarea></label>
+  <label class="f">Attach the file (PDF, image or Word, under 3 MB)<input type="file" id="dcFile" accept=".pdf,.png,.jpg,.jpeg,.webp,.docx,.txt,application/pdf,image/*"></label>
+  <p class="note" id="dcHas" style="margin:0"></p>
   <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><button class="btn pri" type="submit">Save</button><button class="btn" type="button" id="dcCancel">Cancel</button><button class="btn sm" type="button" id="dcDel" style="margin-left:auto;color:var(--bad)">Remove from the list</button></div>
   <p class="note" id="dcMsg" role="status" style="margin:0"></p>
 </form></dialog>
@@ -1156,7 +1161,7 @@ const monthly=e=>(+e.amount||0)*(MON_EQ[e.repeat]||1);
 function xState(e,t){if(e.end&&e.end<t)return 'ended';if(e.planned)return 'planned';return 'active'}
 function nextDue(e,t){const far=new Date();far.setDate(far.getDate()+400);return occurrences(e,t,iso(far))[0]||null}
 function renderRunning(){const el=$('#xRun');if(!el)return;if(!bankReady){loadBank();el.innerHTML='';return}const rc=runningCosts();
- if(!rc.length){el.innerHTML='<div class="card" style="margin-bottom:22px"><h3>Running costs</h3><p class="note" style="margin:0">Upload a bank statement on the Accounts tab and this fills in by itself: what the business spends each month by category, and the repeating costs found on the statement.</p></div>';return}
+ if(!rc.length){el.innerHTML='<label class="drop" for="bkFile" style="margin-bottom:22px"><b>Upload a bank statement to fill this in</b><span>CSV, OFX, QIF or PDF from any South African bank. Drop the file here or click to choose it. Repeating costs are found for you and, once you tick them, added to this list and to the money calendar.</span></label>';return}
  const tot=rc.reduce((a,c)=>a+c.avg,0);
  el.innerHTML=`<div class="card" style="margin-bottom:22px"><h3>Running costs from your bank statements</h3><p class="note" style="margin:0 0 10px">Average for the last three full months, updated every time a statement is imported. About <b>${esc(R(Math.round(tot)))} a month</b> in total.</p>
   <div class="scroll"><table class="stack"><thead><tr><th>Category</th><th class="num">Average a month</th><th class="num">This month so far</th><th class="num">Payments</th></tr></thead><tbody>${rc.map(c=>`<tr><td><b>${esc(c.cat)}</b></td><td class="num">${esc(R(Math.round(c.avg)))}</td><td class="num ${c.now>c.avg*1.15&&c.avg?'amt-out':''}">${esc(R(Math.round(c.now)))}</td><td class="num">${c.n}</td></tr>`).join('')}</tbody></table></div></div>`}
@@ -1484,12 +1489,16 @@ async function bImport(){const r=bkReview,L=r.list.filter(t=>t.inc);if(!L.length
   if(r.close&&$('#bkrSetBal')?.checked)ops.push({col:'settings',id:'finance',set:{balance:r.close.bal,asOf:r.close.date}});
   ops.push({col:'settings',id:'bankImports',set:{name:'Bank statements'},push:{field:'log',item:{text:`Imported ${L.length} transactions from ${r.bank} statement ${r.file} (${fmtD(dates[0])} to ${fmtD(dates[dates.length-1])})`}}});
   for(let i=0;i<ops.length;i+=50)await send(ops.slice(i,i+50));
-  $('#bkrDlg').close();bkReview=null;$('#bkMsg').textContent=`Imported ${L.length} transactions.${Object.keys(paid).length?` Marked ${Object.values(paid).length} planned payments as paid.`:''}${added.length?` Added ${added.length} repeating cost${added.length>1?'s':''} to Debit orders and the money calendar.`:''}${changed.length?` Updated ${changed.length} amount${changed.length>1?'s':''}.`:''}`;renderAccounts()}
+  $('#bkrDlg').close();bkReview=null;$('#bkMsg').textContent=`Imported ${L.length} transactions.${Object.keys(paid).length?` Marked ${Object.values(paid).length} planned payments as paid.`:''}${added.length?` Added ${added.length} repeating cost${added.length>1?'s':''} to Debit orders and the money calendar.`:''}${changed.length?` Updated ${changed.length} amount${changed.length>1?'s':''}.`:''}`;renderAccounts();renderRunning()}
  catch(x){b.disabled=false;b.textContent='Try again';$('#bkrMsg').textContent='Could not import: '+x.message}}
 function bExport(){const [from,to]=bPeriod(),T=Object.values(bank.txns).filter(t=>t.date>=from&&t.date<=to).sort((a,b)=>a.date.localeCompare(b.date));
  const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const csv=['Date,Description,Category,Money in,Money out,Balance,Client,Debit order,Counts in profit'].concat(T.map(t=>[t.date,q(t.desc),q(t.cat),t.amt>0?t.amt.toFixed(2):'',t.amt<0?(-t.amt).toFixed(2):'',t.bal??'',q(t.who||''),t.do?'yes':'',NOPL.has(t.cat)?'no':'yes'].join(','))).join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+csv],{type:'text/csv'}));a.download=`miraistack-books-${from}-to-${to}.csv`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
 $('#bkFile').addEventListener('change',e=>{bOpenFile(e.target.files[0]);e.target.value=''});
+new MutationObserver(()=>{const x=$('#xMsg');if(x)x.textContent=$('#bkMsg').textContent}).observe($('#bkMsg'),{childList:true,characterData:true,subtree:true});
+$('#v-expenses').addEventListener('dragover',e=>{if([...(e.dataTransfer?.types||[])].includes('Files')){e.preventDefault();$('#v-expenses').classList.add('dropping')}});
+$('#v-expenses').addEventListener('dragleave',e=>{if(e.target===$('#v-expenses'))$('#v-expenses').classList.remove('dropping')});
+$('#v-expenses').addEventListener('drop',e=>{e.preventDefault();$('#v-expenses').classList.remove('dropping');bOpenFile(e.dataTransfer.files[0])});
 $('#v-accounts').addEventListener('dragover',e=>{if([...(e.dataTransfer?.types||[])].includes('Files')){e.preventDefault();$('#v-accounts').classList.add('dropping')}});
 $('#v-accounts').addEventListener('dragleave',e=>{if(e.target===$('#v-accounts'))$('#v-accounts').classList.remove('dropping')});
 $('#v-accounts').addEventListener('drop',e=>{e.preventDefault();$('#v-accounts').classList.remove('dropping');bOpenFile(e.dataTransfer.files[0])});
@@ -1912,7 +1921,7 @@ function renderSettings(){const inside=sel=>document.activeElement&&document.act
   const st=all.map(d=>docState(d).k+'|'+(d.status||'')),cnt=f=>all.filter(f).length;
   $('#stFigs').innerHTML=[[cnt(d=>d.status==='have'&&docState(d).k!=='bad'),'On hand'],[cnt(d=>d.status==='have'&&docState(d).k!=='ok'),'Expired or expiring in 30 days'],[cnt(d=>d.status==='missing'||d.status==='busy'),'Missing or busy getting it'],[cnt(d=>!d.status),'Not marked yet']].map(([n,l])=>`<div class="fig"><b>${n}</b><span>${l}</span></div>`).join('');
   $('#stTodo').innerHTML=todo.length?`<div class="card" style="margin-bottom:16px"><h3>What open bids are waiting for</h3><ul class="dlist">${todo.slice(0,12).map(x=>`<li><span>${esc(x.d.name)}<br><span class="note">Asked for by ${x.n} open bid${x.n>1?'s':''}${x.first?', the first closes '+esc(fmtD(x.first)):''}</span></span><span class="pill ${x.s.k}">${esc(x.s.t)}</span></li>`).join('')}</ul></div>`:'';
-  $('#stDocs').innerHTML=[...new Set([...DOC_CATS,...all.map(d=>d.cat||'Other')])].map(cat=>{const L=all.filter(d=>(d.cat||'Other')===cat);return L.length?`<div class="card" style="margin-bottom:16px"><h3>${esc(cat)}</h3><div class="scroll"><table class="stack"><thead><tr><th>Document</th><th>Status</th><th>Valid until</th><th>Where it is kept</th><th>Open bids asking</th><th></th></tr></thead><tbody>${L.map(d=>{const s=docState(d);return `<tr><td><b>${esc(d.name)}</b>${s.k==='bad'||s.k==='warn'?`<br><span class="pill ${s.k}">${esc(s.t)}</span>`:''}</td><td><select class="stin" data-dst="${esc(d.id)}" aria-label="Status">${Object.entries(DOC_ST).map(([k,v])=>`<option value="${k}" ${(d.status||'')===k?'selected':''}>${v}</option>`).join('')}</select></td><td><input class="stin" type="date" value="${esc(d.valid||'')}" data-dvalid="${esc(d.id)}" aria-label="Valid until"></td><td><input class="stin" value="${esc(d.where||'')}" data-dwhere="${esc(d.id)}" placeholder="Folder, link or person" aria-label="Where it is kept"></td><td>${need.get(d.id)||''}</td><td><button class="btn sm" type="button" data-dedit="${esc(d.id)}">Edit</button></td></tr>`}).join('')}</tbody></table></div></div>`:''}).join('')}}
+  $('#stDocs').innerHTML=[...new Set([...DOC_CATS,...all.map(d=>d.cat||'Other')])].map(cat=>{const L=all.filter(d=>(d.cat||'Other')===cat);return L.length?`<div class="card" style="margin-bottom:16px"><h3>${esc(cat)}</h3><div class="scroll"><table class="stack"><thead><tr><th>Document</th><th>Status</th><th>Valid until</th><th>Where it is kept</th><th>Open bids asking</th><th></th></tr></thead><tbody>${L.map(d=>{const s=docState(d);return `<tr><td><b>${esc(d.name)}</b>${s.k==='bad'||s.k==='warn'?`<br><span class="pill ${s.k}">${esc(s.t)}</span>`:''}</td><td><select class="stin" data-dst="${esc(d.id)}" aria-label="Status">${Object.entries(DOC_ST).map(([k,v])=>`<option value="${k}" ${(d.status||'')===k?'selected':''}>${v}</option>`).join('')}</select></td><td><input class="stin" type="date" value="${esc(d.valid||'')}" data-dvalid="${esc(d.id)}" aria-label="Valid until"></td><td><input class="stin" value="${esc(d.where||'')}" data-dwhere="${esc(d.id)}" placeholder="Folder, link or person" aria-label="Where it is kept"></td><td>${need.get(d.id)||''}</td><td style="white-space:nowrap">${d.file?.path?`<button class="btn sm" type="button" data-dfile="${esc(d.id)}">Open file</button> `:''}<button class="btn sm" type="button" data-dedit="${esc(d.id)}">Edit</button></td></tr>`}).join('')}</tbody></table></div></div>`:''}).join('')}}
 $('#stPrice').addEventListener('change',async e=>{const pp=e.target.dataset.pp;if(!pp)return;const [g,id]=pp.split(':');const cur={pk:{...(pricing.pk||{})},host:{...(pricing.host||{})},ad:{...(pricing.ad||{})},days:{...(pricing.days||{})}};
  if(g==='days'){const v=e.target.value.trim();if(v)cur.days[id]=v;else delete cur.days[id]}else{const n=Math.round(+e.target.value);if(!(n>0)){$('#stPMsg').textContent='A price must be more than R0.';return}cur[g][id]=n}
  try{await send([{col:'settings',id:'pricing',set:{name:'Price list',...cur}}]);$('#stPMsg').textContent='Saved. New proposals use this price.'}catch(x){$('#stPMsg').textContent='Could not save: '+x.message}});
@@ -1923,14 +1932,48 @@ $('#stDocs').addEventListener('change',async e=>{const t=e.target,id=t.dataset.d
  try{await docSave(id,t.dataset.dst!=null?{status:t.value}:t.dataset.dvalid!=null?{valid:t.value}:{where:t.value.trim()});t.blur();renderSettings()}catch(x){banner('Could not save: '+x.message)}});
 let dcId=null;
 function openDoc(id){dcId=id||null;const d=id?allDocs().find(x=>x.id===id):null;$('#dcT').textContent=d?'Edit document':'Add a document';$('#dcCat').innerHTML=DOC_CATS.map(c=>`<option ${(d?.cat||'Other')===c?'selected':''}>${c}</option>`).join('');
- $('#dcName').value=d?.name||'';$('#dcStatus').value=d?.status||'';$('#dcValid').value=d?.valid||'';$('#dcWhere').value=d?.where||'';$('#dcNotes').value=d?.notes||'';$('#dcDel').hidden=!d;delete $('#dcDel').dataset.sure;$('#dcDel').textContent='Remove from the list';$('#dcMsg').textContent='';$('#dcDlg').showModal()}
+ $('#dcName').value=d?.name||'';$('#dcStatus').value=d?.status||'';$('#dcValid').value=d?.valid||'';$('#dcWhere').value=d?.where||'';$('#dcNotes').value=d?.notes||'';$('#dcFile').value='';$('#dcHas').textContent=d?.file?.name?'Stored file: '+d.file.name+' (uploaded '+fmtD(String(d.file.at||'').slice(0,10))+'). Attach a new file to replace it.':'';$('#dcDel').hidden=!d;delete $('#dcDel').dataset.sure;$('#dcDel').textContent='Remove from the list';$('#dcMsg').textContent='';$('#dcDlg').showModal()}
 $('#dcAdd').addEventListener('click',()=>openDoc());
 $('#stDocs').addEventListener('click',e=>{const b=e.target.closest('[data-dedit]');if(b)openDoc(b.dataset.dedit)});
 $('#dcCancel').addEventListener('click',()=>$('#dcDlg').close());
 $('#dcForm').addEventListener('submit',async e=>{e.preventDefault();const name=$('#dcName').value.trim();if(!name)return;
- try{await send([{col:'docs',id:dcId||newId('dc'),set:{name,cat:$('#dcCat').value,status:$('#dcStatus').value,valid:$('#dcValid').value,where:$('#dcWhere').value.trim(),notes:$('#dcNotes').value.trim()}}]);$('#dcDlg').close();renderSettings()}catch(x){$('#dcMsg').textContent='Could not save: '+x.message}});
+ try{const id=dcId||newId('dc'),set={name,cat:$('#dcCat').value,status:$('#dcStatus').value,valid:$('#dcValid').value,where:$('#dcWhere').value.trim(),notes:$('#dcNotes').value.trim()},fl=$('#dcFile').files[0];
+  if(fl){$('#dcMsg').textContent='Uploading '+fl.name+'…';set.file=await docUpload(id,fl);if(!set.status)set.status='have';if(!set.where)set.where='Stored in the desk'}
+  await send([{col:'docs',id,set}]);$('#dcDlg').close();renderSettings()}catch(x){$('#dcMsg').textContent='Could not save: '+x.message}});
 $('#dcDel').addEventListener('click',async e=>{if(!dcId)return;if(!e.target.dataset.sure){e.target.dataset.sure=1;e.target.textContent='Press again to remove';return}
  try{const std=DOC_STD.some(x=>x[0]===dcId),d=allDocs().find(x=>x.id===dcId);await send([std?{col:'docs',id:dcId,set:{name:d.name,cat:d.cat,archived:true}}:{col:'docs',id:dcId,del:true}]);$('#dcDlg').close();renderSettings()}catch(x){$('#dcMsg').textContent='Could not save: '+x.message}});
+
+/* ---------- document files ---------- */
+const fileB64=file=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]||'');r.onerror=()=>no(new Error('Could not read the file'));r.readAsDataURL(file)});
+async function docUpload(id,file){if(file.size>3*1024*1024)throw new Error(file.name+' is over 3 MB');const j=await api('/api/docfile',{id,name:file.name,type:file.type,data:await fileB64(file)});return {path:j.path,name:file.name,size:j.size,type:j.type,at:new Date().toISOString(),by:me}}
+async function docOpen(d){const w=window.open('','_blank');try{const r=await fetch('/api/docfile?path='+encodeURIComponent(d.file.path),{headers:{'x-team-key':key}});if(!r.ok)throw new Error('Error '+r.status);const u=URL.createObjectURL(await r.blob());if(w)w.location=u;else location.href=u;setTimeout(()=>URL.revokeObjectURL(u),60000)}catch(x){if(w)w.close();banner('Could not open the file: '+x.message)}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-dfile]');if(!b)return;const d=allDocs().find(x=>x.id===b.dataset.dfile);if(d?.file?.path)docOpen(d)});
+const DMON={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
+function anyDate(t){t=String(t||'').trim();let m=t.match(/^(\d{4})[\/.-](\d{1,2})[\/.-](\d{1,2})/);if(m)return `${m[1]}-${pad(+m[2])}-${pad(+m[3])}`;
+ m=t.match(/^(\d{1,2})[\s\/.-]+([a-z]{3})[a-z]*[\s\/.,-]+(\d{4})/i);if(m&&DMON[m[2].toLowerCase()])return `${m[3]}-${pad(DMON[m[2].toLowerCase()])}-${pad(+m[1])}`;
+ m=t.match(/^([a-z]{3})[a-z]*\s+(\d{1,2}),?\s+(\d{4})/i);if(m&&DMON[m[1].toLowerCase()])return `${m[3]}-${pad(DMON[m[1].toLowerCase()])}-${pad(+m[2])}`;
+ m=t.match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);if(m)return `${m[3]}-${pad(+m[2])}-${pad(+m[1])}`;return ''}
+// The expiry printed on the document: "valid until", "expiry date", "valid from X to Y".
+function expiryIn(text){const t=String(text||'').replace(/\s+/g,' ');const D='(\\d{4}[\\/.-]\\d{1,2}[\\/.-]\\d{1,2}|\\d{1,2}[\\s\\/.-]+[A-Za-z]{3,9}[\\s\\/.,-]+\\d{4}|[A-Za-z]{3,9} \\d{1,2},? \\d{4}|\\d{1,2}[\\/.-]\\d{1,2}[\\/.-]\\d{4})';
+ const res=[new RegExp('(?:valid (?:until|till|to)|expiry date|date of expiry|expiration date|expires(?: on)?|valid up to)\\s*[:\\-]?\\s*'+D,'i'),new RegExp('valid from\\s*[:\\-]?\\s*'+D+'\\s*(?:to|until|-)\\s*'+D,'i')];
+ for(const re of res){const m=t.match(re);if(m){const d=anyDate(m[m.length-1]);if(d&&d>'2015-01-01'&&d<'2040-01-01')return d}}return ''}
+// Which document a file is: by file name first, then by what comes earliest in its text.
+function docGuess(name,text){const all=allDocs(),n=String(name).replace(/[_\-.]+/g,' ');
+ const byName=all.find(d=>{const re=docRe(d);return re&&re.test(n)});if(byName)return byName;
+ const head=String(text||'').slice(0,4000);let best=null,at=1e9;for(const d of all){const re=docRe(d);if(!re)continue;const m=head.match(new RegExp(re.source,re.flags.replace('g','')));if(m&&m.index<at){best=d;at=m.index}}return best}
+$('#dcFiles').addEventListener('change',async e=>{const files=[...e.target.files];e.target.value='';if(!files.length)return;const out=$('#dcUpMsg'),rows=[];
+ const show=busy=>{out.innerHTML=`<div class="card"><h3 style="margin:0 0 8px">${busy?'Reading and storing '+files.length+' file'+(files.length>1?'s':'')+'…':'Uploaded'}</h3><ul class="dlist">${rows.map(r=>`<li><span>${esc(r.file)}<br><span class="note">${esc(r.note)}</span></span><span class="pill ${r.k}">${esc(r.t)}</span></li>`).join('')}</ul></div>`};show(true);
+ for(const file of files){const row={file:file.name,note:'Reading…',k:'',t:'Working'};rows.push(row);show(true);
+  try{let text='';try{if(!/^image\//.test(file.type))text=await fileText(file)}catch{}
+   const d=docGuess(file.name,text),valid=expiryIn(text),id=d?d.id:newId('dc'),set={status:'have'};
+   if(!d){set.name=titleCase(file.name.replace(/\.[a-z0-9]+$/i,'').replace(/[_\-]+/g,' ').trim()).slice(0,90)||'Document';set.cat='Other'}else{set.name=d.name;set.cat=d.cat||'Other'}
+   if(valid)set.valid=valid;set.file=await docUpload(id,file);set.where='Stored in the desk ('+file.name+')';
+   await send([{col:'docs',id,set}]);
+   const st=docState({...(d||{}),...set});row.k=st.k;row.t=st.t;
+   row.note=(d?'Recognised as '+d.name:'Not recognised, added as a new document: '+set.name)+(valid?'. Valid until '+fmtD(valid)+', read from the document.':text?'. No expiry date found on it; add one with Edit if it expires.':'. A picture or scan, so the text could not be read; check the name and date with Edit.')}
+  catch(x){row.k='bad';row.t='Not saved';row.note=x.message}
+  show(true)}
+ show(false);renderSettings()});
 
 /* ---------- render all ---------- */
 function counts(){const L=arr();$('#nLeads').textContent=L.length||'';$('#nSites').textContent=L.filter(l=>l.concept).length||'';$('#nTenders').textContent=L.filter(l=>l.kind==='tender').length||'';$('#nProps').textContent=props.size||'';$('#nMoney').textContent=money.size||'';$('#nExp').textContent=[...money.values()].filter(isRec).length||'';const td=new Date().toDateString();{const t=today();$('#nPipe').textContent=arr().filter(l=>!DEAD.has(l.stage)&&!WON.has(l.stage)&&l.next&&l.next<=t&&(l.kind!=='tender'||APPLIED.has(l.stage))).length||'';$('#nEv').textContent=evOccAll(t,addDays(t,30)).length||'';$('#nCt').textContent=[...content.values()].filter(c=>c.date>=t&&c.date<=addDays(t,7)&&c.status!=='Posted').length||''}
