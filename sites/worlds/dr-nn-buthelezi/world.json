@@ -6,25 +6,6 @@
  },
  "images": [
   {
-   "name": "dawn",
-   "src": "sites/assets/stock/dr-nn-buthelezi-dawn.jpg",
-   "max": 2400,
-   "priority": true,
-   "sizes": "100vw",
-   "mood": true,
-   "quality": 74,
-   "avifQuality": 50,
-   "alt": "Durban's city centre in silhouette at first light, reflected in the still water of the bay",
-   "credit": {
-    "what": "Durban Dawn",
-    "by": "Chris Bloom",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Durban_Dawn_(3752546221).jpg",
-    "via": "Wikimedia Commons"
-   }
-  },
-  {
    "name": "review",
    "src": "https://drnnbuthelezi.co.za/wp-content/uploads/2022/03/photo_2022-03-08_21-59-05.jpg",
    "crop": {
@@ -62,6 +43,39 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Durban_Rising_(3740464392).jpg",
     "via": "Wikimedia Commons"
+   }
+  }
+ ],
+ "videos": [
+  {
+   "name": "firstlight",
+   "src": "https://cdn.pixabay.com/video/2022/04/19/114447-701051190_large.mp4",
+   "start": 2,
+   "duration": 9,
+   "fade": 1,
+   "width": 1600,
+   "fps": 25,
+   "crf": 30,
+   "crfM": 30,
+   "flip": true,
+   "focus": "50% 40%",
+   "mobile": {
+    "aspect": "9:16",
+    "width": 640,
+    "x": 0.5,
+    "focus": "50% 40%"
+   },
+   "priority": true,
+   "sizes": "100vw",
+   "mood": true,
+   "alt": "A calm sea at first light under a pink and gold sky",
+   "credit": {
+    "what": "Sunrise over the sea (video)",
+    "by": "j7126",
+    "licence": "Pixabay Content License",
+    "licenceUrl": "https://pixabay.com/service/license-summary/",
+    "page": "https://pixabay.com/videos/id-114447/",
+    "via": "Pixabay"
    }
   }
  ]

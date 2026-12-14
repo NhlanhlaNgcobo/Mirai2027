@@ -10,7 +10,7 @@
 
 <main id="main">
 <section class="hero k-poster" data-scrim="left" data-hero data-fix="headline value-prop title mobile">
-  <div class="k-bg k-settle">{{pic:dawn}}</div>
+  <div class="k-bg k-settle">{{video:sunrise}}</div>
   <div class="k-scrim"></div>
   <div class="k-wrap hero-in">
     <h1 data-enter style="--d:0">Engineering, business and QCTO courses in central Durban</h1>
@@ -95,7 +95,13 @@
       <h2 id="index-h">Every course on offer in Durban</h2>
       <p>Business courses can be studied full-time, part-time or by correspondence. Occupational qualifications run full-time or part-time.</p>
     </div>
-    <div class="group">
+    <div class="tabs" role="tablist" aria-label="Course groups" hidden>
+      <button type="button" role="tab" id="tab-eng" aria-controls="grp-eng" aria-selected="true">Engineering Studies<span>N1 to N6, 4 courses</span></button>
+      <button type="button" role="tab" id="tab-bus" aria-controls="grp-bus" aria-selected="false" tabindex="-1">Business Studies<span>N4 to N6, 10 courses</span></button>
+      <button type="button" role="tab" id="tab-qcto" aria-controls="grp-qcto" aria-selected="false" tabindex="-1">QCTO occupational<span>NQF Level 2 to 5, 11 courses</span></button>
+      <i class="tab-bar" aria-hidden="true"></i>
+    </div>
+    <div class="group" id="grp-eng">
       <div class="group-name">
         <h3>Engineering Studies</h3>
         <p>N1 to N6</p>
@@ -105,7 +111,7 @@
         <li>Civil Engineering</li><li>Chemical Engineering</li><li>Electrical Engineering</li><li>Mechanical Engineering</li>
       </ul>
     </div>
-    <div class="group">
+    <div class="group" id="grp-bus">
       <div class="group-name">
         <h3>Business Studies</h3>
         <p>N4 to N6</p>
@@ -115,7 +121,7 @@
         <li>Business Management</li><li>Educare</li><li>Financial Management</li><li>Hospitality and Catering</li><li>Human Resources Management</li><li>Management Assistant</li><li>Marketing Management</li><li>Public Management</li><li>Public Relations</li><li>Travel and Tourism</li>
       </ul>
     </div>
-    <div class="group">
+    <div class="group" id="grp-qcto">
       <div class="group-name">
         <h3>QCTO occupational</h3>
         <p>NQF Level 2 to 5</p>
@@ -154,7 +160,9 @@
   </div>
 </section>
 
-<section class="apply" aria-labelledby="enq-h" data-fix="cta closing">
+<section class="apply k-poster" data-scrim="left" aria-labelledby="enq-h" data-fix="cta closing">
+  <div class="k-bg">{{pic:dawn}}</div>
+  <div class="k-scrim"></div>
   <div class="k-wrap apply-in">
     <div class="apply-copy">
       <p class="apply-big">Applications for 2027 are open</p>

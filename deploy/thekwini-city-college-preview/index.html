@@ -39,7 +39,7 @@
 
 <main id="main">
 <section class="hero k-poster" data-scrim="left" data-hero data-fix="headline value-prop title mobile">
-  <div class="k-bg k-settle"><picture class="k-pic"><source type="image/avif" srcset="assets/dawn-480.avif 480w, assets/dawn-768.avif 768w, assets/dawn-1080.avif 1080w, assets/dawn-1440.avif 1440w, assets/dawn-1920.avif 1920w, assets/dawn-2400.avif 2400w" sizes="100vw"><img src="assets/dawn-1080.webp" srcset="assets/dawn-480.webp 480w, assets/dawn-768.webp 768w, assets/dawn-1080.webp 1080w, assets/dawn-1440.webp 1440w, assets/dawn-1920.webp 1920w, assets/dawn-2400.webp 2400w" sizes="100vw" width="2400" height="1588" alt="The skyline of central Durban in silhouette at dawn, with the City Hall dome among the towers, reflected in still harbour water" decoding="async" fetchpriority="high" loading="eager"></picture></div>
+  <div class="k-bg k-settle"><div class="k-video" data-k-video data-mq="(max-width: 760px)" data-src="assets/sunrise.webm|assets/sunrise.mp4" data-src-m="assets/sunrise-m.webm|assets/sunrise-m.mp4"><picture class="k-pic"><source media="(max-width: 760px)" type="image/avif" srcset="assets/sunrise-poster-m-480.avif 480w, assets/sunrise-poster-m-600.avif 600w" sizes="100vw"><source media="(max-width: 760px)" type="image/webp" srcset="assets/sunrise-poster-m-480.webp 480w, assets/sunrise-poster-m-600.webp 600w" sizes="100vw"><source type="image/avif" srcset="assets/sunrise-poster-480.avif 480w, assets/sunrise-poster-768.avif 768w, assets/sunrise-poster-1080.avif 1080w, assets/sunrise-poster-1440.avif 1440w, assets/sunrise-poster-1600.avif 1600w" sizes="100vw"><img src="assets/sunrise-poster-1080.webp" srcset="assets/sunrise-poster-480.webp 480w, assets/sunrise-poster-768.webp 768w, assets/sunrise-poster-1080.webp 1080w, assets/sunrise-poster-1440.webp 1440w, assets/sunrise-poster-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="Time-lapse of the sun rising over a low coastline under drifting cloud" decoding="async" fetchpriority="high" loading="eager" style="object-position:50% 62%"></picture><video muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" style="object-position:50% 62%" data-pos-m="50% 50%"></video></div></div>
   <div class="k-scrim"></div>
   <div class="k-wrap hero-in">
     <h1 data-enter style="--d:0">Engineering, business and QCTO courses in central Durban</h1>
@@ -124,7 +124,13 @@
       <h2 id="index-h">Every course on offer in Durban</h2>
       <p>Business courses can be studied full-time, part-time or by correspondence. Occupational qualifications run full-time or part-time.</p>
     </div>
-    <div class="group">
+    <div class="tabs" role="tablist" aria-label="Course groups" hidden>
+      <button type="button" role="tab" id="tab-eng" aria-controls="grp-eng" aria-selected="true">Engineering Studies<span>N1 to N6, 4 courses</span></button>
+      <button type="button" role="tab" id="tab-bus" aria-controls="grp-bus" aria-selected="false" tabindex="-1">Business Studies<span>N4 to N6, 10 courses</span></button>
+      <button type="button" role="tab" id="tab-qcto" aria-controls="grp-qcto" aria-selected="false" tabindex="-1">QCTO occupational<span>NQF Level 2 to 5, 11 courses</span></button>
+      <i class="tab-bar" aria-hidden="true"></i>
+    </div>
+    <div class="group" id="grp-eng">
       <div class="group-name">
         <h3>Engineering Studies</h3>
         <p>N1 to N6</p>
@@ -134,7 +140,7 @@
         <li>Civil Engineering</li><li>Chemical Engineering</li><li>Electrical Engineering</li><li>Mechanical Engineering</li>
       </ul>
     </div>
-    <div class="group">
+    <div class="group" id="grp-bus">
       <div class="group-name">
         <h3>Business Studies</h3>
         <p>N4 to N6</p>
@@ -144,7 +150,7 @@
         <li>Business Management</li><li>Educare</li><li>Financial Management</li><li>Hospitality and Catering</li><li>Human Resources Management</li><li>Management Assistant</li><li>Marketing Management</li><li>Public Management</li><li>Public Relations</li><li>Travel and Tourism</li>
       </ul>
     </div>
-    <div class="group">
+    <div class="group" id="grp-qcto">
       <div class="group-name">
         <h3>QCTO occupational</h3>
         <p>NQF Level 2 to 5</p>
@@ -183,7 +189,9 @@
   </div>
 </section>
 
-<section class="apply" aria-labelledby="enq-h" data-fix="cta closing">
+<section class="apply k-poster" data-scrim="left" aria-labelledby="enq-h" data-fix="cta closing">
+  <div class="k-bg"><picture class="k-pic"><source type="image/avif" srcset="assets/dawn-480.avif 480w, assets/dawn-768.avif 768w, assets/dawn-1080.avif 1080w, assets/dawn-1440.avif 1440w, assets/dawn-1920.avif 1920w, assets/dawn-2400.avif 2400w" sizes="100vw"><img src="assets/dawn-1080.webp" srcset="assets/dawn-480.webp 480w, assets/dawn-768.webp 768w, assets/dawn-1080.webp 1080w, assets/dawn-1440.webp 1440w, assets/dawn-1920.webp 1920w, assets/dawn-2400.webp 2400w" sizes="100vw" width="2400" height="1588" alt="The skyline of central Durban in silhouette at dawn, with the City Hall dome among the towers, reflected in still harbour water" decoding="async" loading="lazy" style="object-position:62% 45%"></picture></div>
+  <div class="k-scrim"></div>
   <div class="k-wrap apply-in">
     <div class="apply-copy">
       <p class="apply-big">Applications for 2027 are open</p>
@@ -238,7 +246,7 @@
   <div class="k-wrap foot-in">
     <p class="foot-name">Thekwini City (FET) College</p>
     <p>6th Floor, Commercial City Building, 40 Dr AB Xuma Street, Durban 4001<br><a href="tel:+27313011731">031 301 1731</a> or 031 301 3677. <a href="mailto:info@thekwinicitycollege.co.za">info@thekwinicitycollege.co.za</a></p>
-    <p class="k-credits">Mood photography, not of Thekwini City College: Durban Rising by Chris Bloom, <a href="https://commons.wikimedia.org/wiki/File:Durban_Rising_(3740464392).jpg" rel="noopener">CC BY-SA 2.0</a>, via Wikimedia Commons; Precision drawing set RZ 22 by Martin Thurnherr, <a href="https://commons.wikimedia.org/wiki/File:Pr%C3%A4zisionsrei%C3%9Fzeug_RZ_22_Wild_Heerbrugg_02.jpg" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons; Aurora electronic calculator DT210 by Coyau, <a href="https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_05.jpg" rel="noopener">CC BY-SA 3.0</a>, via Wikimedia Commons; Durban container port by Media Club, <a href="https://commons.wikimedia.org/wiki/File:Durban_container_port_(24747434937).jpg" rel="noopener">CC BY-SA 2.0</a>, via Wikimedia Commons; Durban from the Balcony by Dennis Sylvester Hurd, <a href="https://commons.wikimedia.org/wiki/File:Durban_from_the_Balcony_(Dennis_Sylvester_Hurd)_1.jpg" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons.</p>
+    <p class="k-credits">Mood video and photography, not of Thekwini City College: Durban Rising by Chris Bloom, <a href="https://commons.wikimedia.org/wiki/File:Durban_Rising_(3740464392).jpg" rel="noopener">CC BY-SA 2.0</a>, via Wikimedia Commons; Precision drawing set RZ 22 by Martin Thurnherr, <a href="https://commons.wikimedia.org/wiki/File:Pr%C3%A4zisionsrei%C3%9Fzeug_RZ_22_Wild_Heerbrugg_02.jpg" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons; Aurora electronic calculator DT210 by Coyau, <a href="https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_05.jpg" rel="noopener">CC BY-SA 3.0</a>, via Wikimedia Commons; Durban container port by Media Club, <a href="https://commons.wikimedia.org/wiki/File:Durban_container_port_(24747434937).jpg" rel="noopener">CC BY-SA 2.0</a>, via Wikimedia Commons; Durban from the Balcony by Dennis Sylvester Hurd, <a href="https://commons.wikimedia.org/wiki/File:Durban_from_the_Balcony_(Dennis_Sylvester_Hurd)_1.jpg" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons; Sunrise over the sea (time-lapse video) by adege, <a href="https://pixabay.com/videos/id-100256/" rel="noopener">Pixabay Content License</a>, via Pixabay.</p>
   </div>
 </footer>
 

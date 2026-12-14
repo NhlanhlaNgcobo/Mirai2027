@@ -10,7 +10,7 @@
 
 <main id="main">
 <section class="hero k-poster" data-scrim="left" data-hero data-fix="headline value-prop title mobile">
-  <div class="k-bg k-settle">{{pic:brushes}}</div>
+  <div class="k-bg k-settle">{{video:brushes}}</div>
   <div class="k-scrim"></div>
   <div class="k-wrap hero-in">
     <h1 data-enter style="--d:0">Hair, beauty, nails and spa at The Workshop, Durban</h1>
@@ -50,19 +50,19 @@
       <figure data-for="basins">{{pic:basins}}</figure>
       <figure data-for="nails">{{pic:nails}}</figure>
     </div>
-    <p class="gift-line">Gift vouchers are available too. <a href="{{wa}}">WhatsApp us to set one up</a>.</p>
   </div>
 </section>
 
 <section class="salon" id="salon" data-fix="photos salon">
   <div class="k-wrap salon-grid">
-    <figure class="s-front k-curtain">{{pic:front}}</figure>
     <div class="s-copy">
       <h2>Inside our new salon</h2>
-      <p>Our store on the upper level of The Workshop unfolds over 200 square metres, with private rooms for tattoos and treatments, a nail bar and a retail counter.</p>
+      <p>Our store on the upper level of The Workshop unfolds over 200 square metres, with private rooms for tattoos and treatments, a nail bar and a retail counter. Tap a photo to look closer.</p>
     </div>
-    <figure class="s-counter">{{pic:counter}}</figure>
-    <figure class="s-basins">{{pic:basins}}</figure>
+    <button type="button" class="ph s-front k-curtain" data-cap="The entrance on the upper level of The Workshop, under the Da Beauty Palace sign.">{{pic:front}}<span class="vh">Open the photo of the salon entrance</span></button>
+    <button type="button" class="ph s-rooms" data-cap="The private rooms for tattoos and beauty treatments.">{{pic:rooms}}<span class="vh">Open the photo of the private rooms</span></button>
+    <button type="button" class="ph s-counter" data-cap="The retail counter, with fragrances on lit shelves.">{{pic:counter}}<span class="vh">Open the photo of the retail counter</span></button>
+    <button type="button" class="ph s-basins" data-cap="Wash basins in the hair salon.">{{pic:basins}}<span class="vh">Open the photo of the hair basins</span></button>
   </div>
 </section>
 
@@ -136,6 +136,11 @@
   </div>
 </section>
 </main>
+
+<dialog class="look" id="look" aria-label="Salon photo">
+  <figure><figcaption></figcaption></figure>
+  <button type="button" class="look-x k-press" data-close>Close</button>
+</dialog>
 
 <footer class="foot" data-fix="cta closing">
   <div class="k-wrap foot-in">

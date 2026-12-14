@@ -10,7 +10,7 @@
 
 <main id="main">
 <section class="hero k-poster" data-scrim="top" data-hero data-fix="headline value-prop title mobile">
-  <div class="k-bg k-settle">{{pic:storm}}</div>
+  <div class="k-bg k-settle">{{video:downpour}}</div>
   <div class="k-scrim"></div>
   <div class="k-wrap hero-in">
     <h1 data-enter style="--d:0">Building repairs and maintenance in Durban</h1>
@@ -45,7 +45,7 @@
   <div class="k-wrap">
     <div class="trades-head">
       <h2>Our services</h2>
-      <p>For domestic and commercial buildings. Pick a trade and we put it on your quote request.</p>
+      <p>For domestic and commercial buildings. Pick a trade and a short quote request opens with it filled in.</p>
     </div>
     <ul class="sign">
       <li><button type="button" class="k-press" data-trade="Roofing"><span class="t-name">Roofing</span><span class="t-cue">Quote<span class="vh"> for roofing</span></span></button></li>
@@ -59,6 +59,24 @@
     </ul>
     <p class="trades-foot">Not sure which trade it is? <a href="{{tel}}" data-fix="call">Call {{phone}}</a> and describe the job.</p>
   </div>
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-h">
+    <div class="sheet-in">
+      <button type="button" class="sheet-x k-press" data-sheet-close><span class="vh">Close the quote request</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <form class="sheet-form" data-preview aria-labelledby="sheet-h">
+        <h3 id="sheet-h">Quote for <span data-sheet-trade>roofing</span></h3>
+        <p class="sheet-lead">Your name, a number to reach you, and the job and address. We reply as soon as we can.</p>
+        <input type="hidden" name="service" value="Roofing">
+        <div class="sheet-row">
+          <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+        </div>
+        <label>Tell us about the job and the address<textarea name="job" rows="3"></textarea></label>
+        <button class="b b-teal k-press" type="submit">Request my quote</button>
+        <p class="sheet-call">Rather talk now? <a href="{{tel}}">Call {{phone}}</a></p>
+        {{formmsg}}
+      </form>
+    </div>
+  </dialog>
 </section>
 
 <section class="know" id="about" data-fix="about team trust">
@@ -93,7 +111,7 @@
 </section>
 
 <section class="quote k-poster" id="quote" data-scrim="left" aria-labelledby="quote-h" data-fix="cta closing">
-  <div class="k-bg">{{pic:rain}}</div>
+  <div class="k-bg">{{pic:storm}}</div>
   <div class="k-scrim"></div>
   <div class="k-wrap quote-in">
     <div class="quote-copy">

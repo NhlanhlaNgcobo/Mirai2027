@@ -83,6 +83,7 @@ img { max-width: 100%; height: auto; }
 .ms-compare .ms-handle button { position: absolute; top: 50%; left: 0; transform: translate(-50%, -50%); width: 46px; height: 46px; border-radius: 50%; border: 3px solid #fff; background: var(--ms-ground); color: #fff; cursor: ew-resize; display: grid; place-items: center; }
 .ms-compare .ms-tag { position: absolute; top: 12px; padding: .28rem .6rem; border-radius: 6px; font-size: .78rem; font-weight: 700; background: rgba(0,0,0,.75); color: #fff; z-index: 2; }
 .ms-compare .ms-tag.ms-l { left: 12px; } .ms-compare .ms-tag.ms-r { right: 12px; background: var(--ms-ok); }
+@media (max-width: 600px) { .ms-compare { width: min(100%, 300px, calc((100svh - 190px) * 390 / 760)); border-width: 8px; border-radius: 26px; } .ms-compare .ms-handle button { width: 42px; height: 42px; } }
 .ms-compare-note { text-align: center; color: var(--ms-ink-2); font-size: .9rem; margin-top: .8rem; }
 .ms-issues { display: grid; gap: .6rem; }
 .ms-issue { width: 100%; text-align: left; display: grid; grid-template-columns: 2.2rem 1fr auto; gap: .8rem; align-items: center; padding: 1rem 1.05rem; border-radius: 12px; border: 1.5px solid var(--ms-line); background: var(--ms-card); cursor: pointer; font: 600 1rem/1.35 var(--ms-font); color: var(--ms-ink); transition: border-color .2s ease; }

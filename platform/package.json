@@ -1,0 +1,11 @@
+{
+  "name": "miraistack-desk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "node scripts/load-seed.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.0.0"
+  }
+}

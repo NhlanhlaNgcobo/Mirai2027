@@ -62,13 +62,19 @@
 .top :focus-visible, .hero :focus-visible, .story :focus-visible, .ask-sec :focus-visible, .foot :focus-visible { outline-color: #fff; }
 
 /* ---------- hero: Poster. The bolts skyline sits right of centre; type stands on the calm blue ---------- */
-.hero { --scrim: .62; --k-scrim-end: 58%; --k-poster-h: max(700px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 70% 60%;
-  background-color: #0f2a8c; grid-template-rows: 1fr auto; }
-.hero .k-bg { left: 36vw; -webkit-mask-image: linear-gradient(90deg, transparent, #000 16%); mask-image: linear-gradient(90deg, transparent, #000 16%); }
-.hero .k-bg img { object-position: 50% 58%; }
+.hero { --scrim: .9; --k-scrim-end: 68%; --k-poster-h: max(700px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 70% 50%;
+  --k-vt-top: auto; --k-vt-bottom: 28px; --k-vt-right: max(24px, calc((100vw - 1328px) / 2));
+  background-color: var(--navy); grid-template-rows: 1fr auto; }
+/* the clip is busy everywhere, so the type side gets a deep one-sided navy scrim, plus a band for the
+   header and one under the store details; the bins stay bright on the right */
+.hero > .k-scrim { background:
+  linear-gradient(180deg, rgb(10 26 66 / .72), transparent 150px),
+  linear-gradient(0deg, rgb(10 26 66 / .8), transparent 170px),
+  linear-gradient(90deg, rgb(10 26 66 / .93) 0%, rgb(10 26 66 / .84) 34%, rgb(10 26 66 / .4) 52%, transparent 68%); }
+.hero h1, .hero-fact { text-shadow: 0 1px 18px rgb(10 26 66 / .55); }
 .hero-in { align-self: center; padding-top: 130px; padding-bottom: 40px; }
 .hero h1 { font-size: clamp(3.2rem, 4.9vw, 5.2rem); font-weight: 700; line-height: .98; max-width: 8.8em; }
-.hero-fact { margin-top: 26px; max-width: 40ch; font-size: clamp(1.08rem, 1.3vw, 1.2rem); color: var(--on-blue); }
+.hero-fact { margin-top: 26px; max-width: 40ch; font-size: clamp(1.1rem, 1.3vw, 1.22rem); color: #fff; }
 .hero .acts { margin-top: 32px; }
 .hero-facts { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 12px 56px; padding: 22px 0 30px; border-top: 1px solid rgb(255 255 255 / .28); font-size: .98rem; color: #fff; }
 .hero-facts span { display: block; font-size: .84rem; color: var(--on-blue); margin-bottom: 2px; }
@@ -117,15 +123,12 @@
 /* ---------- our story: Plate over the thread photo ---------- */
 .story { position: relative; background: var(--navy); color: #fff; padding-bottom: clamp(96px, 9vw, 140px); }
 .story-pic img { width: 100%; height: clamp(420px, 58vw, 720px); object-fit: cover; object-position: 50% 50%; }
-.story-wrap { position: relative; margin-top: clamp(-260px, -16vw, -120px); display: grid; grid-template-columns: minmax(0, 760px) minmax(0, 1fr); gap: 48px 80px; align-items: end; }
-.story-logo { justify-self: end; text-align: right; padding-bottom: 8px; }
-.story-logo img { height: auto; width: clamp(240px, 28vw, 420px); margin-left: auto; }
-.story-logo p { margin-top: 18px; color: var(--on-blue); font-size: .98rem; }
+.story-wrap { position: relative; margin-top: clamp(-260px, -16vw, -120px); display: grid; grid-template-columns: minmax(0, 760px) minmax(0, 1fr); gap: 40px clamp(48px, 6vw, 96px); align-items: end; }
+.story-do { font: 600 clamp(1.9rem, 2.7vw, 2.7rem)/1.08 var(--sign); color: #fff; max-width: 15em; padding-top: 22px; border-top: 3px solid var(--blue); }
 .plate { background: var(--blue); padding: clamp(36px, 4.4vw, 64px); max-width: 760px; }
 .plate h2 { font-size: clamp(2.8rem, 4.8vw, 4.6rem); }
 .plate p { margin-top: 20px; color: #fff; max-width: 60ch; }
 .plate p + p { margin-top: 14px; }
-.plate .plate-do { margin-top: 28px; padding-top: 20px; border-top: 1px solid rgb(255 255 255 / .3); color: var(--on-blue); font-weight: 600; }
 
 /* ---------- delivery: the route, on a working-days scale ---------- */
 .dispatch { padding: clamp(112px, 10vw, 160px) 0 clamp(96px, 9vw, 136px); }
@@ -219,10 +222,12 @@
   .top-in { min-height: 68px; gap: 12px; }
   .brand img { height: 36px; }
   .top-call { padding: 11px 13px; font-size: 1.12rem; }
-  .hero { --k-poster-h: auto; --k-scrim-dir: 180deg; --scrim: .7; --k-scrim-end: 60%; }
-  .hero .k-bg { left: 0; top: 55%; -webkit-mask-image: linear-gradient(180deg, transparent, #000 16%); mask-image: linear-gradient(180deg, transparent, #000 16%); }
-  .hero .k-bg img { object-position: 52% 50%; }
-  .hero-in { align-self: start; padding-top: 84px; padding-bottom: 300px; }
+  /* phone: the bins fill the whole first screen; the words sit low on a bottom-up navy gradient */
+  .hero { --k-poster-h: calc(100svh - var(--bar-h, 52px)); --k-vt-top: 80px; --k-vt-bottom: auto; --k-vt-right: 16px; min-height: max(620px, calc(100svh - var(--bar-h, 52px))); }
+  .hero > .k-scrim { background:
+    linear-gradient(180deg, rgb(10 26 66 / .78), transparent 120px),
+    linear-gradient(0deg, rgb(10 26 66 / .92) 0%, rgb(10 26 66 / .8) 45%, rgb(10 26 66 / .55) 72%, rgb(10 26 66 / .3) 100%); }
+  .hero-in { align-self: end; padding-top: 120px; padding-bottom: 28px; }
   .hero h1 { font-size: clamp(2.4rem, 11vw, 2.95rem); line-height: 1; }
   .hero-fact { margin-top: 14px; font-size: 1rem; }
   .hero .acts { margin-top: 20px; }
@@ -253,3 +258,25 @@
   .will-fill .bar::after { transition: none; }
   .enq.flash { animation: none; }
 }
+
+/* ---------- signature interaction: a loupe over the catalogue photos (magicui lens, vanilla port).
+   Desktop pointers only; it shows the shop's own 1106 px photo at 2.4x under the pointer. ---------- */
+.lens-hint { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .lens-hint { display: inline; }
+  [data-lens] figure { position: relative; overflow: hidden; cursor: zoom-in; }
+  .lens { position: absolute; z-index: 2; left: 0; top: 0; width: 200px; height: 200px; margin: -100px 0 0 -100px; border-radius: 50%;
+    pointer-events: none; background: #fff no-repeat; border: 2px solid var(--navy); box-shadow: 0 14px 40px rgb(10 26 66 / .28);
+    opacity: 0; transform: translate3d(var(--x, 0), var(--y, 0), 0) scale(.6);
+    transition: opacity var(--k-ui) var(--k-out), transform var(--k-ui) var(--k-out); }
+  .lens.on { opacity: 1; transform: translate3d(var(--x, 0), var(--y, 0), 0) scale(1); transition: opacity var(--k-ui) var(--k-out), transform var(--k-ui) var(--k-out); }
+  .lens.track { transition: opacity var(--k-ui) var(--k-out); }
+}
+@media (prefers-reduced-motion: reduce) { .lens, .lens.on { transition: none; } }
+
+/* the kit's pause button lives in the video's own layer: let clicks pass through the copy's empty box to it */
+.hero-in, .hero-facts { pointer-events: none; }
+.hero-in > *, .hero-facts > * { pointer-events: auto; }
+
+/* the pause button reads on the darkest and brightest frames */
+.hero { --k-vt-bg: rgb(8 20 30 / .66); --k-vt-line: rgb(255 255 255 / .72); }

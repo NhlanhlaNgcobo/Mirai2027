@@ -9,12 +9,8 @@
 </header>
 
 <main id="main">
-<section class="hero k-poster" data-scrim="bottom" data-hero data-fix="headline value-prop title mobile">
-  <div class="k-bg k-settle tri">
-    <figure class="pane p-eng">{{pic:brass}}<figcaption aria-hidden="true">Engineering</figcaption></figure>
-    <figure class="pane p-cos">{{pic:shears}}<figcaption aria-hidden="true">Cosmetology</figcaption></figure>
-    <figure class="pane p-tec">{{pic:board}}<figcaption aria-hidden="true">Technology</figcaption></figure>
-  </div>
+<section class="hero k-poster" data-scrim="left" data-hero data-fix="headline value-prop title mobile">
+  <div class="k-bg k-settle">{{video:gears}}</div>
   <div class="k-scrim"></div>
   <div class="k-wrap hero-in">
     <h1 data-enter style="--d:0">Engineering, cosmetology and technology training in Durban</h1>
@@ -68,20 +64,27 @@
       <h2>What you can study</h2>
       <p>The college trains in three fields, and you choose how you learn: in a classroom, online or by distance learning.</p>
     </div>
-    <ul class="rows">
-      <li>
-        <h3 class="word">Engineering<span class="pill" aria-hidden="true">{{pic:brass style="object-position:52% 40%"}}</span></h3>
-        <button type="button" class="pick k-press" data-set="field" data-value="Engineering">Ask about engineering</button>
-      </li>
-      <li>
-        <h3 class="word">Cosmetology<span class="pill" aria-hidden="true">{{pic:shears style="object-position:78% 55%"}}</span></h3>
-        <button type="button" class="pick k-press" data-set="field" data-value="Cosmetology">Ask about cosmetology</button>
-      </li>
-      <li>
-        <h3 class="word">Technology<span class="pill" aria-hidden="true">{{pic:board style="object-position:30% 30%"}}</span></h3>
-        <button type="button" class="pick k-press" data-set="field" data-value="Technology">Ask about technology</button>
-      </li>
-    </ul>
+    <div class="study">
+      <div class="stage" aria-hidden="true">
+        <figure class="slide is-on" data-f="0">{{pic:brass}}</figure>
+        <figure class="slide" data-f="1">{{pic:shears}}</figure>
+        <figure class="slide" data-f="2">{{pic:board}}</figure>
+      </div>
+      <ul class="rows">
+        <li class="is-on" data-f="0">
+          <h3 class="word">Engineering</h3>
+          <button type="button" class="pick k-press" data-set="field" data-value="Engineering">Ask about engineering</button>
+        </li>
+        <li data-f="1">
+          <h3 class="word">Cosmetology</h3>
+          <button type="button" class="pick k-press" data-set="field" data-value="Cosmetology">Ask about cosmetology</button>
+        </li>
+        <li data-f="2">
+          <h3 class="word">Technology</h3>
+          <button type="button" class="pick k-press" data-set="field" data-value="Technology">Ask about technology</button>
+        </li>
+      </ul>
+    </div>
     <p class="rows-note">Not sure which field suits you? Call <a href="{{tel}}">{{phone}}</a> and talk it through with the college.</p>
   </div>
 </section>

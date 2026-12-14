@@ -24,7 +24,7 @@ const {
 
 const ROOT = path.join(__dirname, '..');
 const PRICING = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'miraistack-pricing.json'), 'utf8'));
-const LOGO = 'C:/Users/user/Desktop/Miraistack/Miraistack Logo/logo.png'; // embed as-is; dark ground is baked in
+const LOGO = [process.env.MIRAISTACK_LOGO, 'C:/Users/user/Desktop/Miraistack/Miraistack Logo/logo.png', path.join(ROOT, 'sites', 'assets', 'miraistack-logo.png')].find(p => p && fs.existsSync(p)); // embed as-is; dark ground is baked in
 
 // MiraiStack document palette (matches src/lib/proposal.js)
 const ACCENT = '1F5FD0', INK = '12161C', BODY = '3D444D', MUTED = '767E88', LINE = 'D5DAE1', SOFT = 'F3F5F8';

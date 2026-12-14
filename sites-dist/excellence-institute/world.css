@@ -1,10 +1,10 @@
-/* The Excellence College, premium rebuild (sites/PREMIUM-WORKFLOW.md).
-   Three trades in one frame: brass gears, cutting shears and a green board stand side by side as an
-   unequal triptych, named like the college. The headline rises out of the deepest brand green, and that
-   green carries straight on into the course enquiry, so the photos dissolve into the form.
+/* The Excellence College, premium rebuild (sites/PREMIUM-WORKFLOW.md), upgraded 13 Dec 2026 with a P12b video hero.
+   A backlit loop of brass gears turning carries the headline; its floor fades into the deepest brand green,
+   which carries straight on into the course enquiry. Below, the three fields stand at full size and open
+   their material (gears, shears, a green board) in one frame as you point at them.
    Chakra Petch (chamfered, like the logo's shield) for display, Rubik for reading.
    Brand green #227f4c is the committed field (about band, dock); the dark ground is the same green,
-   nearly black; neutrals lean green. Photography is mood stock, credited in the footer. */
+   nearly black; neutrals lean green. Photography and video are mood stock, credited in the footer. */
 
 #site {
   --g: #227f4c;              /* brand: white text 4.9:1 */
@@ -62,26 +62,23 @@
 .top-call { display: inline-flex; align-items: center; gap: 9px; min-height: 48px; padding: 0 18px; border-radius: 2px; background: var(--g); color: #fff; text-decoration: none; font: 700 1.06rem/1 var(--disp); }
 @media (hover: hover) { .top-call:hover { background: var(--g-deep); } }
 
-/* ---------- hero: Poster over an unequal triptych, scrim from the bottom in the darkest green ---------- */
-.hero { --scrim: .96; --k-scrim-end: 82%; --k-poster-h: max(540px, calc(100svh - var(--bar-h, 52px) - 84px - 196px)); background: var(--night); }
-.tri { display: grid; grid-template-columns: 1.3fr .86fr 1fr; gap: 3px; background: var(--night); }
-.pane { position: relative; overflow: hidden; min-width: 0; }
-.pane::before { content: ""; position: absolute; inset: 0 0 auto; height: 34%; z-index: 1; background: linear-gradient(rgb(11 36 24 / .62), transparent); }
-.pane figcaption { position: absolute; top: 20px; left: 22px; z-index: 2; font: 600 1rem/1 var(--disp); color: #fff; letter-spacing: .01em; display: flex; align-items: center; gap: 10px; }
-.pane figcaption::before { content: ""; width: 18px; height: 2px; background: currentColor; }
-.hero .k-scrim::after { content: ""; position: absolute; inset: auto 30% 0 0; height: 78%;
-  background: radial-gradient(ellipse 70% 72% at 22% 100%, rgb(11 36 24 / .62), transparent 72%); }
-.hero-in { align-self: end; padding-top: 96px; padding-bottom: 44px; }
-.hero h1 { font-size: clamp(2.6rem, 5vw, 4.6rem); max-width: 14.5em; color: #fff; line-height: 1.0; }
-.hero-fact { margin-top: 20px; max-width: 54ch; font-size: clamp(1.06rem, 1.25vw, 1.2rem); color: #e4eee7; }
+/* ---------- hero: Poster over a backlit loop of turning brass gears; scrim from the left in the darkest green,
+   and a floor that fades into the enquiry so the video dissolves into the form ---------- */
+.hero { --scrim: .88; --k-scrim-end: 60%; --k-poster-h: max(540px, calc(100svh - var(--bar-h, 52px) - 84px - 214px)); background: var(--night); }
+.hero .k-bg { overflow: hidden; }
+.hero .k-scrim::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(transparent 52%, rgb(11 36 24 / .9) 100%), radial-gradient(ellipse 60% 70% at 18% 78%, rgb(11 36 24 / .5), transparent 72%); }
+.hero-in { align-self: end; padding-top: 96px; padding-bottom: 48px; }
+.hero h1 { font-size: clamp(2.6rem, 5vw, 4.6rem); max-width: 13.5em; color: #fff; line-height: 1.0; }
+.hero-fact { margin-top: 20px; max-width: 52ch; font-size: clamp(1.08rem, 1.25vw, 1.2rem); color: #e8f0ea; }
 .hero .acts { margin-top: 28px; }
 
 /* ---------- the enquiry: the hero's green carries on into the form ---------- */
 .ask { background: var(--night); color: #fff; padding: 4px 0 40px; }
 .enq { border-top: 1px solid rgb(255 255 255 / .18); padding-top: 28px; scroll-margin-top: calc(var(--bar-h, 52px) + 24px); }
 .enq-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 28px; margin-bottom: 20px; }
-.enq-head h2 { font-size: clamp(1.7rem, 2.3vw, 2.15rem); }
-.enq-head p { color: #d6e4da; }
+.enq-head h2 { font-size: clamp(2rem, 3.2vw, 3rem); }
+.enq-head p { color: #d6e4da; font-size: 1.08rem; }
 .enq-fields { display: grid; grid-template-columns: 1.15fr 1.15fr 1fr 1fr auto; gap: 14px; align-items: end; }
 .enq label { display: grid; gap: 7px; font-weight: 500; font-size: .98rem; color: #eaf2ec; }
 .enq :is(input, select) { box-sizing: border-box; width: 100%; min-width: 0; min-height: 54px; padding: 0 14px; border: 2px solid transparent; border-radius: 2px;
@@ -96,22 +93,31 @@
 .enq.flash { animation: ei-flash 1200ms var(--k-out) 1; }
 @keyframes ei-flash { 0% { box-shadow: 0 0 0 0 rgb(255 255 255 / 0); } 30% { box-shadow: 0 0 0 14px rgb(255 255 255 / .12); } 100% { box-shadow: 0 0 0 0 rgb(255 255 255 / 0); } }
 
-/* ---------- what you can study: the three fields at full size, each with its material set in the line ---------- */
-.fields { padding: clamp(96px, 10vw, 150px) 0 clamp(88px, 9vw, 128px); }
-.sec-head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 16px 64px; align-items: end; margin-bottom: 44px; }
+/* ---------- what you can study: three field names at full size; the one under the pointer (or tapped)
+   opens its material in the frame beside it, wiping up over the last (transition-panel, rebuilt) ---------- */
+.fields { padding: clamp(104px, 11vw, 168px) 0 clamp(88px, 9vw, 128px); }
+.sec-head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 16px 64px; align-items: end; margin-bottom: 48px; }
 .sec-head h2 { font-size: clamp(2.8rem, 5vw, 4.4rem); }
-.sec-head p { color: var(--text-2); font-size: 1.12rem; max-width: 46ch; }
-.rows { border-top: 2px solid var(--text); }
-.rows li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px; padding: 26px 0; border-bottom: 1px solid var(--line); }
-.word { display: flex; align-items: center; gap: .28em; font-size: clamp(2.6rem, 7.4vw, 7rem); line-height: .95; letter-spacing: -0.02em; color: var(--text); }
-.pill { display: block; flex: none; width: 2.1em; height: .74em; border-radius: 999px; overflow: hidden; background: var(--night); transition: width 420ms var(--k-out); }
-.pill img { width: 100%; height: 100%; object-fit: cover; }
+.sec-head p { color: var(--text-2); font-size: 1.14rem; max-width: 46ch; }
+.study { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px 64px; align-items: stretch; }
+.rows { border-top: 2px solid var(--text); align-self: start; }
+.rows li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px; padding: 30px 0; border-bottom: 1px solid var(--line); cursor: default; position: relative; }
+.rows li::after { content: ""; position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; background: var(--g); transform: scaleX(0); transform-origin: left; transition: transform 520ms var(--k-out); }
+.rows li.is-on::after { transform: none; }
+.word { font-size: clamp(2.6rem, 5.6vw, 5.4rem); line-height: .95; letter-spacing: -0.02em; color: #6f8075; transition: color var(--k-ui) var(--k-out); }
+.rows li.is-on .word { color: var(--text); }
 .pick { min-height: 50px; padding: 0 20px; border: 2px solid var(--text); border-radius: 2px; background: transparent; color: var(--text); font: 700 1rem/1 var(--disp); cursor: pointer; }
-@media (hover: hover) {
-  .rows li:hover .pill { width: 2.7em; }
-  .pick:hover { background: var(--text); color: #fff; }
-}
-.rows-note { margin-top: 28px; color: var(--text-2); font-size: 1.06rem; }
+@media (hover: hover) { .pick:hover { background: var(--text); color: #fff; } }
+.stage { position: relative; overflow: hidden; background: var(--night); min-height: 520px; }
+.slide { position: absolute; inset: 0; opacity: 0; }
+.slide img { width: 100%; height: 100%; object-fit: cover; }
+.slide.was { opacity: 1; z-index: 0; }
+.slide.is-on { opacity: 1; z-index: 1; }
+.js .slide.is-on.go { animation: ei-wipe 760ms var(--k-inout) both; }
+.js .slide.is-on.go img { animation: ei-zoom 1300ms var(--k-out) both; }
+@keyframes ei-wipe { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes ei-zoom { from { transform: scale(1.08); } to { transform: none; } }
+.rows-note { margin-top: 32px; color: var(--text-2); font-size: 1.08rem; }
 .rows-note a { color: var(--text); font-weight: 600; text-decoration-color: var(--g); text-decoration-thickness: 2px; }
 
 /* ---------- three ways to study: dark type on the pale page of a notebook ---------- */
@@ -138,14 +144,14 @@
 .about-pic img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 50%; }
 
 /* ---------- closing ---------- */
-.close { padding: clamp(96px, 10vw, 150px) 0 clamp(48px, 5vw, 72px); }
+.close { padding: clamp(112px, 11vw, 176px) 0 clamp(72px, 7vw, 104px); }
 .close-in { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px 80px; align-items: end; }
-.close h2 { font-size: clamp(2.6rem, 4.8vw, 4.3rem); max-width: 11em; }
+.close h2 { font-size: clamp(2.8rem, 5.6vw, 5.2rem); max-width: 10em; line-height: .98; }
 .close-side p { color: var(--text-2); font-size: 1.12rem; margin-bottom: 26px; max-width: 42ch; }
 
 /* ---------- visit ---------- */
 .visit { padding: clamp(48px, 5vw, 72px) 0 clamp(104px, 10vw, 160px); }
-.visit-in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px 88px; align-items: center; padding-top: clamp(48px, 5vw, 72px); border-top: 2px solid var(--text); }
+.visit-in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px 88px; align-items: center; }
 .visit h2 { font-size: clamp(2.6rem, 4.4vw, 3.8rem); }
 .visit-lead { margin: 18px 0 30px; color: var(--text-2); font-size: 1.1rem; max-width: 40ch; }
 .facts { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 12px 24px; margin-bottom: 32px; }
@@ -171,7 +177,9 @@
   .send { grid-column: 1 / -1; justify-self: start; }
 }
 @media (max-width: 860px) {
-  .sec-head, .about-in, .close-in, .visit-in { grid-template-columns: 1fr; }
+  .sec-head, .about-in, .close-in, .visit-in, .study { grid-template-columns: 1fr; }
+  .stage { min-height: 0; aspect-ratio: 1 / 1; max-height: 560px; order: -1; }
+  .rows li { cursor: pointer; }
   .about-pic img { aspect-ratio: 16 / 11; }
   .foot { padding-bottom: 104px; }
 }
@@ -179,12 +187,8 @@
   .top-in { min-height: 64px; gap: 12px; }
   .brand img { height: 34px; }
   .top-call { min-height: 44px; padding: 0 12px; font-size: .98rem; gap: 7px; }
-  .hero { --k-poster-h: max(560px, calc(100svh - var(--bar-h, 96px) - 64px)); --scrim: .97; --k-scrim-end: 88%; }
-  .tri { grid-template-columns: 1.15fr .9fr 1fr; gap: 2px; }
-  .pane::before { height: 30%; }
-  .pane figcaption { top: 12px; left: 10px; font-size: .8rem; gap: 6px; }
-  .pane figcaption::before { width: 8px; }
-  .hero .k-scrim::after { inset: auto 0 0 0; height: 82%; background: linear-gradient(transparent, rgb(11 36 24 / .55) 40%); }
+  .hero { --k-poster-h: max(560px, calc(100svh - var(--bar-h, 96px) - 64px)); --k-scrim-dir: 0deg; --scrim: .96; --k-scrim-end: 80%; }
+  .hero .k-scrim::after { background: linear-gradient(transparent 40%, rgb(11 36 24 / .5) 70%, rgb(11 36 24 / .7)); }
   .hero-in { padding-top: 120px; padding-bottom: 24px; }
   .hero h1 { font-size: clamp(2.2rem, 10.2vw, 2.6rem); line-height: 1.02; }
   .hero-fact { margin-top: 14px; font-size: 1rem; line-height: 1.5; }
@@ -197,7 +201,6 @@
   .sec-head { margin-bottom: 28px; }
   .rows li { padding: 20px 0; }
   .word { font-size: clamp(2.1rem, 10vw, 2.8rem); }
-  .pill { width: 1.7em; }
   .ways { --k-poster-h: auto; --k-scrim-dir: 0deg; --scrim: 1; --k-scrim-end: 76%; }
   .ways .k-bg { inset: 0 0 auto 0; height: 340px; }
   .ways .k-scrim { inset: 0 0 auto 0; height: 340px; }
@@ -214,5 +217,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .enq.flash { animation: none; }
-  .pill { transition: none; }
+  .js .slide.is-on.go, .js .slide.is-on.go img { animation: ei-fade 300ms linear both; }
+  @keyframes ei-fade { from { opacity: 0; } to { opacity: 1; } }
+  .rows li::after { transition: none; }
 }

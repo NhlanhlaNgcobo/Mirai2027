@@ -1,7 +1,7 @@
 /* Habibi Hubbly, premium kit (sites/PREMIUM-WORKFLOW.md).
-   The trade counter on Bertha Mkhize Street, after dark: their own smoke photo full-bleed, and a plate
-   in the red of their logo ring laid over its corner, carrying the category, the street and the call.
-   Red is a committed field (the hero plate and the wholesale band), never a small accent.
+   The trade counter on Bertha Mkhize Street, after dark: their own smoke photo set to the right, the words
+   straight on its black side. Signature: a brand index, where each name opens what the store stocks from it.
+   Red is a committed field (the call button and the wholesale band), never a small accent.
    Black is their black, tinted warm; paper is a pale tint of the red.
    Reem Kufi for display (the Kufic-rooted Latin of the Arabic-lettered packs they sell), Tajawal for reading. */
 
@@ -60,21 +60,22 @@
 .top-call { font-weight: 700; text-decoration: none; padding: 14px 20px; border: 1.5px solid rgb(255 255 255 / .6); border-radius: 2px; white-space: nowrap; }
 @media (hover: hover) { .top-call:hover { background: rgb(255 255 255 / .16); border-color: #fff; } }
 
-/* ---------- hero: Plate. Their smoke photo full-bleed, the red plate over its bottom-left corner, bleeding into the range ---------- */
-.hero { --scrim: .78; --k-scrim-end: 34%; --k-poster-h: max(600px, calc(100svh - var(--bar-h, 52px) - 64px)); --k-settle-origin: 70% 45%;
-  background: var(--night); overflow: visible; z-index: 2; }
-.hero .k-bg { overflow: hidden; }
-.hero .k-bg img { object-position: 60% 50%; }
-.plate { align-self: end; margin-bottom: -96px; background: var(--red); color: #fff;
-  width: calc(max(var(--k-gutter), (100% - var(--k-wrap)) / 2) + min(720px, 50vw));
-  padding: 56px 56px 64px max(var(--k-gutter), calc((100% - var(--k-wrap)) / 2)); }
-.plate-in { max-width: 660px; }
-.hero h1 { font-size: clamp(2.6rem, 5.4vw, 5.2rem); line-height: 1.02; font-weight: 600; }
-.hero-fact { margin-top: 22px; max-width: 34ch; font-size: clamp(1.1rem, 1.35vw, 1.3rem); line-height: 1.45; font-weight: 500; color: #fff; }
-.hero .acts { margin-top: 32px; }
+/* ---------- hero: Poster. Their smoke photo set to the right; the words sit in the black on its left,
+   straight on the photo, with a soft fade from the left edge ---------- */
+.hero { --scrim: .9; --k-scrim-end: 62%; --k-poster-h: max(600px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 70% 45%;
+  background: var(--night); z-index: 2; }
+.hero > .k-bg { left: 26%; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%); mask-image: linear-gradient(90deg, transparent, #000 22%); }
+.hero .k-bg img { object-position: 0% 50%; }
+.hero-in { align-self: center; padding: 120px 0 88px; }
+.hero h1 { font-size: clamp(2.8rem, 5.8vw, 5.6rem); line-height: 1.02; font-weight: 600; max-width: 9.5em; }
+.hero-fact { margin-top: 24px; max-width: 34ch; font-size: clamp(1.15rem, 1.4vw, 1.35rem); line-height: 1.45; font-weight: 500; color: #f1e9e6; }
+.hero :is(h1, .hero-fact) { text-shadow: 0 1px 2px rgb(20 13 13 / .6), 0 0 30px rgb(20 13 13 / .5); }
+.hero .acts { margin-top: 34px; }
+.b-glass { background: rgb(20 13 13 / .35); color: #fff; border-color: rgb(255 255 255 / .6); }
+@media (hover: hover) { .b-glass:hover { background: #fff; color: var(--night); border-color: #fff; } }
 
 /* ---------- the range: four shelves, each standing its goods on the shelf line ---------- */
-.range { position: relative; z-index: 1; background: var(--paper); padding: 72px 0 clamp(96px, 10vw, 150px); }
+.range { position: relative; z-index: 1; background: var(--paper); padding: clamp(110px, 11vw, 168px) 0 clamp(96px, 10vw, 150px); }
 .range-head { width: min(100%, 560px); margin-left: auto; display: grid; gap: 18px; min-height: 120px; }
 .range-head h2 { font-size: clamp(3rem, 6vw, 5.6rem); }
 .range-head p { color: var(--text-2); font-size: 1.15rem; max-width: 44ch; }
@@ -97,15 +98,28 @@
 
 /* ---------- brands: the names over curing leaves (mood photo) ---------- */
 .brands { --scrim: .95; --k-scrim-end: 78%; --k-poster-h: clamp(760px, 62vw, 940px); background: #2b1a10; }
-.brands .k-bg { inset: -7% 0; }
 .brands .k-bg img { object-position: 55% 40%; }
 .brands .k-scrim::after { content: ""; position: absolute; inset: 0;
   background: radial-gradient(60% 75% at 14% 62%, rgb(20 13 13 / .72), transparent 72%); }
 .brands-in { align-self: center; padding: 120px 0; }
 .brands h2 { font-size: clamp(2.6rem, 4.4vw, 4rem); max-width: 12em; }
 .brands-lead { margin-top: 16px; max-width: 40ch; color: #efe6e2; font-size: 1.15rem; }
-.names { margin-top: 48px; }
-.names li { font: 600 clamp(3rem, 7.4vw, 7.2rem)/1 var(--display); letter-spacing: -0.015em; padding: 6px 0; }
+/* brand index: pick a name, the panel shows what the store stocks from it (world.js) */
+.bx { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 32px clamp(40px, 6vw, 96px); align-items: start; margin-top: 44px; }
+.names { display: grid; justify-items: start; }
+.names [role=tab] { font: 600 clamp(3rem, 6.6vw, 6.4rem)/1 var(--display); letter-spacing: -0.015em; padding: 6px 0 8px; border: 0; background: none; color: rgb(255 255 255 / .5); cursor: pointer; text-align: left;
+  transition: color var(--k-ui) var(--k-out); }
+.names [role=tab][aria-selected=true] { color: #fff; }
+@media (hover: hover) { .names [role=tab]:hover { color: #fff; } }
+.panels { align-self: center; }
+.bp { background: rgb(20 13 13 / .86); border-top: 3px solid var(--red); padding: 30px 30px 32px; color: #fff; }
+.bp-h { font: 600 clamp(1.6rem, 2.2vw, 2.1rem)/1.1 var(--display); }
+.bp ul { margin-top: 18px; }
+.bp li { padding: 10px 0; border-top: 1px solid rgb(255 255 255 / .2); font-size: 1.12rem; }
+.bp-goods { display: flex; gap: 10px; margin-top: 20px; }
+.bp-goods img { height: 132px; width: auto; background: #fff; padding: 6px; }
+.bp .ask { margin-top: 24px; border-color: #fff; color: #fff; }
+@media (hover: hover) { .bp .ask:hover { background: #fff; color: var(--night); } }
 
 /* ---------- guide: their own photo of the coal going on, the four steps on its dark side ---------- */
 .guide { --scrim: .92; --k-scrim-end: 66%; --k-poster-h: clamp(760px, 58vw, 860px); background: #161212; }
@@ -117,7 +131,7 @@
 .steps li { counter-increment: step; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 4px 12px; padding: 18px 0; border-top: 1px solid rgb(255 255 255 / .22); }
 .steps li::before { content: counter(step); grid-row: 1 / 3; font: 600 2.2rem/1 var(--display); color: #fff; }
 .steps h3 { font-size: 1.5rem; line-height: 1.15; }
-.steps p { color: #e2dad7; font-size: 1.04rem; line-height: 1.55; }
+.steps p { color: #e2dad7; font-size: 1.08rem; line-height: 1.55; }
 
 /* ---------- about: on their black, with their coal banner ---------- */
 .about { background: var(--night); color: #fff; padding: clamp(110px, 11vw, 176px) 0 clamp(96px, 10vw, 150px); }
@@ -184,9 +198,6 @@
   .top nav { display: none; }
   .top-call { margin-left: auto; }
 }
-@media (max-width: 1280px) {
-  .range { padding-top: 168px; }
-}
 @media (max-width: 960px) {
   .shelf { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .goods { grid-column: 1 / -1; justify-content: flex-start; min-height: 0; }
@@ -201,17 +212,18 @@
   .brand img { height: 52px; }
   .top-call { padding: 11px 14px; font-size: .98rem; }
 
-  .hero { --k-poster-h: auto; --scrim: .8; --k-scrim-end: 40%; background: linear-gradient(var(--night) 0 300px, transparent 300px); }
-  .hero .k-bg { inset: 0 0 auto 0; height: 300px; }
-  .hero .k-scrim { bottom: auto; height: 300px; }
-  .hero .k-bg img { object-position: 82% 50%; }
-  .plate { margin: 240px 16px -40px 0; width: auto; padding: 26px 22px 26px var(--k-gutter); }
+  /* phone: the photo fills the first screen; the words sit at the foot on a soft fade from the bottom */
+  .hero { --k-poster-h: max(600px, calc(100svh - var(--bar-h, 96px))); }
+  .hero > .k-bg { left: 0; -webkit-mask-image: none; mask-image: none; }
+  .hero .k-bg img { object-position: 40% 50%; }
+  .hero > .k-scrim { background: linear-gradient(0deg, rgb(20 13 13 / .94) 0%, rgb(20 13 13 / .82) 38%, rgb(20 13 13 / .35) 62%, transparent 80%); }
+  .hero-in { align-self: end; padding: 120px 0 28px; }
   .hero h1 { font-size: clamp(2.3rem, 10.4vw, 2.75rem); }
   .hero-fact { margin-top: 12px; font-size: 1.06rem; }
   .hero .acts { margin-top: 18px; gap: 10px; }
   .hero .acts .b { flex: 1 1 100%; min-height: 52px; }
 
-  .range { padding-top: 96px; }
+  .range { padding-top: 88px; }
   .range-head h2 { font-size: 3rem; }
   .shelves { margin-top: 56px; }
   .shelf { grid-template-columns: 1fr; gap: 16px; padding-top: 28px; }
@@ -229,8 +241,10 @@
   .brands .k-scrim::after { display: none; }
   .brands .k-bg img { object-position: 30% 50%; }
   .brands-in { align-self: end; padding: 250px 0 72px; }
-  .names { margin-top: 28px; }
-  .names li { font-size: clamp(2.6rem, 13vw, 3.4rem); padding: 4px 0; }
+  .bx { grid-template-columns: 1fr; margin-top: 28px; gap: 20px; }
+  .names { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+  .names [role=tab] { font-size: clamp(1.9rem, 9vw, 2.4rem); padding: 6px 0; }
+  .bp { padding: 24px 20px 26px; }
 
   .guide { --k-poster-h: auto; display: block; }
   .guide .k-bg { position: relative; inset: auto; height: 300px; }

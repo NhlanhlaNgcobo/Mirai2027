@@ -4,3 +4,8 @@ node_modules/
 .env
 .env.local
 !.env.example
+design-refs/
+sites/assets/.video-cache/
+
+# API keys, never commit
+pixabay keys for images and videos/

@@ -1,7 +1,8 @@
-/* Diakonia Council of Churches, premium kit (sites/PREMIUM-WORKFLOW.md).
+/* Diakonia Council of Churches, premium kit (sites/PREMIUM-WORKFLOW.md). Upgraded 13 Dec 2026: candle-flame mood video hero,
+   the balcony crowd photo moved to Good Friday, where it opens to full width as it scrolls in.
    World: the Good Friday silent procession at dawn, the cross carried to the City Hall steps and flowered,
    Lenten purple stoles and velvet, the plaque at the old prison wall, torches at the 40th anniversary.
-   Signature: their own photo from the City Hall balcony, the H1 set on the steps; further down, the
+   Signature: a single candle flame behind the H1 (mood video); further down, the balcony crowd opens up and the
    Good Friday order of the day hangs on one purple procession line that draws as you read (P8).
    Libre Caslon Display for headings, Libre Caslon Text for reading.
    Brand purple #5b318d is the committed field (plates, the response section, actions); neutrals lean purple. */
@@ -62,18 +63,17 @@
 .top-call { font-weight: 700; text-decoration: none; padding: 13px 20px; border: 1.5px solid rgb(255 255 255 / .7); background: rgb(31 18 41 / .35); }
 @media (hover: hover) { .top-call:hover { background: #fff; color: var(--ink); } }
 
-/* ---------- hero: Poster, type on the City Hall steps ---------- */
+/* ---------- hero: Poster over a looped candle flame (mood video); the words sit on the dark to its right ---------- */
 .hero { --scrim: .92; --k-scrim-dir: 300deg; --k-scrim-end: 78%; --k-poster-h: max(660px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 60% 70%;
   background: var(--ink); }
-.hero .k-bg img { object-position: 50% 62%; }
-.hero-shade { position: absolute; inset: 0 0 auto; height: 200px; z-index: -1; pointer-events: none;
-  background: linear-gradient(180deg, rgb(31 18 41 / .72), rgb(31 18 41 / .28) 60%, transparent); }
+.hero .k-bg :is(img, video) { object-position: 50% 50%; }
+.hero { --k-vt-top: auto; --k-vt-bottom: 28px; --k-vt-left: var(--k-gutter); --k-vt-right: auto; }
 .hero-in { align-self: end; display: flex; justify-content: flex-end; padding-top: 160px; padding-bottom: max(84px, 12svh); }
-.hero-copy { max-width: 640px; }
+.hero-copy { max-width: 640px; pointer-events: auto; }
+.hero-in { pointer-events: none; } /* the wrap spans the hero; let taps reach the video pause button beneath it */
 .hero h1 { font-size: clamp(2.6rem, 5.6vw, 5.6rem); line-height: 1.01; letter-spacing: -0.015em; text-shadow: 0 2px 24px rgb(31 18 41 / .45); }
 .hero-fact { margin-top: 24px; max-width: 44ch; font-size: clamp(1.05rem, 1.25vw, 1.2rem); color: #f1eaf6; }
 .hero .acts { margin-top: 32px; }
-.hero-cap { position: absolute; right: var(--k-gutter); bottom: 24px; text-align: right; font-style: italic; font-size: .9rem; color: #efe6f5; text-shadow: 0 1px 8px rgb(31 18 41 / .8); max-width: 34ch; }
 
 /* ---------- our work: the title stays while the work passes ---------- */
 .work { padding: clamp(104px, 11vw, 168px) 0 clamp(96px, 10vw, 150px); }
@@ -93,6 +93,7 @@
 .w-flip .w-pic { order: 2; }
 .w-side .w-pic img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .w-pic-talk img { object-position: 42% 50%; }
+.w-side h3 { font-size: clamp(1.9rem, 2.5vw, 2.4rem); }
 .w-flip .w-pic img { aspect-ratio: 4 / 3; }
 .w-link { display: inline-block; margin-top: 18px; padding: 6px 0; border: 0; background: none; cursor: pointer; font: 700 1rem/1.3 var(--serif); color: var(--purple);
   text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 6px; }
@@ -103,6 +104,21 @@
 .gf-top { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px 80px; align-items: end; }
 .gf-top h2 { font-size: clamp(3.2rem, 6.6vw, 6.2rem); max-width: 9.5em; }
 .gf-lede { font-size: 1.15rem; color: var(--lilac); max-width: 40ch; }
+/* The crowd from the City Hall balcony opens from a column-wide window to the full width as it scrolls in
+   (ScrollExpand idea, native scroll timeline, no scroll-jacking). Static and full-width without support or under reduced motion. */
+.gf-crowd { margin-top: clamp(64px, 7vw, 104px); }
+.gf-crowd-frame { height: clamp(420px, 76svh, 860px); overflow: hidden; background: var(--ink); }
+.gf-crowd-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
+.gf-crowd figcaption { margin-top: 18px; font-style: italic; font-size: .92rem; color: var(--lilac); }
+.gf-many { display: block; margin-bottom: 6px; font: 400 clamp(1.9rem, 3.4vw, 3.2rem)/1.1 var(--display); font-style: normal; color: #fff; letter-spacing: -0.01em; text-wrap: balance; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes dk-open { from { clip-path: inset(0 max(var(--k-gutter), calc((100% - 760px) / 2))); } to { clip-path: inset(0 0); } }
+    @keyframes dk-near { from { transform: scale(1.1); } to { transform: none; } }
+    .gf-crowd-frame { animation: dk-open linear both; animation-timeline: view(); animation-range: entry 0% cover 42%; }
+    .gf-crowd-frame img { animation: dk-near linear both; animation-timeline: view(); animation-range: entry 0% exit 0%; }
+  }
+}
 .gf-origin { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px 80px; align-items: center; margin-top: clamp(64px, 7vw, 104px); }
 .gf-plaque img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; }
 .gf-plaque figcaption, .route-pics figcaption, .story-photo figcaption { margin-top: 12px; font-style: italic; font-size: .92rem; color: var(--lilac); max-width: 60ch; }
@@ -240,14 +256,16 @@
   .brand-name { font-size: 1.02rem; }
   .top-call { padding: 11px 14px; font-size: .95rem; }
   .hero { --k-poster-h: calc(100svh - var(--bar-h, 96px)); --k-scrim-dir: 0deg; --scrim: .94; --k-scrim-end: 80%; }
-  .hero .k-bg img { object-position: 64% 50%; }
   .hero-in { padding-top: 120px; padding-bottom: 22px; justify-content: flex-start; }
   .hero h1 { font-size: clamp(2.35rem, 10.4vw, 2.85rem); }
   .hero-fact { margin-top: 14px; font-size: 1rem; line-height: 1.5; }
   .hero .acts { margin-top: 20px; gap: 10px; }
   .hero .acts .b { flex: 1 1 100%; }
-  .hero-cap { display: none; }
-  .hero .k-scrim { background: linear-gradient(0deg, rgb(31 18 41 / .96) 0%, rgb(31 18 41 / .9) 46%, rgb(31 18 41 / .6) 64%, rgb(31 18 41 / .2) 78%, transparent 88%); }
+  /* the flame sits in the top half of the phone screen, clear of the words; the clip is black, so the box ends unseen */
+  .hero > .k-bg { inset: -8% 0 50% 0; }
+  .hero > .k-bg::after { content: ""; position: absolute; inset: auto 0 0; height: 45%; z-index: 1; pointer-events: none; background: linear-gradient(180deg, transparent, var(--ink)); }
+  .hero { --k-vt-top: 140px; --k-vt-bottom: auto; --k-vt-right: 12px; --k-vt-left: auto; }
+  .hero .k-scrim { background: linear-gradient(0deg, rgb(31 18 41 / .9) 0%, rgb(31 18 41 / .7) 40%, rgb(31 18 41 / .2) 50%, transparent 58%); }
   .band { display: block; min-height: 0; }
   .band > .k-bg { position: relative; inset: auto; height: 300px; z-index: 0; }
   .band > .k-scrim { display: none; }
@@ -263,6 +281,7 @@
   .rp-cross img { outline: 0; }
   .roll { columns: 1; }
   .story-photo img { height: 62svh; }
+  .gf-crowd-frame { height: 60svh; }
   .story-photo figcaption { position: static; max-width: none; text-align: left; color: var(--text-2); background: none; padding: 12px var(--k-gutter) 0; font-size: .88rem; }
   .plate-wrap { margin-top: 24px; width: 100%; gap: 32px; }
   .plate-wrap .vision { margin: 0 var(--k-gutter); }

@@ -39,7 +39,7 @@
 
 <main id="main">
 <section class="hero k-poster" data-scrim="left" data-hero data-fix="headline value-prop title mobile">
-  <div class="k-bg k-settle"><picture class="k-pic"><source type="image/avif" srcset="assets/tray-480.avif 480w, assets/tray-768.avif 768w, assets/tray-1080.avif 1080w, assets/tray-1440.avif 1440w, assets/tray-1920.avif 1920w, assets/tray-2400.avif 2400w" sizes="100vw"><img src="assets/tray-1080.webp" srcset="assets/tray-480.webp 480w, assets/tray-768.webp 768w, assets/tray-1080.webp 1080w, assets/tray-1440.webp 1440w, assets/tray-1920.webp 1920w, assets/tray-2400.webp 2400w" sizes="100vw" width="2400" height="1597" alt="Polished dental instruments with knurled steel handles laid out on a blue cloth, softly out of focus" decoding="async" fetchpriority="high" loading="eager" style="object-position:62% 60%"></picture></div>
+  <div class="k-bg k-settle"><div class="k-video" data-k-video data-mq="(max-width: 760px)" data-src="assets/shade.webm|assets/shade.mp4" data-src-m="assets/shade-m.webm|assets/shade-m.mp4"><picture class="k-pic"><source media="(max-width: 760px)" type="image/avif" srcset="assets/shade-poster-m-480.avif 480w, assets/shade-poster-m-640.avif 640w" sizes="100vw"><source media="(max-width: 760px)" type="image/webp" srcset="assets/shade-poster-m-480.webp 480w, assets/shade-poster-m-640.webp 640w" sizes="100vw"><source type="image/avif" srcset="assets/shade-poster-480.avif 480w, assets/shade-poster-768.avif 768w, assets/shade-poster-1080.avif 1080w, assets/shade-poster-1440.avif 1440w, assets/shade-poster-1600.avif 1600w" sizes="100vw"><img src="assets/shade-poster-1080.webp" srcset="assets/shade-poster-480.webp 480w, assets/shade-poster-768.webp 768w, assets/shade-poster-1080.webp 1080w, assets/shade-poster-1440.webp 1440w, assets/shade-poster-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="The soft shadow of a palm frond moving in a breeze across a pale wall" decoding="async" fetchpriority="high" loading="eager" style="object-position:50% 50%"></picture><video muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" style="object-position:50% 50%" data-pos-m="50% 40%"></video></div></div>
   <div class="k-scrim"></div>
   <div class="k-wrap hero-in">
     <h1 data-enter style="--d:0">Personal dental care in Durban</h1>
@@ -102,7 +102,14 @@
       <p>Comprehensive treatment planning, with restorative and cosmetic dentistry. The practice believes preventive care and education are key to dental health.</p>
     </div>
     <div class="treat-body">
-      <div class="group g-restore">
+      <div class="treat-tabs" role="tablist" aria-label="Treatments, by what they do" hidden>
+        <button class="tab" type="button" role="tab" id="tab-restore" aria-controls="g-restore" aria-selected="true"><b>Restoring teeth</b><span>Implants, crowns and bridges, root canals, dentures</span></button>
+        <button class="tab" type="button" role="tab" id="tab-smile" aria-controls="g-smile" aria-selected="false" tabindex="-1"><b>Changing your smile</b><span>Veneers, whitening, orthodontics and clear aligners</span></button>
+        <button class="tab" type="button" role="tab" id="tab-keep" aria-controls="g-keep" aria-selected="false" tabindex="-1"><b>Keeping teeth healthy</b><span>Oral hygiene and mouth guards</span></button>
+      </div>
+      <figure class="treat-pic"><picture class="k-pic"><source type="image/avif" srcset="assets/tray-480.avif 480w, assets/tray-768.avif 768w, assets/tray-1080.avif 1080w, assets/tray-1440.avif 1440w, assets/tray-1920.avif 1920w" sizes="(min-width: 900px) 36vw, 100vw"><img src="assets/tray-1080.webp" srcset="assets/tray-480.webp 480w, assets/tray-768.webp 768w, assets/tray-1080.webp 1080w, assets/tray-1440.webp 1440w, assets/tray-1920.webp 1920w" sizes="(min-width: 900px) 36vw, 100vw" width="1920" height="1278" alt="Polished dental instruments with knurled steel handles laid out on a blue cloth, softly out of focus" decoding="async" loading="lazy" style="object-position:62% 60%"></picture></figure>
+      <div class="treat-panels">
+      <div class="group g-restore" id="g-restore">
         <h3>Restoring teeth</h3>
         <ul>
           <li class="feature"><b>Dental implants</b><span>Dr Sagathavan completed a post-graduate course in dental implantology at the University of Pretoria in 2013.</span></li>
@@ -111,7 +118,7 @@
           <li><b>Complete or partial dentures</b></li>
         </ul>
       </div>
-      <div class="group g-smile">
+      <div class="group g-smile" id="g-smile">
         <h3>Changing your smile</h3>
         <ul>
           <li><b>Veneers and smile design</b></li>
@@ -119,7 +126,7 @@
           <li><b>Orthodontics and clear aligners</b></li>
         </ul>
       </div>
-      <div class="group g-keep">
+      <div class="group g-keep" id="g-keep">
         <h3>Keeping teeth healthy</h3>
         <ul>
           <li><b>Oral hygiene</b></li>
@@ -127,13 +134,14 @@
         </ul>
       </div>
       <p class="treat-ask">Not sure what you need? <a href="#enquire">Request a check-up</a> and start there.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="where" id="more" data-fix="practices branches call">
   <div class="city k-poster" data-scrim="top">
-    <div class="k-bg k-drift"><picture class="k-pic"><source type="image/avif" srcset="assets/durban-480.avif 480w, assets/durban-768.avif 768w, assets/durban-1080.avif 1080w, assets/durban-1440.avif 1440w, assets/durban-1920.avif 1920w, assets/durban-2400.avif 2400w" sizes="100vw"><img src="assets/durban-1080.webp" srcset="assets/durban-480.webp 480w, assets/durban-768.webp 768w, assets/durban-1080.webp 1080w, assets/durban-1440.webp 1440w, assets/durban-1920.webp 1920w, assets/durban-2400.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Durban's city centre and its tower blocks under a grey sky, seen from a balcony" decoding="async" loading="lazy" style="object-position:50% 70%"></picture></div>
+    <div class="k-bg"><picture class="k-pic"><source type="image/avif" srcset="assets/durban-480.avif 480w, assets/durban-768.avif 768w, assets/durban-1080.avif 1080w, assets/durban-1440.avif 1440w, assets/durban-1920.avif 1920w, assets/durban-2400.avif 2400w" sizes="100vw"><img src="assets/durban-1080.webp" srcset="assets/durban-480.webp 480w, assets/durban-768.webp 768w, assets/durban-1080.webp 1080w, assets/durban-1440.webp 1440w, assets/durban-1920.webp 1920w, assets/durban-2400.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Durban's city centre and its tower blocks under a grey sky, seen from a balcony" decoding="async" loading="lazy" style="object-position:50% 70%"></picture></div>
     <div class="k-scrim"></div>
     <div class="k-wrap city-in">
       <h2>Three practices in Durban</h2>
@@ -201,14 +209,14 @@
   <div class="k-wrap visit-in">
     <div>
       <h2>Visit the Durdoc practice</h2>
-      <p class="visit-lead">1118 Durdoc Medical Centre, 460 Anton Lembede Street, in central Durban. For Bellair or Hillary, call <span class="nw">031 465 4020</span>.</p>
+      <p class="visit-addr"><span>1118 Durdoc Medical Centre,</span> <span>460 Anton Lembede Street,</span> <span>central Durban</span></p>
+      <p class="visit-lead">For Bellair or Hillary, call <span class="nw">031 465 4020</span>.</p>
       <div class="acts">
         <a class="b b-blue k-press" href="https://www.google.com/maps/dir/?api=1&amp;destination=Durdoc%20Centre%2C%20460%20Anton%20Lembede%20Street%2C%20Durban" rel="noopener">Get directions</a>
         <button class="b b-line k-press" type="button" data-map="Durdoc Centre, 460 Anton Lembede Street, Durban">Show the map</button>
       </div>
     </div>
     <dl class="facts">
-      <dt>Address</dt><dd>1118 Durdoc Medical Centre, 460 Anton Lembede Street, Durban</dd>
       <dt>Durdoc</dt><dd><a href="tel:+27313046688">031 304 6688</a></dd>
       <dt>Bellair and Hillary</dt><dd><a href="tel:+27314654020">031 465 4020</a></dd>
       <dt>Email</dt><dd><a href="mailto:dr.levan@yahoo.com">dr.levan@yahoo.com</a></dd>
@@ -231,7 +239,7 @@
   </div>
   <div class="k-wrap foot-base">
     <p><strong>Dr Levan Sagathavan, Dentist</strong>. 1118 Durdoc Medical Centre, 460 Anton Lembede Street, Durban. <a href="mailto:dr.levan@yahoo.com">dr.levan@yahoo.com</a></p>
-    <p class="k-credits">Mood photography, not of Dr Levan Sagathavan, Dentist: Dental instruments on a tray by Navy Medicine (US Navy), <a href="https://commons.wikimedia.org/wiki/File:200501-N-LW757-4054_(49891138472).jpg" rel="noopener">Public domain</a>, via Wikimedia Commons; Mouth mirror by Missouri Historical Society, <a href="https://commons.wikimedia.org/wiki/File:Mouth_Mirror_Used_by_Ivan_C._James,_Sr._-_DPLA_-_3de77bf75eddd9603e97a8926241ca92_(page_1).jpg" rel="noopener">Public domain</a>, via Wikimedia Commons; Durban from the Balcony by Dennis Sylvester Hurd, <a href="https://commons.wikimedia.org/wiki/File:Durban_from_the_Balcony_(Dennis_Sylvester_Hurd)_1.jpg" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons.</p>
+    <p class="k-credits">Mood video and photography, not of Dr Levan Sagathavan, Dentist: Dental instruments on a tray by Navy Medicine (US Navy), <a href="https://commons.wikimedia.org/wiki/File:200501-N-LW757-4054_(49891138472).jpg" rel="noopener">Public domain</a>, via Wikimedia Commons; Mouth mirror by Missouri Historical Society, <a href="https://commons.wikimedia.org/wiki/File:Mouth_Mirror_Used_by_Ivan_C._James,_Sr._-_DPLA_-_3de77bf75eddd9603e97a8926241ca92_(page_1).jpg" rel="noopener">Public domain</a>, via Wikimedia Commons; Durban from the Balcony by Dennis Sylvester Hurd, <a href="https://commons.wikimedia.org/wiki/File:Durban_from_the_Balcony_(Dennis_Sylvester_Hurd)_1.jpg" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons; Palm frond shadow on a wall (video) by flutie8211, <a href="https://pixabay.com/videos/id-308137/" rel="noopener">Pixabay Content License</a>, via Pixabay.</p>
   </div>
 </footer>
 

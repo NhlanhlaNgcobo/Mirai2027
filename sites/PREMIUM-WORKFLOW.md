@@ -50,6 +50,8 @@ Turn it on with `"kit": true` in `sites/worlds/<slug>/world.json`. The builder t
 - Mood stock also needs `"mood": true` and `credit: { what, by, licence, licenceUrl, page, via }`.
 - Each image is staged as AVIF + WebP at 480/768/1080/1440/1920/2400, capped at the source width.
 
+**Videos** (`src/site/kit/video.js`): world.json `videos: [{ name, src, start, duration, fade, width, focus, mobile: { aspect, width, x, focus }, alt, priority, mood, credit }]`. The builder cuts a seamless crossfaded loop with ffmpeg, encodes MP4 + WebM for desktop and a separate phone crop, makes AVIF/WebP posters from the loop's first frame, and caches both the download and the encodes in `sites/assets/.video-cache/` (gitignored). Put `{{video:name}}` inside a `.k-bg`.
+
 **Placeholders in site.html**
 - `{{pic:name}}` gives a `<picture>` with srcset, sizes, width/height, alt and lazy loading. Add extra attributes after the name: `{{pic:name class="x"}}`.
 - `{{credits}}` gives the "Mood photography, not of <client>" line. The lint fails without it when mood images exist.
@@ -245,12 +247,14 @@ Banned: the 95% dark blanket, centred white type on a busy frame, a split hero w
   - P9 Menu Sheet
   - P10 Page Crossfade (View Transitions)
   - P11 Pinned Story (GSAP, desktop, one per site)
-  - P12 Live Loop (the client's own video only, desktop only, ≤ 1.5 MB)
+  - P12 Live Loop (the client's own video, desktop only, ≤ 1.5 MB)
+  - P12b Background Loop: a looped video from the client's own trade behind the hero (owner decision 5). `{{video:name}}`, see section 2.
 - **Personality by sector:**
   - legal, medical, finance: crisp and still, no overshoot
   - food, beauty, venues: softer, 400–600 ms
   - trades: direct and functional
-- **Budget:** motion JS ≤ 8 kB (55 kB with GSAP), total JS ≤ 60 kB, hero image ≤ 180 KB on mobile, LCP ≤ 2.5 s, no video on mobile, honour Save-Data.
+- **Budget:** motion JS ≤ 8 kB (55 kB with GSAP), total JS ≤ 60 kB, hero image ≤ 180 KB on mobile, LCP ≤ 2.5 s, honour Save-Data.
+- **Background video budget:** desktop file ≤ 2.5 MB, phone file ≤ 1 MB (a separate small crop), 8–12 s loops. The poster is the LCP image; the video loads after the page, plays only while on screen, has a pause button, and never loads under reduced motion, Save-Data or 2G/3G.
 - **Reduced motion** is "gentler, not zero": keep short fades and drop movement.
 
 ## 7. Merged ban list (lint and look test)
@@ -292,6 +296,7 @@ Banned: the 95% dark blanket, centred white type on a busy frame, a split hero w
 - content that re-hides
 - preloaders
 - infinite Ken Burns
+- (a P12b background video is not an "ambient loop": it shows the trade itself, is pausable and stays within budget)
 
 **Honesty:** invented hours, prices, reviews, stats, staff or credentials; AI or stock imagery passed off as the client's premises, team, food or work.
 
@@ -332,6 +337,13 @@ Install after the owner's go-ahead:
    - The S2 asset gate no longer stops for the owner's images. It decides per slot: client photo, mood stock/AI, or no photo.
 3. **Installs approved:** agent-browser (global npm) plus the five skills copied into `.claude/skills/` after review.
 4. **Pilot:** Da Beauty Palace and Isle of Capri Cruises.
+
+5. **Background videos (13 Dec 2026):** hero backgrounds are looped videos from the client's own field, e.g. a needle stitching for a sewing-machine shop. Rules:
+   - Mood footage only, like mood photos: never shown as the client's premises, staff, products or work; no visible competitor brands; no identifiable faces.
+   - Licence must allow commercial use: Pexels, Pixabay, Coverr, or Wikimedia Commons (CC0 / CC BY / CC BY-SA, credited). **Not** Mixkit "Restricted" clips (most of its sewing footage), which exclude marketing a business.
+   - Record `mood: true` and a full `credit` per video in world.json; the credits line then reads "Mood video and photography, not of <client>".
+   - Prefer 1080p+ sources: 720p looks soft full-bleed on desktop.
+   - Pilot: Saito Sewing Machines (Commons, CC BY 3.0, 720p).
 
 ### Original questions
 

@@ -39,7 +39,7 @@
 
 <main id="main">
 <section class="hero k-poster" data-scrim="top" data-hero data-fix="headline value-prop title mobile">
-  <div class="k-bg k-settle"><picture class="k-pic"><source type="image/avif" srcset="assets/storm-480.avif 480w, assets/storm-768.avif 768w, assets/storm-1080.avif 1080w, assets/storm-1440.avif 1440w, assets/storm-1920.avif 1920w, assets/storm-2400.avif 2400w" sizes="100vw"><img src="assets/storm-1080.webp" srcset="assets/storm-480.webp 480w, assets/storm-768.webp 768w, assets/storm-1080.webp 1080w, assets/storm-1440.webp 1440w, assets/storm-1920.webp 1920w, assets/storm-2400.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Rain clouds gathering over Durban's city centre, with rooftops in the foreground" decoding="async" fetchpriority="high" loading="eager"></picture></div>
+  <div class="k-bg k-settle"><div class="k-video" data-k-video data-mq="(max-width: 760px)" data-src="assets/downpour.mp4|assets/downpour.webm" data-src-m="assets/downpour-m.mp4|assets/downpour-m.webm"><picture class="k-pic"><source media="(max-width: 760px)" type="image/avif" srcset="assets/downpour-poster-m-480.avif 480w, assets/downpour-poster-m-540.avif 540w" sizes="100vw"><source media="(max-width: 760px)" type="image/webp" srcset="assets/downpour-poster-m-480.webp 480w, assets/downpour-poster-m-540.webp 540w" sizes="100vw"><source type="image/avif" srcset="assets/downpour-poster-480.avif 480w, assets/downpour-poster-768.avif 768w, assets/downpour-poster-1080.avif 1080w, assets/downpour-poster-1440.avif 1440w, assets/downpour-poster-1600.avif 1600w" sizes="100vw"><img src="assets/downpour-poster-1080.webp" srcset="assets/downpour-poster-480.webp 480w, assets/downpour-poster-768.webp 768w, assets/downpour-poster-1080.webp 1080w, assets/downpour-poster-1440.webp 1440w, assets/downpour-poster-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="Heavy rain pouring off the edge of a corrugated iron roof at dusk, the gutter overflowing" decoding="async" fetchpriority="high" loading="eager" style="object-position:50% 50%"></picture><video muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" style="object-position:50% 50%" data-pos-m="50% 50%"></video></div></div>
   <div class="k-scrim"></div>
   <div class="k-wrap hero-in">
     <h1 data-enter style="--d:0">Building repairs and maintenance in Durban</h1>
@@ -74,7 +74,7 @@
   <div class="k-wrap">
     <div class="trades-head">
       <h2>Our services</h2>
-      <p>For domestic and commercial buildings. Pick a trade and we put it on your quote request.</p>
+      <p>For domestic and commercial buildings. Pick a trade and a short quote request opens with it filled in.</p>
     </div>
     <ul class="sign">
       <li><button type="button" class="k-press" data-trade="Roofing"><span class="t-name">Roofing</span><span class="t-cue">Quote<span class="vh"> for roofing</span></span></button></li>
@@ -88,6 +88,24 @@
     </ul>
     <p class="trades-foot">Not sure which trade it is? <a href="tel:+27663579413" data-fix="call">Call 066 357 9413</a> and describe the job.</p>
   </div>
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-h">
+    <div class="sheet-in">
+      <button type="button" class="sheet-x k-press" data-sheet-close><span class="vh">Close the quote request</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <form class="sheet-form" data-preview aria-labelledby="sheet-h">
+        <h3 id="sheet-h">Quote for <span data-sheet-trade>roofing</span></h3>
+        <p class="sheet-lead">Your name, a number to reach you, and the job and address. We reply as soon as we can.</p>
+        <input type="hidden" name="service" value="Roofing">
+        <div class="sheet-row">
+          <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+        </div>
+        <label>Tell us about the job and the address<textarea name="job" rows="3"></textarea></label>
+        <button class="b b-teal k-press" type="submit">Request my quote</button>
+        <p class="sheet-call">Rather talk now? <a href="tel:+27663579413">Call 066 357 9413</a></p>
+        <p class="form-msg" role="status" tabindex="-1" hidden>Preview only: nothing was sent. On the live site this goes straight to Lamphivi Con's inbox.</p>
+      </form>
+    </div>
+  </dialog>
 </section>
 
 <section class="know" id="about" data-fix="about team trust">
@@ -122,7 +140,7 @@
 </section>
 
 <section class="quote k-poster" id="quote" data-scrim="left" aria-labelledby="quote-h" data-fix="cta closing">
-  <div class="k-bg"><picture class="k-pic"><source type="image/avif" srcset="assets/rain-480.avif 480w, assets/rain-768.avif 768w, assets/rain-1080.avif 1080w, assets/rain-1440.avif 1440w, assets/rain-1920.avif 1920w, assets/rain-2400.avif 2400w" sizes="100vw"><img src="assets/rain-1080.webp" srcset="assets/rain-480.webp 480w, assets/rain-768.webp 768w, assets/rain-1080.webp 1080w, assets/rain-1440.webp 1440w, assets/rain-1920.webp 1920w, assets/rain-2400.webp 2400w" sizes="100vw" width="2400" height="1800" alt="Raindrops on a window pane in blue light" decoding="async" loading="lazy"></picture></div>
+  <div class="k-bg"><picture class="k-pic"><source type="image/avif" srcset="assets/storm-480.avif 480w, assets/storm-768.avif 768w, assets/storm-1080.avif 1080w, assets/storm-1440.avif 1440w, assets/storm-1920.avif 1920w, assets/storm-2400.avif 2400w" sizes="100vw"><img src="assets/storm-1080.webp" srcset="assets/storm-480.webp 480w, assets/storm-768.webp 768w, assets/storm-1080.webp 1080w, assets/storm-1440.webp 1440w, assets/storm-1920.webp 1920w, assets/storm-2400.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Rain clouds gathering over Durban's city centre, with rooftops in the foreground" decoding="async" loading="lazy"></picture></div>
   <div class="k-scrim"></div>
   <div class="k-wrap quote-in">
     <div class="quote-copy">
@@ -182,7 +200,7 @@
     <p><strong>Lamphivi Con</strong><br>Building contractors and maintenance services<br>56 Bertha Mkhize Street, Durban, 4001</p>
     <p><a href="tel:+27663579413">066 357 9413</a><br><a href="mailto:info@lamphivico.co.za">info@lamphivico.co.za</a></p>
   </div>
-  <div class="k-wrap foot-credits"><p class="k-credits">Mood photography, not of Lamphivi Con: Durban from the balcony by Dennis Sylvester Hurd, <a href="https://commons.wikimedia.org/wiki/File:Durban_from_the_Balcony_(Dennis_Sylvester_Hurd)_1.jpg" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons; Blue glass by VV Nincic, <a href="https://commons.wikimedia.org/wiki/File:Blue_glass_(37334435294).jpg" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons. All other photos are from lamphivico.co.za.</p></div>
+  <div class="k-wrap foot-credits"><p class="k-credits">Mood video and photography, not of Lamphivi Con: Durban from the balcony by Dennis Sylvester Hurd, <a href="https://commons.wikimedia.org/wiki/File:Durban_from_the_Balcony_(Dennis_Sylvester_Hurd)_1.jpg" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons; Rain pouring off a corrugated roof (video) by Sayakulov, <a href="https://pixabay.com/videos/id-152007/" rel="noopener">Pixabay Content License</a>, via Pixabay. All other photos are from lamphivico.co.za.</p></div>
 </footer>
 
 <nav class="dock" aria-label="Quick actions">

@@ -38,8 +38,8 @@
 </header>
 
 <main id="main">
-<section class="hero k-poster" data-scrim="top" data-hero data-fix="headline value-prop title mobile">
-  <div class="k-bg k-settle"><picture class="k-pic"><source type="image/avif" srcset="assets/tail-480.avif 480w, assets/tail-768.avif 768w, assets/tail-1080.avif 1080w, assets/tail-1440.avif 1440w, assets/tail-1920.avif 1920w, assets/tail-2400.avif 2400w" sizes="100vw"><img src="assets/tail-1080.webp" srcset="assets/tail-480.webp 480w, assets/tail-768.webp 768w, assets/tail-1080.webp 1080w, assets/tail-1440.webp 1440w, assets/tail-1920.webp 1920w, assets/tail-2400.webp 2400w" sizes="100vw" width="2400" height="1607" alt="A humpback whale's tail lifting out of the sea off Durban" decoding="async" fetchpriority="high" loading="eager"></picture></div>
+<section class="hero k-poster" data-hero data-fix="headline value-prop title mobile">
+  <div class="k-bg k-settle"><div class="k-video" data-k-video data-mq="(max-width: 760px)" data-src="assets/whales.mp4|assets/whales.webm" data-src-m="assets/whales-m.mp4|assets/whales-m.webm"><picture class="k-pic"><source media="(max-width: 760px)" type="image/avif" srcset="assets/whales-poster-m-480.avif 480w" sizes="100vw"><source media="(max-width: 760px)" type="image/webp" srcset="assets/whales-poster-m-480.webp 480w" sizes="100vw"><source type="image/avif" srcset="assets/whales-poster-480.avif 480w, assets/whales-poster-768.avif 768w, assets/whales-poster-1080.avif 1080w, assets/whales-poster-1280.avif 1280w" sizes="100vw"><img src="assets/whales-poster-1080.webp" srcset="assets/whales-poster-480.webp 480w, assets/whales-poster-768.webp 768w, assets/whales-poster-1080.webp 1080w, assets/whales-poster-1280.webp 1280w" sizes="100vw" width="1280" height="720" alt="A humpback whale lifting its tail out of a grey-green sea and slapping it down, in slow motion" decoding="async" fetchpriority="high" loading="eager" style="object-position:50% 50%"></picture><video muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" style="object-position:50% 50%" data-pos-m="50% 50%"></video></div></div>
   <div class="k-scrim"></div>
   <div class="k-wrap hero-in">
     <h1 data-enter style="--d:0">Harbour, sea and whale cruises in Durban</h1>
@@ -56,7 +56,7 @@
     <div class="board">
       <div class="board-head">
         <h2 id="dep-h">Sailing from Wilson's Wharf</h2>
-        <a class="board-call" href="tel:+27313053099" data-fix="call">Bookings: 031 305 3099</a>
+        <p class="board-sub">Prices per person. Show your ticket 15 minutes before sailing.</p>
       </div>
       <ul>
         <li><span class="d-name">Harbour cruise</span><span class="d-when">Every day, 10:00 to 16:00</span><span class="d-fare">R120</span><button type="button" class="d-book k-press" data-book="Harbour cruise">Book<span class="vh"> the harbour cruise</span></button></li>
@@ -64,7 +64,6 @@
         <li><span class="d-name">Whale watching</span><span class="d-when">May to October</span><span class="d-fare">R1650</span><button type="button" class="d-book k-press" data-book="Whale watching (May to October)">Book<span class="vh"> whale watching</span></button></li>
         <li><span class="d-name">Sea safari</span><span class="d-when">January to May</span><span class="d-fare">R550</span><button type="button" class="d-book k-press" data-book="Sea safari (January to May)">Book<span class="vh"> the sea safari</span></button></li>
       </ul>
-      <p class="board-note">Prices per person. Please show your ticket 15 minutes before sailing.</p>
     </div>
   </div>
 </section>
@@ -99,7 +98,21 @@
     <h2>Whale season runs from May to October</h2>
     <p>Humpback whales pass Durban on their migration from Antarctica between May and November. Our whale watching boats are allowed closer because we hold a permit.</p>
   </div>
-  <figure class="whale-window k-window"><picture class="k-pic"><source type="image/avif" srcset="assets/breach-480.avif 480w, assets/breach-768.avif 768w, assets/breach-1080.avif 1080w, assets/breach-1413.avif 1413w" sizes="(min-width: 1440px) 1360px, 100vw"><img src="assets/breach-1080.webp" srcset="assets/breach-480.webp 480w, assets/breach-768.webp 768w, assets/breach-1080.webp 1080w, assets/breach-1413.webp 1413w" sizes="(min-width: 1440px) 1360px, 100vw" width="1413" height="1060" alt="A humpback whale breaching off Durban" decoding="async" loading="lazy"></picture></figure>
+  <div class="k-wrap whale-set">
+    <figure class="ph ph-wide">
+      <button type="button" class="ph-open" data-sheet aria-label="Open the breaching whale photo full size"><picture class="k-pic"><source type="image/avif" srcset="assets/breach-480.avif 480w, assets/breach-768.avif 768w, assets/breach-1080.avif 1080w, assets/breach-1413.avif 1413w" sizes="(min-width: 960px) 58vw, 100vw"><img src="assets/breach-1080.webp" srcset="assets/breach-480.webp 480w, assets/breach-768.webp 768w, assets/breach-1080.webp 1080w, assets/breach-1413.webp 1413w" sizes="(min-width: 960px) 58vw, 100vw" width="1413" height="1060" alt="A humpback whale breaching off Durban" decoding="async" loading="lazy"></picture></button>
+      <figcaption>A humpback breaching. Photo: Isle of Capri Cruises.</figcaption>
+    </figure>
+    <figure class="ph ph-tall">
+      <button type="button" class="ph-open" data-sheet aria-label="Open the whale tail photo full size"><picture class="k-pic"><source type="image/avif" srcset="assets/tail-480.avif 480w, assets/tail-768.avif 768w, assets/tail-1080.avif 1080w, assets/tail-1440.avif 1440w, assets/tail-1920.avif 1920w" sizes="(min-width: 960px) 40vw, 100vw"><img src="assets/tail-1080.webp" srcset="assets/tail-480.webp 480w, assets/tail-768.webp 768w, assets/tail-1080.webp 1080w, assets/tail-1440.webp 1440w, assets/tail-1920.webp 1920w" sizes="(min-width: 960px) 40vw, 100vw" width="1920" height="1285" alt="A humpback whale's tail lifting out of the sea off Durban" decoding="async" loading="lazy"></picture></button>
+      <figcaption>A humpback's tail as it dives. Photo: Isle of Capri Cruises.</figcaption>
+    </figure>
+  </div>
+  <dialog class="sheet" aria-label="Whale photo">
+    <div class="sheet-frame"></div>
+    <p class="sheet-cap"></p>
+    <button type="button" class="sheet-x k-press">Close</button>
+  </dialog>
   <div class="k-wrap permit">
     <p class="permit-line">By law, boats may not come within 300&nbsp;m of a whale without a permit. We hold one.</p>
     <div class="permit-body">
@@ -208,7 +221,7 @@
     <p><strong>Isle of Capri Cruises</strong><br>Wilson's Wharf, 14 Boatman's Road, Durban 4000</p>
     <p><a href="tel:+27313053099">031 305 3099</a><br><a href="mailto:info@isleofcapri.co.za">info@isleofcapri.co.za</a></p>
   </div>
-  <div class="k-wrap"><p class="k-credits">Mood photography, not of Isle of Capri Cruises: Addington Beach, Durban by South African Tourism, <a href="https://commons.wikimedia.org/wiki/File:Addington_Beach,_Durban,_KwaZulu-Natal,_South_Africa_(19892672743).jpg" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons; Durban harbour view by RishHans, <a href="https://commons.wikimedia.org/wiki/File:Durban_Harbour_View.jpg" rel="noopener">CC0</a>, via Wikimedia Commons. All other photos are from isleofcapri.co.za.</p></div>
+  <div class="k-wrap"><p class="k-credits">Mood video and photography, not of Isle of Capri Cruises: Addington Beach, Durban by South African Tourism, <a href="https://commons.wikimedia.org/wiki/File:Addington_Beach,_Durban,_KwaZulu-Natal,_South_Africa_(19892672743).jpg" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons; Durban harbour view by RishHans, <a href="https://commons.wikimedia.org/wiki/File:Durban_Harbour_View.jpg" rel="noopener">CC0</a>, via Wikimedia Commons; Humpback whale lobtailing in slow motion (video) by Giles Laurent, <a href="https://commons.wikimedia.org/wiki/File:032_Humpback_whale_lobtailing_in_slow_motion_Video_by_Giles_Laurent.webm" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons. All other photos are from isleofcapri.co.za.</p></div>
 </footer>
 
 <nav class="dock" aria-label="Quick actions">

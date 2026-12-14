@@ -29,3 +29,38 @@
     });
   });
 })();
+
+// Treatments as a transition panel: three groups, one shown at a time. Without script all three stay visible.
+(function () {
+  'use strict';
+  var list = document.querySelector('.treat-tabs');
+  if (!list) return;
+  var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+  var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
+  panels.forEach(function (p, i) {
+    p.setAttribute('role', 'tabpanel'); p.setAttribute('aria-labelledby', tabs[i].id); p.tabIndex = 0;
+    p.classList.toggle('is-on', i === 0);
+  });
+  list.hidden = false;
+  function select(i, focus) {
+    tabs.forEach(function (t, j) {
+      var on = j === i;
+      t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1;
+      panels[j].classList.toggle('is-on', on);
+      if (on) panels[j].removeAttribute('inert'); else panels[j].setAttribute('inert', '');
+    });
+    if (focus) tabs[i].focus();
+  }
+  select(0, false);
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { select(i, false); });
+    t.addEventListener('keydown', function (e) {
+      var k = e.key, n = tabs.length, to = -1;
+      if (k === 'ArrowDown' || k === 'ArrowRight') to = (i + 1) % n;
+      else if (k === 'ArrowUp' || k === 'ArrowLeft') to = (i + n - 1) % n;
+      else if (k === 'Home') to = 0; else if (k === 'End') to = n - 1;
+      if (to < 0) return;
+      e.preventDefault(); select(to, true);
+    });
+  });
+})();

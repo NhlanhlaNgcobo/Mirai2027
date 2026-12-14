@@ -39,9 +39,8 @@
 
 <main id="main">
 <section class="hero k-poster" data-scrim="right" data-hero data-fix="headline value-prop title mobile" aria-labelledby="h1">
-  <div class="k-bg k-settle"><picture class="k-pic"><source type="image/avif" srcset="assets/crowd-480.avif 480w, assets/crowd-768.avif 768w, assets/crowd-1080.avif 1080w, assets/crowd-1400.avif 1400w" sizes="100vw"><img src="assets/crowd-1080.webp" srcset="assets/crowd-480.webp 480w, assets/crowd-768.webp 768w, assets/crowd-1080.webp 1080w, assets/crowd-1400.webp 1400w" sizes="100vw" width="1400" height="1050" alt="Thousands gathered for the 2016 Diakonia Good Friday service, seen from the Durban City Hall balcony, with dancers on the steps below" decoding="async" fetchpriority="high" loading="eager"></picture></div>
+  <div class="k-bg k-settle"><div class="k-video" data-k-video data-mq="(max-width: 760px)" data-src="assets/flame.webm|assets/flame.mp4" data-src-m="assets/flame-m.webm|assets/flame-m.mp4"><picture class="k-pic"><source media="(max-width: 760px)" type="image/avif" srcset="assets/flame-poster-m-480.avif 480w, assets/flame-poster-m-640.avif 640w" sizes="100vw"><source media="(max-width: 760px)" type="image/webp" srcset="assets/flame-poster-m-480.webp 480w, assets/flame-poster-m-640.webp 640w" sizes="100vw"><source type="image/avif" srcset="assets/flame-poster-480.avif 480w, assets/flame-poster-768.avif 768w, assets/flame-poster-1080.avif 1080w, assets/flame-poster-1440.avif 1440w, assets/flame-poster-1920.avif 1920w" sizes="100vw"><img src="assets/flame-poster-1080.webp" srcset="assets/flame-poster-480.webp 480w, assets/flame-poster-768.webp 768w, assets/flame-poster-1080.webp 1080w, assets/flame-poster-1440.webp 1440w, assets/flame-poster-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="A single white candle burning steadily in the dark" decoding="async" fetchpriority="high" loading="eager" style="object-position:50% 50%"></picture><video muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" style="object-position:50% 50%" data-pos-m="50% 50%"></video></div></div>
   <div class="k-scrim"></div>
-  <div class="hero-shade" aria-hidden="true"></div>
   <div class="k-wrap hero-in">
     <div class="hero-copy">
       <h1 id="h1" data-enter style="--d:0">Durban's churches, working together for justice</h1>
@@ -52,7 +51,6 @@
       </div>
     </div>
   </div>
-  <p class="hero-cap">The 2016 Good Friday service, seen from the City Hall balcony.</p>
 </section>
 
 <section class="work" id="services" data-fix="services pages seo" aria-labelledby="work-h">
@@ -107,6 +105,10 @@
     <h2 id="gf-h">Every Good Friday since 1985</h2>
     <p class="gf-lede">Our flagship service: a dawn service, then a silent procession through the city to the City Hall. Entry is free and all are welcome.</p>
   </div>
+  <figure class="gf-crowd">
+    <div class="gf-crowd-frame"><picture class="k-pic"><source type="image/avif" srcset="assets/crowd-480.avif 480w, assets/crowd-768.avif 768w, assets/crowd-1080.avif 1080w, assets/crowd-1400.avif 1400w" sizes="100vw"><img src="assets/crowd-1080.webp" srcset="assets/crowd-480.webp 480w, assets/crowd-768.webp 768w, assets/crowd-1080.webp 1080w, assets/crowd-1400.webp 1400w" sizes="100vw" width="1400" height="1050" alt="Thousands gathered for the 2016 Diakonia Good Friday service, seen from the Durban City Hall balcony, with dancers on the steps below" decoding="async" loading="lazy" style="object-position:50% 22%"></picture></div>
+    <figcaption class="k-wrap"><span class="gf-many">Many thousands now walk with us.</span> The 2016 Good Friday service, seen from the City Hall balcony.</figcaption>
+  </figure>
   <div class="k-wrap gf-origin">
     <figure class="gf-plaque k-curtain">
       <picture class="k-pic"><source type="image/avif" srcset="assets/plaque-480.avif 480w, assets/plaque-768.avif 768w, assets/plaque-1080.avif 1080w, assets/plaque-1440.avif 1440w, assets/plaque-1920.avif 1920w" sizes="(min-width: 960px) 46vw, 100vw"><img src="assets/plaque-1080.webp" srcset="assets/plaque-480.webp 480w, assets/plaque-768.webp 768w, assets/plaque-1080.webp 1080w, assets/plaque-1440.webp 1440w, assets/plaque-1920.webp 1920w" sizes="(min-width: 960px) 46vw, 100vw" width="1920" height="973" alt="The granite plaque marking the first ecumenical Good Friday procession on 5 April 1985 to Durban Central Prison, unveiled for its 30th anniversary" decoding="async" loading="lazy"></picture>
@@ -119,7 +121,7 @@
       <h3 class="route-h">The order of the day</h3>
       <ol class="route">
         <li><h4>The dawn service</h4><p>We gather at dawn at the Durban Exhibition Centre.</p></li>
-        <li><h4>The silent procession</h4><p>Church leaders carry the cross through the streets of Durban and we follow in silence. Many thousands now walk with us.</p></li>
+        <li><h4>The silent procession</h4><p>Church leaders carry the cross through the streets of Durban and we follow in silence.</p></li>
         <li><h4>The flowering of the cross</h4><p>At the City Hall the cross is flowered: a sign of the hope in the cross, despite the suffering that still exists in our society.</p></li>
       </ol>
       <button class="b b-light k-press" type="button" data-topic="The Good Friday service">Ask about the Good Friday service</button>
@@ -265,7 +267,7 @@
       <a href="#services">Our work</a><a href="#good-friday">Good Friday</a><a href="#more">Member churches</a><a href="#centre">Venues</a><a href="#enquire">Send a message</a>
     </nav>
   </div>
-  <div class="k-wrap foot-base"></div>
+  <div class="k-wrap foot-base"><p class="k-credits">Mood video and photography, not of Diakonia Council of Churches: Candle flame in the dark (video) by ChristianBodhi, <a href="https://pixabay.com/videos/id-71431/" rel="noopener">Pixabay Content License</a>, via Pixabay. All other photos are from diakonia.org.za.</p></div>
 </footer>
 
 <nav class="dock" aria-label="Quick actions">

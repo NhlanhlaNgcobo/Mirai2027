@@ -75,6 +75,24 @@
 .k-rail { display: flex; gap: var(--k-5); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .k-rail > * { scroll-snap-align: start; flex: 0 0 min(86vw, 440px); }
 
+/* P12b Background loop video: poster underneath, video fades in over it once playing */
+.k-video { position: relative; width: 100%; height: 100%; }
+.k-video :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.k-video video { opacity: 0; transition: opacity 900ms var(--k-out); }
+.k-video.is-playing video { opacity: 1; }
+.k-settle .k-video { animation: k-settle var(--k-hero) var(--k-out) both; transform-origin: var(--k-settle-origin, 60% 40%); }
+.k-settle .k-video img { animation: none; }
+.k-vtoggle { position: absolute; z-index: 5; top: var(--k-vt-top, 16px); right: var(--k-vt-right, 16px); bottom: var(--k-vt-bottom, auto); left: var(--k-vt-left, auto);
+  width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; cursor: pointer; padding: 0;
+  color: var(--k-vt-ink, #fff); background: var(--k-vt-bg, color-mix(in oklab, var(--ink, #111) 55%, transparent)); border: 1px solid var(--k-vt-line, rgb(255 255 255 / .4));
+  transition: background-color var(--k-ui) var(--k-out), transform var(--k-press) var(--k-out); }
+.k-vtoggle[hidden] { display: none; }
+.k-vtoggle svg { width: 14px; height: 14px; fill: currentColor; }
+.k-vtoggle .k-play, .k-vtoggle[aria-pressed="true"] .k-pause { display: none; }
+.k-vtoggle[aria-pressed="true"] .k-play { display: inline; }
+.k-vtoggle:active { transform: scale(0.94); }
+@media (hover: hover) { .k-vtoggle:hover { background: color-mix(in oklab, var(--ink, #111) 80%, transparent); } }
+
 /* Credits line for mood stock */
 .k-credits { font-size: 13px; line-height: 1.5; opacity: .78; max-width: 90ch; }
 .k-credits a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
@@ -84,7 +102,8 @@
 
 /* Reduced motion is gentler, not zero: keep short fades, drop movement */
 @media (prefers-reduced-motion: reduce) {
-  .k-settle img { animation: none; }
+  .k-settle img, .k-settle .k-video { animation: none; }
+  .k-video video { display: none; }
   .js [data-enter] { animation: k-fade 300ms linear both; animation-delay: 0ms; }
   @keyframes k-fade { from { opacity: 0; } to { opacity: 1; } }
   .js .k-curtain:not(.is-in) img { clip-path: none; transform: none; }

@@ -58,17 +58,24 @@
 .hdr-call { display: inline-flex; align-items: center; gap: .3em; min-height: 48px; padding: 0 18px; border-radius: 2px; background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; white-space: nowrap; }
 @media (hover: hover) { .hdr-call:hover { background: #3a2e2f; } }
 
-/* ---------- hero: Plate. The needle plate fills the frame; the red carton holds the words ---------- */
-.hero { --k-poster-h: max(560px, calc(100svh - var(--bar-h, 52px) - 85px - 104px)); --k-settle-origin: 44% 30%; background: var(--ink); overflow: visible; }
+/* ---------- hero: the machine stitching, full bleed; the words sit on it, no panel ---------- */
+.hero { --k-poster-h: calc(100svh - var(--bar-h, 52px) - 85px); --k-settle-origin: 50% 30%; min-height: max(600px, var(--k-poster-h)); background: var(--ink); align-items: end; }
 .hero .k-bg { overflow: hidden; }
-.carton { position: absolute; right: 0; bottom: -104px; z-index: 2; width: min(50vw, 720px); padding: 52px var(--k-gutter) 52px 56px;
-  background: var(--carton); color: #fff; --focus: #fff; }
-.carton h1 { font-size: clamp(2.5rem, 4.8vw, 4.75rem); line-height: .98; letter-spacing: -0.018em; max-width: 7.9em; text-wrap: wrap; }
-.carton-fact { margin-top: 22px; max-width: 40ch; font-size: clamp(1.06rem, 1.25vw, 1.2rem); line-height: 1.5; color: #fff; }
+.hero > .k-scrim { display: block; background:
+  linear-gradient(0deg, rgb(22 14 14 / .86) 0%, rgb(22 14 14 / .62) 30%, rgb(22 14 14 / .18) 58%, transparent 78%),
+  linear-gradient(90deg, rgb(22 14 14 / .5) 0%, transparent 60%); }
+.carton { position: relative; z-index: 2; width: min(100% - 2 * var(--k-gutter), var(--k-wrap)); margin-inline: auto; padding: 0 0 clamp(56px, 7vw, 96px);
+  color: #fff; --focus: #fff; }
+.carton h1 { font-size: clamp(2.75rem, 5.6vw, 5.6rem); line-height: .96; letter-spacing: -0.018em; max-width: 9.6em; text-wrap: balance; text-shadow: 0 2px 24px rgb(0 0 0 / .35); }
+.carton h1::before { content: ''; display: block; width: 64px; height: 6px; background: var(--carton); margin-bottom: 26px; }
+.carton-fact { margin-top: 22px; max-width: 44ch; font-size: clamp(1.08rem, 1.3vw, 1.24rem); line-height: 1.5; color: #fff; text-shadow: 0 1px 12px rgb(0 0 0 / .45); }
 .carton-acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.carton-acts .b-white { background: var(--carton); color: #fff; border-color: var(--carton); }
+@media (hover: hover) { .carton-acts .b-white:hover { background: #fff; color: var(--ink); border-color: #fff; } }
+.carton-acts .b-edge { background: rgb(22 14 14 / .35); }
 
 /* ---------- machines ---------- */
-.machines { padding: clamp(150px, 13vw, 196px) 0 clamp(96px, 9vw, 136px); }
+.machines { padding: clamp(96px, 9vw, 136px) 0 clamp(96px, 9vw, 136px); }
 .mach-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px 80px; align-items: end; max-width: 1180px; }
 .mach-head h2 { font-size: clamp(2.6rem, 4.6vw, 4.4rem); }
 .mach-head p { color: var(--ink-2); max-width: 38ch; font-size: 1.15rem; }
@@ -204,7 +211,6 @@
 @media (max-width: 960px) {
   .mach-head, .mach-grid, .parts-head, .rep-in, .ask-in, .about-in, .visit-in, .shelves { grid-template-columns: 1fr; gap: 28px; }
   .mach-emb { grid-row: auto; margin-bottom: 24px; }
-  .carton { width: min(72vw, 640px); }
   .part-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .foot { padding-bottom: 104px; }
 }
@@ -212,15 +218,16 @@
   .hdr-in { min-height: 64px; gap: 12px; }
   .brand img { height: 46px; }
   .hdr-call { min-height: 44px; padding: 0 14px; font-size: .98rem; }
-  /* hero: the photo on top, the carton under it, overlapping by a line */
-  .hero { display: block; min-height: 0; overflow: hidden; background: var(--paper); }
-  .hero > .k-bg { position: relative; inset: auto; z-index: 0; height: 190px; background: var(--ink); }
-  .carton { position: relative; right: auto; bottom: auto; width: auto; margin: -28px 0 0 14px; padding: 24px var(--k-gutter) 26px 20px; }
-  .carton h1 { font-size: clamp(2.2rem, 10.2vw, 2.7rem); line-height: 1; }
+  /* hero: the stitching fills the phone's first screen; words at the foot over the scrim */
+  .hero { min-height: max(560px, calc(100svh - var(--bar-h, 52px) - 64px)); }
+  .hero > .k-scrim { background: linear-gradient(0deg, rgb(22 14 14 / .9) 0%, rgb(22 14 14 / .7) 38%, rgb(22 14 14 / .2) 62%, transparent 80%); }
+  .carton { padding-bottom: 28px; }
+  .carton h1 { font-size: clamp(2.3rem, 10.6vw, 2.85rem); line-height: 1; }
+  .carton h1::before { width: 44px; height: 5px; margin-bottom: 16px; }
   .carton-fact { margin-top: 12px; font-size: 1rem; line-height: 1.45; }
   .carton-acts { margin-top: 18px; gap: 10px; }
   .carton-acts .b { flex: 1 1 100%; min-height: 50px; }
-  .machines { padding-top: 88px; }
+  .machines { padding-top: 72px; }
   .mach-emb { grid-template-columns: 1fr; gap: 24px; padding: 32px 20px 28px; }
   .mach-emb .mach-pic { width: 52%; margin: 0 auto; }
   .mach-dom, .mach-ind { grid-template-columns: 1fr; gap: 12px; padding: 24px 0 32px; }

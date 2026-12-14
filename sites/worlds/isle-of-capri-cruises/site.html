@@ -9,8 +9,8 @@
 </header>
 
 <main id="main">
-<section class="hero k-poster" data-scrim="top" data-hero data-fix="headline value-prop title mobile">
-  <div class="k-bg k-settle">{{pic:tail}}</div>
+<section class="hero k-poster" data-hero data-fix="headline value-prop title mobile">
+  <div class="k-bg k-settle">{{video:whales}}</div>
   <div class="k-scrim"></div>
   <div class="k-wrap hero-in">
     <h1 data-enter style="--d:0">Harbour, sea and whale cruises in Durban</h1>
@@ -27,7 +27,7 @@
     <div class="board">
       <div class="board-head">
         <h2 id="dep-h">Sailing from Wilson's Wharf</h2>
-        <a class="board-call" href="{{tel}}" data-fix="call">Bookings: {{phone}}</a>
+        <p class="board-sub">Prices per person. Show your ticket 15 minutes before sailing.</p>
       </div>
       <ul>
         <li><span class="d-name">Harbour cruise</span><span class="d-when">Every day, 10:00 to 16:00</span><span class="d-fare">R120</span><button type="button" class="d-book k-press" data-book="Harbour cruise">Book<span class="vh"> the harbour cruise</span></button></li>
@@ -35,7 +35,6 @@
         <li><span class="d-name">Whale watching</span><span class="d-when">May to October</span><span class="d-fare">R1650</span><button type="button" class="d-book k-press" data-book="Whale watching (May to October)">Book<span class="vh"> whale watching</span></button></li>
         <li><span class="d-name">Sea safari</span><span class="d-when">January to May</span><span class="d-fare">R550</span><button type="button" class="d-book k-press" data-book="Sea safari (January to May)">Book<span class="vh"> the sea safari</span></button></li>
       </ul>
-      <p class="board-note">Prices per person. Please show your ticket 15 minutes before sailing.</p>
     </div>
   </div>
 </section>
@@ -70,7 +69,21 @@
     <h2>Whale season runs from May to October</h2>
     <p>Humpback whales pass Durban on their migration from Antarctica between May and November. Our whale watching boats are allowed closer because we hold a permit.</p>
   </div>
-  <figure class="whale-window k-window">{{pic:breach}}</figure>
+  <div class="k-wrap whale-set">
+    <figure class="ph ph-wide">
+      <button type="button" class="ph-open" data-sheet aria-label="Open the breaching whale photo full size">{{pic:breach}}</button>
+      <figcaption>A humpback breaching. Photo: Isle of Capri Cruises.</figcaption>
+    </figure>
+    <figure class="ph ph-tall">
+      <button type="button" class="ph-open" data-sheet aria-label="Open the whale tail photo full size">{{pic:tail}}</button>
+      <figcaption>A humpback's tail as it dives. Photo: Isle of Capri Cruises.</figcaption>
+    </figure>
+  </div>
+  <dialog class="sheet" aria-label="Whale photo">
+    <div class="sheet-frame"></div>
+    <p class="sheet-cap"></p>
+    <button type="button" class="sheet-x k-press">Close</button>
+  </dialog>
   <div class="k-wrap permit">
     <p class="permit-line">By law, boats may not come within 300&nbsp;m of a whale without a permit. We hold one.</p>
     <div class="permit-body">

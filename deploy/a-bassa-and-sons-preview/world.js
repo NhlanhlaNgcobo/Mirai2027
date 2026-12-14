@@ -29,3 +29,48 @@
     }
   }
 })();
+
+// Signature interaction: a loupe over the shop's catalogue photos (desktop pointers only).
+(function () {
+  'use strict';
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  var Z = 2.4;
+  document.querySelectorAll('[data-lens] figure').forEach(function (fig) {
+    var img = fig.querySelector('img'); if (!img) return;
+    var lens = document.createElement('span'); lens.className = 'lens'; lens.setAttribute('aria-hidden', 'true');
+    fig.appendChild(lens);
+    var big = '', box = null;
+    function largest() {
+      var best = img.currentSrc || img.src, bw = 0;
+      (img.getAttribute('srcset') || '').split(',').forEach(function (c) {
+        var p = c.trim().split(/\s+/), w = parseInt(p[1], 10) || 0;
+        if (w > bw) { bw = w; best = p[0]; }
+      });
+      return best;
+    }
+    function measure() {
+      // the photo is object-fit: contain inside a padded box: find the drawn picture's rectangle
+      var r = img.getBoundingClientRect(), f = fig.getBoundingClientRect(), cs = getComputedStyle(img);
+      var pl = parseFloat(cs.paddingLeft), pt = parseFloat(cs.paddingTop);
+      var cw = r.width - pl - parseFloat(cs.paddingRight), ch = r.height - pt - parseFloat(cs.paddingBottom);
+      var s = Math.min(cw / img.naturalWidth, ch / img.naturalHeight), w = img.naturalWidth * s, h = img.naturalHeight * s;
+      box = { x: r.left - f.left + pl + (cw - w) / 2, y: r.top - f.top + pt + (ch - h) / 2, w: w, h: h };
+      lens.style.backgroundSize = (w * Z) + 'px ' + (h * Z) + 'px';
+    }
+    fig.addEventListener('pointerenter', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      if (!big) { big = largest(); lens.style.backgroundImage = 'url("' + big + '")'; }
+      measure(); move(e); lens.classList.add('on');
+      requestAnimationFrame(function () { lens.classList.add('track'); });
+    });
+    function move(e) {
+      if (!box) return;
+      var f = fig.getBoundingClientRect(), x = e.clientX - f.left, y = e.clientY - f.top;
+      lens.style.setProperty('--x', x + 'px'); lens.style.setProperty('--y', y + 'px');
+      var u = (x - box.x) * Z - 100, v = (y - box.y) * Z - 100;
+      lens.style.backgroundPosition = (-u) + 'px ' + (-v) + 'px';
+    }
+    fig.addEventListener('pointermove', move);
+    fig.addEventListener('pointerleave', function () { lens.classList.remove('on', 'track'); });
+  });
+})();

@@ -60,11 +60,14 @@
 .top-call { font: 800 1rem/1 var(--sans); text-decoration: none; padding: 14px 20px; border-radius: 6px; background: #fff; color: var(--night); }
 @media (hover: hover) { .top-call:hover { background: var(--paper-2); } }
 
-/* ---------- hero: Poster, words low on the water, scrim from the lower left ---------- */
+/* ---------- hero: Poster over a P12b loop (mood footage: an espresso pouring, Pixabay, mirrored so the
+   glass sits right). Words low on the left, straight on the footage, lifted by a scrim from the lower left ---------- */
 .hero.k-poster { --scrim: .9; --k-scrim-dir: 30deg; --k-scrim-end: 58%; --k-poster-h: max(660px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 72% 60%;
   background: var(--night); }
 .hero .k-scrim::before { content: ""; position: absolute; inset: 0 0 auto; height: 210px; background: linear-gradient(rgb(11 16 10 / .58), rgb(11 16 10 / 0)); }
-.hero-in { align-self: end; padding-top: 150px; padding-bottom: clamp(56px, 8vh, 104px); }
+.hero-in { align-self: end; padding-top: 150px; padding-bottom: clamp(56px, 8vh, 104px); text-shadow: 0 1px 2px rgb(8 12 7 / .4), 0 2px 28px rgb(8 12 7 / .45); }
+.hero .acts, .hero .status { text-shadow: none; }
+.hero { --k-vt-top: auto; --k-vt-bottom: 28px; --k-vt-right: max(20px, calc((100vw - 1400px) / 2 + 20px)); }
 .status { display: inline-flex; align-items: center; gap: 10px; padding: 9px 16px 9px 13px; border-radius: 999px; background: rgb(13 21 11 / .62); color: #fff;
   font: 700 1rem/1.2 var(--sans); }
 .status .dot { width: 10px; height: 10px; border-radius: 50%; background: #c9d2c2; flex: none; }
@@ -74,12 +77,33 @@
 .hero-fact { margin-top: 22px; max-width: 46ch; font-size: clamp(1.08rem, 1.35vw, 1.28rem); line-height: 1.5; font-weight: 600; color: #e9eee5; }
 .hero .acts { margin-top: 30px; }
 
-/* ---------- the view: their own photos, offset and overlapping ---------- */
-.view { padding: clamp(96px, 10vw, 152px) 0 clamp(96px, 11vw, 168px); }
-.view-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto auto; column-gap: 24px; }
+/* ---------- the view. Signature: ScrollExpand (react-bits idea, CSS scroll-driven, no scroll-jacking):
+   the harbour at first light opens from a window to the full screen as you scroll, and the heading's
+   two lines part to let it through. Their own photos follow, offset and overlapping ---------- */
+.view { padding: 0 0 clamp(96px, 11vw, 168px); }
+.xp { position: relative; }
+.xp-stage { position: relative; height: min(88svh, 860px); overflow: hidden; display: grid; place-items: center; background: var(--paper); }
+.xp-pic { position: absolute; inset: 0; background: var(--night); }
+.xp-pic img { width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; }
+.xp-pic::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 70% 60% at 50% 50%, rgb(11 16 10 / .5), rgb(11 16 10 / .12)); }
+.xp-h { position: relative; z-index: 1; display: grid; justify-items: center; text-align: center; color: #fff; font-size: clamp(3rem, 7.6vw, 7.4rem); line-height: .98;
+  text-shadow: 0 2px 30px rgb(8 12 7 / .5); }
+.xp-h span { display: block; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .xp { height: 175svh; view-timeline: --xp block; }
+    .xp-stage { position: sticky; top: var(--bar-h, 52px); height: calc(100svh - var(--bar-h, 52px)); }
+    .xp-pic { animation: xp-open linear both; animation-timeline: --xp; animation-range: contain 0% contain 75%; }
+    .xp-h span:first-child { animation: xp-left linear both; animation-timeline: --xp; animation-range: contain 0% contain 75%; }
+    .xp-h span:last-child { animation: xp-right linear both; animation-timeline: --xp; animation-range: contain 0% contain 75%; }
+    @keyframes xp-open { from { clip-path: inset(12% 16% round 14px); } to { clip-path: inset(0 0 0 0 round 0); } }
+    @keyframes xp-left { from { transform: translateX(0); } to { transform: translateX(-7vw); } }
+    @keyframes xp-right { from { transform: translateX(0); } to { transform: translateX(7vw); } }
+  }
+}
+.view-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto auto; column-gap: 24px; margin-top: clamp(80px, 9vw, 136px); }
 .view-copy { grid-column: 1 / 6; grid-row: 1; align-self: start; padding-right: 16px; }
-.view-copy h2 { font-size: clamp(2.6rem, 4.8vw, 4.4rem); max-width: 9.5em; }
-.view-copy p { margin-top: 22px; max-width: 40ch; color: var(--muted); }
+.view-copy p { font: 400 clamp(1.5rem, 2.1vw, 1.95rem)/1.3 var(--serif); color: var(--text); max-width: 22ch; }
 .v-main { grid-column: 6 / 13; grid-row: 1 / 3; border-radius: 4px; overflow: hidden; background: var(--paper-2); }
 .v-main img { width: 100%; aspect-ratio: 3 / 2.05; object-fit: cover; object-position: 50% 62%; }
 .v-ship { grid-column: 2 / 8; grid-row: 2 / 4; align-self: end; margin-top: 56px; margin-bottom: -40px; position: relative; z-index: 1; }
@@ -118,7 +142,6 @@
 .flavours { display: flex; flex-wrap: wrap; gap: 6px 22px; font: 400 1.3rem/1.3 var(--serif); }
 .crush .flavours { margin-top: 10px; }
 .shakes .sub { margin-top: 14px; max-width: 30ch; }
-.d-gull { width: 132px; height: auto; margin: 18px 0 0 auto; mix-blend-mode: multiply; }
 .blk-foot { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); border-top: 1px solid #dfe4d8; }
 .bakes { background: var(--coal); color: #fff; padding: 30px 36px; font: 400 clamp(1.45rem, 2.2vw, 2rem)/1.15 var(--serif); }
 .meals { padding: 30px 32px; align-self: center; font-size: 1.05rem; }
@@ -238,10 +261,12 @@
   .brand img { width: 46px; height: 46px; }
   .brand b { display: none; }
   .top-call { padding: 13px 14px; font-size: .98rem; }
-  .hero.k-poster { --k-poster-h: 880px; --k-scrim-dir: 180deg; --scrim: .9; --k-scrim-end: 72%; }
+  .hero.k-poster { --k-poster-h: max(620px, calc(100svh - var(--bar-h, 96px))); --k-scrim-dir: 180deg; --scrim: .9; --k-scrim-end: 72%; }
   .hero .k-scrim::before { display: none; }
   .hero.k-poster > .k-scrim { background: linear-gradient(180deg, rgb(11 16 10 / .82) 0%, rgb(11 16 10 / .74) 40%, rgb(11 16 10 / .42) 58%, rgb(11 16 10 / 0) 72%); }
-  .hero .k-bg img { object-position: 76% 50%; }
+  .hero { --k-vt-top: auto; --k-vt-bottom: 16px; --k-vt-right: 16px; }
+  .xp-h { font-size: clamp(2.5rem, 11vw, 3.2rem); }
+  .xp-pic img { object-position: 76% 50%; }
   .hero-in { align-self: start; padding-top: 92px; padding-bottom: 0; }
   .status { font-size: .94rem; padding: 7px 13px 7px 11px; }
   .hero h1 { margin-top: 14px; font-size: clamp(2.3rem, 10.4vw, 2.75rem); line-height: 1.03; }

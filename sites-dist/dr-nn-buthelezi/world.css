@@ -62,36 +62,40 @@
 .top-call { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; font-weight: 600; text-decoration: none; padding: 0 20px; border: 1.5px solid rgb(255 255 255 / .6); border-radius: 2px; background: rgb(6 19 13 / .3); }
 @media (hover: hover) { .top-call:hover { background: #fff; color: var(--night); } }
 
-/* ---------- hero: Poster, type on the dark water, the directory board over the bottom edge ---------- */
-.hero { --k-poster-h: max(720px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 63% 37%; background-color: var(--night); overflow: visible; margin-bottom: 0; }
+/* ---------- hero: Poster over a looped sea at first light (P12b, mood footage). The words and the
+   directory board sit straight on the moving water, legible through a two-sided scrim and a soft shadow. ---------- */
+.hero { --k-poster-h: max(720px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 60% 40%; background-color: var(--night); margin-bottom: 0; text-shadow: 0 1px 14px rgb(6 19 13 / .45); }
+.hero .k-vtoggle { --k-vt-top: 112px; }
+.hero-in { pointer-events: none; }
+.hero-in > * { pointer-events: auto; }
 .hero .k-bg { overflow: hidden; }
-.hero .k-bg img { object-position: 50% 30%; }
 /* two-sided scrim: the water at the bottom and the left edge where the type sits; the skyline and sun stay clear */
 .hero .k-scrim { background:
-  linear-gradient(0deg, rgb(6 19 13 / .78) 0%, rgb(6 19 13 / .5) 26%, transparent 52%),
-  linear-gradient(90deg, rgb(6 19 13 / .7) 0%, rgb(6 19 13 / .42) 34%, transparent 60%); }
-.hero-in { align-self: end; padding-top: 200px; padding-bottom: 120px; }
+  linear-gradient(0deg, rgb(6 19 13 / .86) 0%, rgb(6 19 13 / .56) 28%, transparent 56%),
+  linear-gradient(90deg, rgb(6 19 13 / .8) 0%, rgb(6 19 13 / .52) 38%, transparent 64%); }
+.hero-in { align-self: end; padding-top: 200px; padding-bottom: 88px; }
 .hero h1 { font-size: clamp(3rem, 6.4vw, 6rem); font-weight: 600; max-width: 9.6em; line-height: 1.0; letter-spacing: -0.03em; }
 .hero-fact { margin-top: 26px; max-width: 46ch; font-size: clamp(1.1rem, 1.35vw, 1.26rem); color: #e2ece7; }
 .hero .acts { margin-top: 34px; }
 
 /* the lobby directory board */
-.board { position: absolute; z-index: 3; right: max(var(--k-gutter), (100% - var(--k-wrap)) / 2); bottom: -104px; width: clamp(340px, 30vw, 440px);
-  background: var(--night); color: #fff; border-top: 4px solid var(--green); box-shadow: 0 40px 70px -40px rgb(0 0 0 / .8); }
-.board > div { padding: 18px 26px; }
-.board > div + div { border-top: 1px solid rgb(255 255 255 / .12); }
-.board-bldg p { color: #b9cbc2; font-size: .98rem; line-height: 1.4; }
+/* the lobby directory board, lettered straight onto the water: hairlines, no panel */
+.board { position: absolute; z-index: 3; right: max(var(--k-gutter), (100% - var(--k-wrap)) / 2); bottom: 88px; width: clamp(320px, 27vw, 400px);
+  color: #fff; border-top: 3px solid var(--lit); }
+.board > div { padding: 16px 0; }
+.board > div + div { border-top: 1px solid rgb(255 255 255 / .28); }
+.board-bldg p { color: #d5e2db; font-size: .98rem; line-height: 1.4; }
 .board-bldg .board-name { color: #fff; font-weight: 600; font-size: 1.14rem; }
 .board-row { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
-.board-who { display: grid; gap: 2px; color: #b9cbc2; font-size: 1rem; line-height: 1.35; padding-bottom: 8px; }
+.board-who { display: grid; gap: 2px; color: #d5e2db; font-size: 1rem; line-height: 1.35; padding-bottom: 8px; }
 .board-who b { color: #fff; font-weight: 600; font-size: 1.24rem; }
 .board-room { font-size: clamp(4.2rem, 6vw, 5.6rem); font-weight: 600; line-height: .86; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; color: #fff; text-align: right; }
 .board-room span { display: block; font-size: .95rem; letter-spacing: 0; font-weight: 500; color: var(--lit); line-height: 1.2; margin-bottom: 6px; }
 .board-lift { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.board-lift p { color: #b9cbc2; font-size: .98rem; line-height: 1.4; text-align: right; }
+.board-lift p { color: #d5e2db; font-size: .98rem; line-height: 1.4; text-align: right; }
 .floors { display: flex; gap: 6px; }
-.floors li { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid rgb(255 255 255 / .26);
-  font-size: .85rem; font-weight: 600; color: #8aa298; font-variant-numeric: tabular-nums; }
+.floors li { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid rgb(255 255 255 / .45);
+  font-size: .85rem; font-weight: 600; color: #c4d4cc; text-shadow: none; font-variant-numeric: tabular-nums; }
 .floors li.on { background: var(--lit); border-color: var(--lit); color: var(--night); }
 /* the ride (world.js arms it once after the entrance; without JS or with reduced motion, 4 is simply lit) */
 .board.armed .floors li.on { background: transparent; border-color: rgb(255 255 255 / .26); color: #8aa298; }
@@ -102,7 +106,7 @@
 .floors li:nth-child(1) { --i: 0; } .floors li:nth-child(2) { --i: 1; } .floors li:nth-child(3) { --i: 2; } .floors li:nth-child(4) { --i: 3; } .floors li:nth-child(5) { --i: 4; }
 
 /* ---------- appointments: the consulting-times timetable ---------- */
-.appt { padding: 200px 0 clamp(96px, 10vw, 150px); }
+.appt { padding: clamp(112px, 11vw, 168px) 0 clamp(96px, 10vw, 150px); }
 .appt-in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px 96px; align-items: start; }
 .appt h2 { font-size: clamp(2.7rem, 4.8vw, 4.4rem); }
 .appt-lead { margin-top: 22px; color: var(--text-2); max-width: 40ch; font-size: 1.14rem; }
@@ -225,9 +229,9 @@
   .hero h1 { max-width: 8.6em; }
 }
 @media (max-width: 1020px) {
-  .hero-in { padding-bottom: 80px; }
-  .board { position: relative; right: auto; bottom: auto; width: auto; margin: 0 var(--k-gutter) -96px; grid-row: 2; box-shadow: none; }
-  .appt { padding-top: 168px; }
+  .hero { grid-template-rows: auto auto; }
+  .hero-in { padding-bottom: 40px; }
+  .board { position: relative; right: auto; bottom: auto; width: auto; margin: 0 var(--k-gutter) 48px; grid-row: 2; max-width: 520px; }
 }
 @media (max-width: 900px) {
   .appt-in, .procs-head, .procs-in, .about-in, .visit-in { grid-template-columns: 1fr; gap: 32px; }
@@ -253,21 +257,21 @@
   .top-call { min-height: 46px; padding: 0 14px; font-size: .98rem; }
   .top-call-w { display: none; }
   .hero { --k-poster-h: auto; }
-  .hero .k-bg { bottom: auto; height: 430px; }
-  .hero .k-bg img { object-position: 58% 50%; }
-  .hero .k-scrim { background: linear-gradient(180deg, rgb(6 19 13 / .18) 0, transparent 90px, transparent 170px, rgb(6 19 13 / .72) 250px, var(--night) 380px); }
-  .hero-in { padding-top: 212px; padding-bottom: 28px; }
+  .hero .k-vtoggle { --k-vt-top: 104px; --k-vt-right: 12px; }
+  /* the sea fills the whole first screen; the scrim deepens toward the words at the bottom */
+  .hero .k-scrim { background: linear-gradient(180deg, rgb(6 19 13 / .3) 0, transparent 110px, transparent 22%, rgb(6 19 13 / .5) 36%, rgb(6 19 13 / .74) 48%, rgb(6 19 13 / .84) 62%, rgb(6 19 13 / .9) 100%); }
+  .hero-in { min-height: calc(100svh - var(--bar-h, 52px)); display: flex; flex-direction: column; justify-content: flex-end; padding-top: 120px; padding-bottom: 28px; }
   .hero h1 { font-size: clamp(2.4rem, 10.4vw, 2.85rem); letter-spacing: -0.025em; }
   .hero-fact { margin-top: 14px; font-size: 1.02rem; line-height: 1.5; }
   .hero .acts { margin-top: 20px; gap: 10px; }
   .hero .acts .b { flex: 1 1 100%; min-height: 52px; }
-  .board { margin: 0 0 -1px; border-top-width: 4px; }
-  .board > div { padding: 16px var(--k-gutter); }
+  .board { margin: 8px var(--k-gutter) 40px; }
+  .board > div { padding: 14px 0; }
   .floors { gap: 4px; }
   .floors li { width: 27px; height: 27px; font-size: .8rem; }
   .board-lift { gap: 12px; }
   .board-lift p { font-size: .94rem; }
-  .appt { padding-top: 88px; }
+  .appt { padding-top: 80px; }
   .slot { min-height: 62px; padding: 0 16px; }
   .slot-day { font-size: 1.16rem; }
   .slot-t { font-size: 1rem; }
@@ -295,3 +299,28 @@
   .times.flash .slots { animation: none; }
   .slot, .slot::before { transition: none; }
 }
+
+/* ---------- signature: a practice photo opens into a sheet (morphing dialog) ---------- */
+[data-zoom] { position: relative; }
+.zoom { position: absolute; left: 0; right: 0; top: 0; bottom: var(--zoom-cap, 34px); width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.zoom::after { content: ""; position: absolute; right: 12px; bottom: 12px; width: 40px; height: 40px; border-radius: 50%;
+  background: rgb(255 255 255 / .9) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2311241c' stroke-width='1.6'%3E%3Cpath d='M6 2H2v4M10 2h4v4M6 14H2v-4M10 14h4v-4'/%3E%3C/svg%3E") center / 16px no-repeat;
+  transition: transform var(--k-press) var(--k-out); }
+@media (hover: hover) { .zoom:hover::after { transform: scale(1.08); } }
+.zoom:active::after { transform: scale(.94); }
+.zoom:focus-visible { outline-offset: -3px; }
+.sheet { padding: 0; border: 0; background: transparent; max-width: min(92vw, 1080px); max-height: 92svh; overflow: visible; color: #fff; }
+.sheet::backdrop { background: rgb(6 19 13 / .94); }
+.sheet[open]::backdrop { animation: sheet-dim 300ms var(--k-out); }
+.sheet.closing::backdrop { opacity: 0; transition: opacity 260ms var(--k-out); }
+@keyframes sheet-dim { from { opacity: 0; } }
+.sheet-fig { margin: 0; display: grid; gap: 14px; justify-items: start; }
+.sheet-fig img { display: block; max-width: min(92vw, 1080px); max-height: 80svh; width: auto; height: auto; transform-origin: 0 0; }
+.sheet-fig figcaption { font-size: 1rem; color: #d5e2db; }
+.sheet.closing figcaption { opacity: 0; }
+.sheet-x { position: absolute; top: -56px; right: 0; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid rgb(255 255 255 / .5);
+  background: transparent; color: #fff; cursor: pointer; }
+.sheet-x svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 1.8; fill: none; }
+@media (hover: hover) { .sheet-x:hover { background: #fff; color: var(--night); } }
+@media (max-width: 640px) { .sheet-x { top: auto; bottom: -60px; } }
+@media (prefers-reduced-motion: reduce) { .sheet[open]::backdrop { animation: none; } .zoom::after { transition: none; } }

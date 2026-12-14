@@ -47,7 +47,9 @@ async function check(url) {
     try { name = JSON.parse(fs.readFileSync(path.join(ROOT, 'sites', slug + '.json'), 'utf8')).deployName || name; } catch {}
     const dir = path.join(DEPLOY, name);
     copyDir(src, dir);
-    const vercel = process.platform === 'win32' ? 'vercel.cmd' : 'vercel';
+    // the global CLI if installed, else npx (VERCEL_BIN overrides)
+    const hasGlobal = (() => { try { execFileSync(process.platform === 'win32' ? 'where' : 'which', ['vercel'], { stdio: 'ignore' }); return true; } catch { return false; } })();
+    const vercel = process.env.VERCEL_BIN || (hasGlobal ? (process.platform === 'win32' ? 'vercel.cmd' : 'vercel') : 'npx --yes vercel@latest');
     let out = '';
     try {
       out = execFileSync(vercel, ['deploy', '--prod', '--yes'], { cwd: dir, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], shell: process.platform === 'win32' });   // run inside the folder: the project path has spaces

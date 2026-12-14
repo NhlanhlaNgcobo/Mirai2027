@@ -9,17 +9,15 @@
 </header>
 
 <main id="main">
-<section class="hero k-poster" data-scrim="top" data-hero data-fix="headline value-prop title mobile" aria-labelledby="hero-h">
+<section class="hero k-poster" data-scrim="left" data-hero data-fix="headline value-prop title mobile" aria-labelledby="hero-h">
   <div class="k-bg k-settle">{{pic:smoke}}</div>
   <div class="k-scrim"></div>
-  <div class="plate">
-    <div class="plate-in">
-      <h1 id="hero-h" data-enter style="--d:0">Hubbly wholesale and retail in Durban</h1>
-      <p class="hero-fact" data-enter style="--d:90">Pipes, tobacco, charcoal and accessories at 86 Bertha Mkhize Street, Durban.</p>
-      <div class="acts" data-enter style="--d:160">
-        <a class="b b-white k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
-        <a class="b b-ink k-press" href="#enquire">Send an enquiry</a>
-      </div>
+  <div class="k-wrap hero-in">
+    <h1 id="hero-h" data-enter style="--d:0">Hubbly wholesale and retail in Durban</h1>
+    <p class="hero-fact" data-enter style="--d:90">Pipes, tobacco, charcoal and accessories at 86 Bertha Mkhize Street, Durban.</p>
+    <div class="acts" data-enter style="--d:160">
+      <a class="b b-red k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
+      <a class="b b-glass k-press" href="#enquire">Send an enquiry</a>
     </div>
   </div>
 </section>
@@ -91,14 +89,49 @@
 </section>
 
 <section class="brands k-poster" id="more" data-scrim="left" data-fix="brands" aria-labelledby="brands-h">
-  <div class="k-bg k-drift">{{pic:leaves}}</div>
+  <div class="k-bg">{{pic:leaves}}</div>
   <div class="k-scrim"></div>
   <div class="k-wrap brands-in">
     <h2 id="brands-h">Brands on our shelves</h2>
     <p class="brands-lead">Pipes, tobacco and charcoal from the names hubbly smokers ask for.</p>
-    <ul class="names">
-      <li>Al-Fakher</li><li>Afzal</li><li>Amaren</li><li>El-Nakhla</li><li>Lemby</li>
-    </ul>
+    <div class="bx">
+      <div class="names" role="tablist" aria-label="Brands" aria-orientation="vertical">
+        <button type="button" role="tab" id="bt-1" aria-controls="bp-1" aria-selected="true">Al-Fakher</button>
+        <button type="button" role="tab" id="bt-2" aria-controls="bp-2" aria-selected="false" tabindex="-1">Afzal</button>
+        <button type="button" role="tab" id="bt-3" aria-controls="bp-3" aria-selected="false" tabindex="-1">Amaren</button>
+        <button type="button" role="tab" id="bt-4" aria-controls="bp-4" aria-selected="false" tabindex="-1">El-Nakhla</button>
+        <button type="button" role="tab" id="bt-5" aria-controls="bp-5" aria-selected="false" tabindex="-1">Lemby</button>
+      </div>
+      <div class="panels">
+        <div class="bp on" role="tabpanel" id="bp-1" aria-labelledby="bt-1">
+          <p class="bp-h">From Al-Fakher we stock</p>
+          <ul><li>Glass, ceramic and LED-light pipes</li><li>Hubbly tobacco, in a wide range of flavours</li><li>Instant-lite charcoal</li></ul>
+          <div class="bp-goods">{{pic:t-apple}}{{pic:c-fakher}}</div>
+          <button type="button" class="ask k-press" data-ask="Al-Fakher products">Ask about Al-Fakher</button>
+        </div>
+        <div class="bp" role="tabpanel" id="bp-2" aria-labelledby="bt-2" hidden>
+          <p class="bp-h">From Afzal we stock</p>
+          <ul><li>Hubbly tobacco, in a wide range of flavours</li></ul>
+          <button type="button" class="ask k-press" data-ask="Afzal tobacco">Ask about Afzal</button>
+        </div>
+        <div class="bp" role="tabpanel" id="bp-3" aria-labelledby="bt-3" hidden>
+          <p class="bp-h">From Amaren we stock</p>
+          <ul><li>Hubbly tobacco, in a wide range of flavours</li><li>Instant-lite charcoal</li><li>Natural coconut shell charcoal</li></ul>
+          <div class="bp-goods">{{pic:c-coconut}}</div>
+          <button type="button" class="ask k-press" data-ask="Amaren products">Ask about Amaren</button>
+        </div>
+        <div class="bp" role="tabpanel" id="bp-4" aria-labelledby="bt-4" hidden>
+          <p class="bp-h">From El-Nakhla we stock</p>
+          <ul><li>Hubbly tobacco, in a wide range of flavours</li></ul>
+          <button type="button" class="ask k-press" data-ask="El-Nakhla tobacco">Ask about El-Nakhla</button>
+        </div>
+        <div class="bp" role="tabpanel" id="bp-5" aria-labelledby="bt-5" hidden>
+          <p class="bp-h">From Lemby we stock</p>
+          <ul><li>Hubbly tobacco, in a wide range of flavours</li></ul>
+          <button type="button" class="ask k-press" data-ask="Lemby tobacco">Ask about Lemby</button>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 

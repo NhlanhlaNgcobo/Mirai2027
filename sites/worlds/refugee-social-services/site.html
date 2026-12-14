@@ -9,23 +9,21 @@
 </header>
 
 <main id="main">
-<section class="hero" data-hero data-fix="headline value-prop title mobile">
-  <div class="hero-photo k-settle">{{pic:class}}</div>
-  <div class="k-wrap hero-grid">
-    <div class="plate">
-      <h1 data-enter style="--d:0">Help for refugees and asylum seekers in <span class="nw">KwaZulu-Natal</span></h1>
-      <div class="plate-text" data-enter style="--d:90">
-        <p class="plate-lede">Orientation, counselling, referrals, language classes and child protection, in Durban and Pietermaritzburg.</p>
-        <p class="plate-when">New here? Come to orientation on
-          <span class="ring">Mondays at 08:30<svg class="pen" viewBox="0 0 220 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M34 14 C 86 2, 190 4, 210 30 C 226 54, 180 76, 110 76 C 46 76, 6 64, 8 40 C 10 22, 40 10, 92 8"/></svg></span>
-          at our Durban office.</p>
-      </div>
+<section class="hero k-poster" data-scrim="left" data-hero data-fix="headline value-prop title mobile" aria-labelledby="h1">
+  <div class="k-bg k-settle">{{video:canopy}}</div>
+  <div class="k-scrim"></div>
+  <div class="k-wrap hero-in">
+    <div class="hero-copy">
+      <h1 id="h1" data-enter style="--d:0">Help for refugees and asylum seekers in <span class="nw">KwaZulu-Natal</span></h1>
+      <p class="hero-lede" data-enter style="--d:90">Orientation, counselling, referrals, language classes and child protection, in Durban and Pietermaritzburg.</p>
+      <p class="hero-when" data-enter style="--d:160">New here? Come to orientation on
+        <span class="ring">Mondays at 08:30<svg class="pen" viewBox="0 0 220 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M34 14 C 86 2, 190 4, 210 30 C 226 54, 180 76, 110 76 C 46 76, 6 64, 8 40 C 10 22, 40 10, 92 8"/></svg></span>
+        at our Durban office.</p>
       <div class="acts" data-enter style="--d:230">
-        <a class="b b-ink k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
-        <a class="b b-line k-press" href="#enquire">Send a message</a>
+        <a class="b b-orange k-press" href="{{tel}}" data-fix="call phone">Call {{phone}}</a>
+        <a class="b b-ghost k-press" href="#enquire">Send a message</a>
       </div>
     </div>
-    <p class="hero-cap">An English class at our Durban office.</p>
   </div>
 </section>
 
@@ -33,6 +31,7 @@
   <div class="k-wrap start-in">
     <h2 id="start-h">Start with an orientation session</h2>
     <p class="start-lead">For new and returning refugees and asylum seekers. You learn your rights and responsibilities in South Africa, and how to reach the services you need.</p>
+    <figure class="start-pic k-curtain">{{pic:class}}<figcaption>An English class at our Durban office.</figcaption></figure>
     <ul class="times">
       <li>
         <p class="t-day">Monday</p>
@@ -54,17 +53,40 @@
       <h2>How we help</h2>
       <p>Our services are for asylum seekers and refugees, with a focus on the most vulnerable: children, youth, older people, people with disabilities or chronic illness, single parents and newcomers.</p>
     </div>
-    <ul class="svc">
-      <li><h3>Orientation and information</h3><p>For new and returning refugees and asylum seekers. Mondays at 08:30 at our Durban office, and Wednesdays at 10:00 at the MCC Office, Project Gateway, 4 Burger Street, Pietermaritzburg.</p></li>
-      <li><h3>Counselling and support</h3><p>For people who have lived through grief and trauma, family crisis, or any form of violence.</p></li>
-      <li><h3>Intake and screening</h3><p>A full assessment, so we can plan the right services for you.</p></li>
-      <li><h3>Referrals</h3><p>To hospitals, schools, legal service providers, government departments and other NGOs.</p></li>
-      <li><h3>Language classes</h3><p>English for adults and for children out of school. French for secondary school learners.</p></li>
-      <li><h3>Skills training</h3><p>Vocational courses such as cosmetology, hospitality and care-giving, plus craft development.</p></li>
-      <li><h3>School and health access</h3><p>Help getting children into primary and secondary school, and getting health care.</p></li>
-      <li><h3>Child protection</h3><p>Services for orphans and for unaccompanied and separated children, including help with documents.</p></li>
-      <li><h3>Life skills for young people</h3><p>For youth at risk and for newly arrived asylum seekers and refugees.</p></li>
-    </ul>
+    <div class="svc-tabs" data-tabs>
+      <div class="tabs" role="tablist" aria-label="Kinds of help">
+        <button class="tab" type="button" role="tab" id="tab-start" aria-controls="panel-start" aria-selected="true">Getting started</button>
+        <button class="tab" type="button" role="tab" id="tab-care" aria-controls="panel-care" aria-selected="false" tabindex="-1">Care and protection</button>
+        <button class="tab" type="button" role="tab" id="tab-learn" aria-controls="panel-learn" aria-selected="false" tabindex="-1">Learning and work</button>
+        <span class="tab-ink" aria-hidden="true"></span>
+      </div>
+      <div class="panels">
+        <div class="panel" role="tabpanel" id="panel-start" aria-labelledby="tab-start">
+          <h3 class="panel-h">Getting started</h3>
+          <ul class="svc">
+            <li><h4>Orientation and information</h4><p>For new and returning refugees and asylum seekers. Mondays at 08:30 at our Durban office, and Wednesdays at 10:00 at the MCC Office, Project Gateway, 4 Burger Street, Pietermaritzburg.</p></li>
+            <li><h4>Intake and screening</h4><p>A full assessment, so we can plan the right services for you.</p></li>
+            <li><h4>Referrals</h4><p>To hospitals, schools, legal service providers, government departments and other NGOs.</p></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-care" aria-labelledby="tab-care">
+          <h3 class="panel-h">Care and protection</h3>
+          <ul class="svc">
+            <li><h4>Counselling and support</h4><p>For people who have lived through grief and trauma, family crisis, or any form of violence.</p></li>
+            <li><h4>Child protection</h4><p>Services for orphans and for unaccompanied and separated children, including help with documents.</p></li>
+            <li><h4>School and health access</h4><p>Help getting children into primary and secondary school, and getting health care.</p></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-learn" aria-labelledby="tab-learn">
+          <h3 class="panel-h">Learning and work</h3>
+          <ul class="svc">
+            <li><h4>Language classes</h4><p>English for adults and for children out of school. French for secondary school learners.</p></li>
+            <li><h4>Skills training</h4><p>Vocational courses such as cosmetology, hospitality and care-giving, plus craft development.</p></li>
+            <li><h4>Life skills for young people</h4><p>For youth at risk and for newly arrived asylum seekers and refugees.</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
     <div class="words">
       <h3>Two words we use</h3>
       <dl>

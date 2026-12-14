@@ -66,8 +66,23 @@ for (const slug of process.argv.slice(2)) {
     if (i.alt && new RegExp(`\\b${nm}\\b`, 'i').test(i.alt)) fail('mood image alt claims the client', `${i.name}: ${i.alt}`);
   }
   if (mood.length && !/class="k-credits"/.test(site)) fail('mood images but no credits line', '');
+  // background loop videos: credited, within budget, pausable, poster present
+  for (const v of meta.videos || []) {
+    if (v.mood && (!v.credit || !v.credit.licence || !v.credit.page)) fail('mood video without source/licence', v.name);
+    if (v.mood && v.alt) {
+      const nm = (c.name.split(/[\s.&]+/).find(t => t.length > 3 && !/^(the|and)$/i.test(t)) || c.name).replace(/[.*+?^${}()|[\]\\]/g, '\\  const hero = (meta.images || []).find(i => i.priority);');
+      if (new RegExp(`\\b${nm}\\b`, 'i').test(v.alt)) fail('mood video alt claims the client', `${v.name}: ${v.alt}`);
+    }
+    if (!new RegExp(`data-src="assets/${v.name}\\.(webm|mp4)`).test(site)) fail('video in world.json but not on the page', v.name);
+    const kb = f => fs.existsSync(path.join(dist, 'assets', f)) ? fs.statSync(path.join(dist, 'assets', f)).size / 1024 : NaN;
+    const desk = Math.max(kb(v.name + '.mp4'), kb(v.name + '.webm')), mob = Math.max(kb(v.name + '-m.mp4'), kb(v.name + '-m.webm'));
+    if (!(desk <= 2560)) fail('desktop video over 2.5 MB', `${v.name}: ${Math.round(desk)} KB`);
+    if (!(mob <= 1024)) fail('phone video over 1 MB', `${v.name}: ${Math.round(mob)} KB`);
+    if (!fs.existsSync(path.join(dist, 'assets', v.name + '-poster-768.avif')) && !fs.existsSync(path.join(dist, 'assets', v.name + '-poster-640.avif'))) warn('video poster missing', v.name);
+  }
+  if ((meta.videos || []).some(v => v.mood) && !/class="k-credits"/.test(site)) fail('mood video but no credits line', '');
   const hero = (meta.images || []).find(i => i.priority);
-  if (meta.kit && !hero) warn('no priority (LCP) image set', '');
+  if (meta.kit && !hero && !(meta.videos || []).some(v => v.priority)) warn('no priority (LCP) image set', '');
   if (hero) {
     const f = path.join(dist, 'assets', `${hero.name}-768.avif`);
     if (fs.existsSync(f) && fs.statSync(f).size > 180 * 1024) fail('hero over 180 KB on mobile', `${Math.round(fs.statSync(f).size / 1024)} KB`);

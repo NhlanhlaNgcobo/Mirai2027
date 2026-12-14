@@ -6,7 +6,13 @@
 
   // The street index: picking a street number shows that hotel (tabs, with arrow keys between numbers).
   var tabs = [].slice.call(document.querySelectorAll('.streets [role="tab"]'));
+  var panels = document.querySelector('.panels'), cur = tabs.filter(function (t) { return t.getAttribute('aria-selected') === 'true'; })[0], leaveT;
   function pick(tab, focus) {
+    var from = cur && document.getElementById(cur.getAttribute('aria-controls'));
+    if (panels && cur) panels.style.setProperty('--dir', tabs.indexOf(tab) > tabs.indexOf(cur) ? 1 : -1);
+    document.querySelectorAll('.hotel.leave').forEach(function (p) { p.classList.remove('leave'); });
+    if (from && cur !== tab) { from.classList.add('leave'); clearTimeout(leaveT); leaveT = setTimeout(function () { from.classList.remove('leave'); }, 380); }
+    cur = tab;
     tabs.forEach(function (t) {
       var on = t === tab, p = document.getElementById(t.getAttribute('aria-controls'));
       t.setAttribute('aria-selected', on ? 'true' : 'false');

@@ -1,6 +1,7 @@
-/* Project Empower, premium rebuild (sites/PREMIUM-WORKFLOW.md).
-   The logo is a brown hill with two trees and a sun. The first screen is that picture made real:
-   first light behind thornveld in northern KZN (mood photo), the type set in the dark land below.
+/* Project Empower, premium rebuild (sites/PREMIUM-WORKFLOW.md), upgraded 13 Dec 2026 with a P12b video hero.
+   The logo is a brown hill with two trees and a sun. The first screen is that picture in motion:
+   tall grass moving against a low sun (mood video, place and light only, no people), the type set
+   on the dark side over a scrim in the logo brown. Their own session photos open into a full sheet.
    Then the circle: their own panoramic photos of sessions, used at full width as the record of the
    field. Source Serif 4 for display and statements, Source Sans 3 for reading and controls.
    Brand green #8ca629 is the single accent (buttons, rules, picks); the logo's brown carries the
@@ -65,17 +66,35 @@
 @media (hover: hover) { .top-call:hover { background: #fff; color: var(--earth); border-color: #fff; } }
 
 /* ---------- hero: Poster. Sky above, the dark land below carries the type ---------- */
-.hero.k-poster { --scrim: .78; --k-scrim-end: 66%; --k-poster-h: max(700px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 64% 40%; background: var(--earth); }
-.hero .k-bg img { object-position: 60% 0%; }
-.hero .k-scrim::after { content: ""; position: absolute; inset: 0; background: radial-gradient(58% 52% at 20% 60%, rgb(29 17 8 / .68), transparent 72%); }
-.hero-in { align-self: end; padding-top: 280px; padding-bottom: 150px; }
+.hero.k-poster { --scrim: .9; --k-scrim-end: 66%; --k-poster-h: max(700px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 64% 40%; background: var(--earth); }
+.hero .k-bg { overflow: hidden; }
+.hero { --k-vt-top: 124px; --k-vt-right: 24px; }
+.hero h1, .hero-fact { text-shadow: 0 1px 28px rgb(29 17 8 / .4); }
+.hero .k-scrim::after { content: ""; position: absolute; inset: 0; background: radial-gradient(58% 52% at 20% 60%, rgb(29 17 8 / .6), transparent 72%), linear-gradient(transparent 62%, rgb(29 17 8 / .7)); }
+.hero-in { align-self: end; margin-top: 280px; padding-bottom: 150px; }
 .hero h1 { font-size: clamp(3rem, 4.8vw, 4.6rem); line-height: 1.02; letter-spacing: -0.025em; max-width: 12.5em; font-variation-settings: "opsz" 60; }
 .hero-fact { margin-top: 24px; max-width: 50ch; font-size: clamp(1.1rem, 1.35vw, 1.28rem); color: #f1eadf; }
 .hero .acts { margin-top: 32px; }
 
 /* ---------- the circle: their own panorama rises over the hero's edge ---------- */
 .circle { position: relative; z-index: 2; margin-top: -104px; }
-.circle img { width: 100%; height: auto; aspect-ratio: 1500 / 440; object-fit: cover; box-shadow: 0 40px 70px -40px rgb(29 17 8 / .55); }
+.circle img { width: 100%; height: auto; aspect-ratio: 1500 / 440; object-fit: cover; }
+/* morphing sheet (motion-primitives morphing-dialog, rebuilt): on phones their own panoramas are cropped to 16:11,
+   so "See the whole photo" opens the full picture, panned sideways. Desktop already shows them whole. */
+[data-sheet] { position: relative; }
+.see { position: absolute; right: 14px; top: 14px; z-index: 2; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 0; border-radius: 3px; cursor: pointer;
+  background: rgb(29 17 8 / .72); color: #fff; font: 700 .98rem/1 var(--sans); }
+.see svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+@media (hover: hover) { .see { opacity: .88; transition: opacity var(--k-ui) var(--k-out), background-color var(--k-ui) var(--k-out); } [data-sheet]:hover .see { opacity: 1; background: var(--earth); } }
+.sheet { width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; color: #fff; overflow: hidden; }
+.sheet::backdrop { background: rgb(29 17 8 / .97); }
+@media (min-width: 701px) { .see { display: none; } }
+.sheet-in { height: 100%; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 16px; padding: 20px clamp(16px, 4vw, 56px) 28px; box-sizing: border-box; }
+.sheet-x { justify-self: end; min-height: 48px; padding: 0 20px; border: 2px solid rgb(255 255 255 / .7); border-radius: 3px; background: transparent; color: #fff; font: 700 1rem/1 var(--sans); cursor: pointer; }
+.sheet-pic { overflow-x: auto; overflow-y: hidden; display: grid; align-items: center; overscroll-behavior: contain; scrollbar-width: thin; }
+.sheet-pic img { height: auto; max-height: 100%; width: 100%; object-fit: contain; transform-origin: 0 0; }
+.sheet p { max-width: 64ch; color: #efe8dc; font: 400 1.2rem/1.5 var(--serif); }
+@media (max-width: 700px) { .sheet-pic img { width: auto; max-width: none; height: min(62svh, 100%); } }
 .circle figcaption, .outdoor figcaption, .tables figcaption { margin-top: 12px; font-size: .95rem; color: var(--text-2); }
 
 /* ---------- our work: a record, oldest first, with the trial set large where it falls ---------- */
@@ -205,10 +224,10 @@
   .brand img { height: 50px; }
   .top-call { margin-top: 14px; padding: 10px 14px; font-size: .98rem; }
   .top-call-l { display: none; }
-  .hero.k-poster { --k-poster-h: auto; --scrim: .92; --k-scrim-end: 88%; }
+  .hero.k-poster { --k-poster-h: auto; --scrim: .94; --k-scrim-end: 90%; --k-scrim-dir: 0deg; --k-vt-top: 96px; --k-vt-right: 16px; }
   .hero .k-bg img { object-position: 64% 50%; }
   .hero .k-scrim::after { background: radial-gradient(95% 42% at 35% 52%, rgb(29 17 8 / .7), transparent 78%); }
-  .hero-in { padding-top: 226px; padding-bottom: 28px; }
+  .hero-in { margin-top: 226px; padding-bottom: 28px; }
   .hero h1 { font-size: clamp(2.35rem, 10vw, 2.8rem); line-height: 1.04; }
   .hero-fact { margin-top: 14px; font-size: 1.03rem; line-height: 1.5; }
   .hero .acts { margin-top: 20px; gap: 10px; }

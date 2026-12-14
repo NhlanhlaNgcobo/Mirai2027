@@ -18,7 +18,10 @@ const sharp = require('sharp');
 const ROOT = path.join(__dirname, '..', '..');
 const DIST = path.join(ROOT, 'sites-dist');
 const PRICING = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'miraistack-pricing.json'), 'utf8'));
-const MS_LOGO = 'C:/Users/user/Desktop/Miraistack/Miraistack Logo/logo.png';
+// The full-size logo lives on the original build machine; fall back to the copy in the repo.
+const MS_LOGO = [process.env.MIRAISTACK_LOGO, 'C:/Users/user/Desktop/Miraistack/Miraistack Logo/logo.png', path.join(ROOT, 'sites', 'assets', 'miraistack-logo.png')]
+  .find(p => p && fs.existsSync(p));
+const { stageVideo, videoHtml } = require('./kit/video');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36';
 
 // ---------- colour --------------------------------------------------------
@@ -177,11 +180,12 @@ function picture(a, name, attrs = '') {
   return `<picture class="k-pic"><source type="image/avif" srcset="${ss('avif')}" sizes="${esc(sizes)}"><img src="assets/${name}-${mid.w}.webp" srcset="${ss('webp')}" sizes="${esc(sizes)}" width="${x.w}" height="${x.h}" alt="${esc(m.alt || '')}" decoding="async"${load}${style}${attrs ? ' ' + attrs.trim() : ''}></picture>`;
 }
 function credits(c, w) {
-  const mood = (w.images || []).filter(i => i.mood && i.credit);
+  const mood = [...(w.images || []), ...(w.videos || [])].filter(i => i.mood && i.credit);
   if (!mood.length) return '';
+  const anyVideo = (w.videos || []).some(v => v.mood);
   const item = i => `${esc(i.credit.what)} by ${esc(i.credit.by)}, <a href="${esc(i.credit.page)}" rel="noopener">${esc(i.credit.licence)}</a>${i.credit.via ? `, via ${esc(i.credit.via)}` : ''}`;
   const own = (w.images || []).some(i => !i.mood);
-  return `<p class="k-credits">Mood photography, not of ${esc(c.name)}: ${mood.map(item).join('; ')}.${own ? ` All other photos are from ${esc(c.domain)}.` : ''}</p>`;
+  return `<p class="k-credits">Mood ${anyVideo ? 'video and photography' : 'photography'}, not of ${esc(c.name)}: ${mood.map(item).join('; ')}.${own ? ` All other photos are from ${esc(c.domain)}.` : ''}</p>`;
 }
 
 // ---------- page ------------------------------------------------------------
@@ -409,7 +413,7 @@ function loadWorld(slug) {
   if (!fs.existsSync(path.join(d, 'site.html'))) return null;
   const rd = f => fs.existsSync(path.join(d, f)) ? fs.readFileSync(path.join(d, f), 'utf8') : '';
   const meta = rd('world.json') ? JSON.parse(rd('world.json')) : {};
-  return { html: rd('site.html'), css: rd('world.css'), js: rd('world.js'), head: rd('head.html'), images: meta.images || [], kit: !!meta.kit, grade: meta.grade };
+  return { html: rd('site.html'), css: rd('world.css'), js: rd('world.js'), head: rd('head.html'), images: meta.images || [], videos: meta.videos || [], kit: !!meta.kit, grade: meta.grade };
 }
 
 function renderWorld(c, a, w, x) {
@@ -427,6 +431,7 @@ function renderWorld(c, a, w, x) {
     .replace(/\{\{asset:([\w-]+)\}\}/g, (m, n) => a[n] ? a[n].file : `assets/${n}.webp`)
     .replace(/\{\{size:([\w-]+)\}\}/g, (m, n) => a[n] ? `width="${a[n].w}" height="${a[n].h}"` : '')
     .replace(/\{\{pic:([\w-]+)((?:\s[^}]*)?)\}\}/g, (m, n, attrs) => picture(a, n, attrs || ''))
+    .replace(/\{\{video:([\w-]+)((?:\s[^}]*)?)\}\}/g, (m, n, attrs) => videoHtml(a, n, attrs || '', esc))
     .replace(/\{\{credits\}\}/g, () => credits(c, w))
     .replace(/\{\{formmsg\}\}/g, `<p class="form-msg" role="status" tabindex="-1" hidden>Preview only: nothing was sent. On the live site this goes straight to ${esc(poss(c.name))} inbox.</p>`);
   return `<!doctype html>
@@ -486,9 +491,14 @@ async function build(packFile) {
       try { a[img.name] = w.kit ? await stageSet(img, adir, w.grade) : await stageImage(img.src, adir, img.name, img.width || 1600, img.crop); }
       catch (e) { console.warn(`  ! ${c.slug}: world image ${img.name} failed (${e.message})`); }
     }
+    for (const v of (w.videos || [])) {
+      if (!w.kit) { console.warn(`  ! ${c.slug}: videos need "kit": true`); break; }
+      try { a[v.name] = await stageVideo(v, adir, w.grade, stageSet); console.log(`  video ${v.name}: desktop ${Math.round(a[v.name].bytes.desk / 1024)} KB, phone ${Math.round(a[v.name].bytes.mob / 1024)} KB`); }
+      catch (e) { console.warn(`  ! ${c.slug}: video ${v.name} failed (${e.message})`); }
+    }
     if (w.kit) {
       for (const f of ['kit.css', 'kit.js']) fs.copyFileSync(path.join(__dirname, 'kit', f), path.join(out, f));
-      const mood = w.images.filter(i => i.mood);
+      const mood = [...w.images, ...w.videos].filter(i => i.mood);
       fs.writeFileSync(path.join(out, 'assets', 'CREDITS.txt'), mood.length ? mood.map(i => `${i.name}: ${i.credit?.what} by ${i.credit?.by}, ${i.credit?.licence} (${i.credit?.licenceUrl || ''}), source ${i.credit?.page}. Used for mood only; not ${c.name}'s premises, staff or work.`).join('\n') + '\n' : `All photos are from ${c.domain}.\n`);
     }
     fs.copyFileSync(path.join(__dirname, 'shell.css'), path.join(out, 'shell.css'));

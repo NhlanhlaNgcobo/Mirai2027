@@ -57,27 +57,32 @@
 .top-call { font: 700 1.02rem/1 var(--sans); text-decoration: none; padding: 14px 20px; border-radius: 3px; background: var(--blue); color: #fff; font-variant-numeric: tabular-nums; }
 @media (hover: hover) { .top-call:hover { background: #fff; color: var(--navy); } }
 
-/* ---------- hero: Poster, the city at night, type over the dark water ---------- */
-.hero { --scrim: .92; --k-scrim-end: 66%; --k-poster-h: max(660px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 30% 45%; background: var(--night); }
-.hero .k-bg img { object-position: 28% 40%; }
+/* ---------- hero: Poster over a loop of city offices at dusk, windows lit (mood footage); type bottom left ---------- */
+.hero { --k-vt-top: 112px; --k-vt-right: max(var(--k-gutter), calc((100vw - var(--k-wrap)) / 2)); --k-poster-h: max(660px, calc(100svh - var(--bar-h, 52px))); --k-settle-origin: 30% 45%; background: var(--night); }
 /* localised scrim: the kit's bottom fade plus a pool of ink behind the headline, never a blanket */
 .hero .k-scrim { background:
-  radial-gradient(ellipse 62% 70% at 0% 88%, color-mix(in oklab, var(--ink) 74%, transparent), transparent 72%),
+  linear-gradient(180deg, color-mix(in oklab, var(--ink) 70%, transparent), transparent 200px),
+  linear-gradient(90deg, color-mix(in oklab, var(--ink) 80%, transparent) 0%, color-mix(in oklab, var(--ink) 55%, transparent) 40%, transparent 64%),
   linear-gradient(0deg, color-mix(in oklab, var(--ink) 92%, transparent) 0%, color-mix(in oklab, var(--ink) 50%, transparent) 30%, transparent 66%); }
+.hero h1, .hero-fact { text-shadow: 0 1px 22px rgb(6 20 35 / .6); }
+.hero-in, .hero-copy, .hero .acts { pointer-events: none; }
+.hero-copy > *, .hero .acts > * { pointer-events: auto; }
 .hero-in { align-self: end; padding-top: 140px; padding-bottom: clamp(64px, 11vh, 120px); }
 .hero-copy { max-width: min(780px, 56%); }
 .hero h1 { font-size: clamp(2.6rem, 5.2vw, 5rem); font-weight: 800; line-height: 1.0; letter-spacing: -0.026em; }
 .h1-run { display: block; margin-top: .14em; font-weight: 640; font-size: .62em; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: #e6eef5; }
 .hero-fact { margin-top: 22px; max-width: 46ch; font-size: clamp(1.08rem, 1.3vw, 1.25rem); color: #d9e4ee; }
 .hero .acts { margin-top: 30px; }
-.hero-ask { display: none; }
 
-/* ---------- the enquiry form, laid over the photo's lower right ---------- */
-.ask-sec { position: relative; z-index: 4; margin-top: clamp(-440px, -46vh, -340px); pointer-events: none; }
+
+/* ---------- the enquiry form: its own night band under the hero, never over the video ---------- */
+.ask-sec { background: var(--night); padding: clamp(56px, 6vw, 88px) 0; }
 .ask-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-.ask { grid-column: 2; pointer-events: auto; background: var(--paper); padding: 30px 32px 30px; border-top: 6px solid var(--blue); box-shadow: 0 50px 90px -50px rgb(6 20 35 / .7);
+.ask { grid-column: 1 / -1; background: var(--paper); padding: clamp(28px, 3vw, 44px); border-top: 6px solid var(--blue); grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: clamp(32px, 4vw, 64px); align-items: start;
   display: grid; gap: 16px; scroll-margin-top: calc(var(--bar-h, 52px) + 24px); }
-.ask h2 { font-size: clamp(1.6rem, 2.2vw, 2rem); letter-spacing: -0.025em; }
+.ask > h2, .ask > .ask-note { grid-column: 1; } .ask > .fields, .ask > .b, .ask > :not(h2):not(.ask-note):not(.fields):not(.b) { grid-column: 2; }
+.ask > .fields { grid-row: 1 / span 3; } 
+.ask h2 { font-size: clamp(1.9rem, 2.8vw, 2.6rem); letter-spacing: -0.025em; }
 .ask-note { margin-top: -8px; font-size: 1rem; color: var(--navy-2); }
 .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; }
 .ask label { display: grid; gap: 6px; font-weight: 650; font-size: .98rem; }
@@ -85,7 +90,7 @@
 .ask :is(input, select):focus-visible { border-color: var(--blue); outline-offset: 1px; }
 .ask .b { width: 100%; }
 .ask.flash { animation: cp-flash 1300ms var(--k-out) 1; }
-@keyframes cp-flash { 0% { box-shadow: 0 0 0 0 var(--blue); } 30% { box-shadow: 0 0 0 6px var(--blue); } 100% { box-shadow: 0 50px 90px -50px rgb(6 20 35 / .7); } }
+@keyframes cp-flash { 0% { box-shadow: 0 0 0 0 var(--blue); } 30% { box-shadow: 0 0 0 6px var(--blue); } 100% { box-shadow: 0 0 0 0 transparent; } }
 
 /* ---------- our buildings: the square-metre scale ---------- */
 .bldgs { padding: clamp(88px, 9vw, 136px) 0 clamp(96px, 10vw, 152px); }
@@ -154,10 +159,10 @@
 .jhb-line { font: 800 clamp(1.8rem, 2.8vw, 2.6rem)/1.05 var(--sans); letter-spacing: -0.03em; margin-bottom: 28px; padding-top: 28px; border-top: 2px solid var(--navy); }
 .bldg-jhb .strip { height: clamp(200px, 19vw, 280px); }
 
-/* ---------- the harbour, as seen from the city (mood photo) ---------- */
+/* ---------- the harbour: the city centre at night across the bay (their own banner photo) ---------- */
 .harbour { --scrim: .86; --k-scrim-end: 60%; --k-poster-h: min(92svh, 900px); background: #13324f; color: #fff; }
-.harbour .k-bg img { object-position: 50% 4%; }
-.harbour-in { align-self: start; padding-top: clamp(64px, 8vw, 112px); display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 20px 64px; align-items: start; }
+.harbour .k-bg img { object-position: 50% 62%; }
+.harbour-in { align-self: end; padding-bottom: clamp(64px, 8vw, 112px); align-items: end; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 20px 64px; align-items: start; }
 .harbour h2 { font-size: clamp(2.6rem, 5vw, 4.6rem); max-width: 11ch; }
 .harbour-copy { padding-top: 8px; }
 .harbour-copy p { font-size: 1.15rem; max-width: 40ch; color: #eef4f9; }
@@ -224,7 +229,7 @@
   .hero-ask { display: inline-flex; }
   .ask-sec { margin-top: 0; pointer-events: auto; background: var(--night); padding: 0 0 48px; }
   .ask-grid { grid-template-columns: 1fr; }
-  .ask { grid-column: 1; box-shadow: none; }
+  .ask { grid-column: 1; grid-template-columns: 1fr; } .ask > * { grid-column: 1 !important; grid-row: auto !important; }
   .more-head, .harbour-in, .work-in, .about-in, .closing-in, .visit-in { grid-template-columns: 1fr; }
   .work-head { position: static; }
   .work-list li { grid-template-columns: 1fr; }
@@ -235,9 +240,8 @@
   .brand img { height: 32px; }
   .top-call { padding: 12px 14px; font-size: .98rem; }
   .hero { --k-poster-h: calc(100svh - var(--bar-h, 96px)); --scrim: .95; --k-scrim-end: 78%; }
-  .hero .k-bg img { object-position: 24% 50%; }
   .hero .k-scrim { background:
-    radial-gradient(ellipse 120% 52% at 20% 74%, color-mix(in oklab, var(--ink) 80%, transparent), transparent 74%),
+    linear-gradient(180deg, color-mix(in oklab, var(--ink) 72%, transparent), transparent 150px),
     linear-gradient(0deg, color-mix(in oklab, var(--ink) 95%, transparent) 0%, color-mix(in oklab, var(--ink) 62%, transparent) 36%, transparent 78%); }
   .hero-in { padding-top: 96px; padding-bottom: 24px; }
   .hero h1 { font-size: clamp(2.2rem, 10vw, 2.75rem); line-height: 1.02; }
@@ -287,4 +291,29 @@
 @media (prefers-reduced-motion: reduce) {
   .ask.flash { animation: none; }
   .marker { transition: opacity var(--k-ui) linear; }
+}
+
+/* phone: the pause button sits under the call button, clear of the copy */
+@media (max-width: 700px) { .hero { --k-vt-top: 84px; --k-vt-right: 12px; } }
+
+/* ---------- signature: an interior print opens into a full view (morphing dialog, vanilla port) ---------- */
+.thumb-open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; position: relative; }
+.thumb-open::after { content: ""; position: absolute; right: 8px; bottom: 8px; width: 34px; height: 34px; border-radius: 50%;
+  background: rgb(255 255 255 / .92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b2038' stroke-width='2.2'%3E%3Cpath d='M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7'/%3E%3C/svg%3E") center / 16px no-repeat;
+  box-shadow: 0 4px 14px rgb(6 20 35 / .25); transition: transform var(--k-ui) var(--k-out); }
+@media (hover: hover) { .thumb-open:hover::after { transform: scale(1.08); } }
+.thumb-open:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.viewer { padding: 0; border: 0; background: transparent; width: min(1180px, calc(100vw - 48px)); max-height: calc(100svh - 48px); overflow: visible; color: var(--navy); }
+.viewer::backdrop { background: rgb(6 16 28 / .82); }
+.viewer-in { background: var(--paper); display: grid; grid-template-rows: minmax(0, 1fr) auto; max-height: calc(100svh - 48px); box-shadow: 0 60px 120px -40px rgb(0 0 0 / .7); }
+.viewer-pic { overflow: hidden; background: var(--night); min-height: 0; }
+.viewer-pic img { display: block; width: 100%; height: 100%; max-height: calc(100svh - 200px); object-fit: contain; transform-origin: 50% 50%; }
+.viewer-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding: 22px 28px; border-top: 6px solid var(--blue); }
+.viewer-h { font-size: clamp(1.6rem, 2.4vw, 2.1rem); letter-spacing: -0.02em; }
+.viewer-cap { margin-top: 4px; color: var(--navy-2); font-size: 1rem; max-width: 60ch; }
+@media (max-width: 700px) {
+  .viewer { width: 100vw; max-width: 100vw; max-height: 100svh; margin: auto 0 0; }
+  .viewer-bar { padding: 18px 20px calc(18px + env(safe-area-inset-bottom)); }
+  .viewer-bar .acts { width: 100%; }
+  .viewer-bar .b { flex: 1 1 auto; }
 }

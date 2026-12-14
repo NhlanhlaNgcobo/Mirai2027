@@ -63,12 +63,13 @@
 .hero { background: var(--mist); padding-bottom: clamp(64px, 7vw, 96px); }
 .hero-photo { --scrim: .9; --k-scrim-end: 64%; --k-settle-origin: 70% 40%;
   --k-poster-h: clamp(600px, calc(100svh - var(--bar-h, 52px) - 84px + 40px), 940px); background-color: var(--deep); }
-.hero-photo .k-bg img { object-position: 50% 40%; }
+.hero-photo { --k-vt-top: 20px; --k-vt-right: var(--k-gutter); }
 .hero-photo > .k-scrim::after { content: ""; position: absolute; inset: 0;
   background: linear-gradient(0deg, rgb(12 35 65 / .55) 0%, rgb(12 35 65 / 0) 34%); }
-.hero-in { align-self: center; padding-top: 56px; padding-bottom: 190px; color: #fff; }
+.hero-in { align-self: center; padding-top: 56px; padding-bottom: 190px; color: #fff; pointer-events: none; }
+.hero-in :is(a, button) { pointer-events: auto; }
 .promise { font: italic 400 clamp(1.25rem, 1.6vw, 1.5rem)/1.2 var(--serif); color: #e4ecf6; }
-.hero h1 { margin-top: 14px; font-size: clamp(3rem, 5.6vw, 5.4rem); font-weight: 600; line-height: 1.02; max-width: 9.6em; letter-spacing: -0.02em; }
+.hero h1 { margin-top: 14px; font-size: clamp(3rem, 5.8vw, 5.6rem); font-weight: 600; line-height: 1.02; max-width: 9.6em; letter-spacing: -0.02em; text-shadow: 0 2px 28px rgb(12 35 65 / .45); }
 .hero-fact { margin-top: 22px; max-width: 40ch; font-size: clamp(1.1rem, 1.3vw, 1.25rem); color: #eef3f9; }
 .hero .acts { margin-top: 32px; }
 
@@ -78,7 +79,7 @@
   scroll-margin-top: calc(var(--bar-h, 52px) + 20px); }
 .desk-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 28px; }
 .desk h2 { font-size: clamp(1.7rem, 2.3vw, 2.1rem); font-weight: 600; }
-.desk-head p { color: var(--text-2); font-size: 1.02rem; max-width: 62ch; }
+.desk-head p { color: var(--text-2); font-size: 1.0625rem; max-width: 62ch; }
 .desk-fields { display: grid; grid-template-columns: 1fr 1fr 1.5fr 1fr auto; gap: 16px; align-items: end; margin-top: 22px; }
 .desk label { display: grid; gap: 6px; font-weight: 500; font-size: .98rem; }
 .desk :is(input, select) { min-height: 54px; width: 100%; padding: 0 14px; border: 1.5px solid #b8c6d8; border-radius: 6px; font: 400 1.05rem var(--sans); color: var(--text); background: #fff; }
@@ -120,6 +121,10 @@
 .js .hotel { grid-area: 1 / 1; }
 .js .hotel + .hotel { margin-top: 0; }
 .js .hotel:not(.on) { visibility: hidden; pointer-events: none; }
+/* transition panel: the next hotel slides in from the side of the street you moved towards, the last one slips out the other way */
+.js .hotel.leave { visibility: visible; }
+.js .hotel.leave .h-pic img { animation: h-out 360ms var(--k-out) both; }
+.js .hotel.leave .h-plate { animation: h-plate-out 260ms var(--k-out) both; }
 .h-pic { grid-column: 1 / 10; grid-row: 1; border-radius: 8px; overflow: hidden; background: var(--mist); }
 .h-pic img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .h-plate { grid-column: 9 / 13; grid-row: 1; position: relative; z-index: 1; margin-bottom: clamp(32px, 5vw, 64px); background: var(--navy); color: #fff;
@@ -130,8 +135,11 @@
 .h-plate .acts { margin-top: 26px; }
 .js .hotel.on.swap .h-pic img { animation: h-photo 520ms var(--k-out) both; }
 .js .hotel.on.swap .h-plate { animation: h-plate 420ms var(--k-out) 60ms both; }
-@keyframes h-photo { from { opacity: 0; transform: scale(1.025); } to { opacity: 1; transform: none; } }
-@keyframes h-plate { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.js .hotel.on { z-index: 1; }
+@keyframes h-photo { from { opacity: 0; transform: translateX(calc(var(--dir, 1) * 56px)); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes h-out { to { opacity: 0; transform: translateX(calc(var(--dir, 1) * -40px)); filter: blur(6px); } }
+@keyframes h-plate { from { opacity: 0; transform: translateX(calc(var(--dir, 1) * 24px)); } to { opacity: 1; transform: none; } }
+@keyframes h-plate-out { to { opacity: 0; } }
 
 /* ---------- rooms ---------- */
 .rooms { background: var(--mist); padding: clamp(112px, 12vw, 176px) 0 clamp(104px, 11vw, 160px); }
@@ -146,7 +154,7 @@
 .r-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
 .sl { font: 500 1.6rem/1.15 var(--serif); }
 .sz { align-self: center; font-weight: 500; color: var(--navy); font-variant-numeric: lining-nums; }
-.r-list li p { grid-column: 1 / -1; color: var(--text-2); }
+.r-list li p { grid-column: 1 / -1; color: var(--text-2); font-size: 1.0625rem; }
 .r-list .b { margin-top: 32px; }
 
 /* ---------- Wimpy Bayside ---------- */
@@ -159,9 +167,12 @@
 .w-call { display: inline-block; margin-top: 28px; font-weight: 500; color: var(--navy); text-underline-offset: 5px; text-decoration-thickness: 1.5px; font-size: 1.1rem; }
 
 /* ---------- the city at dusk (mood photo) ---------- */
-.city { --scrim: .82; --k-scrim-end: 58%; --k-poster-h: min(84svh, 760px); background-color: var(--deep); color: #fff; }
-.city .k-bg img { object-position: 50% 60%; }
-.city-in { align-self: start; padding-top: clamp(64px, 6vw, 88px); padding-bottom: 64px; }
+/* Place: their own West Street corner full-bleed with nothing on it; the words sit on the ink below, the heading overlapping the photo by a line */
+.city { background-color: var(--deep); color: #fff; padding-bottom: clamp(88px, 9vw, 128px); }
+.city-pic { position: relative; }
+.city-pic img { width: 100%; height: clamp(380px, 52vw, 760px); object-fit: cover; object-position: 50% 58%; }
+.city-pic::after { content: ""; position: absolute; inset: auto 0 0; height: 34%; background: linear-gradient(0deg, var(--deep), rgb(12 35 65 / 0)); pointer-events: none; }
+.city-in { position: relative; margin-top: calc(-1 * clamp(2.6rem, 4.6vw, 4.2rem) * .62); }
 .city h2 { font-size: clamp(2.6rem, 4.6vw, 4.2rem); }
 .city-lead { margin-top: 16px; font-size: 1.15rem; color: #e1e9f3; }
 .places { display: flex; flex-wrap: wrap; gap: 8px 0; margin-top: 10px; }
@@ -175,7 +186,7 @@
 .a-pic img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; }
 .a-copy h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); max-width: 14ch; }
 .a-line { margin-top: 24px; font: 400 clamp(1.4rem, 2vw, 1.75rem)/1.35 var(--serif); }
-.a-copy p + p { margin-top: 18px; color: var(--text-2); }
+.a-copy p + p { margin-top: 18px; color: var(--text-2); font-size: 1.125rem; }
 
 /* ---------- groups: the committed navy field ---------- */
 .groups { background: var(--navy); color: #fff; padding: clamp(104px, 11vw, 152px) 0; }
@@ -246,7 +257,6 @@
   .desk { border-bottom: 1px solid var(--line); }
   .hero-photo { --k-poster-h: calc(100svh - var(--bar-h, 96px) - 64px); --k-scrim-dir: 0deg; --scrim: .94; --k-scrim-end: 82%; }
   .hero-photo > .k-scrim::after { background: linear-gradient(0deg, rgb(12 35 65 / .6) 0%, rgb(12 35 65 / .72) 58%, rgb(12 35 65 / 0) 88%); }
-  .hero-photo .k-bg img { object-position: 64% 30%; }
   .hero-in { align-self: end; padding-top: 140px; padding-bottom: 22px; }
   .promise { font-size: 1.15rem; }
   .hero h1 { margin-top: 8px; font-size: clamp(2.3rem, 10.4vw, 2.75rem); line-height: 1.04; }
@@ -265,9 +275,9 @@
   .h-plate { margin: -40px 10px 0; padding: 24px 20px; }
   .h-plate .acts .b { flex: 1 1 100%; }
   .h-pic img { aspect-ratio: 4 / 3; }
-  .city { --k-poster-h: 600px; --scrim: .9; --k-scrim-end: 80%; }
+  .city-pic img { height: 340px; object-position: 62% 60%; }
   .city h2 { font-size: 2.3rem; }
-  .city .k-bg img { object-position: 30% 70%; }
+  .city-in { margin-top: -1.4rem; }
   .places { gap: 4px 0; }
   .places li { font-size: 1.2rem; padding-right: 12px; margin-right: 12px; }
   .facts { grid-template-columns: 1fr; gap: 2px; }
@@ -276,5 +286,6 @@
 @media (prefers-reduced-motion: reduce) {
   .desk.flash { animation: none; }
   .js .hotel.on.swap .h-pic img, .js .hotel.on.swap .h-plate { animation: k-fade 200ms linear both; }
+  .js .hotel.leave .h-pic img, .js .hotel.leave .h-plate { animation: none; opacity: 0; }
   .st-stops button::after { transition: none; }
 }

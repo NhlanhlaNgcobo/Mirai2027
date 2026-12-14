@@ -6,15 +6,6 @@
  },
  "images": [
   {
-   "name": "ship",
-   "src": "https://africanwildtravel.co.za/sitepad-data/uploads/2025/10/MSC13014732.jpg",
-   "max": 2400,
-   "priority": true,
-   "sizes": "100vw",
-   "alt": "An MSC cruise ship under way on a calm blue sea",
-   "source": "client site africanwildtravel.co.za (homepage)"
-  },
-  {
    "name": "deck",
    "src": "https://africanwildtravel.co.za/sitepad-data/uploads/2025/10/MSC13013724.jpg",
    "max": 2400,
@@ -162,6 +153,38 @@
    "sizes": "120px",
    "alt": "Zinhle Magayela",
    "source": "client site (About page)"
+  }
+ ],
+ "videos": [
+  {
+   "name": "elephants",
+   "src": "https://cdn.pixabay.com/video/2022/10/13/134765-760133537_large.mp4",
+   "start": 0.3,
+   "duration": 9,
+   "fade": 1,
+   "width": 1600,
+   "fps": 25,
+   "crf": 30,
+   "crfM": 32,
+   "focus": "50% 30%",
+   "mobile": {
+    "aspect": "9:16",
+    "width": 540,
+    "x": 0.72,
+    "focus": "50% 100%"
+   },
+   "priority": true,
+   "sizes": "100vw",
+   "mood": true,
+   "alt": "A small herd of elephants walking along a river bank on an open floodplain",
+   "credit": {
+    "what": "Elephants walking by a river (video)",
+    "by": "Teshy",
+    "licence": "Pixabay Content License",
+    "licenceUrl": "https://pixabay.com/service/license-summary/",
+    "page": "https://pixabay.com/videos/id-134765/",
+    "via": "Pixabay"
+   }
   }
  ]
 }

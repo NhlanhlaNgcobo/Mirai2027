@@ -10,7 +10,7 @@
 
 <main id="main">
 <section class="hero k-poster" data-scrim="bottom" data-hero data-fix="headline value-prop title mobile" aria-labelledby="h1">
-  <div class="k-bg k-settle">{{pic:skyline}}</div>
+  <div class="k-bg k-settle">{{video:city}}</div>
   <div class="k-scrim"></div>
   <div class="k-wrap hero-in">
     <div class="hero-copy">
@@ -93,7 +93,7 @@
             <button class="b b-line k-press" type="button" data-building="Samora House, Durban">Ask about Samora House</button>
           </div>
         </div>
-        <figure class="thumb k-curtain">{{pic:lounge}}</figure>
+        <figure class="thumb k-curtain"><button type="button" class="thumb-open" data-view="Samora House, Durban"><span class="vh">See this photo of Samora House larger</span>{{pic:lounge}}</button></figure>
       </div>
     </div>
   </article>
@@ -114,7 +114,7 @@
             <button class="b b-line k-press" type="button" data-building="Corporate Place, Durban">Ask about Corporate Place</button>
           </div>
         </div>
-        <figure class="thumb">{{pic:facade}}</figure>
+        <figure class="thumb"><button type="button" class="thumb-open" data-view="Corporate Place, Durban"><span class="vh">See this photo of Corporate Place larger</span>{{pic:facade}}</button></figure>
       </div>
     </div>
   </article>
@@ -135,7 +135,7 @@
             <button class="b b-line k-press" type="button" data-building="Zumaysha House, Durban">Ask about Zumaysha House</button>
           </div>
         </div>
-        <figure class="thumb">{{pic:lifts}}</figure>
+        <figure class="thumb"><button type="button" class="thumb-open" data-view="Zumaysha House, Durban"><span class="vh">See this photo of Zumaysha House larger</span>{{pic:lifts}}</button></figure>
       </div>
     </div>
   </article>
@@ -157,14 +157,14 @@
             <button class="b b-line k-press" type="button" data-building="Richmond Forum, Johannesburg">Ask about Richmond Forum</button>
           </div>
         </div>
-        <figure class="thumb k-curtain">{{pic:openplan}}</figure>
+        <figure class="thumb k-curtain"><button type="button" class="thumb-open" data-view="Richmond Forum, Johannesburg"><span class="vh">See this photo of Richmond Forum larger</span>{{pic:openplan}}</button></figure>
       </div>
     </div>
   </article>
 </section>
 
-<section class="harbour k-poster" data-scrim="top" aria-labelledby="harbour-h">
-  <div class="k-bg">{{pic:marina}}</div>
+<section class="harbour k-poster" data-scrim="bottom" aria-labelledby="harbour-h">
+  <div class="k-bg">{{pic:skyline}}</div>
   <div class="k-scrim"></div>
   <div class="k-wrap harbour-in">
     <h2 id="harbour-h">Work with the harbour in view</h2>
@@ -237,6 +237,15 @@
     </div>
   </div>
 </section>
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-h">
+  <div class="viewer-in">
+    <div class="viewer-pic"></div>
+    <div class="viewer-bar">
+      <div><h2 id="viewer-h" class="viewer-h"></h2><p class="viewer-cap"></p></div>
+      <div class="acts"><button type="button" class="b b-blue k-press" data-viewer-ask>Ask about this building</button><button type="button" class="b b-line k-press" data-viewer-close>Close</button></div>
+    </div>
+  </div>
+</dialog>
 </main>
 
 <footer class="foot">
