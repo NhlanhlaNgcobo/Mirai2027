@@ -240,6 +240,11 @@ nav.side a{min-height:40px;padding:9px 12px}
 .svpick{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:2px 12px}.svpick legend{font-weight:600;padding:0 4px}
 .adds .addh{grid-column:1/-1;margin:10px 0 0;font-weight:600}
 .gset{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0;display:grid;gap:10px;background:var(--bg)}.gset legend{font-weight:600;padding:0 4px}
+.shots{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.shotrow{display:flex;flex-wrap:wrap;gap:12px}
+.shotf{margin:0;width:120px;display:grid;gap:4px}.shotf img{width:120px;height:260px;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:12px;display:block}
+.shotf figcaption{font-size:13px;color:var(--ink2)}
+.shotf.none{height:260px;border:1px dashed var(--line);border-radius:12px;place-items:center;text-align:center;padding:8px;font-size:13px;color:var(--ink2)}
 .rvrow{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}
 .rvn{width:28px;height:28px;border-radius:50%;background:var(--panel);display:grid;place-items:center;font-weight:700;font-size:14px}
 .rvf{display:grid;gap:8px}
@@ -956,7 +961,7 @@ function siteBlock(l){
   ${F('Services: one per line as Title | description','g_serv',(g.services||[]).map(s=>s.t+' | '+(s.d||'')).join('\n'),{ta:1})}
   ${F('How it works: three lines as Step | description','g_steps',(g.steps||[]).join('\n'),{ta:1})}
   <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn pri" type="button" id="g_save">${l.gen?'Save changes':'Create the website'}</button><button class="btn" type="button" id="g_cancel">Cancel</button></div></div>`}
- if(l.gen)return `<div class="gen"><h3>Proposal website</h3><div style="display:flex;flex-wrap:wrap;gap:8px"><a class="btn sm pri" href="${esc(safeUrl(l.concept))}" target="_blank" rel="noopener">Open the website</a><button class="btn sm" type="button" data-gen="${esc(l.id)}">Edit website</button><button class="btn sm" type="button" data-copylink="${esc(l.concept)}">Copy link</button><button class="btn sm" type="button" data-prop="${esc(l.id)}">Add to a proposal</button></div><p class="note" style="margin:0">${esc(l.concept)}<br>Saved proposals for this lead carry this link, and a new proposal fills it in for you.</p></div>`;
+ if(l.gen)return `<div class="gen"><h3>Proposal website</h3><div style="display:flex;flex-wrap:wrap;gap:8px"><a class="btn sm pri" href="${esc(safeUrl(l.concept))}" target="_blank" rel="noopener">Open the website</a><button class="btn sm" type="button" data-gen="${esc(l.id)}">Edit website</button><button class="btn sm" type="button" data-copylink="${esc(l.concept)}">Copy link</button><button class="btn sm" type="button" data-prop="${esc(l.id)}">Add to a proposal</button></div><p class="note" style="margin:0">${esc(l.concept)}<br>Saved proposals for this lead carry this link, and a new proposal fills it in for you.</p>${shotBlock(l)}</div>`;
  if(!l.concept)return `<div class="gen"><h3>No concept website yet</h3><p class="note" style="margin:0">Create a one-page proposal website for ${esc(l.name)} to send with the proposal.</p><div><button class="btn pri" type="button" data-gen="${esc(l.id)}">Generate proposal website</button></div></div>`;
  return ''}
 const RV_T={hero:'First screen',call:'Call button',whatsapp:'WhatsApp button',email:'Email button',form:'Enquiry form',book:'Booking button',directions:'Directions',services:'Services',find:'Find us and contact',social:'Social media links',hours:'Opening hours'};
@@ -970,6 +975,24 @@ function genReview(l,g){const base=Array.isArray(g.issues)&&g.issues.length?g.is
  ${rows.map((x,i)=>`<div class="rvrow"><div class="rvn">${i+1}</div><div class="rvf">${F('Problem (short, plain words)','rv_t'+i,x.t||'')}<div class="grid2">${F('Why it costs them','rv_p'+i,x.pain||'',{ta:1})}${F('What we found on their site','rv_f'+i,x.found||'',{ta:1})}</div>${F('Evidence, if any (a quote or the code we saw)','rv_e'+i,x.ev||'')}<div class="grid2">${F('Our fix','rv_x'+i,x.fix||'',{ta:1})}<label class="f">Show me on the new site<select id="rv_g${i}">${Object.entries(RV_T).map(([k,n])=>`<option value="${k}" ${(x.go||'hero')===k?'selected':''}>${esc(n)}</option>`).join('')}</select></label></div></div></div>`).join('')}</fieldset>`}
 function readReview(){const out=[];for(let i=0;i<8;i++){const t=($('#rv_t'+i)?.value||'').trim();if(!t)continue;const v=k=>($('#rv_'+k+i)?.value||'').trim();out.push({t,pain:v('p'),found:v('f'),ev:v('e'),fix:v('x'),go:$('#rv_g'+i)?.value||'hero'})}return out}
 $('#dBody').addEventListener('change',e=>{const m=/^rv_t(\d)$/.exec(e.target.id||'');if(!m)return;const i=m[1],x=$('#rv_x'+i),gsel=$('#rv_g'+i);if(x&&!x.value.trim()){const gu=rvGuess(e.target.value);x.value=gu.fix;if(gsel)gsel.value=gu.go}});
+/* before-and-after screenshots for the review tab */
+const shotState={};
+function shotBlock(l){const sh=l.gen?.shots||{},st=shotState[l.id],dis=st?.busy?'disabled':'';
+ const th=(x,lab)=>x?.url?`<figure class="shotf"><img src="${esc(x.url)}" alt="${esc(lab)}" loading="lazy"><figcaption>${esc(lab)}${x.src==='uploaded'?' (uploaded)':''}</figcaption></figure>`:`<figure class="shotf none"><span>${esc(lab)}: none yet</span></figure>`;
+ return `<div class="shots"><h3 style="margin:8px 0 0">Before and after slider</h3><p class="note" style="margin:0">Phone screenshots of their site today and of the new site, shown as a slider on the Website review tab. They are taken automatically when you save the website.</p>
+ <div class="shotrow">${th(sh.before,'Their site today')}${th(sh.after,'The new site')}</div>
+ <p class="note" role="status" style="margin:0">${esc(st?.msg||'')}</p>
+ <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn sm" type="button" data-shots="${esc(l.id)}" ${dis}>${sh.before||sh.after?'Retake both screenshots':'Take the screenshots'}</button><button class="btn sm" type="button" data-shotup="${esc(l.id)}" ${dis}>Upload a screenshot of their site today</button></div></div>`}
+async function takeShots(id,which){const say=(msg,busy)=>{shotState[id]={msg,busy};if(openId===id&&$('#dlg').open&&genOpen!==id&&!document.activeElement?.matches('#dBody input,#dBody textarea,#dBody select'))openLead(id)};
+ const done=[];for(const w of which){say(w==='before'?'Photographing their current site on a phone… (up to a minute)':'Photographing the new site on a phone…',true);
+  try{const j=await api('/api/shot',{lead:id,which:w});const l=leads.get(id);if(!l?.gen)return;await send([{col:'leads',id,set:{gen:{...l.gen,shots:{...(l.gen.shots||{}),[w]:j.shot}}}}]);done.push(w)}
+  catch(x){say(x.message,false);return}}
+ say(done.length===2?'Both screenshots taken. The slider is on the Website review tab.':done.includes('after')?'New-site screenshot updated.':'Screenshot saved.',false)}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-shots]');if(a){takeShots(a.dataset.shots,['before','after']);return}
+ const u=e.target.closest('[data-shotup]');if(u){const i=document.createElement('input');i.type='file';i.accept='image/png,image/jpeg';i.onchange=async()=>{const fl=i.files[0],id=u.dataset.shotup;if(!fl)return;
+  shotState[id]={msg:'Uploading '+fl.name+'…',busy:true};openLead(id);
+  try{if(fl.size>4*1024*1024)throw new Error('The screenshot must be under 4 MB');const j=await api('/api/shot',{lead:id,which:'before',data:await fileB64(fl)});const l=leads.get(id);await send([{col:'leads',id,set:{gen:{...l.gen,shots:{...(l.gen.shots||{}),before:j.shot}}}}]);shotState[id]={msg:'Screenshot uploaded. Use one taken on a phone, of the first screen, so it lines up with the new site.',busy:false}}
+  catch(x){shotState[id]={msg:x.message,busy:false}}openLead(id)};i.click()}});
 function genBtnPicker(l,g){const b=g.btn||genButtons(l,g.cta),main=g.main&&b[g.main]?.on?g.main:'form',so=g.social||{};
  return `<fieldset class="gset"><legend>Buttons on the website</legend><p class="note" style="margin:0">Tick the buttons this business needs. The main one goes in the header, the hero and the phone bar; the next one sits beside it in the hero. Every ticked button is also listed under Find us.</p>
  <div class="bpick"><div class="bph" aria-hidden="true"><span>Show</span><span>Button text</span><span>Goes to</span><span>Main</span></div>
@@ -1006,11 +1029,11 @@ $('#dBody').addEventListener('click',async e=>{
    facts:$('#g_facts').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,3),
    services:$('#g_serv').value.split('\n').map(s=>s.split('|')).filter(x=>x[0].trim()).slice(0,6).map(([t,...d])=>({t:t.trim(),d:d.join('|').trim()})),
    steps:$('#g_steps').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,3),
-   issues:readReview(),auditDate:$('#g_rdate').value.trim(),score:$('#g_score').value===''?null:Math.max(0,Math.min(100,Math.round(+$('#g_score').value)))};
+   shots:leads.get(id)?.gen?.shots||null,issues:readReview(),auditDate:$('#g_rdate').value.trim(),score:$('#g_score').value===''?null:Math.max(0,Math.min(100,Math.round(+$('#g_score').value)))};
   b.disabled=true;b.textContent='Creating…';
   try{if(genPick&&!genPick.current){b.textContent=genPick.kind==='video'?'Copying the video…':'Copying the photo…';gen.media=(await api('/api/media',{lead:id,kind:genPick.kind,src:genPick.src,poster:genPick.poster,page:genPick.page,user:genPick.user})).media}else if(genPick&&genPick.current){const {current,...m}=genPick;gen.media=m}else gen.media=null;
   b.textContent='Creating…';const url=SITE_ORIGIN+'/s/'+id;const pops=[...props.values()].filter(p=>p.lead===id&&p.concept!==url).map(p=>({col:'proposals',id:p.id,set:{concept:url}}));
-  await send([{col:'leads',id,set:{gen,concept:url,review:gen.issues.length?url+'#review':''}},{col:'leads',id,push:{field:'log',item:{text:'Proposal website '+(leads.get(id)?.gen?'updated':'created')+': '+url+(pops.length?' (attached to '+pops.length+' saved proposal'+(pops.length>1?'s':'')+')':'')}}},...pops]);genOpen=null;openLead(id)}
+  await send([{col:'leads',id,set:{gen,concept:url,review:gen.issues.length?url+'#review':''}},{col:'leads',id,push:{field:'log',item:{text:'Proposal website '+(leads.get(id)?.gen?'updated':'created')+': '+url+(pops.length?' (attached to '+pops.length+' saved proposal'+(pops.length>1?'s':'')+')':'')}}},...pops]);genOpen=null;openLead(id);takeShots(id,leads.get(id)?.gen?.shots?.before?['after']:['before','after'])}
   catch(x){b.disabled=false;b.textContent='Try again';banner('Could not create the website: '+x.message)}}
 });
 document.addEventListener('click',async e=>{const g=e.target.closest('[data-gen]');if(g){showGen(g.dataset.gen);return}

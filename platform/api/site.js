@@ -140,17 +140,20 @@ export function page(l, prop) {
     l.price ? { n: l.pkg ? String(l.pkg) + ' website' : 'New website', amt: l.price } : null,
     l.host ? { n: 'Hosting, SSL and backups', amt: l.host, mo: true } : null].filter(Boolean);
   const once = prop && +prop.once > 0 ? +prop.once : lines.filter(x => !x.mo).reduce((s, x) => s + (+x.amt || 0), 0);
+  const shotOk = x => x && mOk(x.url) ? x.url : '';
+  const before = shotOk(g.shots?.before), after = shotOk(g.shots?.after);
+  const compare = before && after ? `<div class="cmpw"><div class="cmp" style="--split:50%"><img class="cb" src="${esc(before)}" alt="${domain ? esc(domain) : 'The current website'} today, on a phone" width="390" height="844" loading="lazy"><img class="ca" src="${esc(after)}" alt="The new ${esc(name)} website, on a phone" width="390" height="844" loading="lazy"><span class="tag tl">Today</span><span class="tag tr">New</span><span class="hdl" aria-hidden="true"></span><input type="range" min="0" max="100" value="50" aria-label="Compare today's website and the new one"></div><p class="cnote">Drag to compare, on a phone screen</p></div>` : '';
   const review = issues.length ? `<main id="review" tabindex="-1" hidden aria-label="Website review"><div class="wrap rvw">
 <div class="rv-head"><h1>What we changed on ${esc(name)}'s website, and why</h1>
 <p class="lede">${when ? 'On ' + esc(when) + ' we' : 'We'} looked at ${domain ? esc(domain) : 'your current website'} the way a new customer would, on a phone and on a computer. Below is each problem we found, what we saw, and how the new site fixes it. Tap a problem to see the fix, then jump straight to it on the new site.</p>
 ${score != null ? `<div class="scores"><div class="score"><b>${score}/100</b><span>${domain ? esc(domain) + ' today' : 'Your site today'}, on our conversion audit</span></div></div>` : ''}</div>
-<h2>What we found, and how the new site fixes it</h2>
+<div class="${compare ? 'rgrid' : ''}">${compare}<div><h2>What we found, and how the new site fixes it</h2>
 <div class="issues">${issues.map((x, i) => { const go = has(x.go) ? x.go : 'hero', fix = String(x.fix || '').trim() || guessFix(x.t).fix; return `<div class="issue"><button class="iss" type="button" aria-expanded="${i ? 'false' : 'true'}" aria-controls="d-${i}"><span class="n">${i + 1}</span><strong>${esc(x.t)}</strong>${svg('chev', 'ic chev')}</button>
 <div class="det" id="d-${i}"${i ? ' hidden' : ''}><div class="panes">
 ${x.pain ? `<div class="pane"><h3>Why it costs you</h3><p>${esc(x.pain)}</p></div>` : ''}
 ${x.found || x.ev ? `<div class="pane"><h3>What we found${domain ? ' on ' + esc(domain) : ''}</h3>${x.found ? `<p>${esc(x.found)}</p>` : ''}${x.ev ? `<code>${esc(x.ev)}</code>` : ''}</div>` : ''}
 ${fix ? `<div class="pane fix"><h3>Our fix</h3><p>${esc(fix)}</p><button class="btn pri sm" type="button" data-goto="${esc(go)}">Show me on the new site</button></div>` : `<div class="pane fix"><button class="btn pri sm" type="button" data-goto="${esc(go)}">Show me on the new site</button></div>`}
-</div></div></div>`; }).join('')}</div>
+</div></div></div>`; }).join('')}</div></div></div>
 ${lines.length ? `<div class="price"><h2>What it costs</h2><table><tbody>${lines.map(x => `<tr><td>${esc(x.n)}</td><td>${esc(rand(x.amt))}${x.mo ? ' a month' : ''}</td></tr>`).join('')}${once ? `<tr class="tot"><td>Once-off build</td><td>${esc(rand(once))}</td></tr>` : ''}</tbody></table><p class="lede">A 50% deposit starts the work and the balance is due before the site goes live. Hosting is billed monthly and can be cancelled with 30 days' notice.</p></div>` : ''}
 <p class="rfoot">Prepared by MiraiStack, www.miraistack.co.za. Prices in Rand. This preview is a concept, not ${esc(name)}'s official website.</p>
 </div></main>` : '';
@@ -188,6 +191,17 @@ h1,h2,h3{font-family:var(--fh);font-weight:700;line-height:1.04;margin:0;letter-
 .scores{display:flex;flex-wrap:wrap;gap:16px;margin-top:32px}
 .score{display:grid;gap:4px;padding:20px 24px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);min-width:240px}.score b{font:700 44px/1 var(--fh);color:var(--accent)}.score span{color:var(--ink-2);font-size:15px}
 .issues{display:grid;gap:12px}
+.rgrid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:56px;align-items:start;margin-top:64px}.rgrid h2{margin-top:0}
+.cmpw{position:sticky;top:24px}
+.cmp{position:relative;aspect-ratio:390/844;border-radius:28px;overflow:clip;border:1px solid var(--line);background:var(--paper-2);box-shadow:0 24px 48px var(--shadow);touch-action:pan-y;user-select:none}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.cmp .ca{clip-path:inset(0 0 0 var(--split))}
+.hdl{position:absolute;top:0;bottom:0;left:var(--split);width:3px;margin-left:-1.5px;background:var(--on-dark);box-shadow:0 0 0 1px var(--shadow);pointer-events:none}
+.hdl::after{content:"";position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:var(--on-dark);border:3px solid var(--accent);box-shadow:0 4px 12px var(--shadow)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.cmp:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:4px}
+.tag{position:absolute;bottom:16px;padding:4px 12px;border-radius:var(--r-btn);background:var(--scrim);color:var(--on-dark);font:600 13px/1.4 var(--fb);pointer-events:none}.tl{left:16px}.tr{right:16px}
+.cnote{text-align:center;font-size:14px;color:var(--ink-2);margin:12px 0 0}
 .issue{border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:clip}
 .iss{display:flex;align-items:center;gap:16px;width:100%;padding:20px 24px;border:0;background:transparent;color:var(--ink);font:600 18px/1.3 var(--fb);text-align:left;cursor:pointer;min-height:64px}
 .iss:hover strong{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}.iss:active{background:var(--paper-2)}
@@ -257,7 +271,7 @@ footer .social a{background:transparent;border-color:var(--line-dark);color:var(
 footer .fine{grid-column:1/-1;border-top:1px solid var(--line-dark);padding-top:20px;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .dock{position:fixed;inset:auto 0 0;display:none;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);z-index:30}.dock .btn{flex:1;min-height:48px;padding:0 12px}
 .js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.js .rv.in{opacity:1;transform:none}
-@media(max-width:860px){.nlong{display:none}.nshort{display:inline}header .btn{min-height:44px;padding:0 16px;font-size:15px}.dock .btn{font-size:15px;gap:8px}.panes{padding:4px 20px 20px}.iss{padding:16px 20px}.tabs{width:100%}.tabs button{flex:1;justify-content:center}nav a.ln{display:none}.find,.ask,footer .wrap{grid-template-columns:minmax(0,1fr)}.dock{display:flex}.hero{min-height:min(560px,calc(100svh - 260px))}.hero .wrap{padding:56px 0 40px}.ways a,.ways div{flex-wrap:wrap;row-gap:0}.ways small{margin-left:36px;width:100%;text-align:left}}
+@media(max-width:860px){.rgrid{grid-template-columns:minmax(0,1fr);gap:40px}.cmpw{position:static;max-width:320px;margin-inline:auto;width:100%}.nlong{display:none}.nshort{display:inline}header .btn{min-height:44px;padding:0 16px;font-size:15px}.dock .btn{font-size:15px;gap:8px}.panes{padding:4px 20px 20px}.iss{padding:16px 20px}.tabs{width:100%}.tabs button{flex:1;justify-content:center}nav a.ln{display:none}.find,.ask,footer .wrap{grid-template-columns:minmax(0,1fr)}.dock{display:flex}.hero{min-height:min(560px,calc(100svh - 260px))}.hero .wrap{padding:56px 0 40px}.ways a,.ways div{flex-wrap:wrap;row-gap:0}.ways small{margin-left:36px;width:100%;text-align:left}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style></head><body>
 <div class="notice"><div class="wrap nbar"><p><b>Concept preview by MiraiStack</b><span class="nlong"> for ${esc(name)}. Not the official website${domain ? ': the live site is ' + esc(domain) : ''}.</span><span class="nshort">, not the official ${domain ? esc(domain) + ' ' : ''}site.</span></p>${review ? `<div class="tabs" role="tablist" aria-label="Preview sections"><button type="button" role="tab" data-tab="site" aria-selected="true">New website</button><button type="button" role="tab" data-tab="review" aria-selected="false">Website review<span class="cnt">${issues.length}</span></button></div>` : ''}</div></div>
@@ -294,6 +308,7 @@ const site=document.getElementById('site'),rvw=document.getElementById('review')
 const show=(tab,focus)=>{if(!rvw)return;const r=tab==='review';site.hidden=r;rvw.hidden=!r;tabs.forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===tab)));if(focus)(r?rvw:site).focus({preventScroll:true})};
 tabs.forEach(b=>b.addEventListener('click',()=>{history.replaceState(null,'',b.dataset.tab==='review'?'#review':location.pathname);show(b.dataset.tab,true);scrollTo(0,0)}));
 const top=()=>requestAnimationFrame(()=>scrollTo(0,0));show(location.hash==='#review'?'review':'site',false);if(location.hash==='#review'){top();addEventListener('load',top)}addEventListener('hashchange',()=>{if(location.hash==='#review'){show('review',false);top()}});
+document.querySelectorAll('.cmp').forEach(c=>{const i=c.querySelector('input');i.addEventListener('input',()=>c.style.setProperty('--split',i.value+'%'))});
 document.querySelectorAll('.iss').forEach(b=>b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));document.getElementById(b.getAttribute('aria-controls')).hidden=!o}));
 document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>{history.replaceState(null,'',location.pathname);show('site',false);document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
  const all=[...document.querySelectorAll('[data-fix~="'+b.dataset.goto+'"]')].filter(x=>x.getClientRects().length),el=all.find(x=>x.tagName==='SECTION')||all.find(x=>!x.closest('header'))||all[0]||document.querySelector('.hero');
