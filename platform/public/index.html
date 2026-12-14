@@ -239,6 +239,21 @@ nav.side a{min-height:40px;padding:9px 12px}
 .svp{white-space:nowrap;font-size:15px;color:var(--ink)}.svfoot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:6px;border-top:1px solid var(--line)}
 .svpick{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:2px 12px}.svpick legend{font-weight:600;padding:0 4px}
 .adds .addh{grid-column:1/-1;margin:10px 0 0;font-weight:600}
+.gset{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0;display:grid;gap:10px;background:var(--bg)}.gset legend{font-weight:600;padding:0 4px}
+.dlist{list-style:none;margin:0;padding:0;display:grid}
+.dlist li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.dlist li:last-child{border-bottom:0}
+.dpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 16px}
+.stin{border:1px solid var(--line);border-radius:8px;min-height:40px;padding:6px 10px;background:var(--bg);color:var(--ink);font:inherit;width:100%;min-width:0}
+.stin.num{max-width:130px;text-align:right}
+select.stin{min-width:176px}
+.stsec{margin:0 0 40px}
+.stsec>h2{margin:0 0 6px}
+.limap{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.bpick{display:grid;gap:6px}.bph,.bpr{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1.2fr) 48px;gap:8px;align-items:center}
+.bph{font-size:13px;color:var(--ink2);font-weight:600}.bpr>input{border:1px solid var(--line);border-radius:8px;min-height:40px;padding:6px 10px;background:var(--bg);width:100%;font:inherit;color:var(--ink)}
+.bpr .note{font-size:13px}.bmain{display:grid;place-items:center;min-height:40px}.bmain input{width:18px;height:18px}
+@media(max-width:700px){.bph{display:none}.bpr{grid-template-columns:1fr 48px;border-top:1px solid var(--line);padding-top:8px}.bpr>input,.bpr>span{grid-column:1/-1}.bpr .bmain{grid-row:1;grid-column:2}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -264,6 +279,7 @@ nav.side a{min-height:40px;padding:9px 12px}
   <a href="#content" data-v="content">Content calendar <small id="nCt"></small></a>
   <span class="navh">Team</span>
   <a href="#history" data-v="history">History <small id="nHist"></small></a>
+  <a href="#settings" data-v="settings">Settings <small id="nSet"></small></a>
   <div class="who" id="who">Connecting to the shared workspace…</div>
 </nav>
 <main>
@@ -276,7 +292,8 @@ nav.side a{min-height:40px;padding:9px 12px}
 
 <section class="view" id="v-leads">
   <div class="top"><div><h1>All leads</h1><p>Website revamps, sites that are down, and tenders. Click a row to update it: stage, next date, owner, call notes and messages.</p></div>
-    <button class="btn pri" id="newLead" type="button">Add a lead</button></div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn" id="upLeads" type="button">Upload a leads list</button><button class="btn pri" id="newLead" type="button">Add a lead</button><input type="file" id="liFile" accept=".csv,.tsv,.txt,.xlsx,text/csv" hidden></div></div>
+  <p class="note" id="liDone" role="status" style="margin:0 0 12px"></p>
   <div class="filters">
     <input type="search" id="q" placeholder="Search name, sector, contact, notes" aria-label="Search leads">
     <select id="fKind" aria-label="Type"><option value="">All types</option><option value="revamp">Website revamps</option><option value="down">Site down</option><option value="tender">Tenders</option><option value="custom">Added by the team</option></select>
@@ -295,7 +312,8 @@ nav.side a{min-height:40px;padding:9px 12px}
 </section>
 
 <section class="view" id="v-tenders">
-  <div class="top"><div><h1>Tenders and projects</h1><p>Public tenders, RFQs and freelance projects for Web &amp; Digital and Automations, soonest closing first.</p></div></div>
+  <div class="top"><div><h1>Tenders and projects</h1><p>Public tenders, RFQs and freelance projects for Web &amp; Digital and Automations, soonest closing first. Upload a tender document and it is checked against the documents we have on hand.</p></div><div><button class="btn pri" id="tUp" type="button">Upload a tender document</button><input type="file" id="tdFile" accept=".pdf,.txt,.docx,.csv,.xlsx,application/pdf" hidden></div></div>
+  <p class="note" id="tdMsg" role="status" style="margin:0 0 12px"></p>
   <div class="filters">
     <input type="search" id="tq" placeholder="Search organisation, need, reference" aria-label="Search tenders">
     <select id="tLine" aria-label="Service line"><option value="">Both service lines</option><option>Web &amp; Digital</option><option>Automations</option></select>
@@ -363,6 +381,7 @@ nav.side a{min-height:40px;padding:9px 12px}
   <div class="top"><div><h1>Debit orders and subscriptions</h1><p>Every cost that repeats: rent, software, hosting, phone, insurance and debit orders. Each one shows on the money calendar in red on the day it goes off.</p></div>
     <button class="btn pri" type="button" id="xAdd">Add a recurring expense</button></div>
   <div class="figs" id="xFigs"></div>
+  <div id="xRun"></div>
   <div class="card" style="margin-bottom:22px"><h3>Quick add</h3><p class="note" style="margin:0 0 10px">Pick a common cost to fill in the name and category, then add the amount and the debit date.</p><div class="tpl" id="xTpl"></div></div>
   <div class="filters">
     <input type="search" id="xQ" placeholder="Search name, category, notes" aria-label="Search expenses">
@@ -378,7 +397,7 @@ nav.side a{min-height:40px;padding:9px 12px}
   <div class="filters">
     <input type="search" id="hQ" placeholder="Search name, field or value" aria-label="Search history">
     <select id="hWho" aria-label="Person"><option value="">Everyone</option></select>
-    <select id="hCol" aria-label="Section"><option value="">All sections</option><option value="leads">Leads and tenders</option><option value="proposals">Proposals</option><option value="money">Money and debit orders</option><option value="settings">Bank balance and statements</option><option value="events">Events</option><option value="content">Content</option><option value="goals">Money goals</option><option value="services">Services</option></select>
+    <select id="hCol" aria-label="Section"><option value="">All sections</option><option value="leads">Leads and tenders</option><option value="proposals">Proposals</option><option value="money">Money and debit orders</option><option value="settings">Bank balance and statements</option><option value="events">Events</option><option value="content">Content</option><option value="goals">Money goals</option><option value="services">Services</option><option value="docs">Documents</option></select>
     <select id="hWhen" aria-label="When"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="0">All time</option></select>
     <span class="count" id="hCount"></span>
   </div>
@@ -399,6 +418,12 @@ nav.side a{min-height:40px;padding:9px 12px}
   <div class="figs" id="bkFigs"></div>
   <div class="filters"><input type="search" id="bkQ" placeholder="Search transactions" aria-label="Search transactions"><select id="bkCat" aria-label="Category"></select><select id="bkDir" aria-label="In or out"><option value="">Money in and out</option><option value="in">Money in</option><option value="out">Money out</option></select><label class="chk"><input type="checkbox" id="bkNeeds"> Only lines that need a category</label></div>
   <div id="bkBody"></div>
+</section>
+<section class="view" id="v-settings">
+  <div class="top"><div><h1>Settings</h1><p>Our prices, our services and the documents we keep on file. Proposals use these prices, and every tender is checked against the documents list so you can see what is missing before you bid.</p></div></div>
+  <div class="stsec"><h2>Pricing</h2><p class="note" style="margin:0 0 12px">Change a price and it is used in every new proposal straight away. Saved for the whole team.</p><div id="stPrice"></div></div>
+  <div class="stsec"><h2>Services</h2><div id="stSvc"></div></div>
+  <div class="stsec"><h2>Documents on hand</h2><p class="note" style="margin:0 0 12px">Mark what you have, when it expires and where it is kept. Nothing is assumed: a document counts as ready only once someone marks it On hand.</p><div class="figs" id="stFigs"></div><div id="stTodo"></div><div style="margin:0 0 12px"><button class="btn pri" type="button" id="dcAdd">Add a document</button></div><div id="stDocs"></div></div>
 </section>
 <section class="view" id="v-services">
   <div class="top"><div><h1>Services</h1><p>Everything MiraiStack sells, in two lines: Web and digital, and Automations (the services that came over from Kengan Automations). Set a price on an Automations service and it shows up as an add-on in proposals. Tick services on a lead to track what they need.</p></div><button class="btn pri" type="button" id="svAdd">Add a service</button></div>
@@ -457,6 +482,23 @@ nav.side a{min-height:40px;padding:9px 12px}
   <p class="note" id="mdMsg" role="status" style="margin:0"></p>
 </form></dialog>
 
+<dialog id="dcDlg" class="fdlg" aria-labelledby="dcT"><form id="dcForm" autocomplete="off">
+  <h2 id="dcT">Add a document</h2>
+  <label class="f">Document name<input id="dcName" required></label>
+  <div class="grid2"><label class="f">Category<select id="dcCat"></select></label><label class="f">Status<select id="dcStatus"><option value="">Not marked yet</option><option value="have">On hand</option><option value="busy">Busy getting it</option><option value="missing">Missing</option></select></label></div>
+  <div class="grid2"><label class="f">Valid until (if it expires)<input id="dcValid" type="date"></label><label class="f">Where it is kept<input id="dcWhere" placeholder="Folder, drive link or who has it"></label></div>
+  <label class="f">Notes<textarea id="dcNotes" style="min-height:70px"></textarea></label>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><button class="btn pri" type="submit">Save</button><button class="btn" type="button" id="dcCancel">Cancel</button><button class="btn sm" type="button" id="dcDel" style="margin-left:auto;color:var(--bad)">Remove from the list</button></div>
+  <p class="note" id="dcMsg" role="status" style="margin:0"></p>
+</form></dialog>
+<dialog id="liDlg" class="fdlg wide" aria-labelledby="liT"><div class="bkr">
+  <h2 id="liT">Leads list</h2>
+  <p class="note" id="liSum" style="margin:0"></p>
+  <div class="grid2"><label class="f">Add new ones as<select id="liKind"><option value="auto">Decide per row (tenders when there is a closing date or reference)</option><option value="revamp">Website leads</option><option value="down">Site down</option><option value="tender">Tenders and projects</option><option value="custom">Added by the team</option></select></label><label class="chk" style="align-self:end"><input type="checkbox" id="liUpd" checked> <span>Update the details of leads already in the list (stage, dates and notes you already have are kept)</span></label></div>
+  <div><h3 style="margin:0 0 8px">Columns in your file</h3><div class="limap" id="liMap"></div></div>
+  <div class="scroll bkrlist" id="liList"></div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><button class="btn pri" type="button" id="liGo">Import</button><button class="btn" type="button" id="liCancel">Cancel</button><p class="note" id="liMsg" role="status" style="margin:0"></p></div>
+</div></dialog>
 <dialog id="svDlg" class="fdlg" aria-labelledby="svT"><form id="svForm" autocomplete="off">
   <h2 id="svT">Add a service</h2>
   <label class="f">Service name<input id="svName" required></label>
@@ -603,7 +645,7 @@ async function api(path,body){
 function applyState(s){
  leads.clear();for(const [id,d] of Object.entries(s.leads||{}))leads.set(id,{...d,id});
  props.clear();for(const [id,d] of Object.entries(s.proposals||{}))props.set(id,{...d,id});
- money.clear();for(const [id,d] of Object.entries(s.money||{}))money.set(id,{...d,id});hist=Array.isArray(s.history)?s.history:[];events.clear();for(const [id,d] of Object.entries(s.events||{}))events.set(id,{...d,id});content.clear();for(const [id,d] of Object.entries(s.content||{}))content.set(id,{...d,id});goals.clear();for(const [id,d] of Object.entries(s.goals||{}))goals.set(id,{...d,id});services.clear();for(const [id,d] of Object.entries(s.services||{}))services.set(id,{...d,id});renderAdds();fin={balance:0,asOf:today(),...(s.settings?.finance||{})};
+ money.clear();for(const [id,d] of Object.entries(s.money||{}))money.set(id,{...d,id});hist=Array.isArray(s.history)?s.history:[];events.clear();for(const [id,d] of Object.entries(s.events||{}))events.set(id,{...d,id});content.clear();for(const [id,d] of Object.entries(s.content||{}))content.set(id,{...d,id});goals.clear();for(const [id,d] of Object.entries(s.goals||{}))goals.set(id,{...d,id});services.clear();for(const [id,d] of Object.entries(s.services||{}))services.set(id,{...d,id});docs.clear();for(const [id,d] of Object.entries(s.docs||{}))docs.set(id,{...d,id});applyPricing(s.settings?.pricing);renderAdds();fin={balance:0,asOf:today(),...(s.settings?.finance||{})};
  leadsReady=true;render()}
 let busy=0,hist=[];
 async function pull(){if(!key||busy)return;try{const r=await api('/api/state');if(Array.isArray(r.team))team=r.team;applyState(r.state);banner('')}catch(e){if(key)banner('Could not refresh: '+e.message)}}
@@ -611,7 +653,7 @@ async function send(ops){busy++;try{applyState((await api('/api/patch',{by:me,op
 const newId=p=>p+'-'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 
 /* ---------- navigation ---------- */
-const VIEWS=['overview','pipeline','leads','sites','tenders','proposals','money','expenses','accounts','goals','services','events','content','history'];
+const VIEWS=['overview','pipeline','leads','sites','tenders','proposals','money','expenses','accounts','goals','services','events','content','history','settings'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'overview';
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));$$('nav.side a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));render();}
 addEventListener('hashchange',route);
@@ -703,12 +745,12 @@ function renderTenders(){
  const T=arr().filter(l=>l.kind==='tender'&&(!ln||l.line===ln)&&(!w||!/^\d{4}/.test(l.closes)||l.closes>=t)&&(!q||[l.name,l.need,l.ref,l.location].join(' ').toLowerCase().includes(q))).sort((a,b)=>String(a.closes).localeCompare(String(b.closes)));
  $('#tCount').textContent=`${T.length} shown`;
  if(!leads.size){el.innerHTML=emptyState();bindEmpty();return}
- el.innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>Closes</th><th>Organisation</th><th>What they need</th><th>Priority</th><th>Status</th><th>Owner</th></tr></thead><tbody>${T.map(l=>`<tr data-open="${esc(l.id)}" tabindex="0"><td>${esc(fmtD(l.closes))}</td><td><b>${esc(l.name)}</b><br><span class="note">${esc(l.line)} · ${esc(l.location)}</span></td><td>${esc((l.need||'').slice(0,140))}${(l.need||'').length>140?'…':''}</td><td><span class="pill ${l.priority==='A'?'blue':''}">${esc(l.priority)}</span></td><td>${stagePill(l.stage)}</td><td>${esc(nm(l.owner))}</td></tr>`).join('')}</tbody></table></div>`;
+ el.innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>Closes</th><th>Organisation</th><th>What they need</th><th>Priority</th><th>Documents</th><th>Status</th><th>Owner</th></tr></thead><tbody>${T.map(l=>`<tr data-open="${esc(l.id)}" tabindex="0"><td>${esc(fmtD(l.closes))}</td><td><b>${esc(l.name)}</b><br><span class="note">${esc(l.line)} · ${esc(l.location)}</span></td><td>${esc((l.need||'').slice(0,140))}${(l.need||'').length>140?'…':''}</td><td><span class="pill ${l.priority==='A'?'blue':''}">${esc(l.priority)}</span></td><td>${docCell(l)}</td><td>${stagePill(l.stage)}</td><td>${esc(nm(l.owner))}</td></tr>`).join('')}</tbody></table></div>`;
  resolveNames(T.map(l=>l.owner));
 }
 
 /* ---------- lead drawer ---------- */
-const F=(lab,id,val,opt={})=>`<label class="f">${esc(lab)}${opt.ta?`<textarea id="${id}" ${opt.ro?'readonly':''}>${esc(val)}</textarea>`:opt.sel?`<select id="${id}">${opt.sel.map(o=>`<option ${o===val?'selected':''}>${esc(o)}</option>`).join('')}</select>`:`<input id="${id}" type="${opt.type||'text'}" value="${esc(val)}" ${opt.ro?'readonly':''}>`}</label>`;
+const F=(lab,id,val,opt={})=>`<label class="f">${esc(lab)}${opt.ta?`<textarea id="${id}" ${opt.ro?'readonly':''}>${esc(val)}</textarea>`:opt.sel?`<select id="${id}">${opt.sel.map(o=>`<option ${o===val?'selected':''}>${esc(o)}</option>`).join('')}</select>`:`<input id="${id}" type="${opt.type||'text'}" value="${esc(val)}"${opt.ph?` placeholder="${esc(opt.ph)}"`:''} ${opt.ro?'readonly':''}>`}</label>`;
 function msgBox(title,text){return text?`<div class="msg"><header>${esc(title)}<button class="btn sm" type="button" data-copy>Copy</button></header><pre>${esc(text)}</pre></div>`:''}
 function openLead(id){
  const l=leads.get(id);if(!l)return;openId=id;const T=l.kind==='tender';
@@ -720,6 +762,7 @@ function openLead(id){
   <label class="f">Owner<select id="e_owner"><option value="">Unassigned</option>${[...new Set([...allPeople(),l.owner].filter(Boolean))].map(n=>`<option value="${esc(n)}" ${l.owner===n?'selected':''}>${esc(n===me?n+' (me)':n)}</option>`).join('')}</select></label>
   ${T?F('Priority','e_priority',l.priority,{sel:['A','B','C']}):F('Build price (R)','e_price',l.price||'',{type:'number'})}${F(T?'Response':'Client responded','e_resp',l.resp||(T?'Waiting':'No response yet'),{sel:T?TRESP:RESP})}</div>
  ${svcPick(l)}
+ ${docBlock(l)}
  ${links?`<div style="display:flex;flex-wrap:wrap;gap:8px">${links}${!T?`<button class="btn sm pri" type="button" data-prop="${esc(l.id)}">Make a proposal</button>`:''}</div>`:(!T?`<div><button class="btn sm pri" type="button" data-prop="${esc(l.id)}">Make a proposal</button></div>`:'')}
  ${!DEAD.has(l.stage)&&!WON.has(l.stage)&&(!T||APPLIED.has(l.stage))?`<div class="fubar"><p class="note">${l.fuCount?`${l.fuCount} follow-up${l.fuCount>1?'s':''} done${l.lastTouch?', last on '+esc(fmtD(l.lastTouch)):''}. `:''}${l.next?'Next follow-up '+esc(fmtD(l.next))+'.':'No follow-up date set.'}</p>${contactLinks(l)}<button class="btn sm" type="button" data-fu="${esc(l.id)}" data-days="3">Follow-up done, again in 3 days</button><button class="btn sm" type="button" data-fu="${esc(l.id)}" data-days="7">In a week</button><button class="btn sm pri" type="button" data-replied="${esc(l.id)}">${T?'They replied':'Client responded'}</button></div>`:''}
  ${!T?siteBlock(l):''}
@@ -881,22 +924,49 @@ const FAMS=[['legal',/attorney|law|legal|conveyanc/i],['health',/dent|doctor|phy
 const MQ={legal:'city office building',health:'doctor clinic',wellness:'spa massage',food:'restaurant cooking',stay:'hotel ocean view',tour:'tropical beach people sunny',edu:'students university',build:'construction site',print:'printing press',logistics:'cargo port ship',retail:'shop store customers',ngo:'community volunteers',pro:'business office team'};
 const famOf=l=>(FAMS.find(([,re])=>re.test((l.sector||'')+' '+l.name))||['pro'])[0];
 const areaOf=l=>{const parts=String(l.address||'').split(',').map(s=>s.trim()).filter(s=>s&&!/^\d+$|kwazulu|natal|south africa|^\d{4}$|street|road|avenue|drive|floor|unit|suite|shop|building|house|centre|\d/i.test(s));return parts.pop()||'Durban'};
+const GB=[['form','Enquiry form','Scrolls to the contact form on the page',null],['call','Call','Phone number','tel'],['whatsapp','WhatsApp','WhatsApp number','tel'],['email','Email','Email address','email'],['book','Book online','Booking page link (https://), or leave empty to use the form','url'],['directions','Directions','Opens Google Maps at the address',null],['custom','Your own button','Link (https://)','url']];
+const GB_LABEL={form:'Get in touch',call:'Call us',whatsapp:'WhatsApp us',email:'Email us',book:'Book now',directions:'Get directions',custom:''};
+const GS=[['facebook','Facebook','https://www.facebook.com/…'],['instagram','Instagram','https://www.instagram.com/…'],['tiktok','TikTok','https://www.tiktok.com/@…'],['linkedin','LinkedIn','https://www.linkedin.com/company/…'],['youtube','YouTube','https://www.youtube.com/@…'],['x','X','https://x.com/…'],['google','Google reviews','https://g.page/…']];
+function genButtons(l,cta){const ph=String(l.phone||'').split(/[;,/]| or /)[0].trim(),em=(String(l.email||'').match(/[\w.+-]+@[\w-]+\.[\w.-]+/)||[''])[0];
+ return {form:{on:true,label:cta||GB_LABEL.form},call:{on:!!ph,label:GB_LABEL.call},whatsapp:{on:!!l.wa,label:GB_LABEL.whatsapp},email:{on:!!em,label:GB_LABEL.email},book:{on:false,label:GB_LABEL.book},directions:{on:true,label:GB_LABEL.directions},custom:{on:false,label:''}}}
+const SITE_ORIGIN=/^(localhost|127\.)/.test(location.hostname)?'https://miraistack-desk.vercel.app':location.origin;
 function genDefaults(l){const t=TPL[famOf(l)],a=areaOf(l);
- return {font:t.font,accent:t.accent,cta:t.cta,headline:t.h(l.name,a),intro:t.i(l.name),services:t.s.map(([x,d])=>({t:x,d})),steps:t.st,facts:[a+', KwaZulu-Natal',l.phone?'Call '+String(l.phone).split(/[;,/]| or /)[0].trim():'',l.wa?'WhatsApp us':'Reply within one working day'].filter(Boolean)}}
+ return {btn:genButtons(l,t.cta),main:'form',social:{},font:t.font,accent:t.accent,cta:t.cta,headline:t.h(l.name,a),intro:t.i(l.name),services:t.s.map(([x,d])=>({t:x,d})),steps:t.st,facts:[a+', KwaZulu-Natal',l.phone?'Call '+String(l.phone).split(/[;,/]| or /)[0].trim():'',l.wa?'WhatsApp us':'Reply within one working day'].filter(Boolean)}}
 let genOpen=null;
 function siteBlock(l){
  if(genOpen===l.id){const g=l.gen||genDefaults(l);return `<div class="gen" id="genForm"><h3>${l.gen?'Edit the proposal website':'Generate a proposal website'}</h3>
   <p class="note" style="margin:0">A one-page concept site in this business's sector style, published at a link you can send. Change any wording before you create it. Only what is in these boxes and the contact details are shown on the site.</p>
+  <fieldset class="gset"><legend>Business details on the website</legend><p class="note" style="margin:0">Filled from the lead. Change anything here; the lead itself is not changed.</p>
+  <div class="grid2">${F('Business name','g_dname',g.d?.name??l.name)}${F('Phone','g_dphone',g.d?.phone??String(l.phone||'').split(/[;,/]| or /)[0].trim())}${F('WhatsApp number','g_dwa',g.d?.wa??(l.wa||''))}${F('Email','g_demail',g.d?.email??((String(l.email||'').match(/[\w.+-]+@[\w-]+\.[\w.-]+/)||[''])[0]))}${F('Address','g_daddr',g.d?.address??(l.address||''))}${F('Opening hours','g_dhours',g.d?.hours||'',{ph:'Mon to Fri, 8am to 5pm'})}</div></fieldset>
   ${F('Headline','g_head',g.headline)}${F('Introduction','g_intro',g.intro,{ta:1})}
-  <div class="grid2">${F('Main button','g_cta',g.cta)}${F('Style','g_font',g.font,{sel:['modern','editorial','warm','bold']})}</div>
+  <div class="grid2">${F('Style','g_font',g.font,{sel:['modern','editorial','warm','bold']})}</div>
   <div class="row">${F('Short facts under the buttons (one per line)','g_facts',(g.facts||[]).join('\n'),{ta:1})}<label class="f">Colour<input type="color" id="g_accent" value="${esc(g.accent)}"></label></div>
   <div class="f">Hero background (video or photo)<div class="mrow"><input id="g_q" value="${esc(MQ[famOf(l)])}" aria-label="Search stock footage"><select id="g_kind" aria-label="Type"><option value="video">Videos</option><option value="image">Photos</option></select><button class="btn sm" type="button" id="g_search">Search</button></div><div class="mgrid" id="g_media"><p class="note">Finding footage…</p></div><span class="note" style="font-weight:400">Free stock from Pixabay. The chosen file is copied to MiraiStack storage when you save.</span></div>
+  ${genBtnPicker(l,g)}
   ${F('Services: one per line as Title | description','g_serv',(g.services||[]).map(s=>s.t+' | '+(s.d||'')).join('\n'),{ta:1})}
   ${F('How it works: three lines as Step | description','g_steps',(g.steps||[]).join('\n'),{ta:1})}
   <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn pri" type="button" id="g_save">${l.gen?'Save changes':'Create the website'}</button><button class="btn" type="button" id="g_cancel">Cancel</button></div></div>`}
- if(l.gen)return `<div class="gen"><h3>Proposal website</h3><div style="display:flex;flex-wrap:wrap;gap:8px"><a class="btn sm pri" href="${esc(safeUrl(l.concept))}" target="_blank" rel="noopener">Open the website</a><button class="btn sm" type="button" data-gen="${esc(l.id)}">Edit website</button><button class="btn sm" type="button" data-copylink="${esc(l.concept)}">Copy link</button></div></div>`;
+ if(l.gen)return `<div class="gen"><h3>Proposal website</h3><div style="display:flex;flex-wrap:wrap;gap:8px"><a class="btn sm pri" href="${esc(safeUrl(l.concept))}" target="_blank" rel="noopener">Open the website</a><button class="btn sm" type="button" data-gen="${esc(l.id)}">Edit website</button><button class="btn sm" type="button" data-copylink="${esc(l.concept)}">Copy link</button><button class="btn sm" type="button" data-prop="${esc(l.id)}">Add to a proposal</button></div><p class="note" style="margin:0">${esc(l.concept)}<br>Saved proposals for this lead carry this link, and a new proposal fills it in for you.</p></div>`;
  if(!l.concept)return `<div class="gen"><h3>No concept website yet</h3><p class="note" style="margin:0">Create a one-page proposal website for ${esc(l.name)} to send with the proposal.</p><div><button class="btn pri" type="button" data-gen="${esc(l.id)}">Generate proposal website</button></div></div>`;
  return ''}
+function genBtnPicker(l,g){const b=g.btn||genButtons(l,g.cta),main=g.main&&b[g.main]?.on?g.main:'form',so=g.social||{};
+ return `<fieldset class="gset"><legend>Buttons on the website</legend><p class="note" style="margin:0">Tick the buttons this business needs. The main one goes in the header, the hero and the phone bar; the next one sits beside it in the hero. Every ticked button is also listed under Find us.</p>
+ <div class="bpick"><div class="bph" aria-hidden="true"><span>Show</span><span>Button text</span><span>Goes to</span><span>Main</span></div>
+ ${GB.map(([k,n,hint,type])=>{const x=b[k]||{};return `<div class="bpr"><label class="chk"><input type="checkbox" data-bk="${k}" ${x.on?'checked':''}> ${esc(n)}</label>
+  <input data-bl="${k}" value="${esc(x.label??GB_LABEL[k])}" placeholder="${esc(GB_LABEL[k]||'Button text')}" aria-label="${esc(n)} button text">
+  ${type?`<input data-bv="${k}" type="${type==='email'?'email':type==='url'?'url':'text'}" value="${esc(x.v||'')}" placeholder="${esc(k==='call'||k==='whatsapp'||k==='email'?'Uses the details above':hint)}" aria-label="${esc(n)}: ${esc(hint)}">`:`<span class="note">${esc(hint)}</span>`}
+  <label class="bmain"><input type="radio" name="g_main" value="${k}" ${main===k?'checked':''} aria-label="Make ${esc(n)} the main button"></label></div>`}).join('')}</div></fieldset>
+ <fieldset class="gset"><legend>Social media buttons</legend><p class="note" style="margin:0">Paste the full link for each one they use. Empty ones are left off the site.</p>
+ <div class="grid2">${GS.map(([k,n,ph])=>F(n,'gs_'+k,so[k]||'',{ph})).join('')}</div></fieldset>`}
+function readBtnPicker(){const btn={};for(const [k] of GB){btn[k]={on:!!$('[data-bk="'+k+'"]')?.checked,label:($('[data-bl="'+k+'"]')?.value||'').trim()};const v=$('[data-bv="'+k+'"]');if(v)btn[k].v=v.value.trim()}
+ const social={};for(const [k] of GS){const v=($('#gs_'+k)?.value||'').trim();if(v)social[k]=v}
+ if(btn.custom.on&&(!btn.custom.label||!/^https:\/\//.test(btn.custom.v||'')))return {err:'Your own button needs button text and a link starting with https://'};
+ if(btn.book.on&&btn.book.v&&!/^https:\/\//.test(btn.book.v))return {err:'The booking link must start with https://'};
+ const bad=Object.entries(social).find(([,u])=>!/^https:\/\//.test(u));if(bad)return {err:'The '+GS.find(x=>x[0]===bad[0])[1]+' link must start with https://'};
+ if(!Object.values(btn).some(x=>x.on))return {err:'Tick at least one button.'};
+ let main=$('input[name=g_main]:checked')?.value||'form';if(!btn[main]?.on)main=GB.map(x=>x[0]).find(k=>btn[k].on);
+ return {btn,main,social}}
+$('#dBody').addEventListener('change',e=>{const k=e.target.dataset?.bk;if(!k)return;const r=$('input[name=g_main][value="'+k+'"]');if(!e.target.checked&&r?.checked){const on=$$('[data-bk]').find(x=>x.checked);if(on)$('input[name=g_main][value="'+on.dataset.bk+'"]').checked=true}});
 let genPick=null,genHits=[];
 function showGen(id){genOpen=id;const l=leads.get(id);genPick=l?.gen?.media?{...l.gen.media,current:true}:null;genHits=[];openLead(id);$('#genForm')?.scrollIntoView({block:'start'});mediaSearch()}
 function drawMedia(){const el=$('#g_media');if(!el)return;const cur=genPick?.current?[{...genPick,thumb:genPick.poster||genPick.url}]:[];
@@ -909,13 +979,16 @@ $('#dBody').addEventListener('change',e=>{if(e.target.id==='g_kind')mediaSearch(
 $('#dBody').addEventListener('click',async e=>{
  if(e.target.id==='g_cancel'){genOpen=null;openLead(openId)}
  if(e.target.id==='g_save'){const id=openId,b=e.target;
-  const gen={headline:$('#g_head').value.trim(),intro:$('#g_intro').value.trim(),cta:$('#g_cta').value.trim()||'Get in touch',font:$('#g_font').value,accent:$('#g_accent').value,
+  const bt=readBtnPicker();if(bt.err){banner(bt.err);return}
+  const gen={btn:bt.btn,main:bt.main,social:bt.social,d:{name:$('#g_dname').value.trim(),phone:$('#g_dphone').value.trim(),wa:$('#g_dwa').value.trim(),email:$('#g_demail').value.trim(),address:$('#g_daddr').value.trim(),hours:$('#g_dhours').value.trim()},
+   headline:$('#g_head').value.trim(),intro:$('#g_intro').value.trim(),cta:bt.btn.form.label||'Get in touch',font:$('#g_font').value,accent:$('#g_accent').value,
    facts:$('#g_facts').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,3),
    services:$('#g_serv').value.split('\n').map(s=>s.split('|')).filter(x=>x[0].trim()).slice(0,6).map(([t,...d])=>({t:t.trim(),d:d.join('|').trim()})),
    steps:$('#g_steps').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,3)};
   b.disabled=true;b.textContent='Creating…';
   try{if(genPick&&!genPick.current){b.textContent=genPick.kind==='video'?'Copying the video…':'Copying the photo…';gen.media=(await api('/api/media',{lead:id,kind:genPick.kind,src:genPick.src,poster:genPick.poster,page:genPick.page,user:genPick.user})).media}else if(genPick&&genPick.current){const {current,...m}=genPick;gen.media=m}else gen.media=null;
-  b.textContent='Creating…';const url=location.origin+'/s/'+id;await send([{col:'leads',id,set:{gen,concept:url}},{col:'leads',id,push:{field:'log',item:{text:'Proposal website '+(leads.get(id)?.gen?'updated':'created')+': '+url}}}]);genOpen=null;openLead(id)}
+  b.textContent='Creating…';const url=SITE_ORIGIN+'/s/'+id;const pops=[...props.values()].filter(p=>p.lead===id&&p.concept!==url).map(p=>({col:'proposals',id:p.id,set:{concept:url}}));
+  await send([{col:'leads',id,set:{gen,concept:url}},{col:'leads',id,push:{field:'log',item:{text:'Proposal website '+(leads.get(id)?.gen?'updated':'created')+': '+url+(pops.length?' (attached to '+pops.length+' saved proposal'+(pops.length>1?'s':'')+')':'')}}},...pops]);genOpen=null;openLead(id)}
   catch(x){b.disabled=false;b.textContent='Try again';banner('Could not create the website: '+x.message)}}
 });
 document.addEventListener('click',async e=>{const g=e.target.closest('[data-gen]');if(g){showGen(g.dataset.gen);return}
@@ -1082,7 +1155,12 @@ const XTPL=[{t:'Office rent',cat:'Rent'},{t:'Fibre internet',cat:'Internet and p
 const monthly=e=>(+e.amount||0)*(MON_EQ[e.repeat]||1);
 function xState(e,t){if(e.end&&e.end<t)return 'ended';if(e.planned)return 'planned';return 'active'}
 function nextDue(e,t){const far=new Date();far.setDate(far.getDate()+400);return occurrences(e,t,iso(far))[0]||null}
-function renderExpenses(){const t=today(),all=[...money.values()].filter(isRec);
+function renderRunning(){const el=$('#xRun');if(!el)return;if(!bankReady){loadBank();el.innerHTML='';return}const rc=runningCosts();
+ if(!rc.length){el.innerHTML='<div class="card" style="margin-bottom:22px"><h3>Running costs</h3><p class="note" style="margin:0">Upload a bank statement on the Accounts tab and this fills in by itself: what the business spends each month by category, and the repeating costs found on the statement.</p></div>';return}
+ const tot=rc.reduce((a,c)=>a+c.avg,0);
+ el.innerHTML=`<div class="card" style="margin-bottom:22px"><h3>Running costs from your bank statements</h3><p class="note" style="margin:0 0 10px">Average for the last three full months, updated every time a statement is imported. About <b>${esc(R(Math.round(tot)))} a month</b> in total.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Category</th><th class="num">Average a month</th><th class="num">This month so far</th><th class="num">Payments</th></tr></thead><tbody>${rc.map(c=>`<tr><td><b>${esc(c.cat)}</b></td><td class="num">${esc(R(Math.round(c.avg)))}</td><td class="num ${c.now>c.avg*1.15&&c.avg?'amt-out':''}">${esc(R(Math.round(c.now)))}</td><td class="num">${c.n}</td></tr>`).join('')}</tbody></table></div></div>`}
+function renderExpenses(){renderRunning();const t=today(),all=[...money.values()].filter(isRec);
  const cs=$('#xCat'),cv=cs.value;cs.innerHTML='<option value="">All categories</option>'+CATS.out.map(c=>`<option ${c===cv?'selected':''}>${esc(c)}</option>`).join('');
  $('#xTpl').innerHTML=XTPL.map((p,i)=>`<button class="btn sm" type="button" data-xtpl="${i}">${esc(p.t)}</button>`).join('');
  const act=all.filter(e=>xState(e,t)==='active'),mo=act.reduce((s,e)=>s+monthly(e),0),deb=act.filter(e=>e.how==='Debit order');
@@ -1103,8 +1181,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-xtpl]');if
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('tr[data-medit]'))openMoney(e.target.dataset.medit)});
 
 /* ---------- history ---------- */
-const HF={services:'Services they need',unit:'Pricing',includes:'Included',who:'Good for',line:'Service line',term:'Term',target:'Target',deadline:'Needed by',saved:'Saved',start:'Started saving',archived:'Archived',planId:'Saving plan',goal:'Goal',resp:'Response',respAt:'Response date',fuCount:'Follow-ups done',lastTouch:'Last contact',contactedAt:'Contacted on',appliedAt:'Applied on',wonAt:'Won on',sentAt:'Sent on',sentTo:'Sent to',brand:'Brand',role:'Our role',time:'Time',endTime:'Ends',venue:'Venue',link:'Link',cost:'Cost',people:'Who is going',goal:'Goal',met:'People met',metDone:'People added as leads',platforms:'Platforms',format:'Format',pillar:'Pillar',caption:'Caption',url:'Post link',assets:'Assets',event:'Linked event',source:'Source',capacity:'Capacity',rsvps:'RSVPs',stage:'Stage',next:'Next action date',closes:'Closes',owner:'Owner',contact:'Contact person',phone:'Phone',email:'Email',notes:'Notes',name:'Name',site:'Website',concept:'Concept site',review:'Review tab',gen:'Generated website',sector:'Sector',wave:'Wave',kind:'Type',price:'Build price',quote:'Quote',status:'Status',client:'Client',pkg:'Package',hosting:'Hosting plan',html:'Proposal wording',type:'Money in or out',title:'Name',category:'Category',amount:'Amount',date:'Date',repeat:'Repeats',end:'Ends',how:'Paid by',who:'Linked client',planned:'Planned only',paid:'Paid',balance:'Bank balance',asOf:'Balance date',log:'Call log'};
-const HCOL={leads:'lead',proposals:'proposal',money:'money item',settings:'setting',events:'event',content:'post',goals:'money goal',services:'service'};
+const HF={valid:'Valid until',where:'Where it is kept',cat:'Category',reqDocs:'Documents this bid needs',docsHave:'Documents on hand',pk:'Package prices',host:'Hosting prices',ad:'Add-on prices',days:'Delivery times',briefing:'Briefing',services:'Services they need',unit:'Pricing',includes:'Included',who:'Good for',line:'Service line',term:'Term',target:'Target',deadline:'Needed by',saved:'Saved',start:'Started saving',archived:'Archived',planId:'Saving plan',goal:'Goal',resp:'Response',respAt:'Response date',fuCount:'Follow-ups done',lastTouch:'Last contact',contactedAt:'Contacted on',appliedAt:'Applied on',wonAt:'Won on',sentAt:'Sent on',sentTo:'Sent to',brand:'Brand',role:'Our role',time:'Time',endTime:'Ends',venue:'Venue',link:'Link',cost:'Cost',people:'Who is going',goal:'Goal',met:'People met',metDone:'People added as leads',platforms:'Platforms',format:'Format',pillar:'Pillar',caption:'Caption',url:'Post link',assets:'Assets',event:'Linked event',source:'Source',capacity:'Capacity',rsvps:'RSVPs',stage:'Stage',next:'Next action date',closes:'Closes',owner:'Owner',contact:'Contact person',phone:'Phone',email:'Email',notes:'Notes',name:'Name',site:'Website',concept:'Concept site',review:'Review tab',gen:'Generated website',sector:'Sector',wave:'Wave',kind:'Type',price:'Build price',quote:'Quote',status:'Status',client:'Client',pkg:'Package',hosting:'Hosting plan',html:'Proposal wording',type:'Money in or out',title:'Name',category:'Category',amount:'Amount',date:'Date',repeat:'Repeats',end:'Ends',how:'Paid by',who:'Linked client',planned:'Planned only',paid:'Paid',balance:'Bank balance',asOf:'Balance date',log:'Call log'};
+const HCOL={leads:'lead',proposals:'proposal',money:'money item',settings:'setting',events:'event',content:'post',goals:'money goal',services:'service',docs:'document'};
 const hLabel=k=>HF[k]||k.replace(/([A-Z])/g,' $1').replace(/^./,c=>c.toUpperCase());
 const hVal=(k,v)=>{if(v===''||v==null)return 'empty';if(/^\d{4}-\d\d-\d\d$/.test(v))return fmtD(v);if(k==='amount'||k==='balance'||k==='price')return R(v);if(v==='true')return 'yes';if(v==='false')return 'no';return v};
 function hChange(c){if(c.add||c.rem){const k=c.k==='paid'?'':hLabel(c.k)+': ';return [...(c.add||[]).map(d=>(c.k==='paid'?'Marked paid for ':k+'added ')+hVal('',d)),...(c.rem||[]).map(d=>(c.k==='paid'?'Unmarked paid for ':k+'removed ')+hVal('',d))].map(esc).join('<br>')}
@@ -1324,14 +1402,28 @@ function bMatch(t){const amt=Math.abs(t.amt),dir=t.amt<0?'out':'in',from=addDays
   for(const d of occurrences(e,from,to)){if((e.paid||[]).includes(d))continue;const sc=(named?0:5)+Math.abs(ea-amt)+Math.abs(Dt(d)-Dt(t.date))/864e5;if(!best||sc<best.sc)best={e,d,sc}}}
  return best}
 const titleCase=s=>String(s||'').toLowerCase().replace(/\b[a-z]/g,c=>c.toUpperCase());
-function bSuggestRecurring(list){const recKeys=new Set([...money.values()].filter(e=>e.type==='out'&&e.repeat&&e.repeat!=='none').map(e=>bKey(e.title)));const by={};
- for(const t of list){if(t.amt>=0||t.cat==='Transfer between accounts')continue;const k=bKey(t.desc);if(!k)continue;(by[k]=by[k]||[]).push(t)}
+const recFor=k=>[...money.values()].find(e=>e.type==='out'&&e.repeat&&e.repeat!=='none'&&(e.bkey===k||bKey(e.title)===k));
+function bSuggestRecurring(list){const by={};
+ for(const t of list){if(t.amt>=0||t.cat==='Transfer between accounts'||t.cat==='Owner drawings')continue;const k=bKey(t.desc);if(!k)continue;(by[k]=by[k]||[]).push(t)}
  for(const t of Object.values(bank.txns)){if(t.amt>=0)continue;const k=bKey(t.desc);if(by[k]&&!by[k].some(x=>x.id===t.id))by[k].push(t)}
- const out=[];for(const [k,ts] of Object.entries(by)){if(recKeys.has(k))continue;const months=new Set(ts.map(t=>t.date.slice(0,7)));const isDO=ts.some(t=>t.do);
-  if(!(isDO||months.size>=2))continue;const last=ts.sort((a,b)=>b.date.localeCompare(a.date))[0];if(bMatch(last))continue;
-  out.push({key:k,title:titleCase(k),amount:Math.abs(last.amt),date:last.date,cat:last.cat,how:isDO?'Debit order':'Card',why:isDO?'marked as a debit order':`seen in ${months.size} months`,on:true})}
- return out.slice(0,25)}
-async function loadBank(force){if(!key||(bankLoading&&!force))return;bankLoading=true;try{const r=await api('/api/bank');bank=r.bank;bankReady=true}catch(e){banner('Could not load the bank data: '+e.message)}finally{bankLoading=false}if(location.hash==='#accounts')renderAccounts()}
+ const add=[],upd=[];
+ for(const [k,all] of Object.entries(by)){const ts=all.slice().sort((a,b)=>b.date.localeCompare(a.date)),months=new Set(ts.map(t=>t.date.slice(0,7))),isDO=ts.some(t=>t.do);
+  if(!(isDO||months.size>=2))continue;const last=ts[0],recent=ts.slice(0,3).map(t=>Math.abs(t.amt)),avg=recent.reduce((a,b)=>a+b,0)/recent.length,spread=Math.max(...recent)-Math.min(...recent);
+  const fixed=isDO||spread<=Math.max(2,avg*0.05),amount=fixed?Math.abs(last.amt):Math.round(avg);
+  const gaps=ts.slice(0,6).map((t,i)=>ts[i+1]?(Dt(t.date)-Dt(ts[i+1].date))/864e5:null).filter(g=>g!=null).sort((a,b)=>a-b),gap=gaps.length?gaps[Math.floor(gaps.length/2)]:30;
+  const repeat=ts.length>=3&&gap>=6&&gap<=8?'weekly':gap>=80&&gap<=100?'quarterly':'monthly';
+  const ex=recFor(k);
+  if(ex){const old=+ex.amount||0;if(Math.abs(old-amount)>Math.max(1,old*0.01))upd.push({id:ex.id,key:k,title:ex.title,from:old,to:amount,fixed,date:last.date,on:true});continue}
+  if(bMatch(last))continue;
+  add.push({key:k,title:titleCase(k),amount,date:last.date,cat:last.cat,how:isDO?'Debit order':'Card',fixed,repeat,why:isDO?'marked as a debit order':`seen in ${months.size} months`,on:true})}
+ add.sort((a,b)=>(b.fixed-a.fixed)||b.amount-a.amount);return {add:add.slice(0,30),upd:upd.slice(0,30)}}
+// A payment for a tracked cost counts as paid even when the price has changed.
+function bMatchKey(t){if(t.amt>=0)return null;const e=recFor(bKey(t.desc));if(!e)return null;const d=occurrences(e,addDays(t.date,-10),addDays(t.date,10)).filter(x=>!(e.paid||[]).includes(x)).sort((a,b)=>Math.abs(Dt(a)-Dt(t.date))-Math.abs(Dt(b)-Dt(t.date)))[0];return d?{e,d}:null}
+// Average spend by category over the last three full months, from the imported statements.
+function runningCosts(){const n=new Date(),from=iso(new Date(n.getFullYear(),n.getMonth()-3,1)),to=iso(new Date(n.getFullYear(),n.getMonth(),0)),m0=iso(new Date(n.getFullYear(),n.getMonth(),1));const by={};let any=false;
+ for(const t of Object.values(bank.txns||{})){if(t.amt>=0||NOPL.has(t.cat))continue;const c=by[t.cat]=by[t.cat]||{cat:t.cat,tot:0,months:new Set(),now:0,n:0};if(t.date>=from&&t.date<=to){c.tot+=-t.amt;c.months.add(t.date.slice(0,7));c.n++;any=true}else if(t.date>=m0){c.now+=-t.amt;any=true}}
+ return any?Object.values(by).filter(c=>c.tot||c.now).map(c=>({...c,avg:c.tot/3,months:c.months.size})).sort((a,b)=>b.avg-a.avg):[]}
+async function loadBank(force){if(!key||(bankLoading&&!force))return;bankLoading=true;try{const r=await api('/api/bank');bank=r.bank;bankReady=true}catch(e){banner('Could not load the bank data: '+e.message)}finally{bankLoading=false}if(location.hash==='#accounts')renderAccounts();if(location.hash==='#expenses')renderRunning()}
 function bPeriod(){const t=new Date(),y=t.getFullYear(),m=t.getMonth();const f=(a,b)=>[iso(a),iso(b)];
  if(bkPeriod==='m')return f(new Date(y,m,1),new Date(y,m+1,0));if(bkPeriod==='lm')return f(new Date(y,m-1,1),new Date(y,m,0));
  if(bkPeriod==='3m')return f(new Date(y,m-2,1),new Date(y,m+1,0));if(bkPeriod==='12m')return f(new Date(y,m-11,1),new Date(y,m+1,0));
@@ -1367,12 +1459,16 @@ function bReviewRender(){const r=bkReview,L=r.list,inc=L.filter(t=>t.inc),dup=L.
  $('#bkrT').textContent=`${r.bank} statement: ${L.length} transactions`;
  $('#bkrSum').innerHTML=L.length?`${esc(fmtD(dates[0]))} to ${esc(fmtD(dates[dates.length-1]))}. ${inc.length} to import${dup?`, ${dup} already imported and skipped`:''}. ${mt?`${mt} match payments on the money calendar and will be marked paid. `:''}Check the categories, untick anything that should not be in the books, then import.`:'Could not find any transactions in this file. Try the CSV or OFX download from your online banking instead.';
  $('#bkrBal').innerHTML=r.close?`<label class="chk"><input type="checkbox" id="bkrSetBal" ${!fin.updatedAt||r.close.date>=fin.asOf?'checked':''}> Set the bank balance on the money calendar to ${esc(Rc(r.close.bal))} as at ${esc(fmtD(r.close.date))}</label>`:'';
- $('#bkrRec').innerHTML=r.rec.length?`<h3 style="margin:8px 0">Repeating costs not on the Debit orders tab yet</h3>${r.rec.map((s,i)=>`<label class="chk"><input type="checkbox" data-brec="${i}" ${s.on?'checked':''}> <span>Add <b>${esc(s.title)}</b> at ${esc(R(s.amount))} a month, on the ${Dt(s.date).getDate()}${ordinal(Dt(s.date).getDate())} (${esc(s.why)})</span></label>`).join('')}`:'';
+ {const per=x=>x.repeat==='weekly'?'a week':x.repeat==='quarterly'?'every 3 months':'a month',row=(x,i)=>`<label class="chk"><input type="checkbox" data-brec="${i}" ${x.on?'checked':''}> <span>Add <b>${esc(x.title)}</b> at ${x.fixed?'':'about '}${esc(R(x.amount))} ${per(x)}${x.repeat==='weekly'?'':`, on the ${Dt(x.date).getDate()}${ordinal(Dt(x.date).getDate())}`} (${esc(x.why)})</span></label>`;
+ const fx=r.rec.map((x,i)=>[x,i]).filter(([x])=>x.fixed),vr=r.rec.map((x,i)=>[x,i]).filter(([x])=>!x.fixed);
+ $('#bkrRec').innerHTML=(fx.length?`<h3 style="margin:8px 0">Recurring expenses found</h3><p class="note" style="margin:0 0 6px">Same amount each time. Ticked ones go on the Debit orders tab and the money calendar.</p>${fx.map(([x,i])=>row(x,i)).join('')}`:'')
+  +(vr.length?`<h3 style="margin:14px 0 8px">Running costs found</h3><p class="note" style="margin:0 0 6px">These repeat but the amount changes, so the calendar uses the recent average.</p>${vr.map(([x,i])=>row(x,i)).join('')}`:'')
+  +(r.upd.length?`<h3 style="margin:14px 0 8px">Price changes on costs you already track</h3>${r.upd.map((u,i)=>`<label class="chk"><input type="checkbox" data-bupd="${i}" ${u.on?'checked':''}> <span>Update <b>${esc(u.title)}</b> from ${esc(R(u.from))} to ${u.fixed?'':'about '}${esc(R(u.to))}</span></label>`).join('')}`:'')}
  $('#bkrList').innerHTML=`<table class="stack"><thead><tr><th><span class="sr">Include</span></th><th>Date</th><th>Description</th><th>Category</th><th class="num">Amount</th></tr></thead><tbody>${L.map((t,i)=>`<tr class="${t.dup?'dup':''}${t.unsure?' needs':''}"><td><input type="checkbox" data-binc="${i}" ${t.inc?'checked':''} ${t.dup?'disabled':''} aria-label="Include"></td><td>${esc(fmtD(t.date))}</td><td><b>${esc(t.desc)}</b>${t.dup?' <span class="pill">already imported</span>':''}${t.do?' <span class="pill">debit order</span>':''}${t.match?` <span class="pill ok">pays ${esc(t.match.e.title)}</span>`:''}${t.who?`<br><span class="note">${esc(t.who)}</span>`:''}</td>
   <td><select data-brcat="${i}" aria-label="Category">${BCATS[t.amt>0?'in':'out'].map(c=>`<option ${c===t.cat?'selected':''}>${esc(c)}</option>`).join('')}</select></td><td class="num ${t.amt>0?'amt-in':'amt-out'}">${Rc(t.amt)}</td></tr>`).join('')}</tbody></table>`;
  $('#bkrGo').textContent=`Import ${inc.length} transaction${inc.length===1?'':'s'}`;$('#bkrGo').disabled=!inc.length}
 async function bOpenFile(file){if(!file)return;$('#bkMsg').textContent='Reading '+file.name+'…';
- try{if(!bankReady)await loadBank(true);const r=await readStatement(file);const used=new Set();r.list.forEach(t=>{const m=t.inc?bMatch(t):null;const k=m&&m.e.id+m.d;t.match=m&&!used.has(k)?m:null;if(t.match)used.add(k)});r.rec=bSuggestRecurring(r.list.filter(t=>t.inc));bkReview=r;$('#bkMsg').textContent='';bReviewRender();$('#bkrDlg').showModal()}
+ try{if(!bankReady)await loadBank(true);const r=await readStatement(file);const used=new Set();r.list.forEach(t=>{const m=t.inc?bMatch(t):null;const k=m&&m.e.id+m.d;t.match=m&&!used.has(k)?m:null;if(t.match)used.add(k)});r.list.forEach(t=>{if(!t.inc||t.match)return;const m=bMatchKey(t),k=m&&m.e.id+m.d;if(m&&!used.has(k)){t.match=m;used.add(k)}});{const fr=bSuggestRecurring(r.list.filter(t=>t.inc));r.rec=fr.add;r.upd=fr.upd}bkReview=r;$('#bkMsg').textContent='';bReviewRender();$('#bkrDlg').showModal()}
  catch(x){$('#bkMsg').textContent='Could not read that file: '+x.message}}
 async function bImport(){const r=bkReview,L=r.list.filter(t=>t.inc);if(!L.length)return;const b=$('#bkrGo');b.disabled=true;b.textContent='Importing…';
  try{const impId=newId('imp'),dates=L.map(t=>t.date).sort();
@@ -1382,11 +1478,13 @@ async function bImport(){const r=bkReview,L=r.list.filter(t=>t.inc);if(!L.length
   bankReady=true;const ops=[],paid={};
   L.filter(t=>t.match).forEach(t=>{const e=t.match.e;(paid[e.id]=paid[e.id]||new Set(e.paid||[])).add(t.match.d)});
   Object.entries(paid).forEach(([id,s])=>ops.push({col:'money',id,set:{paid:[...s].sort().slice(-400)}}));
-  r.rec.filter(s=>s.on).forEach(s=>ops.push({col:'money',id:newId('m'),set:{type:'out',title:s.title,category:s.cat==='Other expense'?'Software and subscriptions':s.cat,amount:s.amount,date:s.date,repeat:'monthly',end:null,how:s.how,who:null,planned:false,notes:'Found on the '+r.bank+' statement',paid:[s.date]}}));
+  const added=r.rec.filter(s=>s.on),changed=(r.upd||[]).filter(u=>u.on);
+  added.forEach(s=>ops.push({col:'money',id:newId('m'),set:{type:'out',title:s.title,category:s.cat==='Other expense'?'Software and subscriptions':s.cat,amount:s.amount,date:s.date,repeat:s.repeat||'monthly',end:null,how:s.how,who:null,planned:false,bkey:s.key,variable:!s.fixed,notes:(s.fixed?'Recurring expense':'Running cost (average amount)')+' found on the '+r.bank+' statement',paid:[s.date]}}));
+  changed.forEach(u=>ops.push({col:'money',id:u.id,set:{amount:u.to,bkey:u.key,variable:!u.fixed}}));
   if(r.close&&$('#bkrSetBal')?.checked)ops.push({col:'settings',id:'finance',set:{balance:r.close.bal,asOf:r.close.date}});
   ops.push({col:'settings',id:'bankImports',set:{name:'Bank statements'},push:{field:'log',item:{text:`Imported ${L.length} transactions from ${r.bank} statement ${r.file} (${fmtD(dates[0])} to ${fmtD(dates[dates.length-1])})`}}});
   for(let i=0;i<ops.length;i+=50)await send(ops.slice(i,i+50));
-  $('#bkrDlg').close();bkReview=null;$('#bkMsg').textContent=`Imported ${L.length} transactions.${Object.keys(paid).length?` Marked ${Object.values(paid).length} planned payments as paid.`:''}`;renderAccounts()}
+  $('#bkrDlg').close();bkReview=null;$('#bkMsg').textContent=`Imported ${L.length} transactions.${Object.keys(paid).length?` Marked ${Object.values(paid).length} planned payments as paid.`:''}${added.length?` Added ${added.length} repeating cost${added.length>1?'s':''} to Debit orders and the money calendar.`:''}${changed.length?` Updated ${changed.length} amount${changed.length>1?'s':''}.`:''}`;renderAccounts()}
  catch(x){b.disabled=false;b.textContent='Try again';$('#bkrMsg').textContent='Could not import: '+x.message}}
 function bExport(){const [from,to]=bPeriod(),T=Object.values(bank.txns).filter(t=>t.date>=from&&t.date<=to).sort((a,b)=>a.date.localeCompare(b.date));
  const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const csv=['Date,Description,Category,Money in,Money out,Balance,Client,Debit order,Counts in profit'].concat(T.map(t=>[t.date,q(t.desc),q(t.cat),t.amt>0?t.amt.toFixed(2):'',t.amt<0?(-t.amt).toFixed(2):'',t.bal??'',q(t.who||''),t.do?'yes':'',NOPL.has(t.cat)?'no':'yes'].join(','))).join('\r\n');
@@ -1407,7 +1505,7 @@ $('#bkBody').addEventListener('click',async e=>{const u=e.target.closest('[data-
 $('#bkrList').addEventListener('change',e=>{const i=e.target.dataset.binc??e.target.dataset.brcat;if(i==null)return;const t=bkReview.list[+i];
  if(e.target.dataset.binc!=null)t.inc=e.target.checked;else{t.cat=e.target.value;t.auto=false;t.unsure=false;const k=bKey(t.desc);bkReview.list.forEach(x=>{if(x!==t&&x.auto&&bKey(x.desc)===k&&(x.amt>0)===(t.amt>0)){x.cat=t.cat;x.unsure=false}})}
  bReviewRender()});
-$('#bkrRec').addEventListener('change',e=>{const i=e.target.dataset.brec;if(i!=null)bkReview.rec[+i].on=e.target.checked});
+$('#bkrRec').addEventListener('change',e=>{const i=e.target.dataset.brec,u=e.target.dataset.bupd;if(i!=null)bkReview.rec[+i].on=e.target.checked;if(u!=null)bkReview.upd[+u].on=e.target.checked});
 $('#bkrGo').addEventListener('click',bImport);$('#bkrCancel').addEventListener('click',()=>{$('#bkrDlg').close();bkReview=null});
 
 /* ---------- events and FitSocial content ---------- */
@@ -1639,12 +1737,207 @@ $('#svAdd').addEventListener('click',()=>openService(null));
 document.addEventListener('click',async e=>{const ed=e.target.closest('[data-svedit]');if(ed){openService(ed.dataset.svedit);return}
  if(e.target.id==='svSeed'){e.target.disabled=true;try{await send(SV_DEFAULT.map(([id,name,desc,includes,who],i)=>({col:'services',id,set:{name,line:'Automations',unit:'quote',price:null,from:false,desc,includes,who,order:i,archived:false}})))}catch(x){e.target.disabled=false;banner('Could not add: '+x.message)}}});
 
+/* ---------- documents on hand ---------- */
+const docs=new Map();
+const DOC_CATS=['Company','Tax and compliance','Bid forms','Proof of work','People and method','Other'];
+const DOC_STD=[
+ ['dc-csd','CSD registration report','Tax and compliance',/central supplier database|\bcsd\b/i],
+ ['dc-tax','SARS tax compliance status PIN','Tax and compliance',/tax (compliance|clearance)|\btcs\b/i],
+ ['dc-bbbee','B-BBEE certificate or sworn affidavit','Tax and compliance',/b-?bbee|sworn affidavit|bee (certificate|affidavit|status)/i],
+ ['dc-coida','COIDA letter of good standing','Tax and compliance',/coida|letter of good standing|workmen.?s compensation/i],
+ ['dc-uif','UIF compliance certificate','Tax and compliance',/\buif\b|unemployment insurance/i],
+ ['dc-popia','POPIA compliance statement','Tax and compliance',/\bpopia?\b|protection of personal information/i],
+ ['dc-cipc','CIPC company registration documents','Company',/\bcipc\b|company registration|registration (certificate|documents)|\bcor ?1[45]/i],
+ ['dc-ids','Certified ID copies of directors','Company',/(id|identity)( document)?s? cop(y|ies)|cop(y|ies) of (the )?(certified )?(id|identity)|certified id/i],
+ ['dc-bank','Bank confirmation letter','Company',/bank(ing)? (confirmation|details|letter)|stamped bank|proof of bank/i],
+ ['dc-address','Proof of business address','Company',/proof of (business |physical |company )?(address|residence)|lease agreement/i],
+ ['dc-rates','Municipal rates statement, not in arrears','Company',/municipal (rates|account|services)|rates and taxes|rates clearance/i],
+ ['dc-profile','Company profile','Company',/company profile/i],
+ ['dc-resolution','Company resolution or authority to sign','Company',/resolution|authority to sign|letter of authority/i],
+ ['dc-insurance','Professional indemnity or public liability insurance','Company',/professional indemnity|public liability|insurance cover/i],
+ ['dc-fin','Financial statements','Company',/financial statements|audited financials|management accounts/i],
+ ['dc-sbd1','SBD 1 or MBD 1: Invitation to bid','Bid forms',/[sm]bd ?1\b/i],
+ ['dc-sbd3','SBD 3 or MBD 3: Pricing schedule','Bid forms',/[sm]bd ?3(\.\d)?\b|pricing schedule/i],
+ ['dc-sbd4','SBD 4 or MBD 4: Declaration of interest','Bid forms',/[sm]bd ?4\b|declaration of interest/i],
+ ['dc-sbd61','SBD 6.1 or MBD 6.1: Preference points claim','Bid forms',/[sm]bd ?6\.?1|preference points/i],
+ ['dc-sbd89','MBD 8 and MBD 9: Past practices and independent bid','Bid forms',/[sm]bd ?[89]\b|independent bid determination|past supply chain/i],
+ ['dc-refs','Reference letters from clients','Proof of work',/reference letters?|contactable references?|letters? of reference|testimonial letters?/i],
+ ['dc-portfolio','Portfolio of similar work','Proof of work',/portfolio|similar (work|projects)|track record|previous (work|experience|projects)/i],
+ ['dc-cvs','CVs of key staff','People and method',/\bcvs?\b|curriculum vitae|key (personnel|staff)/i],
+ ['dc-method','Methodology and project plan','People and method',/methodology|project plan|work ?plan|technical proposal|implementation plan/i],
+ ['dc-jv','Joint venture agreement (when bidding with a partner)','People and method',/joint venture|consortium agreement/i]];
+const LEAD_DOCS=['Website audit report','Proposal','Concept website link','Signed acceptance','Deposit invoice','Logo and brand files','Website content and photos','Hosting or domain logins'];
+const DOC_ST={have:'On hand',busy:'Busy getting it',missing:'Missing','':'Not marked yet'};
+const allDocs=()=>{const m=new Map(DOC_STD.map(x=>[x[0],{id:x[0],name:x[1],cat:x[2],status:''}]));for(const d of docs.values())m.set(d.id,{...(m.get(d.id)||{}),...d});return [...m.values()].filter(d=>!d.archived)};
+const docRe=d=>{const st=DOC_STD.find(x=>x[0]===d.id);if(st)return st[3];const w=String(d.name||'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(x=>x.length>3).slice(0,3);return w.length?new RegExp(w.join('.{0,24}'),'i'):null};
+function docsIn(text){const t=String(text||'');return allDocs().filter(d=>{const re=docRe(d);return re&&re.test(t)}).map(d=>d.id)}
+function docState(d,by){const t=today();
+ if(d.status==='have'){if(d.valid&&d.valid<t)return{k:'bad',t:'Expired '+fmtD(d.valid)};if(d.valid&&/^\d{4}-\d\d-\d\d/.test(by||'')&&d.valid<by)return{k:'warn',t:'Expires '+fmtD(d.valid)+', before closing'};if(d.valid&&d.valid<addDays(t,30))return{k:'warn',t:'Expires '+fmtD(d.valid)};return{k:'ok',t:'On hand'+(d.valid?', valid to '+fmtD(d.valid):'')}}
+ if(d.status==='busy')return{k:'warn',t:'Busy getting it'};if(d.status==='missing')return{k:'bad',t:'Missing'};return{k:'',t:'Not marked yet'}}
+function tenderDocs(l,list){const set=Array.isArray(l.reqDocs),all=list||allDocs();const ids=set?l.reqDocs:all.filter(d=>{const re=docRe(d);return re&&re.test([l.need,l.barriers,l.submit].join(' '))}).map(d=>d.id);
+ const rows=ids.map(id=>{const d=all.find(x=>x.id===id);return d?{d,s:docState(d,l.closes)}:null}).filter(Boolean);return{set,rows,ready:rows.filter(r=>r.s.k==='ok').length}}
+const openTenders=()=>{const t=today();return arr().filter(l=>l.kind==='tender'&&!DEAD.has(l.stage)&&!WON.has(l.stage)&&(!/^\d{4}/.test(l.closes||'')||l.closes>=t))};
+// Documents open bids ask for that are not ready, most wanted first.
+function docTodo(){const all=allDocs(),m=new Map();for(const l of openTenders())for(const r of tenderDocs(l,all).rows){if(r.s.k==='ok')continue;const x=m.get(r.d.id)||{d:r.d,n:0,first:'',s:r.s};x.n++;if(/^\d{4}/.test(l.closes||'')&&(!x.first||l.closes<x.first))x.first=l.closes;if(r.s.k==='warn'&&x.s.k!=='bad')x.s=r.s;m.set(r.d.id,x)}return [...m.values()].sort((a,b)=>b.n-a.n)}
+function docCell(l){const c=tenderDocs(l);if(!c.rows.length)return '<span class="note">Not listed</span>';return `<span class="pill ${c.ready===c.rows.length?'ok':c.ready?'warn':'bad'}">${c.ready} of ${c.rows.length} ready</span>`}
+function docBlock(l){const dis=canWrite===false?'disabled':'';
+ if(l.kind==='tender'){const c=tenderDocs(l),all=allDocs();
+  return `<fieldset class="gset"><legend>Documents for this bid</legend>
+  <p class="note" style="margin:0">${c.rows.length?`${c.ready} of ${c.rows.length} ready. `:''}${c.set?'List taken from the tender document or ticked by the team.':'Guessed from the notes on this tender. Upload the tender document for the real list.'}</p>
+  ${c.rows.length?`<ul class="dlist">${c.rows.map(r=>`<li><span>${esc(r.d.name)}${r.d.where?`<br><span class="note">${esc(r.d.where)}</span>`:''}</span><span class="pill ${r.s.k}">${esc(r.s.t)}</span></li>`).join('')}</ul>`:'<p class="note" style="margin:0">No documents listed for this bid yet.</p>'}
+  <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn sm pri" type="button" data-tdoc="${esc(l.id)}" ${dis}>Upload the tender document</button><button class="btn sm" type="button" data-goset>Update our documents</button></div>
+  <details><summary>Change which documents this bid needs</summary><div class="dpick">${all.map(d=>`<label class="chk"><input type="checkbox" data-rdoc="${esc(d.id)}" ${c.rows.some(r=>r.d.id===d.id)?'checked':''} ${dis}> <span>${esc(d.name)}</span></label>`).join('')}</div></details></fieldset>`}
+ const have=new Set(Array.isArray(l.docsHave)?l.docsHave:[]),names=[...new Set([...LEAD_DOCS,...have])];
+ return `<fieldset class="gset"><legend>Documents on hand for this lead</legend><div class="dpick">${names.map(n=>`<label class="chk"><input type="checkbox" data-ldoc value="${esc(n)}" ${have.has(n)?'checked':''} ${dis}> <span>${esc(n)}</span></label>`).join('')}</div></fieldset>`}
+$('#dBody').addEventListener('change',async e=>{if(!openId)return;
+ if(e.target.matches('[data-ldoc]')){try{await send([{col:'leads',id:openId,set:{docsHave:$$('#dBody [data-ldoc]:checked').map(x=>x.value)}}])}catch(x){banner('Could not save: '+x.message)}}
+ if(e.target.matches('[data-rdoc]')){const id=openId;try{await send([{col:'leads',id,set:{reqDocs:$$('#dBody [data-rdoc]:checked').map(x=>x.dataset.rdoc)}}]);if(openId===id){openLead(id);$('#dBody details')?.setAttribute('open','')}}catch(x){banner('Could not save: '+x.message)}}});
+let tdFor=null;
+document.addEventListener('click',e=>{if(e.target.closest('[data-goset]')){if($('#dlg').open)$('#dlg').close();location.hash='settings';return}
+ const t=e.target.closest('[data-tdoc]');if(t){tdFor=t.dataset.tdoc;$('#tdFile').value='';$('#tdFile').click()}});
+$('#tUp').addEventListener('click',()=>{tdFor=null;$('#tdFile').value='';$('#tdFile').click()});
+
+/* ---------- reading uploaded files (xlsx, docx, pdf, text) ---------- */
+async function unzip(buf){const b=new Uint8Array(buf),dv=new DataView(buf);let e=b.length-22;while(e>=0&&dv.getUint32(e,true)!==0x06054b50)e--;if(e<0)throw new Error('That file could not be opened');
+ const n=dv.getUint16(e+10,true),td=new TextDecoder(),out={};let p=dv.getUint32(e+16,true);
+ for(let i=0;i<n;i++){const method=dv.getUint16(p+10,true),cs=dv.getUint32(p+20,true),nl=dv.getUint16(p+28,true),xl=dv.getUint16(p+30,true),cl=dv.getUint16(p+32,true),lo=dv.getUint32(p+42,true),name=td.decode(b.subarray(p+46,p+46+nl));p+=46+nl+xl+cl;
+  if(!/\.xml$/i.test(name))continue;const ln=dv.getUint16(lo+26,true),lx=dv.getUint16(lo+28,true),data=b.subarray(lo+30+ln+lx,lo+30+ln+lx+cs);
+  out[name]=method===0?td.decode(data):await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text()}
+ return out}
+const xmlDec=x=>String(x).replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/&#x([0-9a-f]+);/gi,(m,n)=>String.fromCodePoint(parseInt(n,16))).replace(/&#(\d+);/g,(m,n)=>String.fromCodePoint(+n)).replace(/&amp;/g,'&');
+const xmlT=x=>xmlDec([...String(x).matchAll(/<t(?:\s[^>\/]*)?>([\s\S]*?)<\/t>/g)].map(m=>m[1]).join(''));
+async function xlsxRows(buf){const z=await unzip(buf);const ss=[...(z['xl/sharedStrings.xml']||'').matchAll(/<si>([\s\S]*?)<\/si>/g)].map(m=>xmlT(m[1].replace(/<rPh[\s\S]*?<\/rPh>/g,'')));
+ const sheets=Object.keys(z).filter(k=>/^xl\/worksheets\/sheet\d+\.xml$/.test(k)).map(k=>{const rows=[];
+  for(const rm of z[k].matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/g)){const row=[];let ci=0;
+   for(const c of rm[1].matchAll(/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)){const ref=(c[1].match(/\br="([A-Z]+)\d+"/)||[])[1];if(ref)ci=[...ref].reduce((a,ch)=>a*26+ch.charCodeAt(0)-64,0)-1;const t=(c[1].match(/\bt="(\w+)"/)||[])[1],v=((c[2]||'').match(/<v>([\s\S]*?)<\/v>/)||[])[1];
+    row[ci]=t==='s'?(ss[+v]??''):t==='inlineStr'?xmlT(c[2]||''):xmlDec(v??'');ci++}
+   rows.push(Array.from(row,x=>String(x??'').trim()))}
+  return rows.filter(r=>r.some(Boolean))});
+ return sheets.sort((a,b)=>b.reduce((n,r)=>n+r.filter(Boolean).length,0)-a.reduce((n,r)=>n+r.filter(Boolean).length,0))[0]||[]}
+async function fileText(file){const ext=(file.name.split('.').pop()||'').toLowerCase();
+ if(ext==='pdf'||file.type==='application/pdf')return (await pdfLines(await file.arrayBuffer())).join('\n');
+ if(ext==='docx'){const z=await unzip(await file.arrayBuffer());return xmlDec(String(z['word/document.xml']||'').replace(/<\/w:p>/g,'\n').replace(/<[^>]+>/g,''))}
+ if(ext==='xlsx')return (await xlsxRows(await file.arrayBuffer())).map(r=>r.join(' ')).join('\n');
+ return await file.text()}
+const liDate=v=>{v=String(v||'').trim();if(/^\d{5}(\.\d+)?$/.test(v)&&+v>30000&&+v<70000)return iso(new Date(Date.UTC(1899,11,30)+Math.round(+v)*864e5+12*36e5));if(/^\d{4}-\d\d-\d\d/.test(v))return v.slice(0,10);return pDate(v)||''};
+
+/* ---------- tender document upload ---------- */
+function tenderFacts(text){const t=String(text||''),o={};
+ const c=t.match(/clos(?:ing|es)(?:\s+(?:date|on|time))*(?:\s+and\s+time)?\s*[:\-]?\s*([^\n]{4,40})/i);if(c){const m=c[1].match(/\d{1,2}[\s\/.-]+(?:[A-Za-z]{3,9}|\d{1,2})[\s\/.-]+\d{2,4}|\d{4}-\d\d-\d\d/);const d=m&&liDate(m[0]);if(d&&d>='2020-01-01')o.closes=d}
+ const r=t.match(/(?:bid|tender|rfq|rfp|rfb|quotation|contract|reference)\s*(?:no|number|ref(?:erence)?)\.?\s*[:\-]?\s*([A-Z0-9][A-Z0-9\/\-_.]{2,40})/i);if(r&&/\d/.test(r[1]))o.ref=r[1].replace(/[.\-_\/]+$/,'');
+ const b=t.match(/[^\n.]{0,60}briefing[^\n.]{0,140}/i);if(b)o.briefing=b[0].replace(/\s+/g,' ').trim().slice(0,200);
+ o.line=/chatbot|automation|artificial intelligence|\bai\b|workflow|integration|document management|dashboard/i.test(t)?'Automations':'Web & Digital';
+ return o}
+$('#tdFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;const msg=$('#tdMsg'),id=tdFor;tdFor=null;
+ const say=x=>{msg.textContent=x;if($('#dlg').open&&x)banner(x)};say('Reading '+file.name+'…');
+ try{const text=await fileText(file);if(text.replace(/\s/g,'').length<200){say('No text could be read from that file. If it is a scanned PDF, tick the documents by hand on the tender.');return}
+  const req=docsIn(text),facts=tenderFacts(text),all=allDocs(),todo=req.map(i=>all.find(d=>d.id===i)).filter(d=>d&&docState(d,facts.closes).k!=='ok');
+  const note=`Read ${file.name}: it asks for ${req.length} document${req.length===1?'':'s'} we track${req.length?`, ${todo.length} not ready${todo.length?' ('+todo.map(d=>d.name).slice(0,6).join('; ')+(todo.length>6?' and more':'')+')':''}`:''}.`;
+  if(id&&leads.has(id)){const l=leads.get(id),set={reqDocs:req};if(facts.closes&&!/^\d{4}/.test(l.closes||''))set.closes=facts.closes;if(facts.ref&&(!l.ref||l.ref==='-'))set.ref=facts.ref;if(facts.briefing&&(!l.briefing||l.briefing==='-'))set.briefing=facts.briefing;
+   await send([{col:'leads',id,set,push:{field:'log',item:{text:note}}}]);banner('');msg.textContent=note;if(openId===id)openLead(id)}
+  else{const nid=newId('t'),name=titleCase(file.name.replace(/\.[a-z0-9]+$/i,'').replace(/[_\-]+/g,' ').trim()).slice(0,90)||'Uploaded tender';
+   await send([{col:'leads',id:nid,set:{kind:'tender',list:'open',name,stage:'Not started',priority:'B',line:facts.line,closes:facts.closes||'',ref:facts.ref||'-',briefing:facts.briefing||'-',need:'',location:'',budget:'-',contact:'-',email:'',phone:'',submit:'',barriers:'',source:'Uploaded document: '+file.name,check:'Uploaded by the team',research:'',reqDocs:req,owner:me,log:[{text:note,t:new Date().toISOString(),by:me}],createdAt:new Date().toISOString(),createdBy:me}}]);
+   msg.textContent=note+' Check the name, closing date and what they need, then save.';openLead(nid)}}
+ catch(x){say('Could not read that file: '+x.message)}});
+
+/* ---------- leads list upload ---------- */
+const LI_FIELDS=[['name','Business or organisation',/^((business|company|client|organisation|organization|lead|trading|entity|institution) ?)?name$|^(business|company|organisation|organization|client|entity|institution|department|issuer)$/],
+ ['site','Website',/web|url|\bsite\b|domain/],['wa','WhatsApp',/whats/],['phone','Phone',/phone|\btel|cell|mobile|contact (no|num)/],['email','Email',/e-?mail/],
+ ['dm','Contact person',/contact|decision|owner|director|manager|person/],['sector','Sector',/sector|industry|categor|business type/],['address','Address or location',/address|location|suburb|city|town|area|province/],
+ ['closes','Closing date',/clos|deadline|due/],['ref','Tender reference',/\bref|tender (no|num)|bid (no|num)|rfq (no|num)/],['budget','Budget',/budget/],
+ ['next','Next action date',/next|follow/],['stage','Stage',/stage|status/],['price','Build price',/price|quote|value|amount/],['owner','Assigned to',/assigned|lead owner|\brep\b/],
+ ['services','Services they need',/service|interest|product/],['docsHave','Documents on hand',/document|docs|paperwork/],['pains','Pain points',/pain|problem|issue/],
+ ['need','What they need (tenders)',/need|scope|requirement/],['research','Notes',/note|comment|research|remark|descri|detail/],['kind','Type',/^(type|kind|lead type)$/]];
+const nk=x=>String(x||'').toLowerCase().replace(/\b(pty|ltd|cc|inc|the)\b/g,'').replace(/[^a-z0-9]/g,''),dk=x=>String(x||'').toLowerCase().trim().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/[\/?#].*$/,'');
+let li=null;
+$('#upLeads').addEventListener('click',()=>{$('#liFile').value='';$('#liFile').click()});
+$('#liFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;$('#liDone').textContent='Reading '+file.name+'…';
+ try{const ext=(file.name.split('.').pop()||'').toLowerCase();let rows=ext==='xlsx'?await xlsxRows(await file.arrayBuffer()):csvRows(await file.text()).map(r=>r.map(x=>String(x??'').trim()));rows=rows.filter(r=>r.some(Boolean));
+  let h=rows.slice(0,12).findIndex(r=>r.filter(Boolean).length>=2&&r.some(c=>/name|company|business|organisation|organization|client/i.test(c)));if(h<0)h=0;
+  const head=rows[h]||[],data=rows.slice(h+1);if(!data.length){$('#liDone').textContent='No rows were found in that file.';return}
+  const used=new Set(),map=head.map(c=>{const t=String(c).toLowerCase().trim();if(!t)return '';const f=LI_FIELDS.find(([k,,re])=>!used.has(k)&&re.test(t));if(f)used.add(f[0]);return f?f[0]:''});
+  if(!map.includes('name')){const i=map.findIndex(x=>!x&&head[map.indexOf(x)]!==undefined);map[i<0?0:i]='name'}
+  li={file:file.name,head,data,map};$('#liDone').textContent='';$('#liMsg').textContent='';liRender();$('#liDlg').showModal()}
+ catch(x){$('#liDone').textContent='Could not read that file: '+x.message}});
+function liBuild(){const idx={};li.map.forEach((f,i)=>{if(f&&idx[f]==null)idx[f]=i});const byN=new Map(),byD=new Map(),byE=new Map();
+ for(const l of arr()){if(nk(l.name))byN.set(nk(l.name),l);if(dk(l.site))byD.set(dk(l.site),l);for(const m of String(l.email||'').toLowerCase().match(/[^\s;,]+@[^\s;,]+/g)||[])byE.set(m,l)}
+ const pick=$('#liKind').value,seen=new Set(),out=[];
+ for(const r of li.data){const g=k=>idx[k]==null?'':String(r[idx[k]]??'').trim();const name=g('name');if(!name||seen.has(nk(name)))continue;seen.add(nk(name));
+  const v={name};for(const k of ['phone','email','wa','dm','sector','address','ref','budget','pains','need','research'])if(g(k))v[k]=g(k);
+  if(g('site'))v.site=dk(g('site'));for(const k of ['closes','next']){const d=liDate(g(k));if(d)v[k]=d}
+  if(g('price')){const n=+g('price').replace(/[^\d.]/g,'');if(n>0)v.price=n}if(g('owner')){const o=allPeople().find(p=>p.toLowerCase()===g('owner').toLowerCase());if(o)v.owner=o}
+  for(const k of ['services','docsHave'])if(g(k))v[k]=g(k).split(/[;|\n]|,\s*/).map(x=>x.trim()).filter(Boolean).slice(0,40);
+  const kt=g('kind').toLowerCase(),auto=/tender|rfq|rfp|bid|project/.test(kt)?'tender':/down|offline/.test(kt)?'down':/revamp|web/.test(kt)?'revamp':(v.closes||v.ref)?'tender':'revamp';
+  const ex=byN.get(nk(name))||(v.site&&byD.get(v.site))||(v.email&&byE.get(v.email.toLowerCase().split(/[\s;,]/)[0]))||null,kind=ex?ex.kind:(pick==='auto'?auto:pick);
+  if(g('stage')){const st=(kind==='tender'?TSTAGES:STAGES).find(x=>x.toLowerCase()===g('stage').toLowerCase());if(st)v.stage=st}
+  if(kind!=='tender'){delete v.closes;delete v.ref;delete v.need;delete v.budget}else{delete v.pains;delete v.price;delete v.docsHave;if(v.dm){v.contact=v.dm;delete v.dm}if(v.address){v.location=v.address;delete v.address}delete v.next}
+  let ch=null;if(ex){ch={};for(const [k,x] of Object.entries(v)){if(k==='name')continue;const cur=ex[k];if(['research','pains','need','stage','next','owner'].includes(k)&&cur)continue;if(JSON.stringify(cur??'')!==JSON.stringify(x))ch[k]=x}}
+  out.push({name,v,kind,ex,ch})}
+ return out}
+function liRender(){const sel=$('#liMap');sel.innerHTML=li.head.map((c,i)=>c||li.data.some(r=>r[i])?`<label class="f">${esc(c||'Column '+(i+1))}<select data-lim="${i}"><option value="">Leave out</option>${LI_FIELDS.map(([k,lab])=>`<option value="${k}" ${li.map[i]===k?'selected':''}>${esc(lab)}</option>`).join('')}</select></label>`:'').join('');
+ const rows=li.rows=liBuild(),nw=rows.filter(r=>!r.ex),up=rows.filter(r=>r.ex&&Object.keys(r.ch).length),same=rows.length-nw.length-up.length;
+ $('#liSum').textContent=`${li.file}: ${rows.length} lead${rows.length===1?'':'s'} found. ${nw.length} new, ${up.length} already in the list with new details${same?`, ${same} already up to date`:''}.`;
+ const cols=LI_FIELDS.filter(([k])=>k!=='name'&&k!=='kind'&&li.map.includes(k)).slice(0,6);
+ $('#liList').innerHTML=`<table class="stack"><thead><tr><th>What happens</th><th>Name</th>${cols.map(([,lab])=>`<th>${esc(lab)}</th>`).join('')}</tr></thead><tbody>${rows.slice(0,60).map(r=>`<tr><td>${r.ex?(Object.keys(r.ch).length?`<span class="pill warn">Updates ${Object.keys(r.ch).length} detail${Object.keys(r.ch).length>1?'s':''}</span>`:'<span class="pill">No change</span>'):`<span class="pill ok">New ${esc((kindLabel[r.kind]||'lead').toLowerCase())}</span>`}</td><td><b>${esc(r.name)}</b></td>${cols.map(([k])=>{const key=r.kind==='tender'?({dm:'contact',address:'location'})[k]||k:k;const x=r.v[key];return `<td>${esc(Array.isArray(x)?x.join(', '):String(x??'').slice(0,80))}</td>`}).join('')}</tr>`).join('')}</tbody></table>${rows.length>60?`<p class="note">Showing the first 60 of ${rows.length}.</p>`:''}`;
+ $('#liGo').disabled=!(nw.length||up.length);$('#liGo').textContent=nw.length||up.length?`Import ${nw.length+($('#liUpd').checked?up.length:0)} lead${nw.length+($('#liUpd').checked?up.length:0)===1?'':'s'}`:'Nothing to import'}
+$('#liMap').addEventListener('change',e=>{const i=e.target.dataset.lim;if(i==null)return;const v=e.target.value;if(v)li.map=li.map.map((x,j)=>j!==+i&&x===v?'':x);li.map[+i]=v;liRender()});
+$('#liKind').addEventListener('change',()=>li&&liRender());$('#liUpd').addEventListener('change',()=>li&&liRender());
+$('#liCancel').addEventListener('click',()=>$('#liDlg').close());
+$('#liGo').addEventListener('click',async()=>{const upd=$('#liUpd').checked,ops=[],ids=new Set(leads.keys()),now=new Date().toISOString();let a=0,u=0;
+ for(const r of li.rows){if(r.ex){if(!upd||!Object.keys(r.ch).length)continue;ops.push({col:'leads',id:r.ex.id,set:r.ch,push:{field:'log',item:{text:'Details updated from the uploaded list '+li.file+': '+Object.keys(r.ch).map(hLabel).join(', ')}}});u++;continue}
+  const base=({revamp:'w',down:'d',tender:'t',custom:'c'})[r.kind]+'-'+(r.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,56)||'lead');let id=base,n=2;while(ids.has(id))id=base+'-'+n++;ids.add(id);
+  const T=r.kind==='tender';ops.push({col:'leads',id,set:{kind:r.kind,stage:T?'Not started':'Not contacted',...(T?{list:'open',priority:'B',line:'Web & Digital'}:{next:today()}),...r.v,source:T?(r.v.source||'Uploaded list: '+li.file):undefined,log:[{text:'Added from the uploaded list '+li.file,t:now,by:me}],createdAt:now,createdBy:me}});a++}
+ ops.forEach(o=>{for(const k of Object.keys(o.set))if(o.set[k]===undefined)delete o.set[k]});
+ $('#liGo').disabled=true;try{for(let i=0;i<ops.length;i+=40){$('#liMsg').textContent=`Saving ${Math.min(i+40,ops.length)} of ${ops.length}…`;await send(ops.slice(i,i+40))}
+  $('#liDlg').close();$('#liDone').textContent=`Added ${a} new lead${a===1?'':'s'} and updated ${u} from ${li.file}. They are on the pipeline board and in this list.`;li=null}
+ catch(x){$('#liMsg').textContent='Could not finish: '+x.message+'. What was saved so far is kept; upload the file again to finish.';$('#liGo').disabled=false}});
+
+/* ---------- settings: pricing, services, documents ---------- */
+const PRICE_DEF=JSON.parse(JSON.stringify(PRICE));let priceSig='',pricing={};
+function applyPricing(o){pricing=o||{};const sig=JSON.stringify([pricing.pk,pricing.host,pricing.ad,pricing.days]);if(sig===priceSig)return;priceSig=sig;const ov=(m,id,d)=>+(m||{})[id]>0?+m[id]:d;
+ PRICE.packages.forEach((p,i)=>{p.price=ov(pricing.pk,p.id,PRICE_DEF.packages[i].price);p.days=(pricing.days||{})[p.id]||PRICE_DEF.packages[i].days});
+ PRICE.hosting.forEach((h,i)=>{h.price=ov(pricing.host,h.id,PRICE_DEF.hosting[i].price)});PRICE.addons.forEach((a,i)=>{a.price=ov(pricing.ad,a.id,PRICE_DEF.addons[i].price)});
+ [...$('#pPkg').options].forEach(o=>{const p=PRICE.packages.find(x=>x.id===o.value);if(p)o.text=`${p.name}: ${R(p.price)}`});[...$('#pHost').options].forEach(o=>{const h=PRICE.hosting.find(x=>x.id===o.value);if(h)o.text=`${h.name}: ${R(h.price)} a month`});
+ try{renderAdds();renderPaper()}catch{}}
+const unitLabel=u=>({once:'once-off',month:'a month',form:'per form',page:'per page',mailbox:'per mailbox a month'})[u]||u||'';
+function renderSettings(){const inside=sel=>document.activeElement&&document.activeElement.closest(sel);
+ if(!inside('#stPrice')){const tbl=(title,headCols,rows)=>`<div class="card" style="margin-bottom:16px"><h3>${title}</h3><div class="scroll"><table class="stack"><thead><tr>${headCols.map(h=>`<th${h==='Price (R)'?' class="num"':''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div></div>`,inp=(g,id,v,d)=>`<input class="stin num" type="number" min="0" step="1" value="${v}" data-pp="${g}:${id}" aria-label="Price">${v!==d?`<br><span class="note">Standard ${esc(R(d))}</span>`:''}`;
+  $('#stPrice').innerHTML=tbl('Website packages',['Package','Price (R)','Delivery time'],PRICE.packages.map((p,i)=>`<tr><td><b>${esc(p.name)}</b></td><td class="num">${inp('pk',p.id,p.price,PRICE_DEF.packages[i].price)}</td><td><input class="stin" value="${esc(p.days)}" data-pp="days:${p.id}" aria-label="Delivery time"></td></tr>`))
+   +tbl('Hosting, a month',['Plan','Price (R)','What is included'],PRICE.hosting.map((h,i)=>`<tr><td><b>${esc(h.name)}</b></td><td class="num">${inp('host',h.id,h.price,PRICE_DEF.hosting[i].price)}</td><td>${esc(h.d)}</td></tr>`))
+   +tbl('Add-ons',['Add-on','Price (R)','Charged'],PRICE.addons.map((a,i)=>`<tr><td><b>${esc(a.name)}</b></td><td class="num">${inp('ad',a.id,a.price,PRICE_DEF.addons[i].price)}</td><td>${esc(unitLabel(a.unit))}</td></tr>`))
+   +`<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><button class="btn sm" type="button" id="stReset">Back to the standard price list</button><p class="note" id="stPMsg" role="status" style="margin:0"></p></div>`}
+ {const act=[...services.values()].filter(x=>!x.archived).sort((a,b)=>(a.order??99)-(b.order??99)||a.name.localeCompare(b.name));
+  $('#stSvc').innerHTML=`<p class="note" style="margin:0 0 12px">${act.length} service${act.length===1?'':'s'} on the Services tab. A service with a price shows up as an add-on in proposals.</p>${act.length?`<div class="card" style="margin-bottom:12px"><ul class="dlist">${act.map(x=>`<li><span>${esc(x.name)}<br><span class="note">${esc(x.line||'Automations')}</span></span><span class="pill ${+x.price>0&&x.unit!=='quote'?'blue':''}">${+x.price>0&&x.unit!=='quote'?esc((x.from?'From ':'')+R(x.price)+(x.unit==='month'?' a month':'')):'On quote'}</span></li>`).join('')}</ul></div>`:''}<a class="btn" href="#services">Edit services and their prices</a>`}
+ if(!inside('#stDocs')){const all=allDocs(),todo=docTodo(),need=new Map();const AD=allDocs();for(const l of openTenders())for(const r of tenderDocs(l,AD).rows)need.set(r.d.id,(need.get(r.d.id)||0)+1);
+  const st=all.map(d=>docState(d).k+'|'+(d.status||'')),cnt=f=>all.filter(f).length;
+  $('#stFigs').innerHTML=[[cnt(d=>d.status==='have'&&docState(d).k!=='bad'),'On hand'],[cnt(d=>d.status==='have'&&docState(d).k!=='ok'),'Expired or expiring in 30 days'],[cnt(d=>d.status==='missing'||d.status==='busy'),'Missing or busy getting it'],[cnt(d=>!d.status),'Not marked yet']].map(([n,l])=>`<div class="fig"><b>${n}</b><span>${l}</span></div>`).join('');
+  $('#stTodo').innerHTML=todo.length?`<div class="card" style="margin-bottom:16px"><h3>What open bids are waiting for</h3><ul class="dlist">${todo.slice(0,12).map(x=>`<li><span>${esc(x.d.name)}<br><span class="note">Asked for by ${x.n} open bid${x.n>1?'s':''}${x.first?', the first closes '+esc(fmtD(x.first)):''}</span></span><span class="pill ${x.s.k}">${esc(x.s.t)}</span></li>`).join('')}</ul></div>`:'';
+  $('#stDocs').innerHTML=[...new Set([...DOC_CATS,...all.map(d=>d.cat||'Other')])].map(cat=>{const L=all.filter(d=>(d.cat||'Other')===cat);return L.length?`<div class="card" style="margin-bottom:16px"><h3>${esc(cat)}</h3><div class="scroll"><table class="stack"><thead><tr><th>Document</th><th>Status</th><th>Valid until</th><th>Where it is kept</th><th>Open bids asking</th><th></th></tr></thead><tbody>${L.map(d=>{const s=docState(d);return `<tr><td><b>${esc(d.name)}</b>${s.k==='bad'||s.k==='warn'?`<br><span class="pill ${s.k}">${esc(s.t)}</span>`:''}</td><td><select class="stin" data-dst="${esc(d.id)}" aria-label="Status">${Object.entries(DOC_ST).map(([k,v])=>`<option value="${k}" ${(d.status||'')===k?'selected':''}>${v}</option>`).join('')}</select></td><td><input class="stin" type="date" value="${esc(d.valid||'')}" data-dvalid="${esc(d.id)}" aria-label="Valid until"></td><td><input class="stin" value="${esc(d.where||'')}" data-dwhere="${esc(d.id)}" placeholder="Folder, link or person" aria-label="Where it is kept"></td><td>${need.get(d.id)||''}</td><td><button class="btn sm" type="button" data-dedit="${esc(d.id)}">Edit</button></td></tr>`}).join('')}</tbody></table></div></div>`:''}).join('')}}
+$('#stPrice').addEventListener('change',async e=>{const pp=e.target.dataset.pp;if(!pp)return;const [g,id]=pp.split(':');const cur={pk:{...(pricing.pk||{})},host:{...(pricing.host||{})},ad:{...(pricing.ad||{})},days:{...(pricing.days||{})}};
+ if(g==='days'){const v=e.target.value.trim();if(v)cur.days[id]=v;else delete cur.days[id]}else{const n=Math.round(+e.target.value);if(!(n>0)){$('#stPMsg').textContent='A price must be more than R0.';return}cur[g][id]=n}
+ try{await send([{col:'settings',id:'pricing',set:{name:'Price list',...cur}}]);$('#stPMsg').textContent='Saved. New proposals use this price.'}catch(x){$('#stPMsg').textContent='Could not save: '+x.message}});
+$('#stPrice').addEventListener('click',async e=>{if(e.target.id!=='stReset')return;if(!e.target.dataset.sure){e.target.dataset.sure=1;e.target.textContent='Press again to reset every price';return}
+ try{await send([{col:'settings',id:'pricing',set:{name:'Price list',pk:{},host:{},ad:{},days:{}}}]);document.activeElement?.blur();renderSettings()}catch(x){$('#stPMsg').textContent='Could not save: '+x.message}});
+const docSave=(id,patch)=>{const d=allDocs().find(x=>x.id===id)||{};return send([{col:'docs',id,set:{name:d.name,cat:d.cat||'Other',...patch}}])};
+$('#stDocs').addEventListener('change',async e=>{const t=e.target,id=t.dataset.dst||t.dataset.dvalid||t.dataset.dwhere;if(!id)return;
+ try{await docSave(id,t.dataset.dst!=null?{status:t.value}:t.dataset.dvalid!=null?{valid:t.value}:{where:t.value.trim()});t.blur();renderSettings()}catch(x){banner('Could not save: '+x.message)}});
+let dcId=null;
+function openDoc(id){dcId=id||null;const d=id?allDocs().find(x=>x.id===id):null;$('#dcT').textContent=d?'Edit document':'Add a document';$('#dcCat').innerHTML=DOC_CATS.map(c=>`<option ${(d?.cat||'Other')===c?'selected':''}>${c}</option>`).join('');
+ $('#dcName').value=d?.name||'';$('#dcStatus').value=d?.status||'';$('#dcValid').value=d?.valid||'';$('#dcWhere').value=d?.where||'';$('#dcNotes').value=d?.notes||'';$('#dcDel').hidden=!d;delete $('#dcDel').dataset.sure;$('#dcDel').textContent='Remove from the list';$('#dcMsg').textContent='';$('#dcDlg').showModal()}
+$('#dcAdd').addEventListener('click',()=>openDoc());
+$('#stDocs').addEventListener('click',e=>{const b=e.target.closest('[data-dedit]');if(b)openDoc(b.dataset.dedit)});
+$('#dcCancel').addEventListener('click',()=>$('#dcDlg').close());
+$('#dcForm').addEventListener('submit',async e=>{e.preventDefault();const name=$('#dcName').value.trim();if(!name)return;
+ try{await send([{col:'docs',id:dcId||newId('dc'),set:{name,cat:$('#dcCat').value,status:$('#dcStatus').value,valid:$('#dcValid').value,where:$('#dcWhere').value.trim(),notes:$('#dcNotes').value.trim()}}]);$('#dcDlg').close();renderSettings()}catch(x){$('#dcMsg').textContent='Could not save: '+x.message}});
+$('#dcDel').addEventListener('click',async e=>{if(!dcId)return;if(!e.target.dataset.sure){e.target.dataset.sure=1;e.target.textContent='Press again to remove';return}
+ try{const std=DOC_STD.some(x=>x[0]===dcId),d=allDocs().find(x=>x.id===dcId);await send([std?{col:'docs',id:dcId,set:{name:d.name,cat:d.cat,archived:true}}:{col:'docs',id:dcId,del:true}]);$('#dcDlg').close();renderSettings()}catch(x){$('#dcMsg').textContent='Could not save: '+x.message}});
+
 /* ---------- render all ---------- */
 function counts(){const L=arr();$('#nLeads').textContent=L.length||'';$('#nSites').textContent=L.filter(l=>l.concept).length||'';$('#nTenders').textContent=L.filter(l=>l.kind==='tender').length||'';$('#nProps').textContent=props.size||'';$('#nMoney').textContent=money.size||'';$('#nExp').textContent=[...money.values()].filter(isRec).length||'';const td=new Date().toDateString();{const t=today();$('#nPipe').textContent=arr().filter(l=>!DEAD.has(l.stage)&&!WON.has(l.stage)&&l.next&&l.next<=t&&(l.kind!=='tender'||APPLIED.has(l.stage))).length||'';$('#nEv').textContent=evOccAll(t,addDays(t,30)).length||'';$('#nCt').textContent=[...content.values()].filter(c=>c.date>=t&&c.date<=addDays(t,7)&&c.status!=='Posted').length||''}
  $('#nGoals').textContent=[...goals.values()].filter(g=>!g.archived&&goalCalc(g).status==='behind').length||'';
- $('#nHist').textContent=hist.filter(h=>new Date(h.t).toDateString()===td).length||''}
+ $('#nSet').textContent=docTodo().length||'';$('#nHist').textContent=hist.filter(h=>new Date(h.t).toDateString()===td).length||''}
 let raf=0;function render(){cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{counts();const v=location.hash.slice(1)||'overview';
- if(v==='overview'||!VIEWS.includes(v))renderOverview();if(v==='leads')renderLeads();if(v==='sites')renderSites();if(v==='tenders')renderTenders();if(v==='proposals'){fillLeadSelect();renderProps()}if(v==='money')renderMoney();if(v==='expenses')renderExpenses();if(v==='history')renderHistory();if(v==='pipeline')renderPipeline();if(v==='accounts')renderAccounts();if(v==='goals')renderGoals();if(v==='services')renderServices();if(v==='events')renderEvents();if(v==='content')renderContent();
+ if(v==='overview'||!VIEWS.includes(v))renderOverview();if(v==='leads')renderLeads();if(v==='sites')renderSites();if(v==='tenders')renderTenders();if(v==='proposals'){fillLeadSelect();renderProps()}if(v==='money')renderMoney();if(v==='expenses')renderExpenses();if(v==='history')renderHistory();if(v==='pipeline')renderPipeline();if(v==='accounts')renderAccounts();if(v==='goals')renderGoals();if(v==='services')renderServices();if(v==='settings')renderSettings();if(v==='events')renderEvents();if(v==='content')renderContent();
  if(openId&&$('#dlg').open&&leads.has(openId)&&genOpen!==openId){const l=leads.get(openId);if(document.activeElement?.closest('#dBody')==null)openLead(openId);else renderLog(l)}})}
 
 /* ---------- boot ---------- */
