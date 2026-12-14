@@ -8,7 +8,7 @@
  *   - the prioritised issues table (stage 5 + PDF section 3)
  *
  * Every rule must return `evidence`: a short, verifiable string lifted from the
- * crawl (a header, a URL, a status code, a tag). The Montso proposal's authority
+ * crawl (a header, a URL, a status code, a tag). A proposal's authority
  * came entirely from that column - never assert a problem we cannot show.
  */
 

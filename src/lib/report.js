@@ -3,7 +3,7 @@
  * Stage 7 - the audit document, rendered as print-ready A4 HTML and then
  * printed to PDF by Playwright.
  *
- * Section order follows the Montso proposal, which works because it earns the
+ * Section order follows our reference proposal, which works because it earns the
  * right to sell in this order:
  *   1 Summary            the damage, in numbers, on page one
  *   2 The current site   screenshots - what a visitor actually sees

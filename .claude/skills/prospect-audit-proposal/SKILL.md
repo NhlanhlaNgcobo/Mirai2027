@@ -230,8 +230,8 @@ negations.
 
 ## The content pack — where you add value
 
-Without `--content`, output is accurate but generic. With it, it reads like the
-Montso proposal. Copy `templates/content.example.json` and fill in:
+Without `--content`, output is accurate but generic. With it, it reads like a
+hand-written proposal. Copy `templates/content.example.json` and fill in:
 
 - `headline` / `subhead` — name the **outcome and the buyer**, never a slogan.
   The engine flags vague taglines as a defect; do not commit the same error in the fix.
@@ -411,12 +411,12 @@ Without it the mock-up defaults to a generic blue. See
 
 ## Verifying a change
 
-`montsosolutions.com` is the calibration target — its known defects (`assets/contact.php`
-→ 404, `taxid` field, `user-scalable=no`, 920 KB `plugins.js`, single page, no analytics)
-are all real and all detected. After changing the crawler or rubric:
+Calibrate against a site whose defects you have already confirmed by hand
+(a broken form endpoint, no analytics, `user-scalable=no`, a heavy script bundle)
+and check they are all detected. After changing the crawler or rubric:
 
 ```bash
-node src/lib/_probe.js montsosolutions.com
+node src/lib/_probe.js <calibration-site>
 ```
 
 and confirm those still surface with correct evidence strings.

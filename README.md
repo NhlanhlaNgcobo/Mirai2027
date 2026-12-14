@@ -30,10 +30,10 @@ node src/cli.js finish prospects.csv
 Both accept a single URL too:
 
 ```bash
-node src/cli.js research montsosolutions.com --name "Montso Solutions" \
-  --location "Johannesburg" --sector "Video production & 3D animation"
+node src/cli.js research example.co.za --name "Example Business" \
+  --location "Durban" --sector "Plumbing"
 
-node src/cli.js finish montsosolutions.com --name "Montso Solutions" --by "MiraiStack"
+node src/cli.js finish example.co.za --name "Example Business" --by "MiraiStack"
 ```
 
 Other commands:

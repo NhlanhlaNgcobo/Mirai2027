@@ -2,7 +2,7 @@
 /**
  * Stage 3 - what a visitor actually sees.
  *
- * Four captures per site, mirroring the evidence pages of the Montso proposal:
+ * Four captures per site, mirroring the evidence pages of a MiraiStack proposal:
  *   desktop-fold   the first screen on a laptop  (1440x900)
  *   desktop-full   the whole page
  *   mobile-fold    the first screen on a phone   (390x844, iPhone-class)
