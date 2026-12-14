@@ -161,7 +161,12 @@ td button.link,#xList button.link{background:none;border:0;padding:0;font:inheri
 .mgrid button{position:relative;display:block;width:100%;height:0;padding:56.25% 0 0;border:0;border-radius:8px;overflow:hidden;background:var(--line);cursor:pointer;outline:2px solid transparent;outline-offset:1px;font-weight:600;font-size:13px;color:var(--ink2)}
 .mgrid button.on{outline-color:var(--blue);box-shadow:0 0 0 4px color-mix(in oklab,var(--blue) 25%,transparent)}.mgrid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.mgrid button.none{display:grid;place-items:center}.mgrid button.none{padding:0;height:auto;aspect-ratio:16/9}
 .mgrid button span{position:absolute;right:4px;bottom:4px;font-size:11px;background:rgba(0,0,0,.65);color:#fff;padding:1px 6px;border-radius:4px}
-.waiting{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 24px;margin-top:10px}
+.waiting{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:14px}
+.waiting .item{flex-direction:column;align-items:stretch;justify-content:space-between;gap:14px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.waiting .item>div{flex:none}
+.waiting .item button.link{display:block;line-height:1.3;min-height:0;overflow-wrap:anywhere}
+.waiting .item small{margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.waiting .item .btn{align-self:flex-start}
 #login{margin:auto;height:auto;max-width:420px;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.35)}#login form{padding:26px;display:grid;gap:14px}#login .logo{background:var(--deep);margin:-26px -26px 6px;padding:20px 26px;border-radius:14px 14px 0 0}#login .logo img{width:170px;height:auto;display:block}#login dialog::backdrop,#login::backdrop{background:#011c1f}
 @media(min-width:1400px){.pb{grid-template-columns:minmax(0,1fr) minmax(0,880px)}.mcols{grid-template-columns:minmax(0,1fr) clamp(340px,24vw,460px)}.cols{grid-template-columns:minmax(0,1.6fr) minmax(360px,1fr)}}
 @media(min-width:1700px){.cal .d{min-height:132px}.sites{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}}
@@ -229,6 +234,11 @@ nav.side a{min-height:40px;padding:9px 12px}
 .pill.warn{background:var(--warnBg);color:var(--warn)}
 .gterm{margin-bottom:34px}.gthead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin-bottom:8px}.gthead h2{margin:0;font-size:22px}.gthead h2 small{font-size:14px;font-weight:500;color:var(--ink2)}.gthead p{margin:0}
 #gTerms small{font-weight:500;color:var(--ink2);margin-left:4px}
+.svgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
+.svc{display:flex;flex-direction:column;gap:10px}.svc ul{margin:0;padding-left:18px;color:var(--ink2);font-size:14px;line-height:1.55}
+.svp{white-space:nowrap;font-size:15px;color:var(--ink)}.svfoot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:6px;border-top:1px solid var(--line)}
+.svpick{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:2px 12px}.svpick legend{font-weight:600;padding:0 4px}
+.adds .addh{grid-column:1/-1;margin:10px 0 0;font-weight:600}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -243,6 +253,7 @@ nav.side a{min-height:40px;padding:9px 12px}
   <a href="#sites" data-v="sites">Concept websites <small id="nSites"></small></a>
   <a href="#tenders" data-v="tenders">Tenders <small id="nTenders"></small></a>
   <a href="#proposals" data-v="proposals">Proposals <small id="nProps"></small></a>
+  <a href="#services" data-v="services">Services</a>
   <span class="navh">Money</span>
   <a href="#money" data-v="money">Money calendar <small id="nMoney"></small></a>
   <a href="#expenses" data-v="expenses">Debit orders <small id="nExp"></small></a>
@@ -367,7 +378,7 @@ nav.side a{min-height:40px;padding:9px 12px}
   <div class="filters">
     <input type="search" id="hQ" placeholder="Search name, field or value" aria-label="Search history">
     <select id="hWho" aria-label="Person"><option value="">Everyone</option></select>
-    <select id="hCol" aria-label="Section"><option value="">All sections</option><option value="leads">Leads and tenders</option><option value="proposals">Proposals</option><option value="money">Money and debit orders</option><option value="settings">Bank balance and statements</option><option value="events">Events</option><option value="content">Content</option><option value="goals">Money goals</option></select>
+    <select id="hCol" aria-label="Section"><option value="">All sections</option><option value="leads">Leads and tenders</option><option value="proposals">Proposals</option><option value="money">Money and debit orders</option><option value="settings">Bank balance and statements</option><option value="events">Events</option><option value="content">Content</option><option value="goals">Money goals</option><option value="services">Services</option></select>
     <select id="hWhen" aria-label="When"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="0">All time</option></select>
     <span class="count" id="hCount"></span>
   </div>
@@ -388,6 +399,12 @@ nav.side a{min-height:40px;padding:9px 12px}
   <div class="figs" id="bkFigs"></div>
   <div class="filters"><input type="search" id="bkQ" placeholder="Search transactions" aria-label="Search transactions"><select id="bkCat" aria-label="Category"></select><select id="bkDir" aria-label="In or out"><option value="">Money in and out</option><option value="in">Money in</option><option value="out">Money out</option></select><label class="chk"><input type="checkbox" id="bkNeeds"> Only lines that need a category</label></div>
   <div id="bkBody"></div>
+</section>
+<section class="view" id="v-services">
+  <div class="top"><div><h1>Services</h1><p>Everything MiraiStack sells, in two lines: Web and digital, and Automations (the services that came over from Kengan Automations). Set a price on an Automations service and it shows up as an add-on in proposals. Tick services on a lead to track what they need.</p></div><button class="btn pri" type="button" id="svAdd">Add a service</button></div>
+  <h2 style="margin:0 0 12px">Automations</h2><div id="svAuto"></div>
+  <h2 style="margin:36px 0 12px">Web and digital</h2><p class="note" style="margin:-6px 0 12px">Fixed prices from the MiraiStack price list.</p><div id="svWeb"></div>
+  <div id="svArch"></div>
 </section>
 <section class="view" id="v-goals">
   <div class="top"><div><h1>Money goals</h1><p>Short, medium and long-term goals in one place. Set the amount and the date; the dashboard shows how far you are from each one, what to put away each week, and warns you when you fall behind.</p></div><button class="btn pri" type="button" id="gAdd">Add a money goal</button></div>
@@ -440,6 +457,21 @@ nav.side a{min-height:40px;padding:9px 12px}
   <p class="note" id="mdMsg" role="status" style="margin:0"></p>
 </form></dialog>
 
+<dialog id="svDlg" class="fdlg" aria-labelledby="svT"><form id="svForm" autocomplete="off">
+  <h2 id="svT">Add a service</h2>
+  <label class="f">Service name<input id="svName" required></label>
+  <div class="grid2">
+    <label class="f">Service line<select id="svLine"><option>Automations</option><option>Web and digital</option></select></label>
+    <label class="f">Pricing<select id="svUnit"><option value="quote">On quote</option><option value="once">Once-off</option><option value="month">Monthly</option></select></label>
+  </div>
+  <div class="grid2" id="svPriceRow"><label class="f">Price (R)<input id="svPrice" type="number" min="0" step="1"></label><label class="chk" style="align-self:end;margin-bottom:10px"><input type="checkbox" id="svFrom"> Starting price ("from")</label></div>
+  <label class="f">What it does<textarea id="svDesc" style="min-height:70px"></textarea></label>
+  <label class="f">What is included (one per line)<textarea id="svInc" style="min-height:100px"></textarea></label>
+  <label class="f">Good for<input id="svWho" placeholder="Clinics, schools, contact centres"></label>
+  <label class="chk" id="svArchRow"><input type="checkbox" id="svArchk"> No longer offered (move to the archive)</label>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><button class="btn pri" type="submit">Save</button><button class="btn" type="button" id="svCancel">Cancel</button><button class="btn sm" type="button" id="svDel" style="margin-left:auto;color:var(--bad)">Delete</button></div>
+  <p class="note" id="svMsg" role="status" style="margin:0"></p>
+</form></dialog>
 <dialog id="gDlg" class="fdlg" aria-labelledby="gT"><form id="gForm" autocomplete="off">
   <h2 id="gT">Add a money goal</h2>
   <div class="grid2">
@@ -571,7 +603,7 @@ async function api(path,body){
 function applyState(s){
  leads.clear();for(const [id,d] of Object.entries(s.leads||{}))leads.set(id,{...d,id});
  props.clear();for(const [id,d] of Object.entries(s.proposals||{}))props.set(id,{...d,id});
- money.clear();for(const [id,d] of Object.entries(s.money||{}))money.set(id,{...d,id});hist=Array.isArray(s.history)?s.history:[];events.clear();for(const [id,d] of Object.entries(s.events||{}))events.set(id,{...d,id});content.clear();for(const [id,d] of Object.entries(s.content||{}))content.set(id,{...d,id});goals.clear();for(const [id,d] of Object.entries(s.goals||{}))goals.set(id,{...d,id});fin={balance:0,asOf:today(),...(s.settings?.finance||{})};
+ money.clear();for(const [id,d] of Object.entries(s.money||{}))money.set(id,{...d,id});hist=Array.isArray(s.history)?s.history:[];events.clear();for(const [id,d] of Object.entries(s.events||{}))events.set(id,{...d,id});content.clear();for(const [id,d] of Object.entries(s.content||{}))content.set(id,{...d,id});goals.clear();for(const [id,d] of Object.entries(s.goals||{}))goals.set(id,{...d,id});services.clear();for(const [id,d] of Object.entries(s.services||{}))services.set(id,{...d,id});renderAdds();fin={balance:0,asOf:today(),...(s.settings?.finance||{})};
  leadsReady=true;render()}
 let busy=0,hist=[];
 async function pull(){if(!key||busy)return;try{const r=await api('/api/state');if(Array.isArray(r.team))team=r.team;applyState(r.state);banner('')}catch(e){if(key)banner('Could not refresh: '+e.message)}}
@@ -579,7 +611,7 @@ async function send(ops){busy++;try{applyState((await api('/api/patch',{by:me,op
 const newId=p=>p+'-'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 
 /* ---------- navigation ---------- */
-const VIEWS=['overview','pipeline','leads','sites','tenders','proposals','money','expenses','accounts','goals','events','content','history'];
+const VIEWS=['overview','pipeline','leads','sites','tenders','proposals','money','expenses','accounts','goals','services','events','content','history'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'overview';
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));$$('nav.side a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));render();}
 addEventListener('hashchange',route);
@@ -658,7 +690,7 @@ function renderSites(){
  if(!leadsReady){el.innerHTML='<p class="note">Loading…</p>';return}
  if(!leads.size){el.innerHTML=emptyState();return}
  const W=arr().filter(l=>l.kind!=='tender'&&!l.concept).sort((a,b)=>a.name.localeCompare(b.name));
- const waiting=W.length?`<h2 style="margin:40px 0 4px">No concept website yet <span class="note" style="font:inherit;font-size:16px">${W.length}</span></h2><div class="waiting">${W.map(l=>`<div class="item"><div><button class="link" type="button" data-open="${esc(l.id)}">${esc(l.name)}</button><small>${esc(l.sector||kindLabel[l.kind]||'')}</small></div><button class="btn sm pri" type="button" data-gen="${esc(l.id)}">Generate proposal website</button></div>`).join('')}</div>`:'';
+ const waiting=W.length?`<h2 style="margin:40px 0 4px">No concept website yet <span class="note" style="font:inherit;font-size:16px">${W.length}</span></h2><p class="note" style="margin:0">Generate a one-page proposal website for any of these leads.</p><div class="waiting">${W.map(l=>`<div class="item"><div><button class="link" type="button" data-open="${esc(l.id)}">${esc(l.name)}</button><small>${esc(l.sector||kindLabel[l.kind]||'')}</small></div><button class="btn sm pri" type="button" data-gen="${esc(l.id)}" aria-label="Generate a proposal website for ${esc(l.name)}">Generate website</button></div>`).join('')}</div>`:'';
  el.innerHTML=`<div class="sites">${S.map(l=>{const c=safeUrl(l.concept),r=safeUrl(l.review);return `<article class="site"><div class="face"><b>${esc(l.name)}</b><span>${esc(c.replace(/^https:\/\//,''))}</span></div>
   <div class="body"><div>${stagePill(l.stage)} <span class="pill">${esc(l.sector)}</span>${l.gen?' <span class="pill blue">generated</span>':''}</div><div class="note">Today: ${esc(l.site)}${l.price?' · quoted '+esc(R(l.price)):''}</div>
   <div class="acts">${c?`<a class="btn sm pri" href="${esc(c)}" target="_blank" rel="noopener">Open site</a>`:''}${r?`<a class="btn sm" href="${esc(r)}" target="_blank" rel="noopener">Review tab</a>`:''}<button class="btn sm" type="button" data-open="${esc(l.id)}">Lead</button><button class="btn sm" type="button" data-prop="${esc(l.id)}">Proposal</button>${l.gen?`<button class="btn sm" type="button" data-gen="${esc(l.id)}">Edit website</button>`:''}</div></div></article>`}).join('')}</div>${waiting}`;
@@ -687,6 +719,7 @@ function openLead(id){
  <div class="grid2">${F('Stage','e_stage',l.stage,{sel:T?TSTAGES:STAGES})}${F(T?'Closes':'Next action date','e_next',T?l.closes:l.next,{type:'date'})}
   <label class="f">Owner<select id="e_owner"><option value="">Unassigned</option>${[...new Set([...allPeople(),l.owner].filter(Boolean))].map(n=>`<option value="${esc(n)}" ${l.owner===n?'selected':''}>${esc(n===me?n+' (me)':n)}</option>`).join('')}</select></label>
   ${T?F('Priority','e_priority',l.priority,{sel:['A','B','C']}):F('Build price (R)','e_price',l.price||'',{type:'number'})}${F(T?'Response':'Client responded','e_resp',l.resp||(T?'Waiting':'No response yet'),{sel:T?TRESP:RESP})}</div>
+ ${svcPick(l)}
  ${links?`<div style="display:flex;flex-wrap:wrap;gap:8px">${links}${!T?`<button class="btn sm pri" type="button" data-prop="${esc(l.id)}">Make a proposal</button>`:''}</div>`:(!T?`<div><button class="btn sm pri" type="button" data-prop="${esc(l.id)}">Make a proposal</button></div>`:'')}
  ${!DEAD.has(l.stage)&&!WON.has(l.stage)&&(!T||APPLIED.has(l.stage))?`<div class="fubar"><p class="note">${l.fuCount?`${l.fuCount} follow-up${l.fuCount>1?'s':''} done${l.lastTouch?', last on '+esc(fmtD(l.lastTouch)):''}. `:''}${l.next?'Next follow-up '+esc(fmtD(l.next))+'.':'No follow-up date set.'}</p>${contactLinks(l)}<button class="btn sm" type="button" data-fu="${esc(l.id)}" data-days="3">Follow-up done, again in 3 days</button><button class="btn sm" type="button" data-fu="${esc(l.id)}" data-days="7">In a week</button><button class="btn sm pri" type="button" data-replied="${esc(l.id)}">${T?'They replied':'Client responded'}</button></div>`:''}
  ${!T?siteBlock(l):''}
@@ -741,7 +774,7 @@ $('#dTitle').addEventListener('dblclick',()=>{const l=leads.get(openId);if(!l||c
 function initProp(){
  PRICE.packages.forEach(p=>$('#pPkg').add(new Option(`${p.name}: ${R(p.price)}`,p.id)));
  PRICE.hosting.forEach(h=>$('#pHost').add(new Option(`${h.name}: ${R(h.price)} a month`,h.id)));$('#pHost').value='business';$('#pPkg').value='business';
- $('#pAdds').innerHTML=PRICE.addons.map(a=>`<label><input type="checkbox" id="ad_${a.id}"><span>${esc(a.name)} <span class="note">${R(a.price)} ${a.unit==='once'?'once-off':a.unit==='month'?'a month':'per '+a.unit}</span></span><input type="number" id="aq_${a.id}" min="1" value="1" aria-label="Quantity of ${esc(a.name)}"></label>`).join('');
+ renderAdds();
 }
 function fillLeadSelect(){const s=$('#pLead'),v=s.value;const L=arr().filter(l=>l.kind!=='tender').sort((a,b)=>a.name.localeCompare(b.name));
  if(s.options.length-1===L.length)return;s.length=1;L.forEach(l=>s.add(new Option(l.name,l.id)));s.value=v}
@@ -752,12 +785,12 @@ function startProp(id){editProp=null;const l=leads.get(id);fillLeadSelect();$('#
   $('#pFound').value=String(l.pains||'').split('\n').filter(Boolean).slice(0,5).join('\n')}
  else $('#pPkg').value='business';
  $('#pMsg').textContent='';setEdited(false);renderPaper();}
-function readProp(){const adds=PRICE.addons.filter(a=>$('#ad_'+a.id).checked).map(a=>({id:a.id,qty:Math.max(1,+$('#aq_'+a.id).value||1)}));
+function readProp(){const adds=allAddons().filter(a=>$('#ad_'+a.id).checked).map(a=>({id:a.id,qty:Math.max(1,+$('#aq_'+a.id).value||1)}));
  return {lead:$('#pLead').value||null,client:$('#pClient').value.trim(),contact:$('#pContact').value.trim(),email:$('#pEmail').value.trim(),site:$('#pSite').value.trim(),concept:$('#pConcept').value.trim(),valid:+$('#pValid').value||30,
   pkg:$('#pPkg').value,host:$('#pHost').value,offer:$('#pOffer').value,status:$('#pStatus').value,adds,found:$('#pFound').value,notes:$('#pNotes').value}}
 function calc(p){const pk=PRICE.packages.find(x=>x.id===p.pkg)||PRICE.packages[1],h=PRICE.hosting.find(x=>x.id===p.host)||PRICE.hosting[1];
  const pct=p.offer==='launch'?20:p.offer==='npo'?30:0,disc=Math.round(pk.price*pct/100);
- const items=p.adds.map(a=>{const d=PRICE.addons.find(x=>x.id===a.id);return d&&{...d,qty:a.qty,total:d.price*a.qty}}).filter(Boolean);
+ const items=p.adds.map(a=>{const d=allAddons().find(x=>x.id===a.id);return d&&{...d,qty:a.qty,total:d.price*a.qty}}).filter(Boolean);
  const once=pk.price-disc+items.filter(i=>!i.rec).reduce((s,i)=>s+i.total,0),monthly=h.price+items.filter(i=>i.rec).reduce((s,i)=>s+i.total,0);
  return {pk,h,pct,disc,items,once,monthly,deposit:Math.round(once/2)}}
 function proposalHTML(p,forDoc){const c=calc(p);const d=new Date(),until=new Date(d);until.setDate(d.getDate()+p.valid);
@@ -1070,15 +1103,15 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-xtpl]');if
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('tr[data-medit]'))openMoney(e.target.dataset.medit)});
 
 /* ---------- history ---------- */
-const HF={term:'Term',target:'Target',deadline:'Needed by',saved:'Saved',start:'Started saving',archived:'Archived',planId:'Saving plan',goal:'Goal',resp:'Response',respAt:'Response date',fuCount:'Follow-ups done',lastTouch:'Last contact',contactedAt:'Contacted on',appliedAt:'Applied on',wonAt:'Won on',sentAt:'Sent on',sentTo:'Sent to',brand:'Brand',role:'Our role',time:'Time',endTime:'Ends',venue:'Venue',link:'Link',cost:'Cost',people:'Who is going',goal:'Goal',met:'People met',metDone:'People added as leads',platforms:'Platforms',format:'Format',pillar:'Pillar',caption:'Caption',url:'Post link',assets:'Assets',event:'Linked event',source:'Source',capacity:'Capacity',rsvps:'RSVPs',stage:'Stage',next:'Next action date',closes:'Closes',owner:'Owner',contact:'Contact person',phone:'Phone',email:'Email',notes:'Notes',name:'Name',site:'Website',concept:'Concept site',review:'Review tab',gen:'Generated website',sector:'Sector',wave:'Wave',kind:'Type',price:'Build price',quote:'Quote',status:'Status',client:'Client',pkg:'Package',hosting:'Hosting plan',html:'Proposal wording',type:'Money in or out',title:'Name',category:'Category',amount:'Amount',date:'Date',repeat:'Repeats',end:'Ends',how:'Paid by',who:'Linked client',planned:'Planned only',paid:'Paid',balance:'Bank balance',asOf:'Balance date',log:'Call log'};
-const HCOL={leads:'lead',proposals:'proposal',money:'money item',settings:'setting',events:'event',content:'post',goals:'money goal'};
+const HF={services:'Services they need',unit:'Pricing',includes:'Included',who:'Good for',line:'Service line',term:'Term',target:'Target',deadline:'Needed by',saved:'Saved',start:'Started saving',archived:'Archived',planId:'Saving plan',goal:'Goal',resp:'Response',respAt:'Response date',fuCount:'Follow-ups done',lastTouch:'Last contact',contactedAt:'Contacted on',appliedAt:'Applied on',wonAt:'Won on',sentAt:'Sent on',sentTo:'Sent to',brand:'Brand',role:'Our role',time:'Time',endTime:'Ends',venue:'Venue',link:'Link',cost:'Cost',people:'Who is going',goal:'Goal',met:'People met',metDone:'People added as leads',platforms:'Platforms',format:'Format',pillar:'Pillar',caption:'Caption',url:'Post link',assets:'Assets',event:'Linked event',source:'Source',capacity:'Capacity',rsvps:'RSVPs',stage:'Stage',next:'Next action date',closes:'Closes',owner:'Owner',contact:'Contact person',phone:'Phone',email:'Email',notes:'Notes',name:'Name',site:'Website',concept:'Concept site',review:'Review tab',gen:'Generated website',sector:'Sector',wave:'Wave',kind:'Type',price:'Build price',quote:'Quote',status:'Status',client:'Client',pkg:'Package',hosting:'Hosting plan',html:'Proposal wording',type:'Money in or out',title:'Name',category:'Category',amount:'Amount',date:'Date',repeat:'Repeats',end:'Ends',how:'Paid by',who:'Linked client',planned:'Planned only',paid:'Paid',balance:'Bank balance',asOf:'Balance date',log:'Call log'};
+const HCOL={leads:'lead',proposals:'proposal',money:'money item',settings:'setting',events:'event',content:'post',goals:'money goal',services:'service'};
 const hLabel=k=>HF[k]||k.replace(/([A-Z])/g,' $1').replace(/^./,c=>c.toUpperCase());
 const hVal=(k,v)=>{if(v===''||v==null)return 'empty';if(/^\d{4}-\d\d-\d\d$/.test(v))return fmtD(v);if(k==='amount'||k==='balance'||k==='price')return R(v);if(v==='true')return 'yes';if(v==='false')return 'no';return v};
 function hChange(c){if(c.add||c.rem){const k=c.k==='paid'?'':hLabel(c.k)+': ';return [...(c.add||[]).map(d=>(c.k==='paid'?'Marked paid for ':k+'added ')+hVal('',d)),...(c.rem||[]).map(d=>(c.k==='paid'?'Unmarked paid for ':k+'removed ')+hVal('',d))].map(esc).join('<br>')}
  if(c.from===null||c.to===null)return `<b>${esc(hLabel(c.k))}</b> updated`;
  if(c.k==='notes'||c.k==='html'||String(c.to).length>90)return `<b>${esc(hLabel(c.k))}</b> edited${c.to?': '+esc(String(c.to).slice(0,90))+(String(c.to).length>90?'…':''):''}`;
  return `<b>${esc(hLabel(c.k))}</b>: ${c.from!==''?`<del>${esc(hVal(c.k,c.from))}</del> to `:''}<ins>${esc(hVal(c.k,c.to))}</ins>`}
-function hTarget(h){const live=(h.col==='leads'&&leads.has(h.id))||(h.col==='money'&&money.has(h.id))||(h.col==='proposals'&&props.has(h.id))||(h.col==='events'&&events.has(h.id))||(h.col==='content'&&content.has(h.id))||(h.col==='goals'&&goals.has(h.id));
+function hTarget(h){const live=(h.col==='leads'&&leads.has(h.id))||(h.col==='money'&&money.has(h.id))||(h.col==='proposals'&&props.has(h.id))||(h.col==='events'&&events.has(h.id))||(h.col==='content'&&content.has(h.id))||(h.col==='goals'&&goals.has(h.id))||(h.col==='services'&&services.has(h.id));
  return live?`<button class="link" type="button" data-hopen="${esc(h.col)}:${esc(h.id)}">${esc(h.name)}</button>`:`<b>${esc(h.name)}</b>`}
 const hVerb={added:'added',changed:'changed',deleted:'deleted',noted:'added a note to'};
 function renderHistory(){const W=$('#hWho'),wv=W.value,people=[...new Set(hist.map(h=>h.by).filter(Boolean))].sort();
@@ -1096,7 +1129,7 @@ function renderHistory(){const W=$('#hWho'),wv=W.value,people=[...new Set(hist.m
  $('#hList').innerHTML=out}
 ['hQ','hWho','hCol','hWhen'].forEach(i=>$('#'+i).addEventListener('input',renderHistory));
 $('#hList').addEventListener('click',e=>{const b=e.target.closest('[data-hopen]');if(!b)return;const [c,id]=b.dataset.hopen.split(':');
- if(c==='goals')openGoal(id);else if(c==='events')openEvent(id);else if(c==='content')openContent(id);else if(c==='leads')openLead(id);else if(c==='money')openMoney(id);else if(c==='proposals'){location.hash='proposals';setTimeout(()=>document.querySelector(`#plist [data-pedit="${CSS.escape(id)}"]`)?.click(),80)}});
+ if(c==='services'){location.hash='services';openService(id)}else if(c==='goals')openGoal(id);else if(c==='events')openEvent(id);else if(c==='content')openContent(id);else if(c==='leads')openLead(id);else if(c==='money')openMoney(id);else if(c==='proposals'){location.hash='proposals';setTimeout(()=>document.querySelector(`#plist [data-pedit="${CSS.escape(id)}"]`)?.click(),80)}});
 
 /* ---------- pipeline: stages, follow-ups, proposals sent, applied for ---------- */
 const RESP=['No response yet','Responded','Interested','Not interested','No answer after follow-ups'];
@@ -1554,12 +1587,64 @@ document.addEventListener('click',async e=>{const t=e.target.closest('[data-gtpl
   const amt=Math.ceil(c.perMonth/10)*10,mid=newId('m');pl.disabled=true;
   try{await send([{col:'money',id:mid,set:{type:'out',title:'Save for '+g.title,category:'Savings and goals',amount:amt,date:iso(d),repeat:'monthly',end:g.deadline||null,how:'EFT',who:null,planned:false,notes:'Saving plan for the goal "'+g.title+'". Mark it paid when the money moves and the goal updates.',goal:g.id}},{col:'goals',id:g.id,set:{planId:mid}}])}catch(x){pl.disabled=false;banner('Could not add: '+x.message)}}});
 
+/* ---------- services catalogue ---------- */
+const services=new Map();let svEdit=null;
+const SV_DEFAULT=[
+ ['sv-ai-agents','AI agents for chat, WhatsApp and voice','An assistant that answers your customers on your website, WhatsApp or phone line in plain language, takes enquiries and bookings, and hands over to a person when it should.','Trained on your own services, prices and FAQs\nWebsite chat, WhatsApp Business or a voice line\nEnquiries and bookings sent straight to your inbox or CRM\nHandover to a person with the full conversation\nMore languages on request','Clinics, schools, property, hospitality and any business that misses after-hours enquiries'],
+ ['sv-ai-service-desk','AI customer service desk','Chatbots, voicebots and virtual assistants for busy contact centres and public services: they answer the common questions, check statuses and route everything else to the right person.','Answers and status checks 24/7\nTicket triage and routing\nFewer repeat calls to your agents\nReports on what customers ask most','Contact centres, municipalities, SETAs and large service desks'],
+ ['sv-workflow','Workflow automation and RPA','Take repeat admin off your team: data copied between systems, approvals, reminders, reports and invoice runs, done automatically and logged.','Process mapping workshop\nAutomated approvals and reminders\nData entry between systems (RPA)\nScheduled reports\nAn audit trail of every step','Any team retyping the same information into more than one system'],
+ ['sv-integrations','CRM, API and Microsoft 365 integrations','Connect the tools you already pay for so information flows without retyping: CRM, accounting, email, Microsoft 365 and the Power Platform.','CRM set-up and data migration\nAPI integrations between systems\nMicrosoft 365, SharePoint and Power Automate\nPower Apps for simple internal tools','Growing businesses whose systems do not talk to each other'],
+ ['sv-documents','Document processing and e-signature','Read invoices, forms, IDs and applications automatically, file them in the right place and get documents signed online.','Data pulled from PDFs and scans\nRecords management (EDRMS)\nE-signature workflows\nPOPIA-aware storage and access','Practices, schools, NPOs and offices drowning in paperwork'],
+ ['sv-analytics','Data dashboards and AI analytics','Turn your own data into live dashboards, forecasts and alerts, so decisions are made on numbers rather than guesses.','Dashboards from your existing systems\nForecasts and trend alerts\nAI models on your own data\nA monthly insight report','Owners and managers who want one screen for how the business is doing'],
+ ['sv-private-ai','Private AI for your business','An AI assistant that works on your own documents and stays under your control, so staff can search policies, contracts and manuals in plain language.','An assistant over your own documents\nAccess set by team or role\nSet up so your data stays in your control\nPOPIA-aware configuration','Firms with lots of internal documents: legal, medical, education, government'],
+ ['sv-support','Software maintenance and support','Ongoing support after a build: monitoring, fixes, updates and small changes, with an agreed response time.','Monitoring and fixes\nUpdates and security patches\nSmall changes each month\nAgreed response times','Every client after go-live'],
+];
+const svPrice=s=>{const p=+s.price||0;if(!p||s.unit==='quote')return 'On quote';return (s.from?'From ':'')+R(p)+(s.unit==='month'?' a month':' once-off')};
+const allAddons=()=>[...PRICE.addons,...[...services.values()].filter(s=>!s.archived&&+s.price>0&&s.unit!=='quote').sort((a,b)=>a.name.localeCompare(b.name)).map(s=>({id:s.id,svc:true,name:s.name+(s.from?' (from)':''),price:+s.price,unit:s.unit==='month'?'month':'once',rec:s.unit==='month'}))];
+let addsSig='';function renderAdds(){const box=$('#pAdds');if(!box)return;const sig=JSON.stringify(allAddons().map(a=>[a.id,a.name,a.price,a.unit]));if(sig===addsSig&&box.children.length)return;addsSig=sig;const keep={};$$('#pAdds input[type=checkbox]').forEach(c=>{keep[c.id]=[c.checked,$('#aq_'+c.id.slice(3))?.value]});
+ const row=a=>`<label><input type="checkbox" id="ad_${a.id}"><span>${esc(a.name)} <span class="note">${R(a.price)} ${a.unit==='once'?'once-off':a.unit==='month'?'a month':'per '+a.unit}</span></span><input type="number" id="aq_${a.id}" min="1" value="1" aria-label="Quantity of ${esc(a.name)}"></label>`;
+ const A=allAddons(),web=A.filter(a=>!a.svc),au=A.filter(a=>a.svc);
+ box.innerHTML=web.map(row).join('')+(au.length?`<p class="addh">Automations</p>`+au.map(row).join(''):'');
+ for(const [id,[c,q]] of Object.entries(keep)){const el=document.getElementById(id);if(el){el.checked=c;const qi=document.getElementById('aq_'+id.slice(3));if(qi&&q)qi.value=q}}}
+const leadSvcNames=()=>['Website build','Website revamp','Hosting and email','SEO','E-commerce',...[...services.values()].filter(s=>!s.archived&&s.line==='Automations').map(s=>s.name)];
+function svcPick(l){const have=new Set(Array.isArray(l.services)?l.services:[]);const names=[...new Set([...leadSvcNames(),...have])];
+ return `<fieldset class="svpick"><legend>Services they need</legend>${names.map((n,i)=>`<label class="chk"><input type="checkbox" data-lsvc value="${esc(n)}" ${have.has(n)?'checked':''} ${canWrite===false?'disabled':''}> ${esc(n)}</label>`).join('')}</fieldset>`}
+document.addEventListener('change',async e=>{if(!e.target.matches('[data-lsvc]')||!openId)return;const v=$$('[data-lsvc]:checked').map(x=>x.value);try{await send([{col:'leads',id:openId,set:{services:v}}])}catch(x){banner('Could not save: '+x.message)}});
+function svCard(s,ro){const inc=String(s.includes||'').split('\n').map(x=>x.trim()).filter(Boolean),n=arr().filter(l=>(l.services||[]).includes(s.name)).length;
+ return `<article class="card svc"><div class="ghead"><h3 style="margin:0">${esc(s.name)}</h3><b class="svp">${esc(s.priceText||svPrice(s))}</b></div>
+  <p style="margin:0">${esc(s.desc||'')}</p>${inc.length?`<ul>${inc.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+  ${s.who?`<p class="note" style="margin:0"><b>Good for:</b> ${esc(s.who)}</p>`:''}
+  <div class="svfoot"><span class="note">${n?`${n} lead${n>1?'s':''} interested`:''}${ro?'':(s.unit==='quote'||!+s.price?(n?' · ':'')+'Set a price to use it in proposals':'')}</span>${ro?'':`<button class="btn sm" type="button" data-svedit="${esc(s.id)}">Edit</button>`}</div></article>`}
+function renderServices(){const act=[...services.values()].filter(s=>!s.archived),au=act.filter(s=>s.line!=='Web and digital').sort((a,b)=>(a.order??99)-(b.order??99)||a.name.localeCompare(b.name)),wd=act.filter(s=>s.line==='Web and digital');
+ $('#svAuto').innerHTML=au.length?`<div class="svgrid">${au.map(s=>svCard(s)).join('')}</div>`:`<div class="empty"><h3 style="margin:0">No Automations services yet</h3><p>Load the services MiraiStack took over from Kengan Automations, then set prices on the ones you sell.</p><button class="btn pri" type="button" id="svSeed">Load the Automations services</button></div>`;
+ const web=[...PRICE.packages.map(p=>({id:'pk-'+p.id,name:p.name+' website',priceText:R(p.price)+' once-off',desc:p.days+'.',includes:p.features.join('\n')})),
+  {id:'hosting',name:'Hosting, email and maintenance',priceText:'From '+R(PRICE.hosting[0].price)+' a month',desc:'Hosting, SSL, daily backups and support, billed monthly.',includes:PRICE.hosting.map(h=>`${h.name} ${R(h.price)} a month: ${h.d}`).join('\n')},
+  {id:'seo',name:'SEO plans',priceText:'From R499 a month',desc:'Monthly search optimisation, reporting and local SEO.',includes:PRICE.addons.filter(a=>/^SEO/.test(a.name)).map(a=>`${a.name}: ${R(a.price)} a month`).join('\n')},
+  {id:'addons',name:'Website add-ons',priceText:'Priced per item',desc:'Extras that go on any website proposal.',includes:PRICE.addons.filter(a=>!/^SEO/.test(a.name)).map(a=>`${a.name}: ${R(a.price)}${a.unit==='month'?' a month':a.unit==='once'?'':' per '+a.unit}`).join('\n')},...wd];
+ $('#svWeb').innerHTML=`<div class="svgrid">${web.map(s=>svCard(s,!services.has(s.id))).join('')}</div>`;
+ const arch=[...services.values()].filter(s=>s.archived);$('#svArch').innerHTML=arch.length?`<h2 style="margin:32px 0 10px">Archived</h2>${arch.map(s=>`<div class="item"><div><button class="link" type="button" data-svedit="${esc(s.id)}">${esc(s.name)}</button><small>${esc(svPrice(s))}</small></div></div>`).join('')}`:''}
+function openService(id){svEdit=id||null;const s=id?services.get(id):null;$('#svForm').reset();$('#svMsg').textContent='';const set=(i,v)=>{$('#'+i).value=v??''};
+ if(s){set('svName',s.name);set('svLine',s.line||'Automations');set('svUnit',s.unit||'quote');set('svPrice',s.price||'');$('#svFrom').checked=!!s.from;set('svDesc',s.desc);set('svInc',s.includes);set('svWho',s.who);$('#svArchk').checked=!!s.archived}
+ else{set('svLine','Automations');set('svUnit','quote')}
+ $('#svT').textContent=s?s.name:'Add a service';$('#svDel').hidden=!s;$('#svDel').textContent='Delete';delete $('#svDel').dataset.sure;$('#svArchRow').hidden=!s;svUnitUI();$('#svDlg').showModal();$('#svName').focus()}
+function svUnitUI(){const q=$('#svUnit').value==='quote';$('#svPriceRow').hidden=q}
+$('#svUnit').addEventListener('change',svUnitUI);
+$('#svForm').addEventListener('submit',async ev=>{ev.preventDefault();const v=i=>$('#'+i).value.trim();const unit=v('svUnit');
+ const d={name:v('svName'),line:v('svLine'),unit,price:unit==='quote'?null:Math.round((+v('svPrice')||0)*100)/100||null,from:unit!=='quote'&&$('#svFrom').checked,desc:$('#svDesc').value.trim(),includes:$('#svInc').value.trim(),who:v('svWho'),archived:$('#svArchk').checked};
+ if(!d.name){$('#svMsg').textContent='Give the service a name.';return}if(unit!=='quote'&&!d.price){$('#svMsg').textContent='Add a price, or choose "On quote".';return}
+ try{await send([{col:'services',id:svEdit||newId('sv'),set:d}]);$('#svDlg').close()}catch(x){$('#svMsg').textContent='Could not save: '+x.message}});
+$('#svCancel').addEventListener('click',()=>$('#svDlg').close());
+$('#svDel').addEventListener('click',async e=>{const b=e.target;if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Press again to delete';return}try{await send([{col:'services',id:svEdit,del:true}]);$('#svDlg').close()}catch(x){$('#svMsg').textContent='Could not delete: '+x.message}});
+$('#svAdd').addEventListener('click',()=>openService(null));
+document.addEventListener('click',async e=>{const ed=e.target.closest('[data-svedit]');if(ed){openService(ed.dataset.svedit);return}
+ if(e.target.id==='svSeed'){e.target.disabled=true;try{await send(SV_DEFAULT.map(([id,name,desc,includes,who],i)=>({col:'services',id,set:{name,line:'Automations',unit:'quote',price:null,from:false,desc,includes,who,order:i,archived:false}})))}catch(x){e.target.disabled=false;banner('Could not add: '+x.message)}}});
+
 /* ---------- render all ---------- */
 function counts(){const L=arr();$('#nLeads').textContent=L.length||'';$('#nSites').textContent=L.filter(l=>l.concept).length||'';$('#nTenders').textContent=L.filter(l=>l.kind==='tender').length||'';$('#nProps').textContent=props.size||'';$('#nMoney').textContent=money.size||'';$('#nExp').textContent=[...money.values()].filter(isRec).length||'';const td=new Date().toDateString();{const t=today();$('#nPipe').textContent=arr().filter(l=>!DEAD.has(l.stage)&&!WON.has(l.stage)&&l.next&&l.next<=t&&(l.kind!=='tender'||APPLIED.has(l.stage))).length||'';$('#nEv').textContent=evOccAll(t,addDays(t,30)).length||'';$('#nCt').textContent=[...content.values()].filter(c=>c.date>=t&&c.date<=addDays(t,7)&&c.status!=='Posted').length||''}
  $('#nGoals').textContent=[...goals.values()].filter(g=>!g.archived&&goalCalc(g).status==='behind').length||'';
  $('#nHist').textContent=hist.filter(h=>new Date(h.t).toDateString()===td).length||''}
 let raf=0;function render(){cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{counts();const v=location.hash.slice(1)||'overview';
- if(v==='overview'||!VIEWS.includes(v))renderOverview();if(v==='leads')renderLeads();if(v==='sites')renderSites();if(v==='tenders')renderTenders();if(v==='proposals'){fillLeadSelect();renderProps()}if(v==='money')renderMoney();if(v==='expenses')renderExpenses();if(v==='history')renderHistory();if(v==='pipeline')renderPipeline();if(v==='accounts')renderAccounts();if(v==='goals')renderGoals();if(v==='events')renderEvents();if(v==='content')renderContent();
+ if(v==='overview'||!VIEWS.includes(v))renderOverview();if(v==='leads')renderLeads();if(v==='sites')renderSites();if(v==='tenders')renderTenders();if(v==='proposals'){fillLeadSelect();renderProps()}if(v==='money')renderMoney();if(v==='expenses')renderExpenses();if(v==='history')renderHistory();if(v==='pipeline')renderPipeline();if(v==='accounts')renderAccounts();if(v==='goals')renderGoals();if(v==='services')renderServices();if(v==='events')renderEvents();if(v==='content')renderContent();
  if(openId&&$('#dlg').open&&leads.has(openId)&&genOpen!==openId){const l=leads.get(openId);if(document.activeElement?.closest('#dBody')==null)openLead(openId);else renderLog(l)}})}
 
 /* ---------- boot ---------- */

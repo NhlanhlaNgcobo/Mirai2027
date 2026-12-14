@@ -5,7 +5,7 @@ import { get, put, BlobPreconditionFailedError } from '@vercel/blob';
 import { createHash, timingSafeEqual } from 'node:crypto';
 
 const PATH = 'desk/state.json';
-const COLS = new Set(['leads', 'proposals', 'money', 'settings', 'events', 'content', 'goals']);
+const COLS = new Set(['leads', 'proposals', 'money', 'settings', 'events', 'content', 'goals', 'services']);
 const ID = /^[\w-]{1,80}$/;
 
 const h = v => createHash('sha256').update(String(v)).digest();
