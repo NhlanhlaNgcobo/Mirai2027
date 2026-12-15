@@ -479,8 +479,8 @@ select.stin{min-width:176px}
 <section class="view" id="v-pipeline">
   <div class="top"><div><h1>Pipeline</h1><p>Every lead from first contact to won: stages, proposals sent, projects applied for, who responded and which follow-ups are due.</p></div></div>
   <div class="figs" id="pipeFigs"></div>
-  <div class="segs" id="pipeTabs" role="group" aria-label="Pipeline view"><button type="button" data-pm="board">Stages</button><button type="button" data-pm="fu">Follow-ups<span id="pmFu"></span></button><button type="button" data-pm="sent">Proposals sent</button><button type="button" data-pm="applied">Applied for</button></div>
-  <div class="filters" id="pipeBoardBar"><div class="segs sm" id="pipeKind" role="group" aria-label="Which leads"><button type="button" data-pk="web">Website leads</button><button type="button" data-pk="tender">Tenders and projects</button></div><input type="search" id="pq" placeholder="Search the board" aria-label="Search the board"><select id="pOwner" aria-label="Owner"></select><span class="note">Drag a card to another column to change its stage.</span></div>
+  <div class="segs" id="pipeTabs" role="group" aria-label="Pipeline view"><button type="button" data-pm="board">Stages</button><button type="button" data-pm="fu">Follow-ups<span id="pmFu"></span></button><button type="button" data-pm="sent">Proposals sent</button><button type="button" data-pm="applied" data-admin>Applied for</button></div>
+  <div class="filters" id="pipeBoardBar"><div class="segs sm" id="pipeKind" role="group" aria-label="Which leads"><button type="button" data-pk="web">Website leads</button><button type="button" data-pk="tender" data-admin>Tenders and projects</button></div><input type="search" id="pq" placeholder="Search the board" aria-label="Search the board"><select id="pOwner" aria-label="Owner"></select><span class="note">Drag a card to another column to change its stage.</span></div>
   <div id="pipeBody"></div>
 </section>
 <section class="view" id="v-accounts">
@@ -1401,7 +1401,7 @@ function renderApplied(){const L=arr().filter(l=>l.kind==='tender'&&(APPLIED.has
  if(!L.length)return head+'<p class="note">Nothing applied for yet.</p>';
  return head+`<div class="scroll"><table class="stack"><thead><tr><th>Organisation</th><th>Stage</th><th>Applied</th><th>Closes</th><th>Value</th><th>Response</th><th>Next follow-up</th></tr></thead><tbody>${L.map(l=>`<tr><td><b><button class="link" type="button" data-open="${esc(l.id)}">${esc(l.name)}</button></b><br><span class="note">${esc((l.need||l.line||'').slice(0,90))}</span></td><td>${stagePill(l.stage)}</td><td>${l.appliedAt?esc(fmtD(l.appliedAt)):''}</td><td>${esc(fmtD(l.closes))}</td><td>${esc(l.budget||'')}</td>
   <td><select data-tresp="${esc(l.id)}" aria-label="Response">${TRESP.map(x=>`<option ${x===(l.resp||'Waiting')?'selected':''}>${x}</option>`).join('')}</select></td><td><input type="date" data-lnext="${esc(l.id)}" value="${esc(l.next||'')}" aria-label="Next follow-up"></td></tr>`).join('')}</tbody></table></div>`}
-function renderPipeline(){if(!leadsReady){$('#pipeBody').innerHTML='<p class="note">Loading…</p>';return}
+function renderPipeline(){if(isEmp()){if(pKind==='tender')pKind='web';if(pMode==='applied')pMode=$('#pipeTabs button')?.dataset.pm||pMode}if(!leadsReady){$('#pipeBody').innerHTML='<p class="note">Loading…</p>';return}
  $('#pipeFigs').innerHTML=pipeFigs();
  $$('#pipeTabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pm===pMode));
  $('#pipeBoardBar').hidden=pMode!=='board';$$('#pipeKind button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pk===pKind));
