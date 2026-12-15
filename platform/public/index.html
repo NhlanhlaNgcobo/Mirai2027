@@ -302,6 +302,7 @@ select.stin{min-width:176px}
 .bph{font-size:13px;color:var(--ink2);font-weight:600}.bpr>input{border:1px solid var(--line);border-radius:8px;min-height:40px;padding:6px 10px;background:var(--bg);width:100%;font:inherit;color:var(--ink)}
 .bpr .note{font-size:13px}.bmain{display:grid;place-items:center;min-height:40px}.bmain input{width:18px;height:18px}
 @media(max-width:700px){.bph{display:none}.bpr{grid-template-columns:1fr 48px;border-top:1px solid var(--line);padding-top:8px}.bpr>input,.bpr>span{grid-column:1/-1}.bpr .bmain{grid-row:1;grid-column:2}}
+.nodial #dialFab,.nodial [data-dial],.nodial a[href="#dialer"],.nodial .stsec:has(#stPhone){display:none!important}
 .teamwide{margin:0 0 28px}.teamwide table{width:100%}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -725,6 +726,8 @@ const PRICE={
 const leads=new Map(), props=new Map(), money=new Map();let team=[];let fin={balance:0,asOf:""};
 let leadsReady=false, openId=null, editProp=null;
 let me=localStorage.msName||'', key=localStorage.msKey||'';
+/* Calling is locked for now: set to false to bring the dialer back. */
+const DIAL_OFF=true;document.body.classList.toggle('nodial',DIAL_OFF);
 let role=localStorage.msRole||'admin', profile={}, teamInfo=null, payouts=new Map();
 const isEmp=()=>role==='employee';
 const ADMIN_VIEWS=new Set(['tenders','money','expenses','accounts','goals','settings']);
@@ -750,7 +753,7 @@ const newId=p=>p+'-'+Date.now().toString(36)+Math.random().toString(36).slice(2,
 
 /* ---------- navigation ---------- */
 const VIEWS=['overview','pipeline','leads','sites','tenders','proposals','money','expenses','accounts','goals','services','events','content','history','settings','dialer','commission','profile'];
-function route(){let v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'overview';if(isEmp()&&ADMIN_VIEWS.has(v)){v='overview';history.replaceState(null,'','#overview')}
+function route(){let v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'overview';if((isEmp()&&ADMIN_VIEWS.has(v))||(DIAL_OFF&&v==='dialer')){v='overview';history.replaceState(null,'','#overview')}
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));const SETV=['settings','profile','history','services'];$$('nav.side a').forEach(a=>a.classList.toggle('on',a.dataset.v===v||(a.id==='navSet'&&SETV.includes(v))));$$('.stnav a').forEach(a=>a.classList.toggle('on',a.dataset.st===v));$('#dialFab').classList.toggle('on',v==='dialer');render();}
 addEventListener('hashchange',route);addEventListener('hashchange',()=>{try{wpPaint()}catch(e){}});
 
@@ -2136,7 +2139,7 @@ function renderMyOverview(){const el=$('#ovBody');
  const t=today(),m=startOf('month'),S=repStats(me,m),Wk=repStats(me,startOf('week')),cm=commLines(me);
  const earnM=cm.filter(c=>String(c.l.wonAt||'')>=m).reduce((s,c)=>s+(c.amt||0),0),owed=cm.reduce((s,c)=>s+c.owed,0);
  $('#ovTitle').textContent=`Your desk, ${me}`;
- $('#ovSub').textContent=`Your leads, calls, proposals and commission. ${arr().filter(l=>!l.owner&&isOpenLead(l)).length} unassigned leads are free to pick up in All leads or the Dialer.`;
+ $('#ovSub').textContent=`Your leads, calls, proposals and commission. ${arr().filter(l=>!l.owner&&isOpenLead(l)).length} unassigned leads are free to pick up in All leads.`;
  const due=S.open.filter(l=>l.next&&l.next<=addDays(t,7)).sort((a,b)=>a.next.localeCompare(b.next)||String(a.name).localeCompare(b.name));
  const sc={};S.W.forEach(l=>sc[l.stage||'Not contacted']=(sc[l.stage||'Not contacted']||0)+1);const mx=Math.max(1,...Object.values(sc));
  const bars=STAGES.filter(s=>sc[s]).map(s=>`<div class="bar"><span>${esc(s)}</span><span class="t"><i style="width:${sc[s]/mx*100}%;${WON.has(s)?'background:var(--ok)':DEAD.has(s)?'background:var(--ink2)':''}"></i></span><em>${sc[s]}</em></div>`).join('');
@@ -2229,7 +2232,7 @@ const samePhone=(a,b)=>{const x=toE164(a),y=toE164(b);return !!x&&x===y};
 /* ---------- browser phone: Zadarma WebRTC behind our own buttons ---------- */
 const ZW='https://my.zadarma.com/webphoneWebRTCWidget/v9/js/';
 const WP={st:'off',err:'',call:'',num:'',lead:null,muted:false,held:false,wrap:null,loading:null,price:''};
-const wpOn=()=>teamPhoneReady()&&!!profile.ext;
+const wpOn=()=>!DIAL_OFF&&teamPhoneReady()&&!!profile.ext;
 function wpInit(){if(!wpOn()){WP.st='off';return Promise.resolve()}if(WP.st==='ready')return Promise.resolve();if(WP.loading)return WP.loading;
  WP.st='loading';WP.err='';wpPaint();
  WP.loading=(async()=>{try{
@@ -2379,7 +2382,7 @@ let teamMsg='';async function teamPost(body,msg){teamMsg='';const e=$(msg);e.tex
 
 /* ---------- events ---------- */
 document.addEventListener('click',async e=>{const t=e.target.closest('button,a');if(!t)return;
- if(t.dataset.dial!==undefined){dSel=t.dataset.dial;dOut='';dNotes='';dSecs=0;if($('#dlg').open)$('#dlg').close();if(location.hash!=='#dialer')location.hash='#dialer';else renderDialer();return}
+ if(t.dataset.dial!==undefined){if(DIAL_OFF)return;dSel=t.dataset.dial;dOut='';dNotes='';dSecs=0;if($('#dlg').open)$('#dlg').close();if(location.hash!=='#dialer')location.hash='#dialer';else renderDialer();return}
  if(t.dataset.mail!==undefined){e.preventDefault();openMail(t.dataset.mail);return}
  if(t.dataset.dpick!==undefined){if(!WP.call)stopTimer();dSel=t.dataset.dpick;dOut='';dNotes='';dSecs=0;const l=leads.get(dSel);if(l)$('#dAny').value=phoneOf(l);renderDialer();return}
  if(t.dataset.dstart!==undefined){startTimer();return}

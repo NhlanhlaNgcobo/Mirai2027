@@ -28,11 +28,15 @@ export function e164(raw) {
   return /^\d{9,15}$/.test(d) ? d : '';
 }
 
+const CALLS_LOCKED = true;
+
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
   const who = await whoIs(req);
   if (!who.ok) return res.status(401).json({ error: 'Wrong password' });
+  // Calling is locked for now; set CALLS_LOCKED to false to switch it back on.
+  if (CALLS_LOCKED) return res.status(403).json({ error: 'Calling is switched off for now' });
   const b = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
   const data = await readUsers(true);
   const key = data.phone?.key, secret = unseal(data.phone?.secret);
