@@ -51,7 +51,7 @@ async function browserShot(url, hide) {
 
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
-  if (!authorised(req)) return res.status(401).json({ error: 'Wrong team password' });
+  if (!(await authorised(req))) return res.status(401).json({ error: 'Wrong team password' });
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
   if (!MEDIA_TOKEN()) return res.status(500).json({ error: 'Media is not set up on the server' });
   const b = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
